@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "generated_at": "2026-12-03T22:33:51.090663",
+  "generated_at": "2026-12-04T11:52:29.419463",
   "total_documents": 902,
   "semesters": {
     "sem1": 0,
@@ -18,8 +18,8 @@
       "code": "CAMTC13",
       "name": "CAMTC13,COMTC13",
       "aliases": [
-        "CAMTC13",
-        "COMTC13"
+        "COMTC13",
+        "CAMTC13"
       ],
       "branch": "General Engineering",
       "semester": "sem3",
@@ -31,9 +31,9 @@
       "aliases": [
         "CMMTC13",
         "COMTC13",
-        "CAMTC13",
         "CDMTC13",
-        "CBMTC13"
+        "CBMTC13",
+        "CAMTC13"
       ],
       "branch": "CSE (Computer Science & Engineering)",
       "semester": "sem3",
@@ -126,9 +126,9 @@
       "code": "ECECC08",
       "name": "ECECC08,EIECC08,ICECC08",
       "aliases": [
+        "EIECC08",
         "ICECC08",
-        "ECECC08",
-        "EIECC08"
+        "ECECC08"
       ],
       "branch": "ECE (Electronics & Communication)",
       "semester": "sem3",
@@ -150,11 +150,11 @@
       "code": "ECECC303",
       "name": "ECECC303,EIECC303,ECECC06,EIECC06,VTECC303",
       "aliases": [
-        "ECECC303",
-        "VTECC303",
+        "EIECC06",
         "ECECC06",
-        "EIECC303",
-        "EIECC06"
+        "VTECC303",
+        "ECECC303",
+        "EIECC303"
       ],
       "branch": "ECE (Electronics & Communication)",
       "semester": "sem3",
@@ -175,10 +175,10 @@
       "code": "ECECC305",
       "name": "ECECC305,EIECC305,ICECC305,VTECC305",
       "aliases": [
-        "ECECC305",
-        "EIECC305",
         "ICECC305",
-        "VTECC305"
+        "VTECC305",
+        "EIECC305",
+        "ECECC305"
       ],
       "branch": "ECE (Electronics & Communication)",
       "semester": "sem3",
@@ -248,8 +248,8 @@
       "name": "ITMTC301,INMTC301,EIMTC301",
       "aliases": [
         "EIMTC301",
-        "INMTC301",
-        "ITMTC301"
+        "ITMTC301",
+        "INMTC301"
       ],
       "branch": "Information Technology",
       "semester": "sem3",
