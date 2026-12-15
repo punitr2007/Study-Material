@@ -22,12 +22,12 @@
 
 | # | Subject Code | Subject Name | Key Resources Available |
 | :-: | :--- | :--- | :--- |
-| 01 | `EAEPC302` | [Signals and Systems](01_Signals_and_Systems_EAEPC302/README.md) | downloaded pyqs, downloaded notes, Handwritten Notes, Lecture Slides, Textbooks, Assignments |
-| 02 | `EAEPC303` | [Probability Theory and Random Process](02_Probability_Theory_and_Random_Process_EAEPC303/README.md) | downloaded pyqs, Assignments and Tutorials, downloaded notes, Practice Material, Textbooks |
-| 03 | `EAEPC304` | [Microelectronics Circuits and Applications](03_Microelectronics_Circuits_and_Applications_EAEPC304/README.md) | downloaded pyqs, Lab Manuals and Experiments, downloaded notes, Lecture Slides Prof Razavi, Practice and Reference Material, Textbooks, Assignments |
-| 04 | `EAEPC305` | [Digital Circuits and Systems](04_Digital_Circuits_and_Systems_EAEPC305/README.md) | downloaded pyqs, downloaded notes, Handwritten Notes, Syllabus, Textbooks, Assignments |
-| 05 | `EPMTC301` | [Mathematics For Machine Learning](05_Mathematics_For_Machine_Learning_EPMTC301/README.md) | Linear Algebra Done Right, downloaded pyqs, Assignments and Tutorials, Textbooks and References, Practice Material |
-| 06 | `NPTEL109104107` | [NPTEL Developing Soft Skills and Personality](06_NPTEL_Developing_Soft_Skills_and_Personality_NPTEL109104107/README.md) | Complete Course Reference, downloaded notes, Lecture Slides, Assignments |
+| 01 | `EAEPC302` | [Signals and Systems](01_Signals_and_Systems_EAEPC302/README.md) | downloaded pyqs, Textbooks, Lecture Slides, downloaded notes, Assignments, Handwritten Notes |
+| 02 | `EAEPC303` | [Probability Theory and Random Process](02_Probability_Theory_and_Random_Process_EAEPC303/README.md) | downloaded pyqs, Textbooks, Practice Material, Assignments and Tutorials, downloaded notes |
+| 03 | `EAEPC304` | [Microelectronics Circuits and Applications](03_Microelectronics_Circuits_and_Applications_EAEPC304/README.md) | Lab Manuals and Experiments, Lecture Slides Prof Razavi, downloaded pyqs, Textbooks, downloaded notes, Assignments, Practice and Reference Material |
+| 04 | `EAEPC305` | [Digital Circuits and Systems](04_Digital_Circuits_and_Systems_EAEPC305/README.md) | Syllabus, downloaded pyqs, Textbooks, downloaded notes, Assignments, Handwritten Notes |
+| 05 | `EPMTC301` | [Mathematics For Machine Learning](05_Mathematics_For_Machine_Learning_EPMTC301/README.md) | downloaded pyqs, Textbooks and References, Linear Algebra Done Right, Practice Material, Assignments and Tutorials |
+| 06 | `NPTEL109104107` | [NPTEL Developing Soft Skills and Personality](06_NPTEL_Developing_Soft_Skills_and_Personality_NPTEL109104107/README.md) | Lecture Slides, downloaded notes, Assignments, Complete Course Reference |
 
 ---
 
