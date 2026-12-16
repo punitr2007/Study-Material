@@ -1,11 +1,11 @@
 {
   "version": "2.1.0",
-  "generated_at": "2026-12-15T17:17:10.780909",
-  "total_documents": 898,
+  "generated_at": "2026-12-16T10:29:21.056367",
+  "total_documents": 902,
   "semesters": {
     "sem1": 0,
     "sem2": 15,
-    "sem3": 881,
+    "sem3": 885,
     "sem4": 0,
     "sem5": 2,
     "sem6": 0,
@@ -29,11 +29,11 @@
       "code": "COMTC13",
       "name": "COMTC13 CAMTC13 CBMTC13 CDMTC13 CMMTC13",
       "aliases": [
-        "COMTC13",
-        "CDMTC13",
-        "CMMTC13",
         "CAMTC13",
-        "CBMTC13"
+        "CMMTC13",
+        "CBMTC13",
+        "COMTC13",
+        "CDMTC13"
       ],
       "branch": "CSE (Computer Science & Engineering)",
       "semester": "sem3",
@@ -44,8 +44,8 @@
       "name": "COMTC305 CAMTC305 CMMTC305 CDMTC305 Probability and Statistics EndSem BTech CourseWork June2026",
       "aliases": [
         "COMTC305",
-        "CAMTC305",
-        "CMMTC305"
+        "CMMTC305",
+        "CAMTC305"
       ],
       "branch": "CSE (Computer Science & Engineering)",
       "semester": "sem3",
@@ -103,6 +103,16 @@
       "document_count": 2
     },
     {
+      "code": "ECECC06",
+      "name": "ECECC06",
+      "aliases": [
+        "ECECC06"
+      ],
+      "branch": "ECE (Electronics & Communication)",
+      "semester": "sem3",
+      "document_count": 1
+    },
+    {
       "code": "ECECC07",
       "name": "ECECC07",
       "aliases": [
@@ -116,9 +126,9 @@
       "code": "ECECC08",
       "name": "ECECC08,EIECC08,ICECC08",
       "aliases": [
+        "EIECC08",
         "ECECC08",
-        "ICECC08",
-        "EIECC08"
+        "ICECC08"
       ],
       "branch": "ECE (Electronics & Communication)",
       "semester": "sem3",
@@ -129,8 +139,8 @@
       "name": "ECECC302,VTECC302,EIECE302",
       "aliases": [
         "ECECC302",
-        "EIECE302",
-        "VTECC302"
+        "VTECC302",
+        "EIECE302"
       ],
       "branch": "ECE (Electronics & Communication)",
       "semester": "sem3",
@@ -140,35 +150,35 @@
       "code": "ECECC303",
       "name": "ECECC303,EIECC303,ECECC06,EIECC06,VTECC303",
       "aliases": [
-        "ECECC303",
-        "ECECC06",
         "VTECC303",
         "EIECC06",
-        "EIECC303"
+        "ECECC06",
+        "EIECC303",
+        "ECECC303"
+      ],
+      "branch": "ECE (Electronics & Communication)",
+      "semester": "sem3",
+      "document_count": 5
+    },
+    {
+      "code": "ECECC304",
+      "name": "ECECC304,EIECC304",
+      "aliases": [
+        "EIECC304",
+        "ECECC304"
       ],
       "branch": "ECE (Electronics & Communication)",
       "semester": "sem3",
       "document_count": 4
     },
     {
-      "code": "ECECC304",
-      "name": "ECECC304 EIECC304",
-      "aliases": [
-        "ECECC304",
-        "EIECC304"
-      ],
-      "branch": "ECE (Electronics & Communication)",
-      "semester": "sem3",
-      "document_count": 3
-    },
-    {
       "code": "ECECC305",
       "name": "ECECC305,EIECC305,ICECC305,VTECC305",
       "aliases": [
-        "ICECC305",
         "ECECC305",
-        "EIECC305",
-        "VTECC305"
+        "VTECC305",
+        "ICECC305",
+        "EIECC305"
       ],
       "branch": "ECE (Electronics & Communication)",
       "semester": "sem3",
@@ -220,7 +230,7 @@
       "aliases": [],
       "branch": "General Engineering",
       "semester": "sem3",
-      "document_count": 82
+      "document_count": 83
     },
     {
       "code": "INECC305",
