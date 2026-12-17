@@ -1,7 +1,7 @@
 {
   "semester": "sem3",
   "total_documents": 885,
-  "generated_at": "2026-12-16T10:29:21.048725",
+  "generated_at": "2026-12-17T03:47:07.971673",
   "documents": [
     {
       "id": "1EAfeFyb0ypi15Y-RHCrSa5Gxwz74R5b2",
@@ -260,11 +260,11 @@
       "filename": "ECECC302-VTECC302-EIECC302-ECECC05-EIECC05.pdf",
       "subject_code": "ECECC302",
       "code_aliases": [
-        "EIECC302",
         "EIECC05",
         "ECECC302",
-        "VTECC302",
-        "ECECC05"
+        "EIECC302",
+        "ECECC05",
+        "VTECC302"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -460,10 +460,10 @@
       "subject_code": "COMTC13",
       "code_aliases": [
         "CAMTC13",
-        "CMMTC13",
-        "CBMTC13",
         "COMTC13",
-        "CDMTC13"
+        "CBMTC13",
+        "CDMTC13",
+        "CMMTC13"
       ],
       "semester": "sem3",
       "branch": "CSE (Computer Science & Engineering)",
@@ -497,8 +497,8 @@
       "subject_code": "COMTC13",
       "code_aliases": [
         "CAMTC13",
-        "CMMTC13",
         "CDMTC13",
+        "CMMTC13",
         "COMTC13"
       ],
       "semester": "sem3",
@@ -515,11 +515,11 @@
       "filename": "ECECC303,EIECC303,ECECC06,EIECC06,VTECC303.pdf",
       "subject_code": "ECECC303",
       "code_aliases": [
-        "VTECC303",
-        "EIECC06",
-        "ECECC06",
         "EIECC303",
-        "ECECC303"
+        "ECECC06",
+        "ECECC303",
+        "EIECC06",
+        "VTECC303"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -535,10 +535,10 @@
       "filename": "ECECC303,EIECC303,ECECC06,EIECC06.pdf",
       "subject_code": "ECECC303",
       "code_aliases": [
-        "EIECC06",
         "ECECC303",
         "ECECC06",
-        "EIECC303"
+        "EIECC303",
+        "EIECC06"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -554,8 +554,8 @@
       "filename": "INECC305,ITECC305.pdf",
       "subject_code": "INECC305",
       "code_aliases": [
-        "INECC305",
-        "ITECC305"
+        "ITECC305",
+        "INECC305"
       ],
       "semester": "sem3",
       "branch": "Instrumentation & Control",
@@ -757,11 +757,11 @@
       "filename": "ECECC303-VTECC303-ECECC06-EIECC06-EIECC303.pdf",
       "subject_code": "ECECC303",
       "code_aliases": [
-        "VTECC303",
-        "EIECC06",
-        "ECECC06",
         "EIECC303",
-        "ECECC303"
+        "ECECC06",
+        "ECECC303",
+        "EIECC06",
+        "VTECC303"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -777,10 +777,10 @@
       "filename": "INECC305-ITECC305-INECC06-ITECC06.pdf",
       "subject_code": "INECC305",
       "code_aliases": [
-        "INECC305",
-        "INECC06",
         "ITECC06",
-        "ITECC305"
+        "INECC06",
+        "ITECC305",
+        "INECC305"
       ],
       "semester": "sem3",
       "branch": "Instrumentation & Control",
@@ -812,9 +812,9 @@
       "filename": "COMTC305-CAMTC305-CMMTC305-CDMTC305_Probability-and-Statistics_EndSem_BTech-CourseWork_June2026.pdf",
       "subject_code": "COMTC305",
       "code_aliases": [
+        "CAMTC305",
         "COMTC305",
-        "CMMTC305",
-        "CAMTC305"
+        "CMMTC305"
       ],
       "semester": "sem3",
       "branch": "CSE (Computer Science & Engineering)",
@@ -923,8 +923,8 @@
       "filename": "ECECC303-EIECC303-VTEC303.pdf",
       "subject_code": "ECECC303",
       "code_aliases": [
-        "VTEC303",
         "ECECC303",
+        "VTEC303",
         "EIECC303"
       ],
       "semester": "sem3",
@@ -941,9 +941,9 @@
       "filename": "ECECC303-EIECC303-VTECC303.pdf",
       "subject_code": "ECECC303",
       "code_aliases": [
-        "VTECC303",
         "ECECC303",
-        "EIECC303"
+        "EIECC303",
+        "VTECC303"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -959,8 +959,8 @@
       "filename": "INECC305-ITECC305.pdf",
       "subject_code": "INECC305",
       "code_aliases": [
-        "INECC305",
-        "ITECC305"
+        "ITECC305",
+        "INECC305"
       ],
       "semester": "sem3",
       "branch": "Instrumentation & Control",
@@ -1179,8 +1179,8 @@
       "filename": "ECECC07-EIECC07-.pdf",
       "subject_code": "ECECC07",
       "code_aliases": [
-        "ECECC07",
-        "EIECC07"
+        "EIECC07",
+        "ECECC07"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -1259,8 +1259,8 @@
       "filename": "ECECC07-VTECC304.pdf",
       "subject_code": "ECECC07",
       "code_aliases": [
-        "ECECC07",
-        "VTECC304"
+        "VTECC304",
+        "ECECC07"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -1293,8 +1293,8 @@
       "filename": "ECECC08,EIECC08,ICECC08.pdf",
       "subject_code": "ECECC08",
       "code_aliases": [
-        "EIECC08",
         "ECECC08",
+        "EIECC08",
         "ICECC08"
       ],
       "semester": "sem3",
@@ -1311,10 +1311,10 @@
       "filename": "ECECC305,EIECC305,ICECC305,VTECC305.pdf",
       "subject_code": "ECECC305",
       "code_aliases": [
-        "ECECC305",
+        "EIECC305",
         "VTECC305",
-        "ICECC305",
-        "EIECC305"
+        "ECECC305",
+        "ICECC305"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -1484,8 +1484,8 @@
       "filename": "ECECC08-EIECC08-ICECC08.pdf",
       "subject_code": "ECECC08",
       "code_aliases": [
-        "EIECC08",
         "ECECC08",
+        "EIECC08",
         "ICECC08"
       ],
       "semester": "sem3",
@@ -1502,10 +1502,10 @@
       "filename": "ECECC305-EIECC305-ICECC305-VTECC305.pdf",
       "subject_code": "ECECC305",
       "code_aliases": [
-        "ECECC305",
+        "EIECC305",
         "VTECC305",
-        "ICECC305",
-        "EIECC305"
+        "ECECC305",
+        "ICECC305"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -3375,102 +3375,6 @@
     },
     {
       "id": "EAEPC302_90",
-      "title": "Fourier transform neso (1)",
-      "filename": "Fourier transform neso (1).pdf",
-      "subject_code": "EAEPC302",
-      "code_aliases": [
-        "EAEPC302"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/Fourier%20transform%20neso%20%281%29.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/Fourier%20transform%20neso%20%281%29.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/Fourier%20transform%20neso%20%281%29.pdf"
-    },
-    {
-      "id": "EAEPC302_91",
-      "title": "Fourier transform neso",
-      "filename": "Fourier transform neso.pdf",
-      "subject_code": "EAEPC302",
-      "code_aliases": [
-        "EAEPC302"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/Fourier%20transform%20neso.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/Fourier%20transform%20neso.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/Fourier%20transform%20neso.pdf"
-    },
-    {
-      "id": "EAEPC302_92",
-      "title": "discrete time Fourier series",
-      "filename": "discrete time Fourier series.pdf",
-      "subject_code": "EAEPC302",
-      "code_aliases": [
-        "EAEPC302"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/discrete%20time%20Fourier%20series.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/discrete%20time%20Fourier%20series.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/discrete%20time%20Fourier%20series.pdf"
-    },
-    {
-      "id": "EAEPC302_93",
-      "title": "exponential Fourier series",
-      "filename": "exponential Fourier series.pdf",
-      "subject_code": "EAEPC302",
-      "code_aliases": [
-        "EAEPC302"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/exponential%20Fourier%20series.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/exponential%20Fourier%20series.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/exponential%20Fourier%20series.pdf"
-    },
-    {
-      "id": "EAEPC302_94",
-      "title": "trigonometric Fourier series",
-      "filename": "trigonometric Fourier series.pdf",
-      "subject_code": "EAEPC302",
-      "code_aliases": [
-        "EAEPC302"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/trigonometric%20Fourier%20series.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/trigonometric%20Fourier%20series.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/trigonometric%20Fourier%20series.pdf"
-    },
-    {
-      "id": "EAEPC302_95",
-      "title": "SNS MIDSEM NESO",
-      "filename": "SNS MIDSEM NESO.pdf",
-      "subject_code": "EAEPC302",
-      "code_aliases": [
-        "EAEPC302"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "Mid_Semester",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_2/SNS%20MIDSEM%20NESO.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_2/SNS%20MIDSEM%20NESO.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_2/SNS%20MIDSEM%20NESO.pdf"
-    },
-    {
-      "id": "EAEPC302_96",
       "title": "SNS MIDSEM NESO",
       "filename": "SNS MIDSEM NESO.pdf",
       "subject_code": "EAEPC302",
@@ -3486,55 +3390,23 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_1/SNS%20MIDSEM%20NESO.pdf"
     },
     {
-      "id": "EAEPC302_97",
-      "title": "z transform and ROC",
-      "filename": "z transform and ROC.pdf",
+      "id": "EAEPC302_91",
+      "title": "SNS MIDSEM NESO",
+      "filename": "SNS MIDSEM NESO.pdf",
       "subject_code": "EAEPC302",
       "code_aliases": [
         "EAEPC302"
       ],
       "semester": "sem3",
       "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
+      "category": "Mid_Semester",
       "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_5/z%20transform%20and%20ROC.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_5/z%20transform%20and%20ROC.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_5/z%20transform%20and%20ROC.pdf"
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_2/SNS%20MIDSEM%20NESO.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_2/SNS%20MIDSEM%20NESO.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_2/SNS%20MIDSEM%20NESO.pdf"
     },
     {
-      "id": "EAEPC302_98",
-      "title": "z transform neso",
-      "filename": "z transform neso.pdf",
-      "subject_code": "EAEPC302",
-      "code_aliases": [
-        "EAEPC302"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_5/z%20transform%20neso.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_5/z%20transform%20neso.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_5/z%20transform%20neso.pdf"
-    },
-    {
-      "id": "EAEPC302_99",
-      "title": "z transform yt",
-      "filename": "z transform yt.pdf",
-      "subject_code": "EAEPC302",
-      "code_aliases": [
-        "EAEPC302"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_5/z%20transform%20yt.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_5/z%20transform%20yt.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_5/z%20transform%20yt.pdf"
-    },
-    {
-      "id": "EAEPC302_100",
+      "id": "EAEPC302_92",
       "title": "Laplace neso",
       "filename": "Laplace neso.pdf",
       "subject_code": "EAEPC302",
@@ -3550,7 +3422,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_4/Laplace%20neso.pdf"
     },
     {
-      "id": "EAEPC302_101",
+      "id": "EAEPC302_93",
       "title": "laplace",
       "filename": "laplace.pdf",
       "subject_code": "EAEPC302",
@@ -3566,7 +3438,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_4/laplace.pdf"
     },
     {
-      "id": "EAEPC302_102",
+      "id": "EAEPC302_94",
       "title": "properties of Laplace transform 1",
       "filename": "properties of Laplace transform 1.pdf",
       "subject_code": "EAEPC302",
@@ -3582,7 +3454,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_4/properties%20of%20Laplace%20transform%201.pdf"
     },
     {
-      "id": "EAEPC302_103",
+      "id": "EAEPC302_95",
       "title": "properties of Laplace transform 2",
       "filename": "properties of Laplace transform 2.pdf",
       "subject_code": "EAEPC302",
@@ -3596,6 +3468,134 @@
       "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_4/properties%20of%20Laplace%20transform%202.pdf",
       "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_4/properties%20of%20Laplace%20transform%202.pdf",
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_4/properties%20of%20Laplace%20transform%202.pdf"
+    },
+    {
+      "id": "EAEPC302_96",
+      "title": "z transform and ROC",
+      "filename": "z transform and ROC.pdf",
+      "subject_code": "EAEPC302",
+      "code_aliases": [
+        "EAEPC302"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_5/z%20transform%20and%20ROC.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_5/z%20transform%20and%20ROC.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_5/z%20transform%20and%20ROC.pdf"
+    },
+    {
+      "id": "EAEPC302_97",
+      "title": "z transform neso",
+      "filename": "z transform neso.pdf",
+      "subject_code": "EAEPC302",
+      "code_aliases": [
+        "EAEPC302"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_5/z%20transform%20neso.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_5/z%20transform%20neso.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_5/z%20transform%20neso.pdf"
+    },
+    {
+      "id": "EAEPC302_98",
+      "title": "z transform yt",
+      "filename": "z transform yt.pdf",
+      "subject_code": "EAEPC302",
+      "code_aliases": [
+        "EAEPC302"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_5/z%20transform%20yt.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_5/z%20transform%20yt.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_5/z%20transform%20yt.pdf"
+    },
+    {
+      "id": "EAEPC302_99",
+      "title": "Fourier transform neso (1)",
+      "filename": "Fourier transform neso (1).pdf",
+      "subject_code": "EAEPC302",
+      "code_aliases": [
+        "EAEPC302"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/Fourier%20transform%20neso%20%281%29.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/Fourier%20transform%20neso%20%281%29.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/Fourier%20transform%20neso%20%281%29.pdf"
+    },
+    {
+      "id": "EAEPC302_100",
+      "title": "Fourier transform neso",
+      "filename": "Fourier transform neso.pdf",
+      "subject_code": "EAEPC302",
+      "code_aliases": [
+        "EAEPC302"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/Fourier%20transform%20neso.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/Fourier%20transform%20neso.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/Fourier%20transform%20neso.pdf"
+    },
+    {
+      "id": "EAEPC302_101",
+      "title": "discrete time Fourier series",
+      "filename": "discrete time Fourier series.pdf",
+      "subject_code": "EAEPC302",
+      "code_aliases": [
+        "EAEPC302"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/discrete%20time%20Fourier%20series.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/discrete%20time%20Fourier%20series.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/discrete%20time%20Fourier%20series.pdf"
+    },
+    {
+      "id": "EAEPC302_102",
+      "title": "exponential Fourier series",
+      "filename": "exponential Fourier series.pdf",
+      "subject_code": "EAEPC302",
+      "code_aliases": [
+        "EAEPC302"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/exponential%20Fourier%20series.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/exponential%20Fourier%20series.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/exponential%20Fourier%20series.pdf"
+    },
+    {
+      "id": "EAEPC302_103",
+      "title": "trigonometric Fourier series",
+      "filename": "trigonometric Fourier series.pdf",
+      "subject_code": "EAEPC302",
+      "code_aliases": [
+        "EAEPC302"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/trigonometric%20Fourier%20series.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/trigonometric%20Fourier%20series.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/01_Signals_and_Systems_EAEPC302/downloaded_notes/Unit_3/trigonometric%20Fourier%20series.pdf"
     },
     {
       "id": "EAEPC302_104",
@@ -4383,38 +4383,6 @@
     },
     {
       "id": "EAEPC303_161",
-      "title": "Stanford CME106 Probability Theory Cheatsheet",
-      "filename": "Stanford_CME106_Probability_Theory_Cheatsheet.pdf",
-      "subject_code": "EAEPC303",
-      "code_aliases": [
-        "EAEPC303"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Stanford_CME106_Cheatsheets/Stanford_CME106_Probability_Theory_Cheatsheet.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Stanford_CME106_Cheatsheets/Stanford_CME106_Probability_Theory_Cheatsheet.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Stanford_CME106_Cheatsheets/Stanford_CME106_Probability_Theory_Cheatsheet.pdf"
-    },
-    {
-      "id": "EAEPC303_162",
-      "title": "Stanford CME106 Statistical Inference Cheatsheet",
-      "filename": "Stanford_CME106_Statistical_Inference_Cheatsheet.pdf",
-      "subject_code": "EAEPC303",
-      "code_aliases": [
-        "EAEPC303"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Stanford_CME106_Cheatsheets/Stanford_CME106_Statistical_Inference_Cheatsheet.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Stanford_CME106_Cheatsheets/Stanford_CME106_Statistical_Inference_Cheatsheet.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Stanford_CME106_Cheatsheets/Stanford_CME106_Statistical_Inference_Cheatsheet.pdf"
-    },
-    {
-      "id": "EAEPC303_163",
       "title": "Central Limit Theorem Analytical and Simulation Report",
       "filename": "Central_Limit_Theorem_Analytical_and_Simulation_Report.pdf",
       "subject_code": "EAEPC303",
@@ -4430,7 +4398,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_3_Transformations_Inequalities_and_CLT/Central_Limit_Theorem_Analytical_and_Simulation_Report.pdf"
     },
     {
-      "id": "EAEPC303_164",
+      "id": "EAEPC303_162",
       "title": "Central Limit Theorem Problem Formulation",
       "filename": "Central_Limit_Theorem_Problem_Formulation.pdf",
       "subject_code": "EAEPC303",
@@ -4446,7 +4414,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_3_Transformations_Inequalities_and_CLT/Central_Limit_Theorem_Problem_Formulation.pdf"
     },
     {
-      "id": "EAEPC303_165",
+      "id": "EAEPC303_163",
       "title": "Seminar Central Limit Theorem and Laws of Large Numbers",
       "filename": "Seminar_Central_Limit_Theorem_and_Laws_of_Large_Numbers.pdf",
       "subject_code": "EAEPC303",
@@ -4462,7 +4430,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_3_Transformations_Inequalities_and_CLT/Seminar_Central_Limit_Theorem_and_Laws_of_Large_Numbers.pdf"
     },
     {
-      "id": "EAEPC303_166",
+      "id": "EAEPC303_164",
       "title": "Seminar Functions and Transformations of Random Variables",
       "filename": "Seminar_Functions_and_Transformations_of_Random_Variables.pdf",
       "subject_code": "EAEPC303",
@@ -4478,7 +4446,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_3_Transformations_Inequalities_and_CLT/Seminar_Functions_and_Transformations_of_Random_Variables.pdf"
     },
     {
-      "id": "EAEPC303_167",
+      "id": "EAEPC303_165",
       "title": "Seminar Probability Inequalities Markov Chebyshev Chernoff",
       "filename": "Seminar_Probability_Inequalities_Markov_Chebyshev_Chernoff.pdf",
       "subject_code": "EAEPC303",
@@ -4494,135 +4462,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_3_Transformations_Inequalities_and_CLT/Seminar_Probability_Inequalities_Markov_Chebyshev_Chernoff.pdf"
     },
     {
-      "id": "EAEPC303_168",
-      "title": "Characteristic and Generating Functions Problem Set",
-      "filename": "Characteristic_and_Generating_Functions_Problem_Set.pdf",
-      "subject_code": "EAEPC303",
-      "code_aliases": [
-        "EAEPC303"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Characteristic_and_Generating_Functions_Problem_Set.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Characteristic_and_Generating_Functions_Problem_Set.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Characteristic_and_Generating_Functions_Problem_Set.pdf"
-    },
-    {
-      "id": "EAEPC303_169",
-      "title": "Characteristic and Generating Functions Solutions",
-      "filename": "Characteristic_and_Generating_Functions_Solutions.pdf",
-      "subject_code": "EAEPC303",
-      "code_aliases": [
-        "EAEPC303"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Characteristic_and_Generating_Functions_Solutions.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Characteristic_and_Generating_Functions_Solutions.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Characteristic_and_Generating_Functions_Solutions.pdf"
-    },
-    {
-      "id": "EAEPC303_170",
-      "title": "Lecture Generating and Characteristic Functions",
-      "filename": "Lecture_Generating_and_Characteristic_Functions.pdf",
-      "subject_code": "EAEPC303",
-      "code_aliases": [
-        "EAEPC303"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Lecture_Generating_and_Characteristic_Functions.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Lecture_Generating_and_Characteristic_Functions.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Lecture_Generating_and_Characteristic_Functions.pdf"
-    },
-    {
-      "id": "EAEPC303_171",
-      "title": "Lecture Sums of Independent Random Variables",
-      "filename": "Lecture_Sums_of_Independent_Random_Variables.pdf",
-      "subject_code": "EAEPC303",
-      "code_aliases": [
-        "EAEPC303"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "End_Semester",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Lecture_Sums_of_Independent_Random_Variables.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Lecture_Sums_of_Independent_Random_Variables.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Lecture_Sums_of_Independent_Random_Variables.pdf"
-    },
-    {
-      "id": "EAEPC303_172",
-      "title": "Rayleigh and Nakagami Distribution Properties",
-      "filename": "Rayleigh_and_Nakagami_Distribution_Properties.pdf",
-      "subject_code": "EAEPC303",
-      "code_aliases": [
-        "EAEPC303"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Rayleigh_and_Nakagami_Distribution_Properties.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Rayleigh_and_Nakagami_Distribution_Properties.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Rayleigh_and_Nakagami_Distribution_Properties.pdf"
-    },
-    {
-      "id": "EAEPC303_173",
-      "title": "Seminar Discrete and Continuous Random Variables",
-      "filename": "Seminar_Discrete_and_Continuous_Random_Variables.pdf",
-      "subject_code": "EAEPC303",
-      "code_aliases": [
-        "EAEPC303"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Seminar_Discrete_and_Continuous_Random_Variables.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Seminar_Discrete_and_Continuous_Random_Variables.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Seminar_Discrete_and_Continuous_Random_Variables.pdf"
-    },
-    {
-      "id": "EAEPC303_174",
-      "title": "Seminar Expectation Variance and Moments",
-      "filename": "Seminar_Expectation_Variance_and_Moments.pdf",
-      "subject_code": "EAEPC303",
-      "code_aliases": [
-        "EAEPC303"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Seminar_Expectation_Variance_and_Moments.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Seminar_Expectation_Variance_and_Moments.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Seminar_Expectation_Variance_and_Moments.pdf"
-    },
-    {
-      "id": "EAEPC303_175",
-      "title": "Seminar Special Distributions Beta Gamma Rayleigh",
-      "filename": "Seminar_Special_Distributions_Beta_Gamma_Rayleigh.pdf",
-      "subject_code": "EAEPC303",
-      "code_aliases": [
-        "EAEPC303"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Seminar_Special_Distributions_Beta_Gamma_Rayleigh.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Seminar_Special_Distributions_Beta_Gamma_Rayleigh.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Seminar_Special_Distributions_Beta_Gamma_Rayleigh.pdf"
-    },
-    {
-      "id": "EAEPC303_176",
+      "id": "EAEPC303_166",
       "title": "Karlin Taylor Joint Moments and Covariance Notes",
       "filename": "Karlin_Taylor_Joint_Moments_and_Covariance_Notes.pdf",
       "subject_code": "EAEPC303",
@@ -4638,7 +4478,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_2_Joint_Distributions_and_Gaussian/Karlin_Taylor_Joint_Moments_and_Covariance_Notes.pdf"
     },
     {
-      "id": "EAEPC303_177",
+      "id": "EAEPC303_167",
       "title": "Lecture Multidimensional Gaussian Law and Properties",
       "filename": "Lecture_Multidimensional_Gaussian_Law_and_Properties.pdf",
       "subject_code": "EAEPC303",
@@ -4654,7 +4494,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_2_Joint_Distributions_and_Gaussian/Lecture_Multidimensional_Gaussian_Law_and_Properties.pdf"
     },
     {
-      "id": "EAEPC303_178",
+      "id": "EAEPC303_168",
       "title": "Multivariate Gaussian Random Variables Problem Set",
       "filename": "Multivariate_Gaussian_Random_Variables_Problem_Set.pdf",
       "subject_code": "EAEPC303",
@@ -4670,7 +4510,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_2_Joint_Distributions_and_Gaussian/Multivariate_Gaussian_Random_Variables_Problem_Set.pdf"
     },
     {
-      "id": "EAEPC303_179",
+      "id": "EAEPC303_169",
       "title": "Multivariate Gaussian Random Variables Solutions",
       "filename": "Multivariate_Gaussian_Random_Variables_Solutions.pdf",
       "subject_code": "EAEPC303",
@@ -4686,7 +4526,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_2_Joint_Distributions_and_Gaussian/Multivariate_Gaussian_Random_Variables_Solutions.pdf"
     },
     {
-      "id": "EAEPC303_180",
+      "id": "EAEPC303_170",
       "title": "Seminar Conditional Expectation and Covariance",
       "filename": "Seminar_Conditional_Expectation_and_Covariance.pdf",
       "subject_code": "EAEPC303",
@@ -4702,7 +4542,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_2_Joint_Distributions_and_Gaussian/Seminar_Conditional_Expectation_and_Covariance.pdf"
     },
     {
-      "id": "EAEPC303_181",
+      "id": "EAEPC303_171",
       "title": "Seminar Joint Distributions and Random Vectors",
       "filename": "Seminar_Joint_Distributions_and_Random_Vectors.pdf",
       "subject_code": "EAEPC303",
@@ -4716,6 +4556,166 @@
       "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_2_Joint_Distributions_and_Gaussian/Seminar_Joint_Distributions_and_Random_Vectors.pdf",
       "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_2_Joint_Distributions_and_Gaussian/Seminar_Joint_Distributions_and_Random_Vectors.pdf",
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_2_Joint_Distributions_and_Gaussian/Seminar_Joint_Distributions_and_Random_Vectors.pdf"
+    },
+    {
+      "id": "EAEPC303_172",
+      "title": "Stanford CME106 Probability Theory Cheatsheet",
+      "filename": "Stanford_CME106_Probability_Theory_Cheatsheet.pdf",
+      "subject_code": "EAEPC303",
+      "code_aliases": [
+        "EAEPC303"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Stanford_CME106_Cheatsheets/Stanford_CME106_Probability_Theory_Cheatsheet.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Stanford_CME106_Cheatsheets/Stanford_CME106_Probability_Theory_Cheatsheet.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Stanford_CME106_Cheatsheets/Stanford_CME106_Probability_Theory_Cheatsheet.pdf"
+    },
+    {
+      "id": "EAEPC303_173",
+      "title": "Stanford CME106 Statistical Inference Cheatsheet",
+      "filename": "Stanford_CME106_Statistical_Inference_Cheatsheet.pdf",
+      "subject_code": "EAEPC303",
+      "code_aliases": [
+        "EAEPC303"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Stanford_CME106_Cheatsheets/Stanford_CME106_Statistical_Inference_Cheatsheet.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Stanford_CME106_Cheatsheets/Stanford_CME106_Statistical_Inference_Cheatsheet.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Stanford_CME106_Cheatsheets/Stanford_CME106_Statistical_Inference_Cheatsheet.pdf"
+    },
+    {
+      "id": "EAEPC303_174",
+      "title": "Characteristic and Generating Functions Problem Set",
+      "filename": "Characteristic_and_Generating_Functions_Problem_Set.pdf",
+      "subject_code": "EAEPC303",
+      "code_aliases": [
+        "EAEPC303"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Characteristic_and_Generating_Functions_Problem_Set.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Characteristic_and_Generating_Functions_Problem_Set.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Characteristic_and_Generating_Functions_Problem_Set.pdf"
+    },
+    {
+      "id": "EAEPC303_175",
+      "title": "Characteristic and Generating Functions Solutions",
+      "filename": "Characteristic_and_Generating_Functions_Solutions.pdf",
+      "subject_code": "EAEPC303",
+      "code_aliases": [
+        "EAEPC303"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Characteristic_and_Generating_Functions_Solutions.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Characteristic_and_Generating_Functions_Solutions.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Characteristic_and_Generating_Functions_Solutions.pdf"
+    },
+    {
+      "id": "EAEPC303_176",
+      "title": "Lecture Generating and Characteristic Functions",
+      "filename": "Lecture_Generating_and_Characteristic_Functions.pdf",
+      "subject_code": "EAEPC303",
+      "code_aliases": [
+        "EAEPC303"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Lecture_Generating_and_Characteristic_Functions.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Lecture_Generating_and_Characteristic_Functions.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Lecture_Generating_and_Characteristic_Functions.pdf"
+    },
+    {
+      "id": "EAEPC303_177",
+      "title": "Lecture Sums of Independent Random Variables",
+      "filename": "Lecture_Sums_of_Independent_Random_Variables.pdf",
+      "subject_code": "EAEPC303",
+      "code_aliases": [
+        "EAEPC303"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Lecture_Sums_of_Independent_Random_Variables.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Lecture_Sums_of_Independent_Random_Variables.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Lecture_Sums_of_Independent_Random_Variables.pdf"
+    },
+    {
+      "id": "EAEPC303_178",
+      "title": "Rayleigh and Nakagami Distribution Properties",
+      "filename": "Rayleigh_and_Nakagami_Distribution_Properties.pdf",
+      "subject_code": "EAEPC303",
+      "code_aliases": [
+        "EAEPC303"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Rayleigh_and_Nakagami_Distribution_Properties.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Rayleigh_and_Nakagami_Distribution_Properties.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Rayleigh_and_Nakagami_Distribution_Properties.pdf"
+    },
+    {
+      "id": "EAEPC303_179",
+      "title": "Seminar Discrete and Continuous Random Variables",
+      "filename": "Seminar_Discrete_and_Continuous_Random_Variables.pdf",
+      "subject_code": "EAEPC303",
+      "code_aliases": [
+        "EAEPC303"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Seminar_Discrete_and_Continuous_Random_Variables.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Seminar_Discrete_and_Continuous_Random_Variables.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Seminar_Discrete_and_Continuous_Random_Variables.pdf"
+    },
+    {
+      "id": "EAEPC303_180",
+      "title": "Seminar Expectation Variance and Moments",
+      "filename": "Seminar_Expectation_Variance_and_Moments.pdf",
+      "subject_code": "EAEPC303",
+      "code_aliases": [
+        "EAEPC303"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Seminar_Expectation_Variance_and_Moments.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Seminar_Expectation_Variance_and_Moments.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Seminar_Expectation_Variance_and_Moments.pdf"
+    },
+    {
+      "id": "EAEPC303_181",
+      "title": "Seminar Special Distributions Beta Gamma Rayleigh",
+      "filename": "Seminar_Special_Distributions_Beta_Gamma_Rayleigh.pdf",
+      "subject_code": "EAEPC303",
+      "code_aliases": [
+        "EAEPC303"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Seminar_Special_Distributions_Beta_Gamma_Rayleigh.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Seminar_Special_Distributions_Beta_Gamma_Rayleigh.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/Practice_Material/Unit_1_Probability_and_Random_Variables/Seminar_Special_Distributions_Beta_Gamma_Rayleigh.pdf"
     },
     {
       "id": "EAEPC303_182",
@@ -5279,38 +5279,6 @@
     },
     {
       "id": "EAEPC303_217",
-      "title": "Unit 3 Probability",
-      "filename": "Unit-3 Probability.pdf",
-      "subject_code": "EAEPC303",
-      "code_aliases": [
-        "EAEPC303"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/downloaded_notes/Unit_3/Unit-3%20Probability.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/downloaded_notes/Unit_3/Unit-3%20Probability.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/downloaded_notes/Unit_3/Unit-3%20Probability.pdf"
-    },
-    {
-      "id": "EAEPC303_218",
-      "title": "fuctions 2randomvariables.pdf.crdownload",
-      "filename": "fuctions_2randomvariables.pdf.crdownload.pdf",
-      "subject_code": "EAEPC303",
-      "code_aliases": [
-        "EAEPC303"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/downloaded_notes/Unit_3/fuctions_2randomvariables.pdf.crdownload.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/downloaded_notes/Unit_3/fuctions_2randomvariables.pdf.crdownload.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/downloaded_notes/Unit_3/fuctions_2randomvariables.pdf.crdownload.pdf"
-    },
-    {
-      "id": "EAEPC303_219",
       "title": "Karan probability unit 2",
       "filename": "Karan probability unit 2.pdf",
       "subject_code": "EAEPC303",
@@ -5326,7 +5294,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/downloaded_notes/Unit_2/Karan%20probability%20unit%202.pdf"
     },
     {
-      "id": "EAEPC303_220",
+      "id": "EAEPC303_218",
       "title": "Uni2",
       "filename": "Uni2.pdf",
       "subject_code": "EAEPC303",
@@ -5342,7 +5310,23 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/downloaded_notes/Unit_2/Uni2.pdf"
     },
     {
-      "id": "EAEPC303_221",
+      "id": "EAEPC303_219",
+      "title": "ptrp4",
+      "filename": "ptrp4.pdf",
+      "subject_code": "EAEPC303",
+      "code_aliases": [
+        "EAEPC303"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/downloaded_notes/Unit_4/ptrp4.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/downloaded_notes/Unit_4/ptrp4.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/downloaded_notes/Unit_4/ptrp4.pdf"
+    },
+    {
+      "id": "EAEPC303_220",
       "title": "ptrp5",
       "filename": "ptrp5.pdf",
       "subject_code": "EAEPC303",
@@ -5358,7 +5342,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/downloaded_notes/Unit_5/ptrp5.pdf"
     },
     {
-      "id": "EAEPC303_222",
+      "id": "EAEPC303_221",
       "title": "unit 5",
       "filename": "unit-5.pdf",
       "subject_code": "EAEPC303",
@@ -5374,9 +5358,9 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/downloaded_notes/Unit_5/unit-5.pdf"
     },
     {
-      "id": "EAEPC303_223",
-      "title": "ptrp4",
-      "filename": "ptrp4.pdf",
+      "id": "EAEPC303_222",
+      "title": "Unit 3 Probability",
+      "filename": "Unit-3 Probability.pdf",
       "subject_code": "EAEPC303",
       "code_aliases": [
         "EAEPC303"
@@ -5385,9 +5369,25 @@
       "branch": "ECAM (Electronics & Communication with AI)",
       "category": "PYQ",
       "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/downloaded_notes/Unit_4/ptrp4.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/downloaded_notes/Unit_4/ptrp4.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/downloaded_notes/Unit_4/ptrp4.pdf"
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/downloaded_notes/Unit_3/Unit-3%20Probability.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/downloaded_notes/Unit_3/Unit-3%20Probability.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/downloaded_notes/Unit_3/Unit-3%20Probability.pdf"
+    },
+    {
+      "id": "EAEPC303_223",
+      "title": "fuctions 2randomvariables.pdf.crdownload",
+      "filename": "fuctions_2randomvariables.pdf.crdownload.pdf",
+      "subject_code": "EAEPC303",
+      "code_aliases": [
+        "EAEPC303"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/02_Probability_Theory_and_Random_Process_EAEPC303/downloaded_notes/Unit_3/fuctions_2randomvariables.pdf.crdownload.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/downloaded_notes/Unit_3/fuctions_2randomvariables.pdf.crdownload.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/02_Probability_Theory_and_Random_Process_EAEPC303/downloaded_notes/Unit_3/fuctions_2randomvariables.pdf.crdownload.pdf"
     },
     {
       "id": "EAEPC303_224",
@@ -6623,22 +6623,6 @@
     },
     {
       "id": "EAEPC304_305",
-      "title": "Open-Source Electrical Engineering (OSEE) Analog Core Curriculum",
-      "filename": "OSEE_Analog_Electronics_Curriculum.md",
-      "subject_code": "EAEPC304",
-      "code_aliases": [
-        "EAEPC304"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/03_Microelectronics_Circuits_and_Applications_EAEPC304/Practice_and_Reference_Material/05_Open_Source_Electrical_Engineering_Analog_Core/OSEE_Analog_Electronics_Curriculum.md",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/Practice_and_Reference_Material/05_Open_Source_Electrical_Engineering_Analog_Core/OSEE_Analog_Electronics_Curriculum.md",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/Practice_and_Reference_Material/05_Open_Source_Electrical_Engineering_Analog_Core/OSEE_Analog_Electronics_Curriculum.md"
-    },
-    {
-      "id": "EAEPC304_306",
       "title": "Microelectronic Circuits Detailed Notes: Ch 3\u20136 BJTs & MOSFETs (Kevin Wang)",
       "filename": "Sedra_Smith_Microelectronic_Circuits_LaTeX_Notes_Ch3_to_Ch6.pdf",
       "subject_code": "EAEPC304",
@@ -6654,7 +6638,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/Practice_and_Reference_Material/02_Sedra_Smith_LaTeX_Detailed_Notes/Sedra_Smith_Microelectronic_Circuits_LaTeX_Notes_Ch3_to_Ch6.pdf"
     },
     {
-      "id": "EAEPC304_307",
+      "id": "EAEPC304_306",
       "title": "Analog IC Layout & Matching Techniques (Common Centroid, Interdigitation)",
       "filename": "08_Analog_IC_Layout_Basics.md",
       "subject_code": "EAEPC304",
@@ -6670,7 +6654,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/Practice_and_Reference_Material/03_Analog_Design_Basics_Guides/08_Analog_IC_Layout_Basics.md"
     },
     {
-      "id": "EAEPC304_308",
+      "id": "EAEPC304_307",
       "title": "1 Analog Design Basics",
       "filename": "1_Analog_Design_Basics.md",
       "subject_code": "EAEPC304",
@@ -6686,7 +6670,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/Practice_and_Reference_Material/03_Analog_Design_Basics_Guides/1_Analog_Design_Basics.md"
     },
     {
-      "id": "EAEPC304_309",
+      "id": "EAEPC304_308",
       "title": "2 Digital Circuits Basics",
       "filename": "2_Digital_Circuits_Basics.md",
       "subject_code": "EAEPC304",
@@ -6702,7 +6686,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/Practice_and_Reference_Material/03_Analog_Design_Basics_Guides/2_Digital_Circuits_Basics.md"
     },
     {
-      "id": "EAEPC304_310",
+      "id": "EAEPC304_309",
       "title": "3 PLLs",
       "filename": "3_PLLs.md",
       "subject_code": "EAEPC304",
@@ -6718,7 +6702,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/Practice_and_Reference_Material/03_Analog_Design_Basics_Guides/3_PLLs.md"
     },
     {
-      "id": "EAEPC304_311",
+      "id": "EAEPC304_310",
       "title": "4 ADCs",
       "filename": "4_ADCs.md",
       "subject_code": "EAEPC304",
@@ -6734,7 +6718,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/Practice_and_Reference_Material/03_Analog_Design_Basics_Guides/4_ADCs.md"
     },
     {
-      "id": "EAEPC304_312",
+      "id": "EAEPC304_311",
       "title": "5 LDOs",
       "filename": "5_LDOs.md",
       "subject_code": "EAEPC304",
@@ -6750,7 +6734,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/Practice_and_Reference_Material/03_Analog_Design_Basics_Guides/5_LDOs.md"
     },
     {
-      "id": "EAEPC304_313",
+      "id": "EAEPC304_312",
       "title": "6 RF Rx",
       "filename": "6_RF_Rx.md",
       "subject_code": "EAEPC304",
@@ -6766,7 +6750,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/Practice_and_Reference_Material/03_Analog_Design_Basics_Guides/6_RF_Rx.md"
     },
     {
-      "id": "EAEPC304_314",
+      "id": "EAEPC304_313",
       "title": "7 IO transceivers",
       "filename": "7_IO_transceivers.md",
       "subject_code": "EAEPC304",
@@ -6780,6 +6764,22 @@
       "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/03_Microelectronics_Circuits_and_Applications_EAEPC304/Practice_and_Reference_Material/03_Analog_Design_Basics_Guides/7_IO_transceivers.md",
       "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/Practice_and_Reference_Material/03_Analog_Design_Basics_Guides/7_IO_transceivers.md",
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/Practice_and_Reference_Material/03_Analog_Design_Basics_Guides/7_IO_transceivers.md"
+    },
+    {
+      "id": "EAEPC304_314",
+      "title": "Open-Source Electrical Engineering (OSEE) Analog Core Curriculum",
+      "filename": "OSEE_Analog_Electronics_Curriculum.md",
+      "subject_code": "EAEPC304",
+      "code_aliases": [
+        "EAEPC304"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/03_Microelectronics_Circuits_and_Applications_EAEPC304/Practice_and_Reference_Material/05_Open_Source_Electrical_Engineering_Analog_Core/OSEE_Analog_Electronics_Curriculum.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/Practice_and_Reference_Material/05_Open_Source_Electrical_Engineering_Analog_Core/OSEE_Analog_Electronics_Curriculum.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/Practice_and_Reference_Material/05_Open_Source_Electrical_Engineering_Analog_Core/OSEE_Analog_Electronics_Curriculum.md"
     },
     {
       "id": "EAEPC304_315",
@@ -8015,8 +8015,8 @@
     },
     {
       "id": "EAEPC304_392",
-      "title": "Operational amplifier",
-      "filename": "Operational amplifier.pdf",
+      "title": "mecs Ankit part ,3",
+      "filename": "mecs Ankit part ,3.pdf",
       "subject_code": "EAEPC304",
       "code_aliases": [
         "EAEPC304"
@@ -8025,14 +8025,14 @@
       "branch": "ECAM (Electronics & Communication with AI)",
       "category": "PYQ",
       "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_3/Operational%20amplifier.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_3/Operational%20amplifier.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_3/Operational%20amplifier.pdf"
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_1/mecs%20Ankit%20part%20%2C3.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_1/mecs%20Ankit%20part%20%2C3.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_1/mecs%20Ankit%20part%20%2C3.pdf"
     },
     {
       "id": "EAEPC304_393",
-      "title": "op amp full chapter",
-      "filename": "op amp full chapter.pdf",
+      "title": "mecs Ankit part 2",
+      "filename": "mecs Ankit part 2.pdf",
       "subject_code": "EAEPC304",
       "code_aliases": [
         "EAEPC304"
@@ -8041,9 +8041,9 @@
       "branch": "ECAM (Electronics & Communication with AI)",
       "category": "PYQ",
       "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_3/op%20amp%20full%20chapter.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_3/op%20amp%20full%20chapter.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_3/op%20amp%20full%20chapter.pdf"
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_1/mecs%20Ankit%20part%202.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_1/mecs%20Ankit%20part%202.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_1/mecs%20Ankit%20part%202.pdf"
     },
     {
       "id": "EAEPC304_394",
@@ -8063,38 +8063,6 @@
     },
     {
       "id": "EAEPC304_395",
-      "title": "mecs Ankit part ,3",
-      "filename": "mecs Ankit part ,3.pdf",
-      "subject_code": "EAEPC304",
-      "code_aliases": [
-        "EAEPC304"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_1/mecs%20Ankit%20part%20%2C3.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_1/mecs%20Ankit%20part%20%2C3.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_1/mecs%20Ankit%20part%20%2C3.pdf"
-    },
-    {
-      "id": "EAEPC304_396",
-      "title": "mecs Ankit part 2",
-      "filename": "mecs Ankit part 2.pdf",
-      "subject_code": "EAEPC304",
-      "code_aliases": [
-        "EAEPC304"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_1/mecs%20Ankit%20part%202.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_1/mecs%20Ankit%20part%202.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_1/mecs%20Ankit%20part%202.pdf"
-    },
-    {
-      "id": "EAEPC304_397",
       "title": "feedback amplifier 1",
       "filename": "feedback amplifier 1.pdf",
       "subject_code": "EAEPC304",
@@ -8110,7 +8078,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_4/feedback%20amplifier%201.pdf"
     },
     {
-      "id": "EAEPC304_398",
+      "id": "EAEPC304_396",
       "title": "feedback amplifier 2",
       "filename": "feedback amplifier 2.pdf",
       "subject_code": "EAEPC304",
@@ -8124,6 +8092,38 @@
       "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_4/feedback%20amplifier%202.pdf",
       "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_4/feedback%20amplifier%202.pdf",
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_4/feedback%20amplifier%202.pdf"
+    },
+    {
+      "id": "EAEPC304_397",
+      "title": "Operational amplifier",
+      "filename": "Operational amplifier.pdf",
+      "subject_code": "EAEPC304",
+      "code_aliases": [
+        "EAEPC304"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_3/Operational%20amplifier.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_3/Operational%20amplifier.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_3/Operational%20amplifier.pdf"
+    },
+    {
+      "id": "EAEPC304_398",
+      "title": "op amp full chapter",
+      "filename": "op amp full chapter.pdf",
+      "subject_code": "EAEPC304",
+      "code_aliases": [
+        "EAEPC304"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_3/op%20amp%20full%20chapter.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_3/op%20amp%20full%20chapter.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/03_Microelectronics_Circuits_and_Applications_EAEPC304/downloaded_notes/Unit_3/op%20amp%20full%20chapter.pdf"
     },
     {
       "id": "EAEPC304_399",
@@ -9439,118 +9439,6 @@
     },
     {
       "id": "EAEPC305_481",
-      "title": "Copy of 15 Flip Flop",
-      "filename": "Copy of 15 Flip Flop.pdf",
-      "subject_code": "EAEPC305",
-      "code_aliases": [
-        "EAEPC305"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_3/Copy%20of%2015%20Flip%20Flop.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_3/Copy%20of%2015%20Flip%20Flop.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_3/Copy%20of%2015%20Flip%20Flop.pdf"
-    },
-    {
-      "id": "EAEPC305_482",
-      "title": "Copy of 07 Karnaugh Map(K map) Simplification of an Boolean expression",
-      "filename": "Copy of 07 Karnaugh Map(K-map) Simplification of an Boolean expression.pdf",
-      "subject_code": "EAEPC305",
-      "code_aliases": [
-        "EAEPC305"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2007%20Karnaugh%20Map%28K-map%29%20Simplification%20of%20an%20Boolean%20expression.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2007%20Karnaugh%20Map%28K-map%29%20Simplification%20of%20an%20Boolean%20expression.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2007%20Karnaugh%20Map%28K-map%29%20Simplification%20of%20an%20Boolean%20expression.pdf"
-    },
-    {
-      "id": "EAEPC305_483",
-      "title": "Copy of 07a Quine McCluskey Method Tabulation Method Solved Problem # 02 Edited",
-      "filename": "Copy of 07a Quine McCluskey Method - Tabulation Method - Solved Problem # 02 - Edited.pdf",
-      "subject_code": "EAEPC305",
-      "code_aliases": [
-        "EAEPC305"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2007a%20Quine%20McCluskey%20Method%20-%20Tabulation%20Method%20-%20Solved%20Problem%20%23%2002%20-%20Edited.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2007a%20Quine%20McCluskey%20Method%20-%20Tabulation%20Method%20-%20Solved%20Problem%20%23%2002%20-%20Edited.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2007a%20Quine%20McCluskey%20Method%20-%20Tabulation%20Method%20-%20Solved%20Problem%20%23%2002%20-%20Edited.pdf"
-    },
-    {
-      "id": "EAEPC305_484",
-      "title": "Copy of 08 Digital Adders and Digital Subtractors",
-      "filename": "Copy of 08 Digital Adders and Digital Subtractors.pdf",
-      "subject_code": "EAEPC305",
-      "code_aliases": [
-        "EAEPC305"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2008%20Digital%20Adders%20and%20Digital%20Subtractors.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2008%20Digital%20Adders%20and%20Digital%20Subtractors.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2008%20Digital%20Adders%20and%20Digital%20Subtractors.pdf"
-    },
-    {
-      "id": "EAEPC305_485",
-      "title": "Copy of 09 Digital Comparators",
-      "filename": "Copy of 09 Digital Comparators.pdf",
-      "subject_code": "EAEPC305",
-      "code_aliases": [
-        "EAEPC305"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2009%20Digital%20Comparators.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2009%20Digital%20Comparators.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2009%20Digital%20Comparators.pdf"
-    },
-    {
-      "id": "EAEPC305_486",
-      "title": "Copy of 10 Digital Converters",
-      "filename": "Copy of 10 Digital Converters.pdf",
-      "subject_code": "EAEPC305",
-      "code_aliases": [
-        "EAEPC305"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2010%20Digital%20Converters.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2010%20Digital%20Converters.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2010%20Digital%20Converters.pdf"
-    },
-    {
-      "id": "EAEPC305_487",
-      "title": "Copy of 11 Multiplexers",
-      "filename": "Copy of 11 Multiplexers.pdf",
-      "subject_code": "EAEPC305",
-      "code_aliases": [
-        "EAEPC305"
-      ],
-      "semester": "sem3",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2011%20Multiplexers.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2011%20Multiplexers.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2011%20Multiplexers.pdf"
-    },
-    {
-      "id": "EAEPC305_488",
       "title": "Copy of 01 Number System",
       "filename": "Copy of 01 Number System.pdf",
       "subject_code": "EAEPC305",
@@ -9566,7 +9454,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_1/Copy%20of%2001%20Number%20System.pdf"
     },
     {
-      "id": "EAEPC305_489",
+      "id": "EAEPC305_482",
       "title": "Copy of 02 Binary Codes",
       "filename": "Copy of 02 Binary Codes.pdf",
       "subject_code": "EAEPC305",
@@ -9582,7 +9470,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_1/Copy%20of%2002%20Binary%20Codes.pdf"
     },
     {
-      "id": "EAEPC305_490",
+      "id": "EAEPC305_483",
       "title": "Copy of 03 Binary Arithmetic",
       "filename": "Copy of 03 Binary Arithmetic.pdf",
       "subject_code": "EAEPC305",
@@ -9598,7 +9486,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_1/Copy%20of%2003%20Binary%20Arithmetic.pdf"
     },
     {
-      "id": "EAEPC305_491",
+      "id": "EAEPC305_484",
       "title": "Copy of 04 Boolean Algebra",
       "filename": "Copy of 04 Boolean Algebra.pdf",
       "subject_code": "EAEPC305",
@@ -9614,7 +9502,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_1/Copy%20of%2004%20Boolean%20Algebra.pdf"
     },
     {
-      "id": "EAEPC305_492",
+      "id": "EAEPC305_485",
       "title": "Copy of 05 SOP and POS Form",
       "filename": "Copy of 05 SOP and POS Form.pdf",
       "subject_code": "EAEPC305",
@@ -9630,7 +9518,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_1/Copy%20of%2005%20SOP%20and%20POS%20Form.pdf"
     },
     {
-      "id": "EAEPC305_493",
+      "id": "EAEPC305_486",
       "title": "Copy of 06 Logic Gates and its Implementation",
       "filename": "Copy of 06 Logic Gates and its Implementation.pdf",
       "subject_code": "EAEPC305",
@@ -9644,6 +9532,118 @@
       "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_1/Copy%20of%2006%20Logic%20Gates%20and%20its%20Implementation.pdf",
       "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_1/Copy%20of%2006%20Logic%20Gates%20and%20its%20Implementation.pdf",
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_1/Copy%20of%2006%20Logic%20Gates%20and%20its%20Implementation.pdf"
+    },
+    {
+      "id": "EAEPC305_487",
+      "title": "Copy of 07 Karnaugh Map(K map) Simplification of an Boolean expression",
+      "filename": "Copy of 07 Karnaugh Map(K-map) Simplification of an Boolean expression.pdf",
+      "subject_code": "EAEPC305",
+      "code_aliases": [
+        "EAEPC305"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2007%20Karnaugh%20Map%28K-map%29%20Simplification%20of%20an%20Boolean%20expression.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2007%20Karnaugh%20Map%28K-map%29%20Simplification%20of%20an%20Boolean%20expression.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2007%20Karnaugh%20Map%28K-map%29%20Simplification%20of%20an%20Boolean%20expression.pdf"
+    },
+    {
+      "id": "EAEPC305_488",
+      "title": "Copy of 07a Quine McCluskey Method Tabulation Method Solved Problem # 02 Edited",
+      "filename": "Copy of 07a Quine McCluskey Method - Tabulation Method - Solved Problem # 02 - Edited.pdf",
+      "subject_code": "EAEPC305",
+      "code_aliases": [
+        "EAEPC305"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2007a%20Quine%20McCluskey%20Method%20-%20Tabulation%20Method%20-%20Solved%20Problem%20%23%2002%20-%20Edited.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2007a%20Quine%20McCluskey%20Method%20-%20Tabulation%20Method%20-%20Solved%20Problem%20%23%2002%20-%20Edited.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2007a%20Quine%20McCluskey%20Method%20-%20Tabulation%20Method%20-%20Solved%20Problem%20%23%2002%20-%20Edited.pdf"
+    },
+    {
+      "id": "EAEPC305_489",
+      "title": "Copy of 08 Digital Adders and Digital Subtractors",
+      "filename": "Copy of 08 Digital Adders and Digital Subtractors.pdf",
+      "subject_code": "EAEPC305",
+      "code_aliases": [
+        "EAEPC305"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2008%20Digital%20Adders%20and%20Digital%20Subtractors.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2008%20Digital%20Adders%20and%20Digital%20Subtractors.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2008%20Digital%20Adders%20and%20Digital%20Subtractors.pdf"
+    },
+    {
+      "id": "EAEPC305_490",
+      "title": "Copy of 09 Digital Comparators",
+      "filename": "Copy of 09 Digital Comparators.pdf",
+      "subject_code": "EAEPC305",
+      "code_aliases": [
+        "EAEPC305"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2009%20Digital%20Comparators.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2009%20Digital%20Comparators.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2009%20Digital%20Comparators.pdf"
+    },
+    {
+      "id": "EAEPC305_491",
+      "title": "Copy of 10 Digital Converters",
+      "filename": "Copy of 10 Digital Converters.pdf",
+      "subject_code": "EAEPC305",
+      "code_aliases": [
+        "EAEPC305"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2010%20Digital%20Converters.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2010%20Digital%20Converters.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2010%20Digital%20Converters.pdf"
+    },
+    {
+      "id": "EAEPC305_492",
+      "title": "Copy of 11 Multiplexers",
+      "filename": "Copy of 11 Multiplexers.pdf",
+      "subject_code": "EAEPC305",
+      "code_aliases": [
+        "EAEPC305"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2011%20Multiplexers.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2011%20Multiplexers.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_2/Copy%20of%2011%20Multiplexers.pdf"
+    },
+    {
+      "id": "EAEPC305_493",
+      "title": "Copy of 15 Flip Flop",
+      "filename": "Copy of 15 Flip Flop.pdf",
+      "subject_code": "EAEPC305",
+      "code_aliases": [
+        "EAEPC305"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_3/Copy%20of%2015%20Flip%20Flop.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_3/Copy%20of%2015%20Flip%20Flop.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/04_Digital_Circuits_and_Systems_EAEPC305/downloaded_notes/Unit_3/Copy%20of%2015%20Flip%20Flop.pdf"
     },
     {
       "id": "EAEPC305_494",
@@ -10991,518 +10991,6 @@
     },
     {
       "id": "EPMTC301_578",
-      "title": "Problem Set 10 Solutions (Spring 2010)",
-      "filename": "PSET10_S10_SOL.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET10_S10_SOL.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET10_S10_SOL.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET10_S10_SOL.pdf"
-    },
-    {
-      "id": "EPMTC301_579",
-      "title": "Problem Set 1 Solutions (Spring 2010)",
-      "filename": "PSET1_S10_SOLN.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET1_S10_SOLN.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET1_S10_SOLN.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET1_S10_SOLN.pdf"
-    },
-    {
-      "id": "EPMTC301_580",
-      "title": "Problem Set 2 Solutions (Spring 2010)",
-      "filename": "PSET2_S10_SOLN.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET2_S10_SOLN.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET2_S10_SOLN.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET2_S10_SOLN.pdf"
-    },
-    {
-      "id": "EPMTC301_581",
-      "title": "Problem Set 3 Solutions (Spring 2010)",
-      "filename": "PSET3_S10_SOLN.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET3_S10_SOLN.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET3_S10_SOLN.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET3_S10_SOLN.pdf"
-    },
-    {
-      "id": "EPMTC301_582",
-      "title": "Problem Set 4 Solutions (Spring 2010)",
-      "filename": "PSET4_S10_SOLN.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET4_S10_SOLN.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET4_S10_SOLN.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET4_S10_SOLN.pdf"
-    },
-    {
-      "id": "EPMTC301_583",
-      "title": "Problem Set 5 Solutions (Spring 2010)",
-      "filename": "PSET5_S10_SOLN.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET5_S10_SOLN.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET5_S10_SOLN.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET5_S10_SOLN.pdf"
-    },
-    {
-      "id": "EPMTC301_584",
-      "title": "Problem Set 6 Solutions (Spring 2010)",
-      "filename": "PSET6_S10_SOLN.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET6_S10_SOLN.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET6_S10_SOLN.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET6_S10_SOLN.pdf"
-    },
-    {
-      "id": "EPMTC301_585",
-      "title": "Problem Set 7 Solutions (Spring 2010)",
-      "filename": "PSET7_S10_SOLN.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET7_S10_SOLN.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET7_S10_SOLN.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET7_S10_SOLN.pdf"
-    },
-    {
-      "id": "EPMTC301_586",
-      "title": "Problem Set 8 Solutions (Spring 2010)",
-      "filename": "PSET8_S10_SOLN.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET8_S10_SOLN.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET8_S10_SOLN.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET8_S10_SOLN.pdf"
-    },
-    {
-      "id": "EPMTC301_587",
-      "title": "Problem Set 9 Solutions (Spring 2010)",
-      "filename": "PSET9_S10_SOLN.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET9_S10_SOLN.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET9_S10_SOLN.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET9_S10_SOLN.pdf"
-    },
-    {
-      "id": "EPMTC301_588",
-      "title": "Exam 1 (Spring 2010)",
-      "filename": "EXAM1_S10.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM1_S10.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM1_S10.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM1_S10.pdf"
-    },
-    {
-      "id": "EPMTC301_589",
-      "title": "Exam 1 Solutions (Spring 2010)",
-      "filename": "EXAM1_S10_SOL.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM1_S10_SOL.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM1_S10_SOL.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM1_S10_SOL.pdf"
-    },
-    {
-      "id": "EPMTC301_590",
-      "title": "Exam 2 (Spring 2010)",
-      "filename": "EXAM2_S10.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM2_S10.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM2_S10.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM2_S10.pdf"
-    },
-    {
-      "id": "EPMTC301_591",
-      "title": "Exam 2 Solutions (Spring 2010)",
-      "filename": "EXAM2_S10_SOLN.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM2_S10_SOLN.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM2_S10_SOLN.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM2_S10_SOLN.pdf"
-    },
-    {
-      "id": "EPMTC301_592",
-      "title": "Exam 3 (Spring 2010)",
-      "filename": "EXAM3_S10.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM3_S10.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM3_S10.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM3_S10.pdf"
-    },
-    {
-      "id": "EPMTC301_593",
-      "title": "Exam 3 Solutions (Spring 2010)",
-      "filename": "EXAM3_S10_SOLN.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM3_S10_SOLN.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM3_S10_SOLN.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM3_S10_SOLN.pdf"
-    },
-    {
-      "id": "EPMTC301_594",
-      "title": "Final Exam Solutions (Spring 2010)",
-      "filename": "FINAL_ANSWERS.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/FINAL_ANSWERS.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/FINAL_ANSWERS.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/FINAL_ANSWERS.pdf"
-    },
-    {
-      "id": "EPMTC301_595",
-      "title": "Final Exam (Spring 2010)",
-      "filename": "FINAL_EXAM.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/FINAL_EXAM.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/FINAL_EXAM.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/FINAL_EXAM.pdf"
-    },
-    {
-      "id": "EPMTC301_596",
-      "title": "Reed College HW2 Custom Operations oplus otimes",
-      "filename": "Reed_College_HW2_Custom_Operations_oplus_otimes.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/01_Exotic_Vector_Spaces_Custom_Operations/Reed_College_HW2_Custom_Operations_oplus_otimes.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/01_Exotic_Vector_Spaces_Custom_Operations/Reed_College_HW2_Custom_Operations_oplus_otimes.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/01_Exotic_Vector_Spaces_Custom_Operations/Reed_College_HW2_Custom_Operations_oplus_otimes.pdf"
-    },
-    {
-      "id": "EPMTC301_597",
-      "title": "Scribd Custom Operations Module2 Practice",
-      "filename": "Scribd_Custom_Operations_Module2_Practice.md",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/01_Exotic_Vector_Spaces_Custom_Operations/Scribd_Custom_Operations_Module2_Practice.md",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/01_Exotic_Vector_Spaces_Custom_Operations/Scribd_Custom_Operations_Module2_Practice.md",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/01_Exotic_Vector_Spaces_Custom_Operations/Scribd_Custom_Operations_Module2_Practice.md"
-    },
-    {
-      "id": "EPMTC301_598",
-      "title": "UH Strange Vector Space S2 Worksheet",
-      "filename": "UH_Strange_Vector_Space_S2_Worksheet.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/01_Exotic_Vector_Spaces_Custom_Operations/UH_Strange_Vector_Space_S2_Worksheet.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/01_Exotic_Vector_Spaces_Custom_Operations/UH_Strange_Vector_Space_S2_Worksheet.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/01_Exotic_Vector_Spaces_Custom_Operations/UH_Strange_Vector_Space_S2_Worksheet.pdf"
-    },
-    {
-      "id": "EPMTC301_599",
-      "title": "CUHK MATH2040C Abstract Linear Algebra Tutorial",
-      "filename": "CUHK_MATH2040C_Abstract_Linear_Algebra_Tutorial.md",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "Notes",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/CUHK_MATH2040C_Abstract_Linear_Algebra_Tutorial.md",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/CUHK_MATH2040C_Abstract_Linear_Algebra_Tutorial.md",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/CUHK_MATH2040C_Abstract_Linear_Algebra_Tutorial.md"
-    },
-    {
-      "id": "EPMTC301_600",
-      "title": "MIT 18 700 Axler Linear Maps Review",
-      "filename": "MIT_18_700_Axler_Linear_Maps_Review.md",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/MIT_18_700_Axler_Linear_Maps_Review.md",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/MIT_18_700_Axler_Linear_Maps_Review.md",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/MIT_18_700_Axler_Linear_Maps_Review.md"
-    },
-    {
-      "id": "EPMTC301_601",
-      "title": "Northeastern Sp22 Advanced LA Midterm Exam",
-      "filename": "Northeastern_Sp22_Advanced_LA_Midterm_Exam.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "Mid_Semester",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/Northeastern_Sp22_Advanced_LA_Midterm_Exam.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/Northeastern_Sp22_Advanced_LA_Midterm_Exam.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/Northeastern_Sp22_Advanced_LA_Midterm_Exam.pdf"
-    },
-    {
-      "id": "EPMTC301_602",
-      "title": "Northeastern Sp26 Advanced LA Midterm1 Review Answers",
-      "filename": "Northeastern_Sp26_Advanced_LA_Midterm1_Review_Answers.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "Mid_Semester",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/Northeastern_Sp26_Advanced_LA_Midterm1_Review_Answers.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/Northeastern_Sp26_Advanced_LA_Midterm1_Review_Answers.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/Northeastern_Sp26_Advanced_LA_Midterm1_Review_Answers.pdf"
-    },
-    {
-      "id": "EPMTC301_603",
-      "title": "Northeastern Sp26 Advanced LA Midterm1 Review Problems",
-      "filename": "Northeastern_Sp26_Advanced_LA_Midterm1_Review_Problems.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "Mid_Semester",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/Northeastern_Sp26_Advanced_LA_Midterm1_Review_Problems.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/Northeastern_Sp26_Advanced_LA_Midterm1_Review_Problems.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/Northeastern_Sp26_Advanced_LA_Midterm1_Review_Problems.pdf"
-    },
-    {
-      "id": "EPMTC301_604",
-      "title": "UCDavis MAT67 Abstract Linear Algebra Review",
-      "filename": "UCDavis_MAT67_Abstract_Linear_Algebra_Review.md",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/UCDavis_MAT67_Abstract_Linear_Algebra_Review.md",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/UCDavis_MAT67_Abstract_Linear_Algebra_Review.md",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/UCDavis_MAT67_Abstract_Linear_Algebra_Review.md"
-    },
-    {
-      "id": "EPMTC301_605",
-      "title": "UTAustin M341 Axler Exam2 Review",
-      "filename": "UTAustin_M341_Axler_Exam2_Review.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/04_Linear_Independence_Wronskian_Proofs/UTAustin_M341_Axler_Exam2_Review.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/04_Linear_Independence_Wronskian_Proofs/UTAustin_M341_Axler_Exam2_Review.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/04_Linear_Independence_Wronskian_Proofs/UTAustin_M341_Axler_Exam2_Review.pdf"
-    },
-    {
-      "id": "EPMTC301_606",
-      "title": "Dartmouth Math225 Midterm1 Review 2014",
-      "filename": "Dartmouth_Math225_Midterm1_Review_2014.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "Mid_Semester",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/02_Prove_or_Disprove_Subspaces/Dartmouth_Math225_Midterm1_Review_2014.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/02_Prove_or_Disprove_Subspaces/Dartmouth_Math225_Midterm1_Review_2014.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/02_Prove_or_Disprove_Subspaces/Dartmouth_Math225_Midterm1_Review_2014.pdf"
-    },
-    {
-      "id": "EPMTC301_607",
-      "title": "Dartmouth Math225 Midterm Review 2017",
-      "filename": "Dartmouth_Math225_Midterm_Review_2017.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "Mid_Semester",
-      "year": "2017",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/02_Prove_or_Disprove_Subspaces/Dartmouth_Math225_Midterm_Review_2017.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/02_Prove_or_Disprove_Subspaces/Dartmouth_Math225_Midterm_Review_2017.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/02_Prove_or_Disprove_Subspaces/Dartmouth_Math225_Midterm_Review_2017.pdf"
-    },
-    {
-      "id": "EPMTC301_608",
-      "title": "Holy Cross Exam2 Subspaces and Direct Sums",
-      "filename": "Holy_Cross_Exam2_Subspaces_and_Direct_Sums.md",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/02_Prove_or_Disprove_Subspaces/Holy_Cross_Exam2_Subspaces_and_Direct_Sums.md",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/02_Prove_or_Disprove_Subspaces/Holy_Cross_Exam2_Subspaces_and_Direct_Sums.md",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/02_Prove_or_Disprove_Subspaces/Holy_Cross_Exam2_Subspaces_and_Direct_Sums.md"
-    },
-    {
-      "id": "EPMTC301_609",
-      "title": "UH Math4377 Advanced LA Chapter1 Review",
-      "filename": "UH_Math4377_Advanced_LA_Chapter1_Review.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/02_Prove_or_Disprove_Subspaces/UH_Math4377_Advanced_LA_Chapter1_Review.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/02_Prove_or_Disprove_Subspaces/UH_Math4377_Advanced_LA_Chapter1_Review.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/02_Prove_or_Disprove_Subspaces/UH_Math4377_Advanced_LA_Chapter1_Review.pdf"
-    },
-    {
-      "id": "EPMTC301_610",
       "title": "Homework 1 (Spring 2023)",
       "filename": "hw01.pdf",
       "subject_code": "EPMTC301",
@@ -11518,7 +11006,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Miami_MTH210_Linear_Algebra/Spring_2023/Homeworks/hw01.pdf"
     },
     {
-      "id": "EPMTC301_611",
+      "id": "EPMTC301_579",
       "title": "Homework 2 (Spring 2023)",
       "filename": "hw02.pdf",
       "subject_code": "EPMTC301",
@@ -11534,7 +11022,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Miami_MTH210_Linear_Algebra/Spring_2023/Homeworks/hw02.pdf"
     },
     {
-      "id": "EPMTC301_612",
+      "id": "EPMTC301_580",
       "title": "Homework 3 (Spring 2023)",
       "filename": "hw03.pdf",
       "subject_code": "EPMTC301",
@@ -11550,7 +11038,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Miami_MTH210_Linear_Algebra/Spring_2023/Homeworks/hw03.pdf"
     },
     {
-      "id": "EPMTC301_613",
+      "id": "EPMTC301_581",
       "title": "Homework 4 (Spring 2023)",
       "filename": "hw04.pdf",
       "subject_code": "EPMTC301",
@@ -11566,7 +11054,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Miami_MTH210_Linear_Algebra/Spring_2023/Homeworks/hw04.pdf"
     },
     {
-      "id": "EPMTC301_614",
+      "id": "EPMTC301_582",
       "title": "Homework 5 (Spring 2023)",
       "filename": "hw05.pdf",
       "subject_code": "EPMTC301",
@@ -11582,7 +11070,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Miami_MTH210_Linear_Algebra/Spring_2023/Homeworks/hw05.pdf"
     },
     {
-      "id": "EPMTC301_615",
+      "id": "EPMTC301_583",
       "title": "Homework 6 (Spring 2023)",
       "filename": "hw06.pdf",
       "subject_code": "EPMTC301",
@@ -11598,7 +11086,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Miami_MTH210_Linear_Algebra/Spring_2023/Homeworks/hw06.pdf"
     },
     {
-      "id": "EPMTC301_616",
+      "id": "EPMTC301_584",
       "title": "Homework 7 (Spring 2023)",
       "filename": "hw07.pdf",
       "subject_code": "EPMTC301",
@@ -11614,7 +11102,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Miami_MTH210_Linear_Algebra/Spring_2023/Homeworks/hw07.pdf"
     },
     {
-      "id": "EPMTC301_617",
+      "id": "EPMTC301_585",
       "title": "Homework 8 (Spring 2023)",
       "filename": "hw08.pdf",
       "subject_code": "EPMTC301",
@@ -11630,7 +11118,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Miami_MTH210_Linear_Algebra/Spring_2023/Homeworks/hw08.pdf"
     },
     {
-      "id": "EPMTC301_618",
+      "id": "EPMTC301_586",
       "title": "Midterm 1 Actual Exam Solutions",
       "filename": "midterm1_actual_exam_solutions.pdf",
       "subject_code": "EPMTC301",
@@ -11646,7 +11134,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Miami_MTH210_Linear_Algebra/Spring_2023/Exams/midterm1_actual_exam_solutions.pdf"
     },
     {
-      "id": "EPMTC301_619",
+      "id": "EPMTC301_587",
       "title": "Midterm 2 Actual Exam Solutions",
       "filename": "midterm2_actual_exam_solutions.pdf",
       "subject_code": "EPMTC301",
@@ -11662,7 +11150,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Miami_MTH210_Linear_Algebra/Spring_2023/Exams/midterm2_actual_exam_solutions.pdf"
     },
     {
-      "id": "EPMTC301_620",
+      "id": "EPMTC301_588",
       "title": "Practice Final Exam",
       "filename": "practice_final_exam.pdf",
       "subject_code": "EPMTC301",
@@ -11678,7 +11166,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Miami_MTH210_Linear_Algebra/Spring_2023/Exams/practice_final_exam.pdf"
     },
     {
-      "id": "EPMTC301_621",
+      "id": "EPMTC301_589",
       "title": "Practice Final Exam Solutions",
       "filename": "practice_final_exam_solutions.pdf",
       "subject_code": "EPMTC301",
@@ -11694,7 +11182,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Miami_MTH210_Linear_Algebra/Spring_2023/Exams/practice_final_exam_solutions.pdf"
     },
     {
-      "id": "EPMTC301_622",
+      "id": "EPMTC301_590",
       "title": "Practice Midterm 1",
       "filename": "practice_midterm1.pdf",
       "subject_code": "EPMTC301",
@@ -11710,7 +11198,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Miami_MTH210_Linear_Algebra/Spring_2023/Exams/practice_midterm1.pdf"
     },
     {
-      "id": "EPMTC301_623",
+      "id": "EPMTC301_591",
       "title": "Practice Midterm 1 Solutions",
       "filename": "practice_midterm1_solutions.pdf",
       "subject_code": "EPMTC301",
@@ -11726,7 +11214,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Miami_MTH210_Linear_Algebra/Spring_2023/Exams/practice_midterm1_solutions.pdf"
     },
     {
-      "id": "EPMTC301_624",
+      "id": "EPMTC301_592",
       "title": "Practice Midterm 2",
       "filename": "practice_midterm2.pdf",
       "subject_code": "EPMTC301",
@@ -11742,7 +11230,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Miami_MTH210_Linear_Algebra/Spring_2023/Exams/practice_midterm2.pdf"
     },
     {
-      "id": "EPMTC301_625",
+      "id": "EPMTC301_593",
       "title": "Practice Midterm 2 Solutions",
       "filename": "practice_midterm2_solutions.pdf",
       "subject_code": "EPMTC301",
@@ -11758,7 +11246,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Miami_MTH210_Linear_Algebra/Spring_2023/Exams/practice_midterm2_solutions.pdf"
     },
     {
-      "id": "EPMTC301_626",
+      "id": "EPMTC301_594",
       "title": "TCD Dublin Past Exams GramSchmidt QuadForms",
       "filename": "01_TCD_Dublin_Past_Exams_GramSchmidt_QuadForms.pdf",
       "subject_code": "EPMTC301",
@@ -11774,7 +11262,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Unit_2_Matrix_Theory/01_TCD_Dublin_Past_Exams_GramSchmidt_QuadForms.pdf"
     },
     {
-      "id": "EPMTC301_627",
+      "id": "EPMTC301_595",
       "title": "Millersville Positive Definite QuadForms",
       "filename": "02_Millersville_Positive_Definite_QuadForms.pdf",
       "subject_code": "EPMTC301",
@@ -11790,7 +11278,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Unit_2_Matrix_Theory/02_Millersville_Positive_Definite_QuadForms.pdf"
     },
     {
-      "id": "EPMTC301_628",
+      "id": "EPMTC301_596",
       "title": "SJSU Symmetric Matrices GramSchmidt",
       "filename": "03_SJSU_Symmetric_Matrices_GramSchmidt.pdf",
       "subject_code": "EPMTC301",
@@ -11806,7 +11294,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Unit_2_Matrix_Theory/03_SJSU_Symmetric_Matrices_GramSchmidt.pdf"
     },
     {
-      "id": "EPMTC301_629",
+      "id": "EPMTC301_597",
       "title": "PoliTO GramSchmidt QuadForms Exercises",
       "filename": "04_PoliTO_GramSchmidt_QuadForms_Exercises.md",
       "subject_code": "EPMTC301",
@@ -11822,7 +11310,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Unit_2_Matrix_Theory/04_PoliTO_GramSchmidt_QuadForms_Exercises.md"
     },
     {
-      "id": "EPMTC301_630",
+      "id": "EPMTC301_598",
       "title": "IIT Madras MA2031 Inner Product Spaces",
       "filename": "05_IIT_Madras_MA2031_Inner_Product_Spaces.md",
       "subject_code": "EPMTC301",
@@ -11838,7 +11326,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Unit_2_Matrix_Theory/05_IIT_Madras_MA2031_Inner_Product_Spaces.md"
     },
     {
-      "id": "EPMTC301_631",
+      "id": "EPMTC301_599",
       "title": "NPTEL Applied Linear Algebra IITM Notes",
       "filename": "06_NPTEL_Applied_Linear_Algebra_IITM_Notes.md",
       "subject_code": "EPMTC301",
@@ -11854,41 +11342,9 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Unit_2_Matrix_Theory/06_NPTEL_Applied_Linear_Algebra_IITM_Notes.md"
     },
     {
-      "id": "EPMTC301_632",
-      "title": "Sheet3 Gram Schmidt Eigenvalues Companion",
-      "filename": "Sheet3_Gram_Schmidt_Eigenvalues_Companion.md",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "Mid_Semester",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/03_Sheet3_Eigenvalues_Inner_Products_Gram_Schmidt/Sheet3_Gram_Schmidt_Eigenvalues_Companion.md",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/03_Sheet3_Eigenvalues_Inner_Products_Gram_Schmidt/Sheet3_Gram_Schmidt_Eigenvalues_Companion.md",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/03_Sheet3_Eigenvalues_Inner_Products_Gram_Schmidt/Sheet3_Gram_Schmidt_Eigenvalues_Companion.md"
-    },
-    {
-      "id": "EPMTC301_633",
-      "title": "TCD Dublin MA1112 Past Exams Gram Schmidt Polynomials",
-      "filename": "TCD_Dublin_MA1112_Past_Exams_Gram_Schmidt_Polynomials.pdf",
-      "subject_code": "EPMTC301",
-      "code_aliases": [
-        "EPMTC301"
-      ],
-      "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "Mid_Semester",
-      "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/03_Sheet3_Eigenvalues_Inner_Products_Gram_Schmidt/TCD_Dublin_MA1112_Past_Exams_Gram_Schmidt_Polynomials.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/03_Sheet3_Eigenvalues_Inner_Products_Gram_Schmidt/TCD_Dublin_MA1112_Past_Exams_Gram_Schmidt_Polynomials.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/03_Sheet3_Eigenvalues_Inner_Products_Gram_Schmidt/TCD_Dublin_MA1112_Past_Exams_Gram_Schmidt_Polynomials.pdf"
-    },
-    {
-      "id": "EPMTC301_634",
-      "title": "Cologne LinAlg2019 Kernel and Image Exercise Sheet",
-      "filename": "Cologne_LinAlg2019_Kernel_and_Image_Exercise_Sheet.pdf",
+      "id": "EPMTC301_600",
+      "title": "Exam 1 (Spring 2010)",
+      "filename": "EXAM1_S10.pdf",
       "subject_code": "EPMTC301",
       "code_aliases": [
         "EPMTC301"
@@ -11896,45 +11352,285 @@
       "semester": "sem3",
       "branch": "General Engineering",
       "category": "PYQ",
-      "year": "2019",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/02_Sheet2_Linear_Transformations_Kernel_Image/Cologne_LinAlg2019_Kernel_and_Image_Exercise_Sheet.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/02_Sheet2_Linear_Transformations_Kernel_Image/Cologne_LinAlg2019_Kernel_and_Image_Exercise_Sheet.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/02_Sheet2_Linear_Transformations_Kernel_Image/Cologne_LinAlg2019_Kernel_and_Image_Exercise_Sheet.pdf"
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM1_S10.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM1_S10.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM1_S10.pdf"
     },
     {
-      "id": "EPMTC301_635",
-      "title": "Northeastern Sp26 Advanced LA Midterm1 Review Answers",
-      "filename": "Northeastern_Sp26_Advanced_LA_Midterm1_Review_Answers.pdf",
+      "id": "EPMTC301_601",
+      "title": "Exam 1 Solutions (Spring 2010)",
+      "filename": "EXAM1_S10_SOL.pdf",
       "subject_code": "EPMTC301",
       "code_aliases": [
         "EPMTC301"
       ],
       "semester": "sem3",
       "branch": "General Engineering",
-      "category": "Mid_Semester",
+      "category": "PYQ",
       "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/02_Sheet2_Linear_Transformations_Kernel_Image/Northeastern_Sp26_Advanced_LA_Midterm1_Review_Answers.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/02_Sheet2_Linear_Transformations_Kernel_Image/Northeastern_Sp26_Advanced_LA_Midterm1_Review_Answers.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/02_Sheet2_Linear_Transformations_Kernel_Image/Northeastern_Sp26_Advanced_LA_Midterm1_Review_Answers.pdf"
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM1_S10_SOL.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM1_S10_SOL.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM1_S10_SOL.pdf"
     },
     {
-      "id": "EPMTC301_636",
-      "title": "Northeastern Sp26 Advanced LA Midterm1 Review Problems",
-      "filename": "Northeastern_Sp26_Advanced_LA_Midterm1_Review_Problems.pdf",
+      "id": "EPMTC301_602",
+      "title": "Exam 2 (Spring 2010)",
+      "filename": "EXAM2_S10.pdf",
       "subject_code": "EPMTC301",
       "code_aliases": [
         "EPMTC301"
       ],
       "semester": "sem3",
       "branch": "General Engineering",
-      "category": "Mid_Semester",
+      "category": "PYQ",
       "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/02_Sheet2_Linear_Transformations_Kernel_Image/Northeastern_Sp26_Advanced_LA_Midterm1_Review_Problems.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/02_Sheet2_Linear_Transformations_Kernel_Image/Northeastern_Sp26_Advanced_LA_Midterm1_Review_Problems.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/02_Sheet2_Linear_Transformations_Kernel_Image/Northeastern_Sp26_Advanced_LA_Midterm1_Review_Problems.pdf"
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM2_S10.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM2_S10.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM2_S10.pdf"
     },
     {
-      "id": "EPMTC301_637",
+      "id": "EPMTC301_603",
+      "title": "Exam 2 Solutions (Spring 2010)",
+      "filename": "EXAM2_S10_SOLN.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM2_S10_SOLN.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM2_S10_SOLN.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM2_S10_SOLN.pdf"
+    },
+    {
+      "id": "EPMTC301_604",
+      "title": "Exam 3 (Spring 2010)",
+      "filename": "EXAM3_S10.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM3_S10.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM3_S10.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM3_S10.pdf"
+    },
+    {
+      "id": "EPMTC301_605",
+      "title": "Exam 3 Solutions (Spring 2010)",
+      "filename": "EXAM3_S10_SOLN.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM3_S10_SOLN.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM3_S10_SOLN.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/EXAM3_S10_SOLN.pdf"
+    },
+    {
+      "id": "EPMTC301_606",
+      "title": "Final Exam Solutions (Spring 2010)",
+      "filename": "FINAL_ANSWERS.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/FINAL_ANSWERS.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/FINAL_ANSWERS.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/FINAL_ANSWERS.pdf"
+    },
+    {
+      "id": "EPMTC301_607",
+      "title": "Final Exam (Spring 2010)",
+      "filename": "FINAL_EXAM.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/FINAL_EXAM.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/FINAL_EXAM.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Exams/FINAL_EXAM.pdf"
+    },
+    {
+      "id": "EPMTC301_608",
+      "title": "Problem Set 10 Solutions (Spring 2010)",
+      "filename": "PSET10_S10_SOL.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET10_S10_SOL.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET10_S10_SOL.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET10_S10_SOL.pdf"
+    },
+    {
+      "id": "EPMTC301_609",
+      "title": "Problem Set 1 Solutions (Spring 2010)",
+      "filename": "PSET1_S10_SOLN.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET1_S10_SOLN.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET1_S10_SOLN.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET1_S10_SOLN.pdf"
+    },
+    {
+      "id": "EPMTC301_610",
+      "title": "Problem Set 2 Solutions (Spring 2010)",
+      "filename": "PSET2_S10_SOLN.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET2_S10_SOLN.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET2_S10_SOLN.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET2_S10_SOLN.pdf"
+    },
+    {
+      "id": "EPMTC301_611",
+      "title": "Problem Set 3 Solutions (Spring 2010)",
+      "filename": "PSET3_S10_SOLN.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET3_S10_SOLN.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET3_S10_SOLN.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET3_S10_SOLN.pdf"
+    },
+    {
+      "id": "EPMTC301_612",
+      "title": "Problem Set 4 Solutions (Spring 2010)",
+      "filename": "PSET4_S10_SOLN.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET4_S10_SOLN.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET4_S10_SOLN.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET4_S10_SOLN.pdf"
+    },
+    {
+      "id": "EPMTC301_613",
+      "title": "Problem Set 5 Solutions (Spring 2010)",
+      "filename": "PSET5_S10_SOLN.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET5_S10_SOLN.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET5_S10_SOLN.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET5_S10_SOLN.pdf"
+    },
+    {
+      "id": "EPMTC301_614",
+      "title": "Problem Set 6 Solutions (Spring 2010)",
+      "filename": "PSET6_S10_SOLN.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET6_S10_SOLN.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET6_S10_SOLN.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET6_S10_SOLN.pdf"
+    },
+    {
+      "id": "EPMTC301_615",
+      "title": "Problem Set 7 Solutions (Spring 2010)",
+      "filename": "PSET7_S10_SOLN.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET7_S10_SOLN.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET7_S10_SOLN.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET7_S10_SOLN.pdf"
+    },
+    {
+      "id": "EPMTC301_616",
+      "title": "Problem Set 8 Solutions (Spring 2010)",
+      "filename": "PSET8_S10_SOLN.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET8_S10_SOLN.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET8_S10_SOLN.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET8_S10_SOLN.pdf"
+    },
+    {
+      "id": "EPMTC301_617",
+      "title": "Problem Set 9 Solutions (Spring 2010)",
+      "filename": "PSET9_S10_SOLN.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET9_S10_SOLN.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET9_S10_SOLN.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/MIT_OCW_18.06_Linear_Algebra/Problem_Sets/PSET9_S10_SOLN.pdf"
+    },
+    {
+      "id": "EPMTC301_618",
       "title": "Dartmouth Math225 Midterm1 Review",
       "filename": "Dartmouth_Math225_Midterm1_Review.pdf",
       "subject_code": "EPMTC301",
@@ -11950,7 +11646,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/01_Sheet1_Subspaces_Basis_Independence/Dartmouth_Math225_Midterm1_Review.pdf"
     },
     {
-      "id": "EPMTC301_638",
+      "id": "EPMTC301_619",
       "title": "HSC Math231 Linear Algebra Midterm2 Review",
       "filename": "HSC_Math231_Linear_Algebra_Midterm2_Review.pdf",
       "subject_code": "EPMTC301",
@@ -11966,7 +11662,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/01_Sheet1_Subspaces_Basis_Independence/HSC_Math231_Linear_Algebra_Midterm2_Review.pdf"
     },
     {
-      "id": "EPMTC301_639",
+      "id": "EPMTC301_620",
       "title": "Purdue Math353 F19 Midterm1 Practice",
       "filename": "Purdue_Math353_F19_Midterm1_Practice.pdf",
       "subject_code": "EPMTC301",
@@ -11980,6 +11676,310 @@
       "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/01_Sheet1_Subspaces_Basis_Independence/Purdue_Math353_F19_Midterm1_Practice.pdf",
       "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/01_Sheet1_Subspaces_Basis_Independence/Purdue_Math353_F19_Midterm1_Practice.pdf",
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/01_Sheet1_Subspaces_Basis_Independence/Purdue_Math353_F19_Midterm1_Practice.pdf"
+    },
+    {
+      "id": "EPMTC301_621",
+      "title": "Sheet3 Gram Schmidt Eigenvalues Companion",
+      "filename": "Sheet3_Gram_Schmidt_Eigenvalues_Companion.md",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "Mid_Semester",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/03_Sheet3_Eigenvalues_Inner_Products_Gram_Schmidt/Sheet3_Gram_Schmidt_Eigenvalues_Companion.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/03_Sheet3_Eigenvalues_Inner_Products_Gram_Schmidt/Sheet3_Gram_Schmidt_Eigenvalues_Companion.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/03_Sheet3_Eigenvalues_Inner_Products_Gram_Schmidt/Sheet3_Gram_Schmidt_Eigenvalues_Companion.md"
+    },
+    {
+      "id": "EPMTC301_622",
+      "title": "TCD Dublin MA1112 Past Exams Gram Schmidt Polynomials",
+      "filename": "TCD_Dublin_MA1112_Past_Exams_Gram_Schmidt_Polynomials.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "Mid_Semester",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/03_Sheet3_Eigenvalues_Inner_Products_Gram_Schmidt/TCD_Dublin_MA1112_Past_Exams_Gram_Schmidt_Polynomials.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/03_Sheet3_Eigenvalues_Inner_Products_Gram_Schmidt/TCD_Dublin_MA1112_Past_Exams_Gram_Schmidt_Polynomials.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/03_Sheet3_Eigenvalues_Inner_Products_Gram_Schmidt/TCD_Dublin_MA1112_Past_Exams_Gram_Schmidt_Polynomials.pdf"
+    },
+    {
+      "id": "EPMTC301_623",
+      "title": "Cologne LinAlg2019 Kernel and Image Exercise Sheet",
+      "filename": "Cologne_LinAlg2019_Kernel_and_Image_Exercise_Sheet.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": "2019",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/02_Sheet2_Linear_Transformations_Kernel_Image/Cologne_LinAlg2019_Kernel_and_Image_Exercise_Sheet.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/02_Sheet2_Linear_Transformations_Kernel_Image/Cologne_LinAlg2019_Kernel_and_Image_Exercise_Sheet.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/02_Sheet2_Linear_Transformations_Kernel_Image/Cologne_LinAlg2019_Kernel_and_Image_Exercise_Sheet.pdf"
+    },
+    {
+      "id": "EPMTC301_624",
+      "title": "Northeastern Sp26 Advanced LA Midterm1 Review Answers",
+      "filename": "Northeastern_Sp26_Advanced_LA_Midterm1_Review_Answers.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "Mid_Semester",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/02_Sheet2_Linear_Transformations_Kernel_Image/Northeastern_Sp26_Advanced_LA_Midterm1_Review_Answers.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/02_Sheet2_Linear_Transformations_Kernel_Image/Northeastern_Sp26_Advanced_LA_Midterm1_Review_Answers.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/02_Sheet2_Linear_Transformations_Kernel_Image/Northeastern_Sp26_Advanced_LA_Midterm1_Review_Answers.pdf"
+    },
+    {
+      "id": "EPMTC301_625",
+      "title": "Northeastern Sp26 Advanced LA Midterm1 Review Problems",
+      "filename": "Northeastern_Sp26_Advanced_LA_Midterm1_Review_Problems.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "Mid_Semester",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/02_Sheet2_Linear_Transformations_Kernel_Image/Northeastern_Sp26_Advanced_LA_Midterm1_Review_Problems.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/02_Sheet2_Linear_Transformations_Kernel_Image/Northeastern_Sp26_Advanced_LA_Midterm1_Review_Problems.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/EPMTC301_Matching_Assignments/02_Sheet2_Linear_Transformations_Kernel_Image/Northeastern_Sp26_Advanced_LA_Midterm1_Review_Problems.pdf"
+    },
+    {
+      "id": "EPMTC301_626",
+      "title": "Dartmouth Math225 Midterm1 Review 2014",
+      "filename": "Dartmouth_Math225_Midterm1_Review_2014.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "Mid_Semester",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/02_Prove_or_Disprove_Subspaces/Dartmouth_Math225_Midterm1_Review_2014.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/02_Prove_or_Disprove_Subspaces/Dartmouth_Math225_Midterm1_Review_2014.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/02_Prove_or_Disprove_Subspaces/Dartmouth_Math225_Midterm1_Review_2014.pdf"
+    },
+    {
+      "id": "EPMTC301_627",
+      "title": "Dartmouth Math225 Midterm Review 2017",
+      "filename": "Dartmouth_Math225_Midterm_Review_2017.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "Mid_Semester",
+      "year": "2017",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/02_Prove_or_Disprove_Subspaces/Dartmouth_Math225_Midterm_Review_2017.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/02_Prove_or_Disprove_Subspaces/Dartmouth_Math225_Midterm_Review_2017.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/02_Prove_or_Disprove_Subspaces/Dartmouth_Math225_Midterm_Review_2017.pdf"
+    },
+    {
+      "id": "EPMTC301_628",
+      "title": "Holy Cross Exam2 Subspaces and Direct Sums",
+      "filename": "Holy_Cross_Exam2_Subspaces_and_Direct_Sums.md",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/02_Prove_or_Disprove_Subspaces/Holy_Cross_Exam2_Subspaces_and_Direct_Sums.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/02_Prove_or_Disprove_Subspaces/Holy_Cross_Exam2_Subspaces_and_Direct_Sums.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/02_Prove_or_Disprove_Subspaces/Holy_Cross_Exam2_Subspaces_and_Direct_Sums.md"
+    },
+    {
+      "id": "EPMTC301_629",
+      "title": "UH Math4377 Advanced LA Chapter1 Review",
+      "filename": "UH_Math4377_Advanced_LA_Chapter1_Review.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/02_Prove_or_Disprove_Subspaces/UH_Math4377_Advanced_LA_Chapter1_Review.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/02_Prove_or_Disprove_Subspaces/UH_Math4377_Advanced_LA_Chapter1_Review.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/02_Prove_or_Disprove_Subspaces/UH_Math4377_Advanced_LA_Chapter1_Review.pdf"
+    },
+    {
+      "id": "EPMTC301_630",
+      "title": "Reed College HW2 Custom Operations oplus otimes",
+      "filename": "Reed_College_HW2_Custom_Operations_oplus_otimes.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/01_Exotic_Vector_Spaces_Custom_Operations/Reed_College_HW2_Custom_Operations_oplus_otimes.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/01_Exotic_Vector_Spaces_Custom_Operations/Reed_College_HW2_Custom_Operations_oplus_otimes.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/01_Exotic_Vector_Spaces_Custom_Operations/Reed_College_HW2_Custom_Operations_oplus_otimes.pdf"
+    },
+    {
+      "id": "EPMTC301_631",
+      "title": "Scribd Custom Operations Module2 Practice",
+      "filename": "Scribd_Custom_Operations_Module2_Practice.md",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/01_Exotic_Vector_Spaces_Custom_Operations/Scribd_Custom_Operations_Module2_Practice.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/01_Exotic_Vector_Spaces_Custom_Operations/Scribd_Custom_Operations_Module2_Practice.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/01_Exotic_Vector_Spaces_Custom_Operations/Scribd_Custom_Operations_Module2_Practice.md"
+    },
+    {
+      "id": "EPMTC301_632",
+      "title": "UH Strange Vector Space S2 Worksheet",
+      "filename": "UH_Strange_Vector_Space_S2_Worksheet.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/01_Exotic_Vector_Spaces_Custom_Operations/UH_Strange_Vector_Space_S2_Worksheet.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/01_Exotic_Vector_Spaces_Custom_Operations/UH_Strange_Vector_Space_S2_Worksheet.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/01_Exotic_Vector_Spaces_Custom_Operations/UH_Strange_Vector_Space_S2_Worksheet.pdf"
+    },
+    {
+      "id": "EPMTC301_633",
+      "title": "UTAustin M341 Axler Exam2 Review",
+      "filename": "UTAustin_M341_Axler_Exam2_Review.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/04_Linear_Independence_Wronskian_Proofs/UTAustin_M341_Axler_Exam2_Review.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/04_Linear_Independence_Wronskian_Proofs/UTAustin_M341_Axler_Exam2_Review.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/04_Linear_Independence_Wronskian_Proofs/UTAustin_M341_Axler_Exam2_Review.pdf"
+    },
+    {
+      "id": "EPMTC301_634",
+      "title": "CUHK MATH2040C Abstract Linear Algebra Tutorial",
+      "filename": "CUHK_MATH2040C_Abstract_Linear_Algebra_Tutorial.md",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "Notes",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/CUHK_MATH2040C_Abstract_Linear_Algebra_Tutorial.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/CUHK_MATH2040C_Abstract_Linear_Algebra_Tutorial.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/CUHK_MATH2040C_Abstract_Linear_Algebra_Tutorial.md"
+    },
+    {
+      "id": "EPMTC301_635",
+      "title": "MIT 18 700 Axler Linear Maps Review",
+      "filename": "MIT_18_700_Axler_Linear_Maps_Review.md",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/MIT_18_700_Axler_Linear_Maps_Review.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/MIT_18_700_Axler_Linear_Maps_Review.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/MIT_18_700_Axler_Linear_Maps_Review.md"
+    },
+    {
+      "id": "EPMTC301_636",
+      "title": "Northeastern Sp22 Advanced LA Midterm Exam",
+      "filename": "Northeastern_Sp22_Advanced_LA_Midterm_Exam.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "Mid_Semester",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/Northeastern_Sp22_Advanced_LA_Midterm_Exam.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/Northeastern_Sp22_Advanced_LA_Midterm_Exam.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/Northeastern_Sp22_Advanced_LA_Midterm_Exam.pdf"
+    },
+    {
+      "id": "EPMTC301_637",
+      "title": "Northeastern Sp26 Advanced LA Midterm1 Review Answers",
+      "filename": "Northeastern_Sp26_Advanced_LA_Midterm1_Review_Answers.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "Mid_Semester",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/Northeastern_Sp26_Advanced_LA_Midterm1_Review_Answers.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/Northeastern_Sp26_Advanced_LA_Midterm1_Review_Answers.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/Northeastern_Sp26_Advanced_LA_Midterm1_Review_Answers.pdf"
+    },
+    {
+      "id": "EPMTC301_638",
+      "title": "Northeastern Sp26 Advanced LA Midterm1 Review Problems",
+      "filename": "Northeastern_Sp26_Advanced_LA_Midterm1_Review_Problems.pdf",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "Mid_Semester",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/Northeastern_Sp26_Advanced_LA_Midterm1_Review_Problems.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/Northeastern_Sp26_Advanced_LA_Midterm1_Review_Problems.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/Northeastern_Sp26_Advanced_LA_Midterm1_Review_Problems.pdf"
+    },
+    {
+      "id": "EPMTC301_639",
+      "title": "UCDavis MAT67 Abstract Linear Algebra Review",
+      "filename": "UCDavis_MAT67_Abstract_Linear_Algebra_Review.md",
+      "subject_code": "EPMTC301",
+      "code_aliases": [
+        "EPMTC301"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/UCDavis_MAT67_Abstract_Linear_Algebra_Review.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/UCDavis_MAT67_Abstract_Linear_Algebra_Review.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/05_Mathematics_For_Machine_Learning_EPMTC301/Practice_Material/Abstract_Proof_Based_Linear_Algebra/03_Linear_Maps_Kernel_Image_Rank/UCDavis_MAT67_Abstract_Linear_Algebra_Review.md"
     },
     {
       "id": "EPMTC301_640",
