@@ -1,15 +1,15 @@
-# Detailed Syllabus & Exam Guide: Digital Signal Processing
+# EAEPC502: Digital Signal Processing
 
-- **Course Codes**: `EAEPC502` (NEP Scheme) / `EAEPC15` (2019 Scheme: *DSP Algorithms & Architecture*)
-- **Semester**: V (B.Tech ECAM — NSUT East Campus)
-- **Structure & Credits**: `3L-0T-2P` | **4 Credits**
-- **Pre-Requisites**: Signals & Systems (`EAEPC302`)
-- **Exam Pattern Verified**: Mid-Sem `1.5h` (`20` marks NEP / `15` Old); End-Sem `3h` (`50` marks NEP / `40` Old)
+> **Unofficial study syllabus.** The units are rebuilt from the question papers in this folder and follow the course outcome (CO) numbers printed on them. Sub-topics are study guidance, not official wording. NSUT has not published an official ECAM syllabus for Semesters V to VIII. Check the current plan with your department.
 
----
+| Item | Detail |
+| :--- | :--- |
+| Course code | EAEPC502 |
+| Other codes | EAEPC15 DSP Algorithms and Architecture (2019 scheme) |
+| Semester | V, B.Tech ECE (AI and ML), NSUT East Campus |
+| Marks | Mid-sem 20 marks, end-sem 50 marks |
 
-## Verified Unit & Course Outcome (CO) Breakdown
-*(Reconstructed directly from NSUT East Campus Mid-Sem Sept 2025 & End-Sem Nov–Dec 2025 `EAEPC502` & `EAEPC15` CO-tagged exams + official curriculum outlines)*
+## Units and course outcomes
 
 ### Unit I (`CO1`): Discrete-Time Transforms, DFT & FFT Algorithms
 - Difference between **DTFT** and **DFT** (governing equations, frequency sampling, spectral leakage).
@@ -39,20 +39,14 @@
 ### Laboratory Component (`2P`)
 - MATLAB / Python implementations of DFT/FFT, circular convolution, window-based FIR filters, Butterworth/Chebyshev IIR design via Bilinear transformation, and multirate decimation/interpolation.
 
----
+## Recommended books
 
-## Suggested Textbooks & Local Repository Resources
-- **Available Locally in [`Extracted_Contents/Gate/02_Standard_Textbooks_by_Subject/06_Signals_and_Systems/`](../../../Gate/02_Standard_Textbooks_by_Subject/06_Signals_and_Systems/)**:
-  - `Corinthios - Signals, Systems, Transforms, and Digital Signal Processing with MATLAB.pdf`
-  - `Fourier Transforms Reference Guide.pdf`
-- **Additional Standard Texts**: John G. Proakis & Dimitris G. Manolakis, *Digital Signal Processing: Principles, Algorithms, and Applications*; Sanjit K. Mitra, *Digital Signal Processing*; B. Venkataramani & M. Bhaskar, *Digital Signal Processors: Architecture, Programming and Applications* (for `CO4` TMS architecture).
+Printed titles are standard texts for these topics; the library or a bookshop has them. Links go to free, legal copies.
 
----
-
-## Verified Past Year Question Papers
-- **Local Merged Bundles**:
-  - [`B.TECH - MID SEMESTER - 2025.pdf`](../../../Drive_Downloads/NSUT_East_Papers/B.TECH%20-%20MID%20SEMESTER%20-%202025.pdf) (`p-30` `EAEPC502`, `p-49` `EAEPC15`)
-  - [`B.TECH - END SEMESTER - 2025.pdf`](../../../Drive_Downloads/NSUT_East_Papers/B.TECH%20-%20END%20SEMESTER%20-%202025.pdf) (`p-35` `EAEPC502`, `p-58` `EAEPC15`)
-- **Google Drive Direct Links**:
-  - [Sept 2024 Mid-Sem (`EAEPC15`)](https://drive.google.com/file/d/1KnuoaH-LAwdDkdQ574EmrOt6d9xxnCdT/view) | [Nov–Dec 2024 End-Sem (`EAEPC15`)](https://drive.google.com/file/d/1iBJ_d0tNqsillSwqmVweAIQD9ObiUPGi/view)
-  - [2023 Mid-Sem (`EAEPC15`)](https://drive.google.com/file/d/11drnZ5qAlink_aenYJk7smwPkU363snr/view) | [2023 End-Sem (`EAEPC15`)](https://drive.google.com/file/d/1RwQperbuKxgvxtgztRgsrKfguR662kNG/view)
+- J. G. Proakis, D. G. Manolakis, Digital Signal Processing
+- S. K. Mitra, Digital Signal Processing
+- B. Venkataramani, M. Bhaskar, Digital Signal Processors
+- [S. W. Smith, The Scientist and Engineer's Guide to DSP. Free](https://www.dspguide.com/)
+- [A. Downey, Think DSP. Free](https://greenteapress.com/wp/think-dsp/)
+- [P. Prandoni, M. Vetterli, Signal Processing for Communications. Free](https://www.sp4comm.org/)
+- [NPTEL course list (search the subject name)](https://nptel.ac.in/courses)

@@ -1,15 +1,15 @@
-# Detailed Syllabus & Exam Guide: Embedded System Design
+# EAEPC504: Embedded System Design
 
-- **Course Codes**: `EAEPC504` (NEP Scheme) / `EAEPC17` (2019 Scheme)
-- **Semester**: V (B.Tech ECAM — NSUT East Campus)
-- **Structure & Credits**: `3L-0T-2P` | **4 Credits**
-- **Pre-Requisites**: Digital Circuits & Systems (`EAEPC305`), Microprocessors & Computer Architecture (`EAEPC404`)
-- **Exam Pattern Verified**: Mid-Sem `1.5h` (`20` marks NEP / `15` Old); End-Sem `3h` (`50` marks NEP / `40` Old)
+> **Unofficial study syllabus.** The units are rebuilt from the question papers in this folder and follow the course outcome (CO) numbers printed on them. Sub-topics are study guidance, not official wording. NSUT has not published an official ECAM syllabus for Semesters V to VIII. Check the current plan with your department.
 
----
+| Item | Detail |
+| :--- | :--- |
+| Course code | EAEPC504 |
+| Other codes | EAEPC17 (2019 scheme) |
+| Semester | V, B.Tech ECE (AI and ML), NSUT East Campus |
+| Marks | Mid-sem 20 marks, end-sem 50 marks |
 
-## Verified Unit & Course Outcome (CO) Breakdown
-*(Reconstructed directly from Mid-Sem Sept 2025 `EAEPC504` and Drive End-Sem Nov–Dec 2024 `EAEPC17` CO-tagged East Campus exams)*
+## Units and course outcomes
 
 ### Unit I (`CO1`): Embedded Systems Fundamentals & Processor Technology
 - Characteristics distinguishing embedded systems from generic computing systems (real-time constraints, power/area/cost limits, reactive behavior).
@@ -38,24 +38,14 @@
 - Low-power sleep modes & dynamic power management.
 - **Embedded System Security**: Threat vectors (side-channel, firmware extraction, physical tampering, replay/MITM), secure boot, encryption in constrained devices, and IoT edge-node security.
 
----
+## Recommended books
 
-## Suggested Textbooks & Local Repository Resources
-- **Available Locally in [`Extracted_Contents/Engineering-Books/Arduino (Robotics)/`](../../../Engineering-Books/Arduino%20%28Robotics%29/)**:
-  - `Bayle - C Programming for Arduino.pdf` *(ATmega328P / AVR-C bare-metal register programming)*
-  - `Electronics Cookbook - Recipes with Arduino and Raspberry Pi - Simon Monk.pdf`
-  - `Javed - Building Arduino Projects for the Internet of Things.pdf`
-- **Standard Texts**:
-  1. Frank Vahid & Tony Givargis, *Embedded System Design: A Unified Hardware/Software Introduction*, Wiley *(matches GPP/ASIC/ASIP & array summer design metrics directly!)*.
-  2. Raj Kamal, *Embedded Systems: Architecture, Programming and Design*, McGraw-Hill.
-  3. Muhammad Ali Mazidi, Sarmad Naimi & Sepehr Naimi, *The AVR Microcontroller and Embedded Systems Using Assembly and C*, Pearson *(matches AVR `X,Y,Z`, `DDRB`, `TCNT0`, EEPROM questions!)*.
-  4. Jane W. S. Liu, *Real-Time Systems* / Giorgio Buttazzo *(for RMS/EDF scheduling)*.
+Printed titles are standard texts for these topics; the library or a bookshop has them. Links go to free, legal copies.
 
----
-
-## Verified Past Year Question Papers
-- **Local Merged Bundles**:
-  - [`B.TECH - MID SEMESTER - 2025.pdf`](../../../Drive_Downloads/NSUT_East_Papers/B.TECH%20-%20MID%20SEMESTER%20-%202025.pdf) (`p-21`, `EAEPC504`)
-- **Google Drive Direct Links (`EAEPC17`)**:
-  - [Sept 2024 Mid-Sem (`EAEPC17`)](https://drive.google.com/file/d/14-i4JvxOY2HWOmmTlK4Ds7I-5a7EM59e/view) | [Nov–Dec 2024 End-Sem (`EAEPC17`)](https://drive.google.com/file/d/1pb3o0GA0o5ZsO4hF9WeYqvE6XBlY6HE0/view)
-  - [2023 Mid-Sem (`EAEPC17`)](https://drive.google.com/file/d/1fp-bSVS2DufqMXoZKbnUTpve99hckxuD/view) | [2023 End-Sem (`EAEPC17`)](https://drive.google.com/file/d/13MPyGm2ES4Xf4md7EsC8BFiNQhd5yrRR/view)
+- F. Vahid, T. Givargis, Embedded System Design
+- Raj Kamal, Embedded Systems
+- M. A. Mazidi, S. Naimi, The AVR Microcontroller and Embedded Systems
+- J. W. S. Liu, Real-Time Systems
+- [E. Lee, S. Seshia, Introduction to Embedded Systems. Free](https://ptolemy.berkeley.edu/books/leeseshia/)
+- [Mastering the FreeRTOS Real Time Kernel. Free](https://www.freertos.org/Documentation/02-Kernel/07-Books-and-manual/01-RTOS_book)
+- [NPTEL course list (search the subject name)](https://nptel.ac.in/courses)

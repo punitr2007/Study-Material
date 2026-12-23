@@ -1,14 +1,16 @@
-# Detailed Syllabus & Exam Guide: Communication Engineering
+# EAEPC405: Communication Engineering
 
-- **Course Codes**: `EAEPC405` (NEP Scheme) / `EAEPC11` (2019 Scheme)
-- **Semester**: IV (B.Tech ECAM — NSUT East Campus)
-- **Pre-Requisites**: Signals & Systems (`EAEPC302`), PTRP (`EAEPC303`)
-- **Exam Pattern Verified**: Mid-Sem `1.5h` (`20` marks NEP / `15` Old); End-Sem `3h` (`50` marks NEP / `40` Old)
+> **Unofficial study syllabus.** The units are rebuilt from the question papers in this folder and follow the course outcome (CO) numbers printed on them. Sub-topics are study guidance, not official wording. **Official pages:** `EAEPC405_Official_NSUT_Pages.pdf` holds the NSUT ECAM Semester IV table and the NSUT ECE branch syllabus for the same course (ECECC11). NSUT has not published a separate ECAM text.
 
----
+| Item | Detail |
+| :--- | :--- |
+| Course code | EAEPC405 |
+| Other codes | EAEPC11 (2019 scheme) |
+| Semester | IV, B.Tech ECE (AI and ML), NSUT East Campus |
+| L-T-P and credits | 3-0-2, 4 credits (official table, July 2024) |
+| Marks | Mid-sem 20 marks, end-sem 50 marks, practical 30 marks |
 
-## Verified Unit & Course Outcome (CO) Breakdown
-*(Reconstructed directly from Mid-Sem Feb 2026 & End-Sem April–May 2026 `EAEPC405` CO-tagged East Campus exams)*
+## Units and course outcomes
 
 ### Unit I (`CO1`): Signal Transmission, Channels & Transform Basics
 - Communication channel types, need for modulation & advantages.
@@ -32,23 +34,14 @@
 
 ### Unit V (`CO5`): Sampling, Pulse Modulation & Baseband Encoding
 - Sampling theorem, PAM / PWM / PPM basics.
-- Quantization, PCM basics, and **Line Coding** formats (**Manchester**, NRZ, RZ, Bipolar AMI encodings). *(Bridges directly into Sem V `EAEPC501` Digital Communication.)*
+- Quantization, PCM basics, and **Line Coding** formats (**Manchester**, NRZ, RZ, Bipolar AMI encodings).
 
----
+## Recommended books
 
-## Suggested Textbooks & Local Repository Resources
-- **Available Locally in [`Extracted_Contents/Gate/02_Standard_Textbooks_by_Subject/08_Communications/`](../../../Gate/02_Standard_Textbooks_by_Subject/08_Communications/)**:
-  - Sanjay Sharma, *Communication Systems (Analog & Digital)* (`Communication Systems [Analog & Digital] - Sanjay Sharma.pdf`)
-  - Dennis Roddy & John Coolen, *Electronic Communications*, 4th Ed. (`Roddy, Coolen - Electronic Communications [4th Edition].pdf`)
-  - GATE Communications Comprehensive Notes (`Part 1`, `Part 2`, `Part 3`)
-- **Additional Standard Text**: Simon Haykin, *Communication Systems* (Wiley); B. P. Lathi & Zhi Ding, *Modern Digital and Analog Communication Systems*.
+The printed titles come from the NSUT ECE syllabus for ECECC11. Links go to free, legal copies.
 
----
-
-## Verified Past Year Question Papers
-- **Local Merged Bundles**:
-  - [`B.TECH - MID SEMESTER - 2026.pdf`](../../../Drive_Downloads/NSUT_East_Papers/B.TECH%20-%20MID%20SEMESTER%20-%202026.pdf) (`p-06`, `EAEPC405`)
-  - [`B.TECH - END SEMESTER - 2026.pdf`](../../../Drive_Downloads/NSUT_East_Papers/B.TECH%20-%20END%20SEMESTER%20-%202026.pdf) (`p-23`–`p-24`, `EAEPC405`)
-- **Google Drive Direct Links**:
-  - [Feb 2026 Mid-Sem (`EAEPC405`)](https://drive.google.com/file/d/1cP6BqoixM_mvf9NY5RZNwmMswU1DMrVJ/view)
-  - [Feb 2024 Mid-Sem (`EAEPC11`)](https://drive.google.com/file/d/1rruYde2TLpzVyRsOuJZFURgKSwWdvzxu/view) | [Apr–May 2024 End-Sem (`EAEPC11`)](https://drive.google.com/file/d/1tvpXzAYh6vLGEbjXNJEzyNAdE06JYwg_/view)
+- S. Haykin, Communication Systems, 5th ed., Wiley (text book)
+- J. G. Proakis, Communication Systems Engineering, 2nd ed.
+- B. P. Lathi, Z. Ding, Modern Digital and Analog Communication Systems, 4th ed.
+- [P. Prandoni, M. Vetterli, Signal Processing for Communications. Free](https://www.sp4comm.org/)
+- [NPTEL course list (search the subject name)](https://nptel.ac.in/courses)

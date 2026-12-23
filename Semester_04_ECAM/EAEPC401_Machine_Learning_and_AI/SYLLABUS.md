@@ -1,14 +1,16 @@
-# Detailed Syllabus & Exam Guide: Machine Learning and Artificial Intelligence
+# EAEPC401: Machine Learning and AI
 
-- **Course Codes**: `EAEPC401` (NEP Scheme) / `EACPC09` (2019 Scheme)
-- **Semester**: IV (B.Tech ECAM — NSUT East Campus)
-- **Pre-Requisites**: Data Structures (`EACPC03`/`203`), Mathematics for Machine Learning (`EPMTC301`), PTRP (`EAEPC303`)
-- **Exam Pattern Verified**: Mid-Sem `1.5h` (`20` marks NEP / `15` marks Old); End-Sem `3h` (`50` marks NEP / `40` marks Old)
+> **Unofficial study syllabus.** The units are rebuilt from the question papers in this folder and follow the course outcome (CO) numbers printed on them. Sub-topics are study guidance, not official wording. **Official pages:** `EAEPC401_Official_NSUT_Pages.pdf` holds the NSUT ECAM Semester IV table and the NSUT ECE branch syllabus for the same course (ECCOC09). NSUT has not published a separate ECAM text.
 
----
+| Item | Detail |
+| :--- | :--- |
+| Course code | EAEPC401 |
+| Other codes | EACPC09 (2019 scheme) |
+| Semester | IV, B.Tech ECE (AI and ML), NSUT East Campus |
+| L-T-P and credits | 3-0-2, 4 credits (official table, July 2024) |
+| Marks | Mid-sem 20 marks, end-sem 50 marks, practical 30 marks |
 
-## Verified Unit & Course Outcome (CO) Breakdown
-*(Reconstructed directly from NSUT East Campus Mid-Sem 2025/2026 and End-Sem April–May 2025 CO-tagged exam papers)*
+## Units and course outcomes
 
 ### Unit I (`CO1`): ML Workflow, Evaluation Metrics & Generalization
 - Objectives of ML, ML pipeline workflow, role of feature extraction & model optimization.
@@ -38,22 +40,16 @@
 ### Unit V / Case Studies (`CO2/CO4`): End-to-End Applied ML Engineering
 - Designing & justifying ML systems for real domains: email spam filtering, automated bank loan risk approval, and cybersecurity anomaly detection.
 
----
+## Recommended books
 
-## Suggested Textbooks & Local Repository Resources
-- **Available Locally in [`Extracted_Contents/Engineering-Books/Machine Learning/`](../../../Engineering-Books/Machine%20Learning/)**:
-  - Christopher M. Bishop, *Pattern Recognition and Machine Learning* (`Pattern Recognition and Machine Learning - Christopher M. Bishop.pdf`)
-  - Ethem Alpaydin, *Introduction to Machine Learning*, 2nd Ed. (`Introduction to Machine Learning [2nd Edition] - Ethem Alpaydin.pdf`)
-  - Andreas C. Müller & Sarah Guido, *Introduction to Machine Learning with Python* (`Müller, Guido - Introduction to Machine Learning with Python.pdf`)
-- **Additional Standard AI Text**: Stuart Russell & Peter Norvig, *Artificial Intelligence: A Modern Approach*.
+The printed titles come from the NSUT ECE syllabus for ECCOC09. Links go to free, legal copies.
 
----
-
-## Verified Past Year Question Papers
-- **Local Merged Bundles**:
-  - [`B.TECH - MID SEMESTER - 2026.pdf`](../../../Drive_Downloads/NSUT_East_Papers/B.TECH%20-%20MID%20SEMESTER%20-%202026.pdf) (`p-02`, `EAEPC401`)
-  - [`End-Sem, (2025).pdf`](../../../Drive_Downloads/NSUT_East_Papers/End-Sem,%20%282025%29.pdf) (`p-019`–`p-020`, `EAEPC401 / EACPC09`)
-  - [`MID-Sem. (2025).pdf`](../../../Drive_Downloads/NSUT_East_Papers/MID-Sem.%20%282025%29.pdf) (`p-04`, `EAEPC401 / EACPC09`)
-- **Google Drive Direct Links**:
-  - [Feb 2026 Mid-Sem (`EAEPC401`)](https://drive.google.com/file/d/1_0lPjWwlsGidVgCd-BO-K6rws7jg3ZPx/view)
-  - [Feb 2024 Mid-Sem (`EACPC09`)](https://drive.google.com/file/d/1wp__-0G_NzflNMbZZBKMC1g7mnd12LSA/view) | [Apr–May 2024 End-Sem (`EACPC09`)](https://drive.google.com/file/d/1ZsqCaV_Db01AdoRgPGGGTPKQxgfC4TKI/view)
+- [Tom Mitchell, Machine Learning, McGraw-Hill](https://www.cs.cmu.edu/~tom/mlbook.html)
+- E. Rich, K. Knight, Artificial Intelligence, McGraw-Hill
+- R. Duda, P. Hart, D. Stork, Pattern Classification, Wiley
+- [R. Sutton, A. Barto, Reinforcement Learning: An Introduction. Free](http://incompleteideas.net/book/the-book-2nd.html)
+- [T. Hastie, R. Tibshirani, J. Friedman, The Elements of Statistical Learning. Free](https://hastie.su.domains/ElemStatLearn/)
+- S. Russell, P. Norvig, Artificial Intelligence: A Modern Approach
+- [C. M. Bishop, Pattern Recognition and Machine Learning. Free PDF from the author](https://www.microsoft.com/en-us/research/people/cmbishop/prml-book/)
+- [D. Poole, A. Mackworth, Artificial Intelligence: Foundations of Computational Agents. Free to read](https://artint.info/)
+- [NPTEL course list (search the subject name)](https://nptel.ac.in/courses)

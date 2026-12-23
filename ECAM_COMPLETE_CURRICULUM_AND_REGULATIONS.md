@@ -2,7 +2,7 @@
 
 > **Program**: Bachelor of Technology in Electronics and Communication Engineering (Artificial Intelligence & Machine Learning) — **ECAM**  
 > **Campus**: Netaji Subhas University of Technology (**NSUT**), East Campus (formerly AIACTR, Geeta Colony, New Delhi)  
-> **Sources Verified**:
+> **Sources**:
 > 1. Official PDF: `Btech_ece_ECAM-Scheme of Courses and Examination.pdf` (2019–2020 scheme; covers Regulations + Sem I–III syllabi, truncated at p. 53)
 > 2. **2023–2026 NSUT East Campus Mid-Sem & End-Sem Exam Papers**: Local bundles in `NSUT_East_Papers/` and Google Drive PYQ Archives
 > 3. **NSUT CBCS / NEP 2020 Academic & Training Guidelines**: Department Project / Internship / MOOC Transfer Rules
@@ -84,8 +84,8 @@ Because your Scheme PDF (`2019–2020`) uses **2-digit sequence numbers** while 
 
 | Semester | Program Core (`CC`) | Mandatory Project / Training | Typical Electives (`ED` & `EO`) | Detailed Directories |
 | :---: | :---: | :--- | :--- | :--- |
-| **VII** | **0 CC** | **Summer Training / Internship Evaluation** (`2–4` cr) + **BTP Stage-I / Project-I** (`4` cr) *(PDF Table 3 sum: `6` cr)* | `EAEPE53` Computer Vision, `EAEPE57` IoT, `EAEPE61` Advanced AI & ML, `EAEPE66` Biometrics, `EAEPE67` Business Intelligence, `EPDCE*` AI in Robotics, `HSEO*` / NPTEL `EO` | [`Semester_07_ECAM/`](./Semester_07_ECAM/README.md) |
-| **VIII** | **0 CC** | **BTP Stage-II / Project-II (Major Project)** (`8` cr per PDF Table 3) / optional **6-Month FTE Internship Track** with NOC | `EAEPE51` Pattern Recognition, `EAEPE60` Fuzzy Logic Design, `EAEPE68` Communications Beyond 5G, `EAEPE21` Optimization Techniques, `BBIEO04`/`HSEO*` | [`Semester_08_ECAM/`](./Semester_08_ECAM/README.md) |
+| **VII** | **0 CC** | **Summer Training / Internship Evaluation** (`2–4` cr) + **BTP Stage-I / Project-I** (`4` cr) *(PDF Table 3 sum: `6` cr)* | `EAEPE53` Computer Vision, `EAEPE57` IoT, `EAEPE61` Advanced AI & ML, `EAEPE66` Biometrics, `EAEPE67` Business Intelligence, `EPDCE*` AI in Robotics, NPTEL `EO` | [`Semester_07_ECAM/`](./Semester_07_ECAM/README.md) |
+| **VIII** | **0 CC** | **BTP Stage-II / Project-II (Major Project)** (`8` cr per PDF Table 3) / optional **6-Month FTE Internship Track** with NOC | `EAEPE51` Pattern Recognition, `EAEPE60` Fuzzy Logic Design, `EAEPE63` Communications Beyond 5G, `EAEPE21` Optimization Techniques | [`Semester_08_ECAM/`](./Semester_08_ECAM/README.md) |
 
 ---
 
@@ -95,7 +95,7 @@ Because your Scheme PDF (`2019–2020`) uses **2-digit sequence numbers** while 
 2. **Discipline-Centric Electives (`ED` / `EAEPE*`)**: Minimum **4 courses (16 credits)** in Sem V–VIII (`Table 3`).
 3. **Open Electives (`EO` — Sciences & Humanities/Mgmt)**:
    - **Sciences**: Minimum **1 course (4 credits)**.
-   - **Social Sciences & Management (`SS & Mgmt`, e.g., `HSEO*`)**: Minimum **2 courses (8 credits)**.
+   - **Social Sciences & Management (`SS & Mgmt`)**: Minimum **2 courses (8 credits)**.
    - May be taken offline or via **12-week SWAYAM-NPTEL MOOCs** (`EONH*`, `EONM*`, `EONP*`, `EONS*`) across balanced **Pools A (Science), B (Management), C (HSS)** with proctored exam pass (`>= 40%`).
 4. **Summer Internship / Industrial Training**: Minimum **6–8 weeks** after Sem VI (company/PSU/DRDO/ISRO/research institute — generic online tutorials, hackathon projects, or BTP overlap are not accepted). Graded **40 Prac CA + 60 Prac ESE** (certificate + report + viva) in **Sem VII**.
 5. **B.Tech Project (`BTP` = Project I & Project II)**: Year-long capstone across Sem VII (`6` cr Training+Project-I combined per Table 3) and Sem VIII (`8` cr Project-II). Evaluated **40 CA** (Mid-Sem Presentation, Report, Supervisor's Assessment) + **60 ESE** (Hardbound thesis + End-term viva). Strict **UGC Plagiarism Limit: `< 10%`** similarity (Turnitin/URKUND).
@@ -111,4 +111,3 @@ Because your Scheme PDF (`2019–2020`) uses **2-digit sequence numbers** while 
 - [`Semester_07_ECAM/`](./Semester_07_ECAM/README.md) *(Sem VII Roadmap, Summer Training Guide & BTP Stage-I Guide)*
 - [`Semester_08_ECAM/`](./Semester_08_ECAM/README.md) *(Sem VIII Roadmap, BTP Stage-II Major Project Guide & 6-Month Internship Policy)*
 - [`ECAM_Electives_and_MOOCs/`](./ECAM_Electives_and_MOOCs/README.md) *(15+ Discipline Electives Sem V–VIII + Open Electives & NPTEL/MOOC Guide)*
-- [`../Gate/00_GATE_ECE_Syllabus_and_Roadmap/`](../Gate/00_GATE_ECE_Syllabus_and_Roadmap/) & [`../Engineering-Books/`](../Engineering-Books/) *(Existing textbooks & GATE ECE preparation materials cross-linked per subject)*

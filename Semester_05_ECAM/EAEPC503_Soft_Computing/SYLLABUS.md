@@ -1,15 +1,15 @@
-# Detailed Syllabus & Exam Guide: Soft Computing
+# EAEPC503: Soft Computing
 
-- **Course Codes**: `EAEPC503` (NEP Scheme) / `EAEPC16` (2019 Scheme)
-- **Semester**: V (B.Tech ECAM — NSUT East Campus)
-- **Structure & Credits**: `3L-0T-2P` | **4 Credits**
-- **Pre-Requisites**: Mathematics for Machine Learning (`EPMTC301`), Machine Learning & AI (`EAEPC401`)
-- **Exam Pattern Verified**: Mid-Sem `1.5h` (`20` marks NEP / `15` Old); End-Sem `3h` (`50` marks NEP / `40` Old)
+> **Unofficial study syllabus.** The units are rebuilt from the question papers in this folder and follow the course outcome (CO) numbers printed on them. Sub-topics are study guidance, not official wording. NSUT has not published an official ECAM syllabus for Semesters V to VIII. Check the current plan with your department.
 
----
+| Item | Detail |
+| :--- | :--- |
+| Course code | EAEPC503 |
+| Other codes | EAEPC16 (2019 scheme) |
+| Semester | V, B.Tech ECE (AI and ML), NSUT East Campus |
+| Marks | Mid-sem 20 marks, end-sem 50 marks |
 
-## Verified Unit & Course Outcome (CO) Breakdown
-*(Reconstructed directly from Mid-Sem Sept 2025 `EAEPC503` and Drive End-Sem Nov–Dec 2023 `EAEPC16` CO-tagged East Campus exams)*
+## Units and course outcomes
 
 ### Unit I (`CO1`): Introduction to Soft Computing vs. Hard Computing
 - Constituents of Soft Computing: Fuzzy Logic, Artificial Neural Networks, Evolutionary Computation (Genetic Algorithms), Probabilistic Reasoning.
@@ -40,22 +40,14 @@
 - **Multilayer Feedforward Networks & Backpropagation Algorithm**: Error gradient propagation & weight update rules.
 - Hybrid Soft Computing architectures (**ANFIS** — Adaptive Neuro-Fuzzy Inference System, GA-tuned neural nets).
 
----
+## Recommended books
 
-## Suggested Textbooks & Local Repository Resources
-- **Available Locally in [`Extracted_Contents/Engineering-Books/Machine Learning/`](../../../Engineering-Books/Machine%20Learning/)**:
-  - Neural Network & Deep Learning foundations (`Pattern Recognition and Machine Learning`, `Introduction to Machine Learning`).
-- **Standard Texts**:
-  1. S. N. Sivanandam & S. N. Deepa, *Principles of Soft Computing*, Wiley India.
-  2. J. S. R. Jang, C. T. Sun & E. Mizutani, *Neuro-Fuzzy and Soft Computing*, Prentice Hall.
-  3. S. Rajasekaran & G. A. V. Pai, *Neural Networks, Fuzzy Logic and Genetic Algorithms: Synthesis and Applications*, PHI.
-  4. Kalyanmoy Deb, *Multi-Objective Optimization using Evolutionary Algorithms*, Wiley *(CO4 reference)*.
+Printed titles are standard texts for these topics; the library or a bookshop has them. Links go to free, legal copies.
 
----
-
-## Verified Past Year Question Papers
-- **Local Merged Bundles**:
-  - [`B.TECH - MID SEMESTER - 2025.pdf`](../../../Drive_Downloads/NSUT_East_Papers/B.TECH%20-%20MID%20SEMESTER%20-%202025.pdf) (`p-23`, `EAEPC503`)
-- **Google Drive Direct Links (`EAEPC16`)**:
-  - [Sept 2024 Mid-Sem (`EAEPC16`)](https://drive.google.com/file/d/1RUaLtZbjIxEMg9-wpQX5gNHHfMgfhepH/view) | [Nov–Dec 2024 End-Sem (`EAEPC16`)](https://drive.google.com/file/d/1nYwo1V8zmx2JdlI3aal0hkx4m_ryQRbW/view)
-  - [2023 Mid-Sem (`EAEPC16`)](https://drive.google.com/file/d/1SG_gHMShYvC665tWF5Swa2G_4oMcyjij/view) | [Nov–Dec 2023 End-Sem (`EAEPC16`)](https://drive.google.com/file/d/1A1yeg8eLRF355VSZfDutzVOBq77eJQSS/view)
+- S. N. Sivanandam, S. N. Deepa, Principles of Soft Computing, Wiley
+- J. S. R. Jang, C. T. Sun, E. Mizutani, Neuro-Fuzzy and Soft Computing
+- S. Rajasekaran, G. A. V. Pai, Neural Networks, Fuzzy Logic and Genetic Algorithms
+- K. Deb, Multi-Objective Optimization using Evolutionary Algorithms
+- [S. Luke, Essentials of Metaheuristics. Free](https://cs.gmu.edu/~sean/book/metaheuristics/)
+- [M. Nielsen, Neural Networks and Deep Learning. Free](http://neuralnetworksanddeeplearning.com/)
+- [NPTEL course list (search the subject name)](https://nptel.ac.in/courses)

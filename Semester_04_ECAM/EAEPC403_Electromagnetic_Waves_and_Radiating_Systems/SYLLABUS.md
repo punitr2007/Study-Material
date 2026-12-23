@@ -1,14 +1,16 @@
-# Detailed Syllabus & Exam Guide: Electromagnetic Waves and Radiating Systems
+# EAEPC403: Electromagnetic Waves and Radiating Systems
 
-- **Course Codes**: `EAEPC403` (NEP Scheme) / `EAEPC13` (2019 Scheme, formerly *Electromagnetic Field Theory*)
-- **Semester**: IV (B.Tech ECAM — NSUT East Campus)
-- **Pre-Requisites**: Engineering Physics (`FCPH004`), Mathematics-I/II (`FCMT001`, `FCMT007`)
-- **Exam Pattern Verified**: Mid-Sem `1.5h` (`20` marks NEP / `15` Old); End-Sem `3h` (`50` marks NEP / `40` Old)
+> **Unofficial study syllabus.** The units are rebuilt from the question papers in this folder and follow the course outcome (CO) numbers printed on them. Sub-topics are study guidance, not official wording. **Official page:** `EAEPC403_Official_NSUT_Pages.pdf` holds the NSUT ECAM Semester IV table. NSUT has not published unit-wise text for this course.
 
----
+| Item | Detail |
+| :--- | :--- |
+| Course code | EAEPC403 |
+| Other codes | EAEPC13 Electromagnetic Field Theory (2019 scheme). The official Semester IV table also prints EAEPC403 as "Electromagnetic Field Theory" |
+| Semester | IV, B.Tech ECE (AI and ML), NSUT East Campus |
+| L-T-P and credits | 3-0-2, 4 credits (official table, July 2024) |
+| Marks | Mid-sem 20 marks, end-sem 50 marks, practical 30 marks |
 
-## Verified Unit & Course Outcome (CO) Breakdown
-*(Reconstructed directly from Mid-Sem Feb 2025/2026 & End-Sem April–May 2025 `EAEPC403` / `EAEPC13` CO-tagged East Campus exams)*
+## Units and course outcomes
 
 ### Unit I (`CO1`): Vector Calculus, Electrostatics & Magnetostatics
 - Differential operators in Cartesian/Cylindrical/Spherical coordinates (Divergence, Curl, Gradient, Stokes/Divergence theorem numericals).
@@ -33,21 +35,15 @@
 - Retarded potentials, Hertzian dipole, half-wave dipole fundamentals.
 - Antenna performance parameters: radiation pattern, gain, directivity, effective aperture, radiation resistance, and basic linear antenna arrays.
 
----
+## Recommended books
 
-## Suggested Textbooks & Local Repository Resources
-- **Available Locally in [`Extracted_Contents/Gate/02_Standard_Textbooks_by_Subject/09_Electromagnetics/`](../../../Gate/02_Standard_Textbooks_by_Subject/09_Electromagnetics/)**:
-  - Matthew N. O. Sadiku, *Elements of Electromagnetics* (`Sadiku - Elements of Electromagnetics.pdf`)
-  - GATE Electromagnetics Notes (`Electromagnetic Theory Gate Notes Part 2.pdf`, `Part 3.pdf`)
-- **Additional Standard Text**: David K. Cheng, *Field and Wave Electromagnetics*; Jordan & Balmain, *Electromagnetic Waves and Radiating Systems*; C. A. Balanis, *Antenna Theory*.
+Printed titles are standard texts for these topics; the library or a bookshop has them. Links go to free, legal copies.
 
----
-
-## Verified Past Year Question Papers
-- **Local Merged Bundles**:
-  - [`B.TECH - MID SEMESTER - 2026.pdf`](../../../Drive_Downloads/NSUT_East_Papers/B.TECH%20-%20MID%20SEMESTER%20-%202026.pdf) (`p-12` `EAEPC403`, `p-15` `EAEPC13`)
-  - [`End-Sem, (2025).pdf`](../../../Drive_Downloads/NSUT_East_Papers/End-Sem,%20%282025%29.pdf) (`p-001`–`p-002` `EAEPC403`, `p-052` `EAEPC13`)
-  - [`MID-Sem. (2025).pdf`](../../../Drive_Downloads/NSUT_East_Papers/MID-Sem.%20%282025%29.pdf) (`p-32` `EAEPC403`, `p-35` `EAEPC13`)
-- **Google Drive Direct Links**:
-  - [Feb 2026 Mid-Sem (`EAEPC403`)](https://drive.google.com/file/d/107RuIKkdGWYTD1ShtTa9civpZxfxyOlf/view) | [Feb 2026 Mid-Sem (`EAEPC13`)](https://drive.google.com/file/d/1g4eWzayR-gHtzLrEZwtOnHqmjtOngFDB/view)
-  - [Feb 2024 Mid-Sem (`EAEPC13`)](https://drive.google.com/file/d/15D_z3WSw3mlxXZyXPXm9rGZqzXKrONcE/view) | [Apr–May 2024 End-Sem (`EAEPC13`)](https://drive.google.com/file/d/1rRWtD_z_5XFwWZiDt6140GIl3Fz-mj1G/view)
+- M. N. O. Sadiku, Elements of Electromagnetics, Oxford
+- D. K. Cheng, Field and Wave Electromagnetics, Pearson
+- E. C. Jordan, K. G. Balmain, Electromagnetic Waves and Radiating Systems
+- C. A. Balanis, Antenna Theory, Wiley
+- [S. Ellingson, Electromagnetics Vol. 1. Free](https://doi.org/10.21061/electromagnetics-vol-1)
+- [S. Ellingson, Electromagnetics Vol. 2 (waves, guides, antennas). Free](https://doi.org/10.21061/electromagnetics-vol-2)
+- [S. J. Orfanidis, Electromagnetic Waves and Antennas. Free](https://eceweb1.rutgers.edu/~orfanidi/ewa/)
+- [NPTEL course list (search the subject name)](https://nptel.ac.in/courses)
