@@ -1,6 +1,5 @@
 import React, { useState, useMemo } from 'react';
 import {
-  Sparkles,
   Search,
   BookOpen,
   Award,
@@ -84,18 +83,12 @@ export const SolutionsView: React.FC<SolutionsViewProps> = ({
   return (
     <div className="solutions-view-container">
       {/* Header Banner */}
-      <div className="solutions-header-banner">
-        <div className="banner-badge-group">
-          <span className="banner-badge primary">
-            <Sparkles size={14} className="inline-icon" /> AI-Assisted Problem Solutions
-          </span>
-          <span className="banner-badge subtle">Textbook Grounded</span>
+      <header className="view-head">
+        <div>
+          <h1>Solutions</h1>
+          <p>AI-written worked solutions to past mid-sem and end-sem questions. Check them against your textbook.</p>
         </div>
-        <h1 className="solutions-page-title">Instant Exam Question Solutions</h1>
-        <p className="solutions-subtitle">
-          Comprehensive step-by-step derivations and mathematical solutions for past mid-sem and end-sem exam questions, fully referenced to standard university textbooks.
-        </p>
-      </div>
+      </header>
 
       {/* Controls Bar: Search & Filter Pills */}
       <div className="solutions-controls-panel">
@@ -199,7 +192,7 @@ export const SolutionsView: React.FC<SolutionsViewProps> = ({
           <h3>No Solved Questions Found</h3>
           <p>Try clearing your search query or selecting a different subject or filter.</p>
           <button
-            className="btn-primary"
+            className="btn-action"
             onClick={() => {
               setSearchQuery('');
               setSelectedExamType('ALL');

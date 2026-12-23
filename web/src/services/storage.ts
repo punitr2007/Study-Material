@@ -1,8 +1,9 @@
 import type { UserAcademicProgress, QuizWeekAttempt } from '../types/auth';
-import { db, doc, runTransaction, isFirebaseConfigured } from './firebase';
 
 export const LOCAL_STORAGE_KEY = 'nsut_hub_academic_progress_v1';
 export const PROGRESS_EVENT_NAME = 'nsut_progress_updated';
+/** Device-local practice answers, one key per question bank. */
+export const PRACTICE_KEY_PREFIX = 'nsut_hub_practice_';
 
 /**
  * Creates default initial guest progress
@@ -96,30 +97,27 @@ export function saveLocalProgress(progress: UserAcademicProgress): void {
  * Combines local (e.g. offline guest attempts) with cloud data without clobbering superior achievements.
  * 
  * Rules:
- * 1. Quizzes: MAX score rule. If scores match, keep most recent completedAt. Accumulate attempt counts.
- * 2. Flagged Questions: Set Union.
- * 3. Bookmarked Docs: Set Union.
+ * 1. Quizzes: MAX score rule. If scores match, keep most recent completedAt. Attempt counts take the MAX,
+ *    because every sync merges the same history again and a sum would double it each time.
+ * 2. Flagged Questions: Set Union, minus `removedId`.
+ * 3. Bookmarked Docs: Set Union, minus `removedId`.
  * 4. Notes: Key-by-key Last-Write-Wins (LWW) based on updatedAt timestamp.
  * 5. Sanity: Always enforce score <= totalQuestions.
  * 6. Version: Incremented monotonically for optimistic concurrency control.
  */
 export function mergeProgress(
   local: UserAcademicProgress,
-  cloud: UserAcademicProgress
+  cloud: UserAcademicProgress,
+  removedId?: string
 ): UserAcademicProgress {
+  const union = (a: string[] = [], b: string[] = []) => Array.from(new Set([...a, ...b])).filter((id) => id !== removedId);
   const merged: UserAcademicProgress = {
     ...cloud,
     lastActive: new Date().toISOString(),
     version: Math.max(local.version || 0, cloud.version || 0) + 1,
     nptelProgress: { ...(cloud.nptelProgress || {}) },
-    flaggedQuestionIds: Array.from(new Set([
-      ...(cloud.flaggedQuestionIds || []),
-      ...(local.flaggedQuestionIds || [])
-    ])),
-    bookmarkedDocIds: Array.from(new Set([
-      ...(cloud.bookmarkedDocIds || []),
-      ...(local.bookmarkedDocIds || [])
-    ])),
+    flaggedQuestionIds: union(cloud.flaggedQuestionIds, local.flaggedQuestionIds),
+    bookmarkedDocIds: union(cloud.bookmarkedDocIds, local.bookmarkedDocIds),
     notes: { ...(cloud.notes || {}) }
   };
 
@@ -142,7 +140,7 @@ export function mergeProgress(
       merged.nptelProgress[weekKey] = cloudAttempt;
     } else if (localAttempt && cloudAttempt) {
       // Both exist: pick highest score; if tied, pick most recent completion
-      const totalAttempts = (localAttempt.attemptsCount || 1) + (cloudAttempt.attemptsCount || 1);
+      const totalAttempts = Math.max(localAttempt.attemptsCount || 1, cloudAttempt.attemptsCount || 1);
 
       if (localAttempt.highestScore > cloudAttempt.highestScore) {
         merged.nptelProgress[weekKey] = {
@@ -193,11 +191,16 @@ export function mergeProgress(
  * Atomic Firestore Transaction Sync:
  * Executes read-merge-write inside runTransaction to eliminate race conditions
  * when the same user logs in on multiple devices concurrently.
+ *
+ * `removedId` is a flag or bookmark the user just removed; without it the union would bring it back.
+ * shortcut: a removal made while the sync fails returns on the next sync, add tombstones if that matters.
  */
 export async function atomicSyncWithCloud(
   uid: string,
-  localProgress: UserAcademicProgress
+  localProgress: UserAcademicProgress,
+  removedId?: string
 ): Promise<UserAcademicProgress> {
+  const { db, doc, runTransaction, isFirebaseConfigured } = await import('./firebase');
   if (isFirebaseConfigured && db) {
     const userDocRef = doc(db, 'users', uid);
 
@@ -217,7 +220,7 @@ export async function atomicSyncWithCloud(
 
       // Existing cloud document: perform atomic deterministic merge
       const cloudData = snapshot.data() as UserAcademicProgress;
-      const mergedCanonical = mergeProgress(localProgress, cloudData);
+      const mergedCanonical = mergeProgress(localProgress, cloudData, removedId);
       transaction.set(userDocRef, mergedCanonical);
       return mergedCanonical;
     });
@@ -238,6 +241,10 @@ export async function atomicSyncWithCloud(
   return updatedLocal;
 }
 
+/** Assignment scores keep their original `week_N` key; other banks are prefixed. */
+export const attemptKey = (source: string, week: number) =>
+  source === 'assignments' ? `week_${week}` : `${source}:week_${week}`;
+
 /**
  * Record a quiz attempt into user progress
  */
@@ -246,9 +253,10 @@ export function recordQuizAttempt(
   week: number,
   score: number,
   total: number,
-  wrongQuestionIds: string[] = []
+  wrongQuestionIds: string[] = [],
+  source = 'assignments'
 ): UserAcademicProgress {
-  const weekKey = `week_${week}`;
+  const weekKey = attemptKey(source, week);
   const existing = current.nptelProgress[weekKey];
   const now = new Date().toISOString();
 
@@ -335,7 +343,9 @@ export function toggleBookmarkedDocument(
  */
 export function clearAllLocalProgress(): void {
   try {
-    localStorage.removeItem(LOCAL_STORAGE_KEY);
+    Object.keys(localStorage)
+      .filter((key) => key === LOCAL_STORAGE_KEY || key.startsWith(PRACTICE_KEY_PREFIX))
+      .forEach((key) => localStorage.removeItem(key));
     const fresh = createDefaultProgress();
     if (typeof window !== 'undefined') {
       window.dispatchEvent(new CustomEvent(PROGRESS_EVENT_NAME, { detail: fresh }));

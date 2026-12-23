@@ -26,6 +26,7 @@ export const DocumentCard: React.FC<DocumentCardProps> = ({ document, onPreview 
             {document.year && <span className="tag-badge year">{document.year}</span>}
             <span className="tag-badge category">{document.category_label}</span>
             {document.sub_category && 
+             !/\.\w{2,4}$/.test(document.sub_category) &&
              document.sub_category !== document.category && 
              document.sub_category !== document.category_label && (
               <span className={`tag-badge ${

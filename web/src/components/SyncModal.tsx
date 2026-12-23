@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { RefreshCw, Play, Key, ExternalLink, X, CheckCircle2, AlertCircle, Sparkles } from 'lucide-react';
+import { Modal } from './Modal';
 
 interface SyncModalProps {
   isOpen: boolean;
@@ -66,18 +67,17 @@ export const SyncModal: React.FC<SyncModalProps> = ({
   };
 
   return (
-    <div className="modal-backdrop" onClick={onClose}>
-      <div className="modal-content" style={{ maxWidth: '620px', height: 'auto', maxHeight: '90vh' }} onClick={(e) => e.stopPropagation()}>
+    <Modal label="Refresh files" className="modal-content is-compact" onClose={onClose}>
         {/* Header */}
         <div className="modal-header">
           <div className="modal-title-group">
-            <div className="stat-icon" style={{ background: 'rgba(99, 102, 241, 0.15)', color: 'var(--accent-primary)', width: '32px', height: '32px' }}>
+            <div className="stat-icon" style={{ background: 'var(--tint)', color: 'var(--accent-primary)', width: '32px', height: '32px' }}>
               <RefreshCw size={18} />
             </div>
             <span className="modal-doc-title">Academic AutoSync & Live Refresh</span>
           </div>
 
-          <button className="btn-icon" onClick={onClose} title="Close">
+          <button className="btn-icon" onClick={onClose} title="Close" aria-label="Close">
             <X size={18} />
           </button>
         </div>
@@ -136,7 +136,7 @@ export const SyncModal: React.FC<SyncModalProps> = ({
             <div style={{ display: 'flex', gap: '10px' }}>
               <button
                 className="btn-preview"
-                style={{ background: 'var(--accent-emerald)', flex: 1 }}
+                style={{ background: 'var(--action)', flex: 1 }}
                 onClick={handleTriggerCloudSync}
                 disabled={triggerStatus === 'loading'}
               >
@@ -168,9 +168,9 @@ export const SyncModal: React.FC<SyncModalProps> = ({
                   display: 'flex',
                   alignItems: 'center',
                   gap: '8px',
-                  background: triggerStatus === 'success' ? 'rgba(16, 185, 129, 0.12)' : 'rgba(244, 63, 94, 0.12)',
+                  background: triggerStatus === 'success' ? 'var(--tint-good)' : 'var(--tint-bad)',
                   color: triggerStatus === 'success' ? 'var(--accent-emerald)' : 'var(--accent-rose)',
-                  border: `1px solid ${triggerStatus === 'success' ? 'rgba(16, 185, 129, 0.3)' : 'rgba(244, 63, 94, 0.3)'}`
+                  border: `1px solid ${triggerStatus === 'success' ? 'var(--tint-good)' : 'var(--tint-bad)'}`
                 }}
               >
                 {triggerStatus === 'success' ? <CheckCircle2 size={16} /> : <AlertCircle size={16} />}
@@ -179,7 +179,6 @@ export const SyncModal: React.FC<SyncModalProps> = ({
             )}
           </div>
         </div>
-      </div>
-    </div>
+    </Modal>
   );
 };

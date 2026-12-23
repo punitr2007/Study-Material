@@ -6,8 +6,8 @@
   "totalSubjects": 10,
   "totalTopics": 64,
   "typeCounts": {
-    "MCQ": 1490,
-    "NAT": 495,
+    "MCQ": 1488,
+    "NAT": 497,
     "MSQ": 43
   },
   "subjects": [
@@ -351,9 +351,9 @@
           "subjectSlug": "04_electronic_devices",
           "subjectName": "Electronic Devices",
           "questionCount": 58,
-          "mcqCount": 41,
+          "mcqCount": 40,
           "msqCount": 0,
-          "natCount": 17,
+          "natCount": 18,
           "pdfQuesUrl": "/gate_booklets/04_electronic_devices/pn_junction_diodes_and_special_diodes_ques.pdf",
           "pdfAnsUrl": "/gate_booklets/04_electronic_devices/pn_junction_diodes_and_special_diodes_ans.pdf"
         },
@@ -777,9 +777,9 @@
           "subjectSlug": "08_communication_systems",
           "subjectName": "Communication Systems",
           "questionCount": 35,
-          "mcqCount": 15,
+          "mcqCount": 14,
           "msqCount": 1,
-          "natCount": 19,
+          "natCount": 20,
           "pdfQuesUrl": "/gate_booklets/08_communication_systems/information_theory_and_coding_ques.pdf",
           "pdfAnsUrl": "/gate_booklets/08_communication_systems/information_theory_and_coding_ans.pdf"
         }

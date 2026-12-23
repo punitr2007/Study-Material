@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { X, Cloud, ShieldCheck, LogOut, Trash2, RefreshCw, Award } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
+import { Modal } from './Modal';
 
 interface AuthModalProps {
   isOpen: boolean;
@@ -57,12 +58,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
   const totalBookmarks = (progress.bookmarkedDocIds || []).length;
 
   return (
-    <div className="modal-backdrop" onClick={onClose}>
-      <div
-        className="modal-content auth-modal-box"
-        onClick={(e) => e.stopPropagation()}
-        style={{ maxWidth: '520px', padding: '28px' }}
-      >
+    <Modal label="Account" className="modal-content is-compact" style={{ padding: '24px' }} onClose={onClose}>
         <div className="modal-header" style={{ marginBottom: '20px' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
             <div
@@ -98,9 +94,9 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
             style={{
               padding: '10px 14px',
               borderRadius: '8px',
-              background: 'rgba(239, 68, 68, 0.15)',
-              border: '1px solid rgba(239, 68, 68, 0.3)',
-              color: '#ef4444',
+              background: 'var(--tint-bad)',
+              border: '1px solid var(--tint-bad)',
+              color: 'var(--accent-rose)',
               fontSize: '0.85rem',
               marginBottom: '16px'
             }}
@@ -133,7 +129,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
                 </div>
 
                 <div style={{ display: 'flex', alignItems: 'flex-start', gap: '10px' }}>
-                  <Award size={18} style={{ color: '#10b981', marginTop: '2px', flexShrink: 0 }} />
+                  <Award size={18} style={{ color: 'var(--accent-emerald)', marginTop: '2px', flexShrink: 0 }} />
                   <div>
                     <div style={{ fontWeight: 700, fontSize: '0.9rem' }}>Quiz & Score Protection</div>
                     <div style={{ fontSize: '0.8rem', color: 'var(--text-secondary)' }}>
@@ -143,7 +139,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
                 </div>
 
                 <div style={{ display: 'flex', alignItems: 'flex-start', gap: '10px' }}>
-                  <ShieldCheck size={18} style={{ color: '#3b82f6', marginTop: '2px', flexShrink: 0 }} />
+                  <ShieldCheck size={18} style={{ color: 'var(--accent-primary)', marginTop: '2px', flexShrink: 0 }} />
                   <div>
                     <div style={{ fontWeight: 700, fontSize: '0.9rem' }}>Strict Privacy & DPDP Safe</div>
                     <div style={{ fontSize: '0.8rem', color: 'var(--text-secondary)' }}>
@@ -172,8 +168,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
                   border: '1px solid #d1d5db',
                   fontWeight: 700,
                   fontSize: '0.95rem',
-                  cursor: loading ? 'wait' : 'pointer',
-                  boxShadow: '0 2px 8px rgba(0,0,0,0.1)'
+                  cursor: loading ? 'wait' : 'pointer'
                 }}
               >
                 <svg width="20" height="20" viewBox="0 0 24 24">
@@ -256,11 +251,11 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
                     width: '52px',
                     height: '52px',
                     borderRadius: '50%',
-                    background: 'var(--accent-primary)',
+                    background: 'var(--action)',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    color: '#ffffff',
+                    color: 'var(--action-ink)',
                     fontSize: '1.2rem',
                     fontWeight: 700
                   }}
@@ -282,7 +277,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
                       width: '7px',
                       height: '7px',
                       borderRadius: '50%',
-                      background: syncState === 'syncing' ? '#f59e0b' : '#10b981'
+                      background: syncState === 'syncing' ? 'var(--accent-amber)' : 'var(--accent-emerald)'
                     }}
                   />
                   <span style={{ fontSize: '0.75rem', color: 'var(--text-secondary)' }}>
@@ -307,11 +302,11 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
             >
               <div
                 style={{
-                  background: 'rgba(99, 102, 241, 0.08)',
+                  background: 'var(--tint)',
                   padding: '12px',
                   borderRadius: '10px',
                   textAlign: 'center',
-                  border: '1px solid rgba(99, 102, 241, 0.2)'
+                  border: '1px solid var(--tint)'
                 }}
               >
                 <div style={{ fontSize: '1.3rem', fontWeight: 800, color: 'var(--accent-primary)' }}>
@@ -322,14 +317,14 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
 
               <div
                 style={{
-                  background: 'rgba(16, 185, 129, 0.08)',
+                  background: 'var(--tint-good)',
                   padding: '12px',
                   borderRadius: '10px',
                   textAlign: 'center',
-                  border: '1px solid rgba(16, 185, 129, 0.2)'
+                  border: '1px solid var(--tint-good)'
                 }}
               >
-                <div style={{ fontSize: '1.3rem', fontWeight: 800, color: '#10b981' }}>
+                <div style={{ fontSize: '1.3rem', fontWeight: 800, color: 'var(--accent-emerald)' }}>
                   {totalFlags}
                 </div>
                 <div style={{ fontSize: '0.75rem', color: 'var(--text-secondary)' }}>Flagged MCQs</div>
@@ -337,14 +332,14 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
 
               <div
                 style={{
-                  background: 'rgba(236, 72, 153, 0.08)',
+                  background: 'var(--tint)',
                   padding: '12px',
                   borderRadius: '10px',
                   textAlign: 'center',
-                  border: '1px solid rgba(236, 72, 153, 0.2)'
+                  border: '1px solid var(--tint)'
                 }}
               >
-                <div style={{ fontSize: '1.3rem', fontWeight: 800, color: '#ec4899' }}>
+                <div style={{ fontSize: '1.3rem', fontWeight: 800, color: 'var(--accent-primary)' }}>
                   {totalBookmarks}
                 </div>
                 <div style={{ fontSize: '0.75rem', color: 'var(--text-secondary)' }}>Bookmarks</div>
@@ -415,13 +410,13 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
             ) : (
               <div
                 style={{
-                  background: 'rgba(239, 68, 68, 0.1)',
-                  border: '1px solid rgba(239, 68, 68, 0.3)',
+                  background: 'var(--tint-bad)',
+                  border: '1px solid var(--tint-bad)',
                   padding: '14px',
                   borderRadius: '10px'
                 }}
               >
-                <div style={{ fontWeight: 700, color: '#ef4444', fontSize: '0.9rem', marginBottom: '6px' }}>
+                <div style={{ fontWeight: 700, color: 'var(--accent-rose)', fontSize: '0.9rem', marginBottom: '6px' }}>
                   Reset Progress & Erase Local State?
                 </div>
                 <div style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', marginBottom: '12px' }}>
@@ -434,7 +429,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
                     style={{
                       flex: 1,
                       padding: '8px 12px',
-                      background: '#ef4444',
+                      background: 'var(--accent-rose)',
                       color: '#ffffff',
                       border: 'none',
                       borderRadius: '6px',
@@ -464,7 +459,6 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
             )}
           </div>
         )}
-      </div>
-    </div>
+    </Modal>
   );
 };

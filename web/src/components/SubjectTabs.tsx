@@ -39,7 +39,7 @@ export const SubjectTabs: React.FC<SubjectTabsProps> = ({
             onClick={() => onSelectSubject(sub.id)}
             title={sub.title}
           >
-            <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.8rem' }}>{sub.code}</span>
+            <span style={{ fontSize: '0.8rem' }}>{sub.code}</span>
             <span>{sub.name}</span>
             <span className="tab-badge">{sub.document_count}</span>
           </button>

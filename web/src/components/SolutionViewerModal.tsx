@@ -1,25 +1,16 @@
-import React, { useEffect, useState } from 'react';
+import React, { useState } from 'react';
 import { X, BookOpen, AlertTriangle, Check, Copy, Hash, Sparkles, Award } from 'lucide-react';
 import type { QuestionSolution } from '../types/solutions';
 import { KaTeXRenderer } from './KaTeXRenderer';
+import { Modal } from './Modal';
 
 interface SolutionViewerModalProps {
-  solution: QuestionSolution | null;
+  solution: QuestionSolution;
   onClose: () => void;
 }
 
 export const SolutionViewerModal: React.FC<SolutionViewerModalProps> = ({ solution, onClose }) => {
   const [copied, setCopied] = useState(false);
-
-  useEffect(() => {
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') onClose();
-    };
-    window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [onClose]);
-
-  if (!solution) return null;
 
   const handleCopy = () => {
     const textToCopy = `Question:\n${solution.question}\n\nReference: ${solution.reference}\n\nSolution:\n${solution.solution_markdown}`;
@@ -29,13 +20,7 @@ export const SolutionViewerModal: React.FC<SolutionViewerModalProps> = ({ soluti
   };
 
   return (
-    <div className="modal-backdrop" onClick={onClose}>
-      <div
-        className="solution-modal-container"
-        onClick={(e) => e.stopPropagation()}
-        role="dialog"
-        aria-modal="true"
-      >
+    <Modal label={solution.topic} className="solution-modal-container" onClose={onClose}>
         {/* Header */}
         <div className="solution-modal-header">
           <div className="solution-header-info">
@@ -58,7 +43,7 @@ export const SolutionViewerModal: React.FC<SolutionViewerModalProps> = ({ soluti
               </span>
             </div>
           </div>
-          <button className="icon-button-close" onClick={onClose} title="Close (Esc)">
+          <button className="icon-button-close" onClick={onClose} title="Close (Esc)" aria-label="Close solution">
             <X size={20} />
           </button>
         </div>
@@ -122,11 +107,10 @@ export const SolutionViewerModal: React.FC<SolutionViewerModalProps> = ({ soluti
           <div className="footer-left">
             <span className="footer-hint">Press <strong>Esc</strong> to return to materials</span>
           </div>
-          <button className="btn-secondary" onClick={onClose}>
+          <button className="btn-quiet" onClick={onClose}>
             Close Solution
           </button>
         </div>
-      </div>
-    </div>
+    </Modal>
   );
 };

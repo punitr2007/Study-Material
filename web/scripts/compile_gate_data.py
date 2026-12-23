@@ -12,52 +12,55 @@ OUTPUT_CATALOG_JSON = os.path.join(WEB_PUBLIC, 'gate_ece_catalog.json')
 os.makedirs(GATE_IMAGES_DIR, exist_ok=True)
 os.makedirs(GATE_BOOKLETS_DIR, exist_ok=True)
 
-# 43 MSQ Verified Correct Options Mapping
-MSQ_CORRECT_MAP = {
-    1422115: [0, 1],       # (differential_equations)
-    1422116: [2],          # (operational_amplifiers)
-    1422117: [1, 2],       # (boolean_algebra)
-    1422118: [2],          # (logic_families)
-    1422119: [0, 1],       # (digital_communication_systems)
-    1422120: [0, 2],       # (uniform_plane_waves)
-    1422135: [3],          # (complex_variables)
-    1422136: [2, 3],       # (lti_systems)
-    1422137: [0, 2],       # (basic_semiconductor_physics)
-    1422138: [0, 2],       # (sequential_circuits)
-    1422139: [0, 1, 2, 3], # (logic_gates)
-    1422140: [0, 1],       # (time_response_analysis)
-    1422141: [0],          # (random_signals_and_noise)
-    1422142: [0, 2],       # (transmission_lines)
-    1423120: [0, 1],       # (random_signals_and_noise)
-    1423142: [0, 2],       # (transmission_lines)
-    1423143: [0, 1, 3],    # (uniform_plane_waves)
-    1423144: [1, 3],       # (transmission_lines)
-    1424114: [0, 2],       # (z-transform)
-    1424115: [1, 2],       # (probability_and_statistics)
-    1424116: [0, 2],       # (pn_junction_diodes)
-    1424142: [1, 3],       # (bjt_and_fet_basics)
-    1424143: [0, 1],       # (state_space_analysis)
-    1424144: [0, 3],       # (calculus)
-    1424145: [1, 2],       # (linear_algebra)
-    1424146: [0, 2],       # (sampling)
-    1425115: [1, 2],       # (calculus)
-    1425117: [2, 3],       # (z-transform)
-    1425118: [0, 2],       # (analog_communication_systems)
-    1425119: [0, 1, 2],    # (operational_amplifiers)
-    1425120: [0, 3],       # (fet_and_mosfet_analysis)
-    1425121: [1, 2],       # (basic_semiconductor_physics)
-    1425142: [0, 1],       # (complex_variables)
-    1425144: [1, 2],       # (information_theory_and_coding)
-    1425145: [0, 1],       # (fourier_series)
-    1425147: [0, 2],       # (diodes_applications)
-    1426116: [1, 3],       # (linear_algebra)
-    1426118: [0, 1],       # (basics_of_electromagnetics)
-    1426119: [2, 3],       # (bjt_and_fet_basics)
-    1426144: [0, 2],       # (basic_semiconductor_physics)
-    1426146: [0, 1],       # (boolean_algebra)
-    1426147: [0, 1, 2],    # (analog_communication_systems)
-    1426148: [0, 2, 3]     # (basics_of_signals_and_systems)
+# Transcription errors in the scraped source, keyed by question id.
+# text/solution: [(wrong, right), ...] on the cleaned text; options: [(index, right), ...].
+# Each fix is backed by the question's own worked solution.
+TEXT_FIXES = {
+    1414206: {'options': [(3, 'in parallel with a current source')]},
+    1414145: {'options': [
+        (0, '[latex]0.2+0.8e^{-5t}[/latex]'),
+        (1, '[latex]0.2-0.2e^{-5t}[/latex]'),
+        (2, '[latex]0.8+0.2e^{-5t}[/latex]'),
+        (3, '[latex]0.8-0.8e^{-5t}[/latex]'),
+    ]},
+    # The input matrix of the controllable form was printed as [1, 0]; with it no transfer function matches.
+    1424143: {'options': [
+        (0, r'[latex]\frac{d x}{d t}=\left[\begin{array}{cc}0 & 1 \\ -2 & -3\end{array}\right] x+\left[\begin{array}{l}0 \\ 1\end{array}\right] r, y=\left[\begin{array}{ll}1 & 2\end{array}\right] x[/latex]'),
+        (1, r'[latex]\frac{d x}{d t}=\left[\begin{array}{cc}0 & 1 \\ -2 & -3\end{array}\right] x+\left[\begin{array}{l}0 \\ 1\end{array}\right] r, y=\left[\begin{array}{ll}0 & 2\end{array}\right] x[/latex]'),
+    ]},
+    # The scraped solution contradicts the answer key (A, D): with m(t) > 0 the envelope is A_c m(t).
+    1425118: {'solution': [(
+        'the carrier is suppressed, and therefore envelope detection fails. <br> So, Statement (i) is FALSE.',
+        'the envelope is [latex] A_c |m(t)| = A_c m(t) [/latex], so an envelope detector recovers the message. <br> So, Statement (i) is TRUE.',
+    )]},
+    1417225: {'text': [('[latex ]', '[latex]')]},
+    1414212: {'solution': [('[latex]A_{cm}  decreases.', '[latex]A_{cm}[/latex] decreases.')]},
+    1414250: {'text': [('and [/latex] S_{2}', 'and [latex] S_{2}')]},
+    1419117: {'solution': [('2,1,3[/latex]', '2,1,3')]},
+    1420101: {'solution': [('<bt>', ' ')]},
+    1423119: {'text': [('periodic}}', 'periodic}')]},
+    1415113: {'solution': [(r'&=\left.\int_{0}', r'&=\int_{0}'), (r'\right|_{0}^{\infty}', r'\Big|_{0}^{\infty}')]},
 }
+
+# Numerical-answer questions that the source lists as an MCQ with a single option.
+NAT_FIXES = {1414108: (7.99, 8.01), 1414122: (7.99, 8.01)}
+
+
+def fixed_text(q, field):
+    text = clean_html_and_images(q.get(field, ''))
+    for wrong, right in TEXT_FIXES.get(q['id'], {}).get(field, []):
+        assert wrong in text, f"{q['id']}: source text changed, review TEXT_FIXES"
+        text = text.replace(wrong, right)
+    return text
+
+
+def apply_source_fixes(q):
+    for index, right in TEXT_FIXES.get(q['id'], {}).get('options', []):
+        q['options'][index:index + 1] = [right]
+    if q['id'] in NAT_FIXES:
+        q['type'], q['options'] = 'NAT', []
+        q['ansMin'], q['ansMax'] = NAT_FIXES[q['id']]
+
 
 HANDBOOKS = [
     {
@@ -123,35 +126,20 @@ def clean_html_and_images(text):
         cleaned_src = re.sub(r'\s+', '', raw_src)
         clean_name = re.sub(r'[^a-zA-Z0-9_\.]', '_', cleaned_src.lstrip('/'))
         stem, _ = os.path.splitext(clean_name)
-        local_src = f"/gate_images/{stem}.png"
-        remote_src = cleaned_src if cleaned_src.startswith('http') else f"https://practicepaper.in{cleaned_src}"
-        return f'<div class="gate-img-wrapper"><img src="{local_src}" onerror="this.onerror=null; this.src=\'{remote_src}\';" alt="Circuit or Mathematical Diagram" class="gate-diagram-img" loading="lazy" /></div>'
+        # WebP, because the repository ignores *.png. Convert new diagrams with:
+        #   magick name.png -quality 86 name.webp
+        local_src = f"/gate_images/{stem}.webp"
+        assert os.path.exists(os.path.join(GATE_IMAGES_DIR, f"{stem}.webp")), f"missing diagram {stem}.webp"
+        return f'<div class="gate-img-wrapper"><img src="{local_src}" alt="Diagram for this question" class="gate-diagram-img" loading="lazy" /></div>'
 
     text = re.sub(r'<img[^>]+src=[\'"]([^\'"]+)[\'"][^>]*\/?>', replace_img, text, flags=re.IGNORECASE)
     
     # Clean redundant consecutive line breaks
     text = re.sub(r'(?:<br\s*\/?>\s*){3,}', '<br><br>', text)
     
-    # Fix LaTeX unsupported macros in [latex] tags
-    def clean_latex_block(match):
-        code = match.group(1)
-        code = re.sub(r'\\underleftrightarrow\{([^}]*)\}', r'\\longleftrightarrow', code)
-        code = code.replace(r'\underleftrightarrow', r'\longleftrightarrow')
-        code = re.sub(r'\\overleftrightarrow\{([^}]*)\}', r'\\longleftrightarrow', code)
-        code = code.replace(r'\overleftrightarrow', r'\longleftrightarrow')
-        code = re.sub(r'\\underrightarrow\{([^}]*)\}', r'\\longrightarrow', code)
-        code = code.replace(r'\underrightarrow', r'\longrightarrow')
-        code = re.sub(r'\\underleftarrow\{([^}]*)\}', r'\\longleftarrow', code)
-        code = code.replace(r'\underleftarrow', r'\longleftarrow')
-        code = re.sub(r'\\overrightarrow\{([^}]*)\}', r'\\longrightarrow', code)
-        code = code.replace(r'\overrightarrow', r'\longrightarrow')
-        code = re.sub(r'\\overleftarrow\{([^}]*)\}', r'\\longleftarrow', code)
-        code = code.replace(r'\overleftarrow', r'\longleftarrow')
-        code = code.replace(r'\oplus', r'\text{ ⊕ }')
-        return f'[latex]{code}[/latex]'
+    # In TeX a bare % starts a comment and swallows the rest of the formula
+    text = re.sub(r'\[latex\]([\s\S]*?)\[/latex\]', lambda m: re.sub(r'(?<!\\)%', r'\\%', m.group(0)), text)
 
-    text = re.sub(r'\[latex\]([\s\S]*?)\[\/latex\]', clean_latex_block, text)
-    
     return text.strip()
 
 def main():
@@ -205,6 +193,7 @@ def main():
             for q in raw_qs:
                 global_index += 1
                 qid = q.get('id')
+                apply_source_fixes(q)
                 qtype = q.get('type', 'MCQ')
                 marks = q.get('marks', 1)
                 num = q.get('number', len(all_questions) + 1)
@@ -212,8 +201,8 @@ def main():
                 tag2 = q.get('tag2') or s_name
 
                 # Clean text and solution
-                cleaned_text = clean_html_and_images(q.get('text', ''))
-                cleaned_solution = clean_html_and_images(q.get('solution', ''))
+                cleaned_text = fixed_text(q, 'text')
+                cleaned_solution = fixed_text(q, 'solution')
 
                 # Clean options
                 raw_options = q.get('options') or []
@@ -229,12 +218,14 @@ def main():
                     topic_mcqs += 1
                     total_mcqs += 1
                     correct = q.get('correct')
-                    if isinstance(correct, int) and 0 <= correct < len(cleaned_options):
-                        correct_answers = [correct]
+                    assert isinstance(correct, int) and 0 <= correct < len(cleaned_options), f"{qid}: bad MCQ key"
+                    # Some papers were transcribed with the same option twice: accept either copy.
+                    correct_answers = [i for i, o in enumerate(cleaned_options) if o == cleaned_options[correct]]
                 elif qtype == 'MSQ':
                     topic_msqs += 1
                     total_msqs += 1
-                    correct_answers = MSQ_CORRECT_MAP.get(qid, [0])
+                    correct_answers = sorted(q['correctSet'])
+                    assert correct_answers and correct_answers[-1] < len(cleaned_options), f"{qid}: bad MSQ key"
                 elif qtype == 'NAT':
                     topic_nats += 1
                     total_nats += 1
@@ -336,7 +327,7 @@ def main():
 
     print(f"Writing master bank to {OUTPUT_BANK_JSON} ({len(all_questions)} questions)...")
     with open(OUTPUT_BANK_JSON, 'w', encoding='utf-8') as f:
-        json.dump(master_bank, f, ensure_ascii=False, indent=2)
+        json.dump(master_bank, f, ensure_ascii=False, separators=(',', ':'))
 
     print(f"Writing catalog manifest to {OUTPUT_CATALOG_JSON}...")
     with open(OUTPUT_CATALOG_JSON, 'w', encoding='utf-8') as f:
