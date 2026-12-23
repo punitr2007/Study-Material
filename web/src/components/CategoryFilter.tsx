@@ -10,6 +10,8 @@ interface CategoryFilterProps {
 
 const CATEGORY_ITEMS: { key: CategoryFilter; label: string }[] = [
   { key: 'ALL', label: 'All Resources' },
+  { key: 'Syllabus', label: 'Syllabus' },
+  { key: 'Guides', label: 'Guides' },
   { key: 'Mid_Semester', label: 'Mid-Sem PYQs' },
   { key: 'End_Semester', label: 'End-Sem PYQs' },
   { key: 'Practice_Material', label: 'Practice Material & Problem Sets' },

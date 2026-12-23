@@ -40,3 +40,10 @@ test('a matrix in a sentence stays inline, a derivation is a block', () => {
   assert.doesNotMatch(renderRichText(`Let ${matrix}.`), /katex-display/);
   assert.match(renderRichText(String.raw`So [latex]\begin{aligned}a&=1\\b&=2\end{aligned}[/latex]`), /katex-display/);
 });
+
+test('web links work, repository links become text, TeX brackets are left alone', () => {
+  assert.match(renderRichText('[NPTEL](https://nptel.ac.in)'), /<a href="https:\/\/nptel.ac.in"[^>]*>NPTEL<\/a>/);
+  assert.match(renderRichText('See [`SYLLABUS.md`](./x/SYLLABUS.md)'), /See <code[^>]*>SYLLABUS.md<\/code>/);
+  assert.match(renderRichText('x[n](n+1)'), /x\[n\]\(n\+1\)/);
+  assert.doesNotMatch(renderRichText('[x](javascript:alert(1))'), /href/);
+});

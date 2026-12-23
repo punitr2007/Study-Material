@@ -61,8 +61,15 @@ CATEGORY_LABELS = {
     "Handwritten_Notes": "Handwritten Notes",
     "Lecture_Slides": "Lecture Slides",
     "Lecture_Slides_Prof_Razavi": "Prof. Razavi Slides",
-    "Syllabus": "Syllabus & Course Info"
+    "Syllabus": "Syllabus & Course Info",
+    "Guides": "Guides"
 }
+
+# Folders named "01_..." hold the original Semester 3 subjects. Other semesters use Semester_0N_ECAM/<CODE>_<Name>/,
+# with the same category folders inside (downloaded_pyqs/Mid_Semester, downloaded_notes, Assignments, ...).
+NUMBERED_SUBJECTS_SEMESTER = 3
+ELECTIVES_DIR = "ECAM_Electives_and_MOOCs"
+PROGRAMME_GUIDE = "ECAM_COMPLETE_CURRICULUM_AND_REGULATIONS.md"
 
 
 def format_size(bytes_size: int) -> str:
@@ -323,105 +330,141 @@ def determine_sub_category(rel_path_parts: tuple, cat_name: str) -> str:
     return rel_path_parts[2] if len(rel_path_parts) > 2 else cat_name
 
 
+def category_files(subject_dir: Path) -> list:
+    """(category, file) pairs of a subject: its syllabus, then everything inside its category folders."""
+    pairs = []
+    if (subject_dir / "SYLLABUS.md").is_file():
+        pairs.append(("Syllabus", subject_dir / "SYLLABUS.md"))
+    if not subject_dir.is_dir():
+        return pairs
+    for cat_dir in sorted(d for d in subject_dir.iterdir() if d.is_dir() and not d.name.startswith(".")):
+        for root, dirs, files in os.walk(cat_dir):
+            dirs[:] = [d for d in dirs if not d.startswith(".")]
+            for f_name in sorted(files):
+                if f_name.startswith(".") or f_name.endswith(".tex") or f_name in ("README.md", "SYLLABUS.md"):
+                    continue
+                pairs.append((cat_dir.name, Path(root) / f_name))
+    return pairs
+
+
+def split_code(folder_name: str) -> tuple:
+    """"EAEPC401_Machine_Learning_and_AI" -> ("EAEPC401", "Machine Learning and AI")"""
+    code, _, name = folder_name.partition("_")
+    return code, name.replace("_", " ")
+
+
+def discover_subjects() -> list:
+    subjects = []
+
+    def add(subject_dir, code, name, semester, kind, files, title=None):
+        subjects.append({
+            "id": subject_dir.relative_to(BASE_DIR).as_posix(),
+            "number": "",
+            "code": code,
+            "name": name,
+            "title": title or f"{name} ({code})",
+            "semester": semester,
+            "kind": kind,
+            "files": files,
+            "dir": subject_dir,
+        })
+
+    for d in sorted(d for d in BASE_DIR.iterdir() if d.is_dir() and d.name[:2].isdigit()):
+        parts = d.name.split("_")
+        add(d, parts[-1], " ".join(parts[1:-1]), NUMBERED_SUBJECTS_SEMESTER, "core", category_files(d), SUBJECT_TITLES.get(d.name))
+
+    for sem_dir in sorted(BASE_DIR.glob("Semester_0[1-8]_*")):
+        semester = int(sem_dir.name[10])
+        for d in sorted(d for d in sem_dir.iterdir() if d.is_dir() and not d.name.startswith(".")):
+            add(d, *split_code(d.name), semester, "core", category_files(d))
+        guides = [("Guides", f) for f in sorted(sem_dir.glob("*.md"))]
+        if guides:
+            add(sem_dir, f"SEM{semester}", f"Semester {semester} guide", semester, "guide", guides, f"Semester {semester} guide")
+
+    electives = BASE_DIR / ELECTIVES_DIR
+    for sem_dir in sorted(electives.glob("Sem_0[1-8]_Electives")):
+        # An elective is a syllabus file, a folder of material with the same name, or both.
+        for stem in sorted({f.stem if f.is_file() else f.name for f in sem_dir.iterdir() if f.is_dir() or f.suffix == ".md"}):
+            syllabus = sem_dir / f"{stem}.md"
+            files = [("Syllabus", syllabus)] if syllabus.is_file() else []
+            add(sem_dir / stem, *split_code(stem), int(sem_dir.name[5]), "elective", files + category_files(sem_dir / stem))
+
+    programme = [("Guides", f) for f in [BASE_DIR / PROGRAMME_GUIDE, *sorted(electives.glob("*.md"))] if f.is_file()]
+    if programme:
+        add(electives, "ECAM", "Curriculum and electives", 0, "guide", programme, "Curriculum, regulations and electives")
+
+    # By semester, with electives after core subjects, then guides; programme-wide guides come last
+    order = {"core": 0, "elective": 1, "guide": 2}
+    subjects.sort(key=lambda s: (s["semester"] or 9, order[s["kind"]]))
+    for number, subject in enumerate(subjects, start=1):
+        subject["number"] = f"{number:02d}"
+    return subjects
+
+
+def document_title(subject: dict, category: str, f_path: Path, rel_path: str) -> str:
+    if category == "Syllabus" and f_path.suffix == ".md":
+        return f"Syllabus: {subject['name']}"
+    if f_path.name == PROGRAMME_GUIDE:
+        return "Curriculum and regulations"
+    if f_path.name == "README.md":
+        return f"Semester {subject['semester']} overview" if subject["semester"] else "Electives overview"
+    return clean_display_title(f_path.name, rel_path)
+
+
 def build_catalog() -> dict:
-    subjects = sorted([d for d in BASE_DIR.iterdir() if d.is_dir() and d.name[:2].isdigit()])
-    
     all_documents = []
     subject_list = []
 
-    for s_dir in subjects:
-        s_id = s_dir.name
-        s_num = s_id[:2]
-        s_code = s_id.split("_")[-1]
-        s_name = " ".join(s_id.split("_")[1:-1])
-        s_title = SUBJECT_TITLES.get(s_id, s_name)
-
-        s_doc_count = 0
-
-        # Scan all subdirectories in subject
-        top_cats = sorted([d for d in s_dir.iterdir() if d.is_dir() and not d.name.startswith(".")])
-
-        for cat_dir in top_cats:
-            cat_name = cat_dir.name
-            
-            # Recursively walk the category directory
-            for root, dirs, files in os.walk(cat_dir):
-                dirs[:] = [d for d in dirs if not d.startswith(".")]
-                
-                for f_name in sorted(files):
-                    if f_name.startswith(".") or f_name in ["README.md", "SYLLABUS.md", "packages.tex", "math_commands.tex"]:
-                        continue
-                    if f_name.endswith(".tex"):
-                        continue
-
-                    f_path = Path(root) / f_name
-                    rel_path = f_path.relative_to(BASE_DIR).as_posix()
-                    rel_parts = f_path.relative_to(BASE_DIR).parts
-                    size_b = f_path.stat().st_size
-                    ext = f_path.suffix.upper().replace(".", "") or "FILE"
-
-                    # Check year
-                    year = extract_year(f_name) or extract_year(f_path.parent.name) or extract_year(rel_path)
-
-                    # Determine granular subcategory and display title
-                    sub_category = determine_sub_category(rel_parts, cat_name)
-                    display_title = clean_display_title(f_name, rel_path)
-
-                    url_encoded_path = urllib.parse.quote(rel_path)
-                    jsdelivr_url = f"https://cdn.jsdelivr.net/gh/{REPO_OWNER}/{REPO_NAME}@{BRANCH}/{url_encoded_path}"
-                    raw_github_url = f"https://raw.githubusercontent.com/{REPO_OWNER}/{REPO_NAME}/{BRANCH}/{url_encoded_path}"
-
-                    cat_label = CATEGORY_LABELS.get(cat_name, cat_name.replace("_", " "))
-
-                    doc_entry = {
-                        "id": f"{s_code}_{len(all_documents) + 1}",
-                        "filename": f_name,
-                        "title": display_title,
-                        "subject_id": s_id,
-                        "subject_name": s_name,
-                        "subject_code": s_code,
-                        "category": cat_name,
-                        "category_label": cat_label,
-                        "sub_category": sub_category,
-                        "relative_path": rel_path,
-                        "size_bytes": size_b,
-                        "size_formatted": format_size(size_b),
-                        "file_type": ext,
-                        "year": year,
-                        "preview_url": jsdelivr_url,
-                        "download_url": raw_github_url
-                    }
-                    all_documents.append(doc_entry)
-                    s_doc_count += 1
-
+    for subject in discover_subjects():
+        for cat_name, f_path in subject["files"]:
+            rel_path = f_path.relative_to(BASE_DIR).as_posix()
+            inside = f_path.relative_to(subject["dir"]).parts if f_path.is_relative_to(subject["dir"]) else (f_path.name,)
+            size_b = f_path.stat().st_size
+            encoded = urllib.parse.quote(rel_path)
+            is_text = cat_name in ("Syllabus", "Guides") and f_path.suffix == ".md"
+            all_documents.append({
+                "id": f"{subject['code']}_{len(all_documents) + 1}",
+                "filename": f_path.name,
+                "title": document_title(subject, cat_name, f_path, rel_path),
+                "subject_id": subject["id"],
+                "subject_name": subject["name"],
+                "subject_code": subject["code"],
+                "category": cat_name,
+                "category_label": CATEGORY_LABELS.get(cat_name, cat_name.replace("_", " ")),
+                "sub_category": cat_name if is_text else determine_sub_category((subject["id"], *inside), cat_name),
+                "relative_path": rel_path,
+                "size_bytes": size_b,
+                "size_formatted": format_size(size_b),
+                "file_type": f_path.suffix.upper().replace(".", "") or "FILE",
+                "year": extract_year(f_path.name) or extract_year(f_path.parent.name) or extract_year(rel_path),
+                "preview_url": f"https://cdn.jsdelivr.net/gh/{REPO_OWNER}/{REPO_NAME}@{BRANCH}/{encoded}",
+                "download_url": f"https://raw.githubusercontent.com/{REPO_OWNER}/{REPO_NAME}/{BRANCH}/{encoded}",
+            })
         subject_list.append({
-            "id": s_id,
-            "number": s_num,
-            "code": s_code,
-            "name": s_name,
-            "title": s_title,
-            "document_count": s_doc_count
+            **{k: v for k, v in subject.items() if k not in ("files", "dir")},
+            "document_count": len(subject["files"]),
         })
 
-    catalog = {
+    return {
         "repository": f"{REPO_OWNER}/{REPO_NAME}",
         "branch": BRANCH,
         "generated_at": datetime.now().isoformat(),
         "total_subjects": len(subject_list),
         "total_documents": len(all_documents),
         "subjects": subject_list,
-        "documents": all_documents
+        "documents": all_documents,
     }
 
+
+def write_catalog() -> None:
+    catalog = build_catalog()
     OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(catalog, f, indent=2)
-
     print(f"[✓] Successfully generated catalog manifest at: {OUTPUT_FILE}")
-    print(f"    - Subjects indexed: {len(subject_list)}")
-    print(f"    - Documents indexed: {len(all_documents)}")
-    return catalog
+    print(f"    - Subjects indexed: {catalog['total_subjects']}")
+    print(f"    - Documents indexed: {catalog['total_documents']}")
 
 
 if __name__ == "__main__":
-    build_catalog()
+    write_catalog()

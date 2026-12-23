@@ -1,4 +1,4 @@
-import { BarChart3, BookMarked, FolderOpen, GraduationCap, HardDrive, Lightbulb, Zap, type LucideIcon } from 'lucide-react';
+import { BarChart3, BookMarked, FolderOpen, GraduationCap, HardDrive, Lightbulb, Upload, Zap, type LucideIcon } from 'lucide-react';
 
 export type ActiveNavView =
   | 'home'
@@ -10,7 +10,8 @@ export type ActiveNavView =
   | 'gate-ece'
   | 'tools-hub'
   | 'drive'
-  | 'analytics';
+  | 'analytics'
+  | 'upload';
 
 export interface Destination {
   view: ActiveNavView;
@@ -30,6 +31,7 @@ export const DESTINATIONS: Destination[] = [
   { view: 'solutions', label: 'Solutions', note: 'AI-written worked solutions to past exam questions', group: 'study', hue: 328, Icon: Lightbulb },
   { view: 'drive', label: 'Drive', note: 'Search the shared NSUT Google Drive, semesters 1 to 8', group: 'tools', hue: 145, Icon: HardDrive },
   { view: 'analytics', label: 'Analytics', note: 'Which units and topics the exams repeat', group: 'tools', hue: 52, Icon: BarChart3 },
+  { view: 'upload', label: 'Upload', note: 'Share a paper or notes for any semester', group: 'tools', hue: 100, Icon: Upload },
 ];
 
 const VIEWS = new Set<string>(['home', 'study-hub', 'tools-hub', ...DESTINATIONS.map((d) => d.view)]);

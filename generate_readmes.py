@@ -113,6 +113,16 @@ def generate_root_readme():
         
         md.append(f"| {num} | `{code}` | [{name}]({rel_path}/README.md) | {res_summary} |")
         
+    semesters = sorted(BASE_DIR.glob("Semester_0[1-8]_*"))
+    if semesters:
+        md.extend(["", "### Other semesters", "", "| Semester | Subjects |", "| :-: | :--- |"])
+        for sem in semesters:
+            names = [
+                f"[{d.name.partition('_')[2].replace('_', ' ')}]({urllib.parse.quote(f'{sem.name}/{d.name}')})"
+                for d in sorted(sem.iterdir()) if d.is_dir()
+            ]
+            md.append(f"| [{int(sem.name[10])}]({sem.name}/README.md) | {', '.join(names) or 'Projects, internships and electives'} |")
+
     md.extend([
         "",
         "---",

@@ -4,6 +4,8 @@ import type { AnalyticsData } from './types/analytics';
 import type { SolutionsData, QuestionSolution } from './types/solutions';
 import { viewFromHash, viewHue, type ActiveNavView } from './destinations';
 import { Navbar } from './components/Navbar';
+import { SemesterPicker } from './components/SemesterPicker';
+import { loadSemester, saveSemester, semesterLabel, semesterOf, type Semester } from './lib/semesters';
 import { SubjectTabs } from './components/SubjectTabs';
 import { CategoryFilterBar } from './components/CategoryFilter';
 import { SubCategoryFilterBar } from './components/SubCategoryFilter';
@@ -27,6 +29,7 @@ const SolutionViewerModal = lazy(() => import('./components/SolutionViewerModal'
 const PracticeVaultView = lazy(() => import('./components/PracticeVaultView').then((m) => ({ default: m.PracticeVaultView })));
 const DriveExplorer = lazy(() => import('./components/DriveExplorer').then((m) => ({ default: m.DriveExplorer })));
 const NptelQuizView = lazy(() => import('./components/NptelQuizView').then((m) => ({ default: m.NptelQuizView })));
+const UploadView = lazy(() => import('./components/UploadView').then((m) => ({ default: m.UploadView })));
 const GateEceView = lazy(() => import('./components/GateEceView').then((m) => ({ default: m.GateEceView })));
 
 const NPTEL_SUBJECT = '06_NPTEL_Developing_Soft_Skills_and_Personality_NPTEL109104107';
@@ -69,6 +72,7 @@ function AppContent() {
   });
 
   const [searchQuery, setSearchQuery] = useState('');
+  const [semester, setSemester] = useState<Semester>(loadSemester);
   const [selectedSubject, setSelectedSubject] = useState<string>('ALL');
   const [activeCategory, setActiveCategory] = useState<CategoryFilter>('ALL');
   const [selectedSubCategory, setSelectedSubCategory] = useState<string>('ALL');
@@ -163,6 +167,21 @@ function AppContent() {
     fetchAllData(false);
   }, []);
 
+  const selectSemester = (next: Semester) => {
+    setSemester(next);
+    saveSemester(next);
+    setSelectedSubject('ALL');
+  };
+
+  // The subjects and files of the chosen semester; the Materials filters work inside it
+  const scope = useMemo(() => {
+    if (!catalog) return null;
+    if (semester === 'ALL') return { subjects: catalog.subjects, documents: catalog.documents };
+    const subjects = catalog.subjects.filter((s) => semesterOf(s) === semester);
+    const ids = new Set(subjects.map((s) => s.id));
+    return { subjects, documents: catalog.documents.filter((d) => ids.has(d.subject_id)) };
+  }, [catalog, semester]);
+
   // Unified category matching helper
   const isDocInCategory = (doc: CatalogDocument, catFilter: CategoryFilter): boolean => {
     if (catFilter === 'ALL') return true;
@@ -212,11 +231,11 @@ function AppContent() {
 
   // Dynamically compute category counts for the active subject context
   const { categoryCounts, totalActiveSubjectDocs } = useMemo(() => {
-    if (!catalog) return { categoryCounts: {} as Record<string, number>, totalActiveSubjectDocs: 0 };
+    if (!scope) return { categoryCounts: {} as Record<string, number>, totalActiveSubjectDocs: 0 };
     const counts: Record<string, number> = {};
     let total = 0;
 
-    catalog.documents.forEach((doc) => {
+    scope.documents.forEach((doc) => {
       if (selectedSubject !== 'ALL' && doc.subject_id !== selectedSubject) {
         return;
       }
@@ -233,7 +252,9 @@ function AppContent() {
         'Assignments',
         'Lab_Manuals_and_Experiments',
         'Handwritten_Notes',
-        'Lecture_Slides'
+        'Lecture_Slides',
+        'Syllabus',
+        'Guides'
       ];
 
       keys.forEach((k) => {
@@ -244,14 +265,14 @@ function AppContent() {
     });
 
     return { categoryCounts: counts, totalActiveSubjectDocs: total };
-  }, [catalog, selectedSubject]);
+  }, [scope, selectedSubject]);
 
   // Dynamically compute subcategories for active subject + category
   const availableSubCategories = useMemo(() => {
-    if (!catalog || activeCategory === 'ALL') return [];
+    if (!scope || activeCategory === 'ALL') return [];
     const subMap: Record<string, number> = {};
 
-    catalog.documents.forEach((doc) => {
+    scope.documents.forEach((doc) => {
       if (selectedSubject !== 'ALL' && doc.subject_id !== selectedSubject) return;
       if (!isDocInCategory(doc, activeCategory)) return;
 
@@ -267,7 +288,7 @@ function AppContent() {
         label: key,
         count
       }));
-  }, [catalog, selectedSubject, activeCategory]);
+  }, [scope, selectedSubject, activeCategory]);
 
   // Auto-reset category & subcategory if non-existent in new subject context
   useEffect(() => {
@@ -283,11 +304,11 @@ function AppContent() {
 
   // Calculate available years and document counts per year
   const { availableYears, yearCounts } = useMemo(() => {
-    if (!catalog) return { availableYears: [], yearCounts: {} };
+    if (!scope) return { availableYears: [], yearCounts: {} };
     const counts: Record<string, number> = {};
     const allKnownYears = new Set<string>();
 
-    catalog.documents.forEach((doc) => {
+    scope.documents.forEach((doc) => {
       if (doc.year) {
         // Track count considering subject and category filters
         if (selectedSubject !== 'ALL' && doc.subject_id !== selectedSubject) return;
@@ -304,7 +325,7 @@ function AppContent() {
 
     const sortedYears = Array.from(allKnownYears).sort((a, b) => b.localeCompare(a));
     return { availableYears: sortedYears, yearCounts: counts };
-  }, [catalog, selectedSubject, activeCategory, selectedSubCategory]);
+  }, [scope, selectedSubject, activeCategory, selectedSubCategory]);
 
   // Auto-reset year if selected year has 0 documents in new filter
   useEffect(() => {
@@ -315,9 +336,9 @@ function AppContent() {
 
   // Filtered documents calculation for Materials View
   const filteredDocuments = useMemo(() => {
-    if (!catalog) return [];
+    if (!scope) return [];
 
-    return catalog.documents.filter((doc) => {
+    return scope.documents.filter((doc) => {
       // 1. Subject filter
       if (selectedSubject !== 'ALL' && doc.subject_id !== selectedSubject) {
         return false;
@@ -355,7 +376,7 @@ function AppContent() {
 
       return true;
     });
-  }, [catalog, selectedSubject, activeCategory, selectedSubCategory, selectedYear, searchQuery]);
+  }, [scope, selectedSubject, activeCategory, selectedSubCategory, selectedYear, searchQuery]);
 
   const handleClearFilters = () => {
     setSearchQuery('');
@@ -384,8 +405,11 @@ function AppContent() {
         {activeNavView === 'home' && (
           <HomeView
             catalog={catalog}
+            semester={semester === 'ALL' ? 3 : semester}
+            onSelectSemester={selectSemester}
             onSearch={(query) => {
               handleClearFilters();
+              selectSemester('ALL');
               setSearchQuery(query);
               navigate('materials');
             }}
@@ -406,9 +430,12 @@ function AppContent() {
             <header className="view-head">
               <div>
                 <h1>Materials</h1>
-                <p>Past papers, notes, books and lab manuals for {catalog.subjects.length} subjects.</p>
+                <p>Past papers, notes, books, lab manuals and syllabi for every semester.</p>
               </div>
+              <a className="btn-action" href="#/upload">Upload a document</a>
             </header>
+
+            <SemesterPicker subjects={catalog.subjects} value={semester} onChange={selectSemester} withAll />
 
             {/* Search & Filters Container */}
             <section className="controls-container">
@@ -437,10 +464,10 @@ function AppContent() {
 
               {/* Subject Tabs */}
               <SubjectTabs
-                subjects={catalog.subjects}
+                subjects={scope?.subjects ?? []}
                 selectedSubject={selectedSubject}
                 onSelectSubject={setSelectedSubject}
-                totalDocuments={catalog.total_documents}
+                totalDocuments={scope?.documents.length ?? 0}
               />
 
               {selectedSubject === NPTEL_SUBJECT && (
@@ -476,8 +503,9 @@ function AppContent() {
             {/* Results Header */}
             <div className="results-header">
               <div className="results-count">
-                Showing <strong>{filteredDocuments.length}</strong> of <strong>{catalog.total_documents}</strong> documents
-                {selectedSubject !== 'ALL' && ` in ${catalog.subjects.find((s) => s.id === selectedSubject)?.name}`}
+                Showing <strong>{filteredDocuments.length}</strong> of <strong>{scope?.documents.length}</strong> documents
+                {semester !== 'ALL' && ` in ${semesterLabel(semester)}`}
+                {selectedSubject !== 'ALL' && `, ${catalog.subjects.find((s) => s.id === selectedSubject)?.name}`}
                 {activeCategory !== 'ALL' && ` (${activeCategory.replace(/_/g, ' ')})`}
                 {selectedSubCategory !== 'ALL' && ` • ${selectedSubCategory}`}
                 {selectedYear !== 'ALL' && ` • Year ${selectedYear}`}
@@ -519,6 +547,14 @@ function AppContent() {
 
         {activeNavView === 'gate-ece' && (
           <GateEceView onPreviewPdf={(url, title) => setActivePreviewDoc(fileAsDocument(url, title, 'GATE'))} />
+        )}
+
+        {activeNavView === 'upload' && (
+          <UploadView
+            catalog={catalog}
+            initialSemester={typeof semester === 'number' && semester > 0 ? semester : 3}
+            onOpenAuthModal={() => setIsAuthModalOpen(true)}
+          />
         )}
 
         {activeNavView === 'practice' && (

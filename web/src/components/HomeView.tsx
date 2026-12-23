@@ -5,6 +5,8 @@ import { useAuth } from '../context/AuthContext';
 import { loadPractice } from '../hooks/useQuizSession';
 import { DESTINATIONS, viewHue, type ActiveNavView } from '../destinations';
 import { hueStyle, subjectHue } from '../lib/hues';
+import { listSemesters, semesterLabel, semesterOf, type Semester } from '../lib/semesters';
+import { SemesterPicker } from './SemesterPicker';
 import { DestinationRows } from './HubView';
 
 const GATE_TOTAL = 2028;
@@ -12,6 +14,8 @@ const NPTEL_TOTAL = 500;
 
 interface HomeViewProps {
   catalog: CatalogData;
+  semester: number;
+  onSelectSemester: (semester: Semester) => void;
   onSearch: (query: string) => void;
   onOpenSubject: (subjectId: string) => void;
   onOpenAuthModal: () => void;
@@ -19,13 +23,15 @@ interface HomeViewProps {
 
 const checkedCount = (bank: string) => Object.values(loadPractice(bank).checked).filter(Boolean).length;
 
-export const HomeView: React.FC<HomeViewProps> = ({ catalog, onSearch, onOpenSubject, onOpenAuthModal }) => {
+export const HomeView: React.FC<HomeViewProps> = ({ catalog, semester, onSelectSemester, onSearch, onOpenSubject, onOpenAuthModal }) => {
   const { user, progress } = useAuth();
   const [query, setQuery] = useState('');
   const [practice] = useState((): { view: ActiveNavView; label: string; done: number; total: number }[] => [
     { view: 'gate-ece', label: 'GATE past questions', done: checkedCount('gate'), total: GATE_TOTAL },
     { view: 'quizzes', label: 'NPTEL soft skills', done: checkedCount('nptel'), total: NPTEL_TOTAL },
   ]);
+  const subjects = catalog.subjects.filter((s) => semesterOf(s) === semester);
+  const semesterCount = listSemesters(catalog.subjects).filter((s) => s > 0).length;
   const flagged = progress.flaggedQuestionIds.length;
 
   return (
@@ -33,7 +39,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ catalog, onSearch, onOpenSub
       <header className="view-head">
         <div>
           <h1>NSUT ECE study hub</h1>
-          <p>{catalog.total_documents} files across {catalog.subjects.length} subjects, and 2,528 practice questions.</p>
+          <p>{catalog.total_documents} files across {semesterCount} {semesterCount === 1 ? 'semester' : 'semesters'}, and 2,528 practice questions.</p>
         </div>
       </header>
 
@@ -73,15 +79,22 @@ export const HomeView: React.FC<HomeViewProps> = ({ catalog, onSearch, onOpenSub
       </p>
 
       <section>
-        <h2 className="section-title">Subjects</h2>
+        <div className="section-head">
+          <h2 className="section-title">{semester === 0 ? 'Whole programme' : `${semesterLabel(semester)} subjects`}</h2>
+          <SemesterPicker subjects={catalog.subjects} value={semester} onChange={onSelectSemester} />
+        </div>
         <div className="subject-grid">
-          {catalog.subjects.map((s) => (
+          {subjects.map((s) => (
             <button key={s.id} type="button" className="subject-tile hue" style={hueStyle(subjectHue(s.id))} onClick={() => onOpenSubject(s.id)}>
               <strong>{s.name}</strong>
               <span>{s.code}</span>
-              <span>{s.document_count} files</span>
+              <span>{s.kind === 'elective' && 'Elective, '}{s.document_count} {s.document_count === 1 ? 'file' : 'files'}</span>
             </button>
           ))}
+          <a className="subject-tile is-upload" href="#/upload">
+            <strong>Have papers or notes for this semester?</strong>
+            <span>Upload them</span>
+          </a>
         </div>
       </section>
 
