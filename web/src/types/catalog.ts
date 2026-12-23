@@ -5,6 +5,9 @@ export interface Subject {
   name: string;
   title: string;
   document_count: number;
+  /** 1-8, or 0 for guides that cover the whole programme. Missing in older catalogs. */
+  semester?: number;
+  kind?: 'core' | 'elective' | 'guide';
 }
 
 export interface CatalogDocument {
@@ -50,4 +53,6 @@ export type CategoryFilter =
   | 'Lab_Manuals_and_Experiments'
   | 'Handwritten_Notes'
   | 'Lecture_Slides'
-  | 'Complete_Course_Reference';
+  | 'Complete_Course_Reference'
+  | 'Syllabus'
+  | 'Guides';

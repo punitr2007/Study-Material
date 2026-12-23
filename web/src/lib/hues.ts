@@ -3,9 +3,9 @@ import type { CSSProperties } from 'react';
 /** Neighbouring subjects get hues that are far apart. */
 const HUES = [205, 150, 28, 340, 48, 185, 100, 15, 222, 320];
 
-/** A subject keeps one colour everywhere. Ids start with its number ("03_..."); bare course codes use their digits. */
+/** A subject keeps one colour everywhere. Ids start with its number ("03_...") or contain its course code ("EAEPC401"). */
 export function subjectHue(id: string): number {
-  const number = parseInt(id, 10) || Number(id.match(/\d+/)?.[0] ?? id.length);
+  const number = parseInt(id, 10) || Number(id.match(/[A-Z](\d+)/)?.[1] ?? id.length);
   return HUES[(number + HUES.length - 1) % HUES.length];
 }
 

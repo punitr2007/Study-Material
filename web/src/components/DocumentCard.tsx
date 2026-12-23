@@ -58,10 +58,10 @@ export const DocumentCard: React.FC<DocumentCardProps> = ({ document, onPreview 
         <button
           className="btn-preview"
           onClick={() => onPreview(document)}
-          title="Open in in-browser PDF viewer"
+          title="Open preview"
         >
           <Eye size={16} />
-          <span>View PDF</span>
+          <span>{document.file_type === 'MD' ? 'Read' : `View ${document.file_type}`}</span>
         </button>
 
         <a

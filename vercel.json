@@ -5,8 +5,13 @@
   "framework": "vite",
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/((?!api/).*)",
       "destination": "/index.html"
     }
-  ]
+  ],
+  "functions": {
+    "api/submit.mjs": {
+      "includeFiles": "web/public/catalog.json"
+    }
+  }
 }

@@ -32,7 +32,10 @@ export function renderRichText(content: string): string {
     .replace(/\$\$([\s\S]*?)\$\$/g, (_, tex) => math(tex, true))
     .replace(/\$([^$\n]+?)\$/g, (_, tex) => math(tex, false))
     .replace(/`([^`\n]+)`/g, (_, code) => keep(`<code class="md-inline-code">${escapeHtml(code)}</code>`))
-    .replace(/\[cite:\s*\d+\]/gi, '');
+    .replace(/\[cite:\s*\d+\]/gi, '')
+    .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)"<>]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>')
+    // Links between repository files do not work on the site, so only their text is kept.
+    .replace(/\[([^\]]+)\]\((?:\.{0,2}\/|#)[^)]*\)/g, '$1');
 
   text = text
     .replace(/^(#{1,5}) (.*)$/gm, (_, hashes: string, title) => `<h${hashes.length} class="md-h${hashes.length}">${title}</h${hashes.length}>`)

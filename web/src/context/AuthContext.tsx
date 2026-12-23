@@ -89,6 +89,10 @@ export const AuthProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
           console.error('[AuthContext] Atomic sync on auth change error:', err);
           setSyncState('error');
         }
+      } else {
+        // No Firebase session: drop a cached user left by the demo login or an expired sign-in.
+        setUser(null);
+        localStorage.removeItem('nsut_hub_cached_auth_user');
       }
     };
 

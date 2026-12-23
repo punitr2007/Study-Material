@@ -89,6 +89,9 @@ export async function signInWithGoogle(): Promise<User | { uid: string; email: s
   });
 }
 
+/** Short-lived proof of who is signed in, for our own API. */
+export const getIdToken = async () => (await auth?.currentUser?.getIdToken()) ?? null;
+
 /**
  * Sign out current authenticated user
  */
