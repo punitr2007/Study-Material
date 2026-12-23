@@ -223,5 +223,6 @@ _No files currently._
 | [ECECC07_2023.pdf](downloaded_pyqs/Mid_Semester/ECECC07_2023.pdf) | `PDF` | 36.3 KB |
 | [ECECC304-EIECC07.pdf](downloaded_pyqs/Mid_Semester/ECECC304-EIECC07.pdf) | `PDF` | 108.7 KB |
 | [ECECC304.pdf](downloaded_pyqs/Mid_Semester/ECECC304.pdf) | `PDF` | 122.1 KB |
+| [EIECC304_2024.pdf](downloaded_pyqs/Mid_Semester/EIECC304_2024.pdf) | `PDF` | 263.1 KB |
 
 ---
