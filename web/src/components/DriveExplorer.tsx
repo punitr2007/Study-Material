@@ -8,7 +8,6 @@ import {
   Eye,
   CheckCircle2,
   AlertCircle,
-  Globe,
   RefreshCw,
 } from 'lucide-react';
 import { PdfViewerModal } from './PdfViewerModal';
@@ -209,18 +208,13 @@ export const DriveExplorer: React.FC = () => {
   };
 
   return (
-    <div className="practice-vault-container">
-      {/* Header Banner */}
-      <div className="practice-hero-banner" style={{ marginBottom: '24px' }}>
-        <div className="practice-header-badge">
-          <Globe size={15} />
-          <span>Universal Google Drive Explorer • Multi-Semester Academic Hub</span>
+    <div className="view">
+      <header className="view-head">
+        <div>
+          <h1>Drive</h1>
+          <p>Question papers, notes and textbooks from the shared NSUT Google Drive, for all branches.</p>
         </div>
-        <h1 className="practice-page-title">On-Demand Subject Code & Drive Fetcher</h1>
-        <p className="practice-subtitle">
-          Search and stream verified question papers, lecture notes, and textbooks for <strong>all 8 Semesters & Engineering Branches</strong> directly from NSUT's Google Drive repository on-demand.
-        </p>
-      </div>
+      </header>
 
       {/* Quick Search & Filter Controls Panel */}
       <div className="drive-explorer-filter-card" style={{ marginBottom: '28px' }}>
@@ -248,7 +242,7 @@ export const DriveExplorer: React.FC = () => {
         {/* Quick Popular Codes Chips */}
         <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap', marginBottom: '18px' }}>
           <span style={{ fontSize: '0.78rem', color: 'var(--text-muted)', fontWeight: 600 }}>
-            Quick Subject Suggestions:
+            Common codes:
           </span>
           {POPULAR_CODES.map((code) => (
             <button
@@ -348,7 +342,7 @@ export const DriveExplorer: React.FC = () => {
           title="Query Google Drive live in case a paper was just uploaded 5 minutes ago"
         >
           <FolderSync size={15} style={{ color: 'var(--accent-primary)' }} />
-          <span>Search Drive Live (Option B Fallback)</span>
+          <span>Search Google Drive</span>
           <ExternalLink size={13} style={{ opacity: 0.7 }} />
         </button>
       </div>

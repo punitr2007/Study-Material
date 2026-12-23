@@ -1,9 +1,9 @@
-import { useState, useEffect, useMemo, useRef } from 'react';
+import { lazy, Suspense, useState, useEffect, useMemo, useRef } from 'react';
 import type { CatalogData, CatalogDocument, CategoryFilter } from './types/catalog';
 import type { AnalyticsData } from './types/analytics';
 import type { SolutionsData, QuestionSolution } from './types/solutions';
-import { Navbar, type ActiveNavView } from './components/Navbar';
-import { Hero } from './components/Hero';
+import { viewFromHash, type ActiveNavView } from './destinations';
+import { Navbar } from './components/Navbar';
 import { SubjectTabs } from './components/SubjectTabs';
 import { CategoryFilterBar } from './components/CategoryFilter';
 import { SubCategoryFilterBar } from './components/SubCategoryFilter';
@@ -12,24 +12,51 @@ import { DocumentCard } from './components/DocumentCard';
 import { PdfViewerModal } from './components/PdfViewerModal';
 import { SyncModal } from './components/SyncModal';
 import { EmptyState } from './components/EmptyState';
-import { AnalyticsView } from './components/AnalyticsView';
-import { SolutionsView } from './components/SolutionsView';
-import { PracticeVaultView } from './components/PracticeVaultView';
-import { DriveExplorer } from './components/DriveExplorer';
-import { SolutionViewerModal } from './components/SolutionViewerModal';
-import { NptelQuizView } from './components/NptelQuizView';
-import { GateEceView } from './components/GateEceView';
 import { HomeView } from './components/HomeView';
-import { StudyHubView } from './components/StudyHubView';
-import { ToolsHubView } from './components/ToolsHubView';
+import { HubView } from './components/HubView';
+import { LoadState } from './components/LoadState';
 import { MobileBottomNav } from './components/MobileBottomNav';
 import { AuthModal } from './components/AuthModal';
 import { AuthProvider } from './context/AuthContext';
-import { Search, X, Loader2, ArrowRight, GraduationCap } from 'lucide-react';
+import { Search, X } from 'lucide-react';
 import { Analytics } from '@vercel/analytics/react';
 
+const AnalyticsView = lazy(() => import('./components/AnalyticsView').then((m) => ({ default: m.AnalyticsView })));
+const SolutionsView = lazy(() => import('./components/SolutionsView').then((m) => ({ default: m.SolutionsView })));
+const SolutionViewerModal = lazy(() => import('./components/SolutionViewerModal').then((m) => ({ default: m.SolutionViewerModal })));
+const PracticeVaultView = lazy(() => import('./components/PracticeVaultView').then((m) => ({ default: m.PracticeVaultView })));
+const DriveExplorer = lazy(() => import('./components/DriveExplorer').then((m) => ({ default: m.DriveExplorer })));
+const NptelQuizView = lazy(() => import('./components/NptelQuizView').then((m) => ({ default: m.NptelQuizView })));
+const GateEceView = lazy(() => import('./components/GateEceView').then((m) => ({ default: m.GateEceView })));
+
+const NPTEL_SUBJECT = '06_NPTEL_Developing_Soft_Skills_and_Personality_NPTEL109104107';
+
+const navigate = (view: ActiveNavView) => {
+  window.location.hash = `/${view}`;
+};
+
+/** Wraps a bundled file (booklet, assignment, handbook) so the document preview can open it. */
+function fileAsDocument(url: string, title: string, subject: string): CatalogDocument {
+  return {
+    id: url,
+    title,
+    filename: decodeURIComponent(url.split('/').pop() || title),
+    subject_id: subject,
+    subject_name: subject,
+    subject_code: subject,
+    category: 'Practice_Material',
+    category_label: subject,
+    relative_path: url,
+    size_bytes: 0,
+    size_formatted: '',
+    file_type: url.split('.').pop() || 'pdf',
+    preview_url: url,
+    download_url: url,
+  };
+}
+
 function AppContent() {
-  const [activeNavView, setActiveNavView] = useState<ActiveNavView>('home');
+  const [activeNavView, setActiveNavView] = useState<ActiveNavView>(viewFromHash);
   const [catalog, setCatalog] = useState<CatalogData | null>(null);
   const [analyticsData, setAnalyticsData] = useState<AnalyticsData | null>(null);
   const [solutionsData, setSolutionsData] = useState<SolutionsData | null>(null);
@@ -55,6 +82,15 @@ function AppContent() {
 
   const searchInputRef = useRef<HTMLInputElement>(null);
 
+  useEffect(() => {
+    const onHashChange = () => {
+      setActiveNavView(viewFromHash());
+      window.scrollTo(0, 0);
+    };
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
+  }, []);
+
   // Sync theme with document attribute & localStorage
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
@@ -68,12 +104,12 @@ function AppContent() {
   // Keyboard shortcut: Press "/" to focus search
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (
-        (e.key === '/' || (e.ctrlKey && e.key === 'k')) &&
-        document.activeElement !== searchInputRef.current
-      ) {
+      // Only the Materials view has this field; elsewhere, and while typing, "/" is just a character.
+      if (!searchInputRef.current) return;
+      const typing = e.target instanceof HTMLElement && e.target.matches('input, textarea, select');
+      if ((e.key === '/' && !typing) || (e.ctrlKey && e.key === 'k')) {
         e.preventDefault();
-        searchInputRef.current?.focus();
+        searchInputRef.current.focus();
       }
     };
     window.addEventListener('keydown', handleKeyDown);
@@ -85,28 +121,26 @@ function AppContent() {
     if (showRefreshState) setIsRefreshing(true);
     try {
       const cacheBust = `?t=${Date.now()}`;
-      const [catRes, anaRes, solRes] = await Promise.all([
-        fetch(`/catalog.json${cacheBust}`, { cache: 'no-store' }),
-        fetch(`/analytics.json${cacheBust}`, { cache: 'no-store' }),
-        fetch(`/solutions.json${cacheBust}`, { cache: 'no-store' }),
+      const load = async <T,>(name: string): Promise<T> => {
+        const res = await fetch(`/${name}.json${cacheBust}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`${name}.json returned ${res.status}`);
+        return res.json();
+      };
+      // Only the catalog is essential: a broken analytics or solutions file must not take the site down.
+      const optional = <T,>(name: string) =>
+        load<T>(name).catch((err) => {
+          console.error(`Could not load ${name}.json:`, err);
+          return null;
+        });
+
+      const [catData, anaData, solData] = await Promise.all([
+        load<CatalogData>('catalog'),
+        optional<AnalyticsData>('analytics'),
+        optional<SolutionsData>('solutions'),
       ]);
-
-      if (!catRes.ok) {
-        throw new Error(`Failed to load catalog (${catRes.status} ${catRes.statusText})`);
-      }
-
-      const catData: CatalogData = await catRes.json();
       setCatalog(catData);
-
-      if (anaRes.ok) {
-        const anaData: AnalyticsData = await anaRes.json();
-        setAnalyticsData(anaData);
-      }
-
-      if (solRes.ok) {
-        const solData: SolutionsData = await solRes.json();
-        setSolutionsData(solData);
-      }
+      if (anaData) setAnalyticsData(anaData);
+      if (solData) setSolutionsData(solData);
 
       setError(null);
     } catch (err: any) {
@@ -326,77 +360,50 @@ function AppContent() {
     setSelectedYear('ALL');
   };
 
-  if (loading) {
-    return (
-      <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-        <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '16px' }}>
-          <Loader2 size={36} className="empty-icon" style={{ animation: 'spin 1s linear infinite' }} />
-          <p style={{ color: 'var(--text-secondary)', fontWeight: 600 }}>Loading academic workspace...</p>
-        </div>
-      </div>
-    );
-  }
-
-  if (error || !catalog) {
-    return (
-      <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '20px' }}>
-        <div className="empty-state" style={{ maxWidth: '500px' }}>
-          <h2 style={{ color: 'var(--accent-rose)', marginBottom: '8px' }}>Failed to Load Catalog</h2>
-          <p style={{ color: 'var(--text-muted)' }}>{error || 'Unable to load course data.'}</p>
-          <button className="btn-preview" style={{ marginTop: '16px' }} onClick={() => fetchAllData(false)}>
-            Retry
-          </button>
-        </div>
-      </div>
-    );
-  }
+  if (loading) return <LoadState what="your study material" />;
+  if (error || !catalog) return <LoadState what="the file catalog" error={error || 'The catalog is empty.'} onRetry={() => fetchAllData(false)} />;
 
   return (
     <>
-      <div className="ambient-glow" />
+      <Navbar
+        theme={theme}
+        toggleTheme={toggleTheme}
+        activeView={activeNavView}
+        onOpenSyncModal={() => setIsSyncModalOpen(true)}
+        onOpenAuthModal={() => setIsAuthModalOpen(true)}
+        isRefreshing={isRefreshing}
+      />
 
-      <div className="app-container">
-        {/* Navigation Bar */}
-        <Navbar
-          theme={theme}
-          toggleTheme={toggleTheme}
-          totalDocuments={catalog.total_documents}
-          activeView={activeNavView}
-          setActiveView={setActiveNavView}
-          onOpenSyncModal={() => setIsSyncModalOpen(true)}
-          onOpenAuthModal={() => setIsAuthModalOpen(true)}
-          isRefreshing={isRefreshing}
-        />
-
-        {/* Dynamic View Rendering */}
+      <main className="app-container">
+        <Suspense fallback={<LoadState what="this section" />}>
         {activeNavView === 'home' && (
           <HomeView
             catalog={catalog}
-            onNavigate={(view, search) => {
-              setActiveNavView(view);
-              if (search) setSearchQuery(search);
+            onSearch={(query) => {
+              handleClearFilters();
+              setSearchQuery(query);
+              navigate('materials');
+            }}
+            onOpenSubject={(subjectId) => {
+              handleClearFilters();
+              setSelectedSubject(subjectId);
+              navigate('materials');
             }}
             onOpenAuthModal={() => setIsAuthModalOpen(true)}
           />
         )}
 
-        {activeNavView === 'study-hub' && (
-          <StudyHubView
-            onNavigate={setActiveNavView}
-            totalDocuments={catalog.total_documents}
-          />
-        )}
-
-        {activeNavView === 'tools-hub' && (
-          <ToolsHubView
-            onNavigate={setActiveNavView}
-          />
-        )}
+        {activeNavView === 'study-hub' && <HubView group="study" />}
+        {activeNavView === 'tools-hub' && <HubView group="tools" />}
 
         {activeNavView === 'materials' && (
           <>
-            {/* Hero Section */}
-            <Hero catalog={catalog} />
+            <header className="view-head">
+              <div>
+                <h1>Materials</h1>
+                <p>Past papers, notes, books and lab manuals for {catalog.subjects.length} subjects.</p>
+              </div>
+            </header>
 
             {/* Search & Filters Container */}
             <section className="controls-container">
@@ -431,64 +438,10 @@ function AppContent() {
                 totalDocuments={catalog.total_documents}
               />
 
-              {/* Interactive NPTEL Practice Banner */}
-              {selectedSubject === '06_NPTEL_Developing_Soft_Skills_and_Personality_NPTEL109104107' && (
-                <div style={{
-                  display: 'flex',
-                  justifyContent: 'space-between',
-                  alignItems: 'center',
-                  flexWrap: 'wrap',
-                  gap: '12px',
-                  padding: '16px 20px',
-                  background: 'var(--bg-card)',
-                  border: '1px solid var(--border-subtle)',
-                  borderRadius: 'var(--radius-xl)',
-                  margin: '8px 0 16px 0'
-                }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
-                    <div style={{
-                      width: '42px',
-                      height: '42px',
-                      borderRadius: 'var(--radius-md)',
-                      background: 'var(--bg-tertiary)',
-                      color: 'var(--accent-primary)',
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                      flexShrink: 0
-                    }}>
-                      <GraduationCap size={22} />
-                    </div>
-                    <div>
-                      <div style={{ fontWeight: 700, color: 'var(--text-primary)', fontSize: '0.98rem' }}>
-                        Interactive NPTEL Practice Tests & Weekly MCQs Available
-                      </div>
-                      <div style={{ fontSize: '0.84rem', color: 'var(--text-secondary)', marginTop: '2px' }}>
-                        Take 200 scenario-based assignment questions with instant feedback, option testing, and lecture explanations.
-                      </div>
-                    </div>
-                  </div>
-                  <button
-                    onClick={() => setActiveNavView('quizzes')}
-                    style={{
-                      display: 'inline-flex',
-                      alignItems: 'center',
-                      gap: '8px',
-                      padding: '9px 18px',
-                      background: 'var(--accent-primary)',
-                      color: '#ffffff',
-                      border: 'none',
-                      borderRadius: 'var(--radius-lg)',
-                      fontWeight: 700,
-                      fontSize: '0.86rem',
-                      cursor: 'pointer',
-                      boxShadow: '0 4px 14px var(--accent-glow)'
-                    }}
-                  >
-                    <span>Launch Interactive Quiz Engine</span>
-                    <ArrowRight size={15} />
-                  </button>
-                </div>
+              {selectedSubject === NPTEL_SUBJECT && (
+                <p className="panel-note">
+                  This course also has 500 practice questions and lecture notes. <a className="btn-link" href="#/quizzes">Open NPTEL practice</a>
+                </p>
               )}
 
               {/* Context-Aware Dynamic Category Filter Pills */}
@@ -556,48 +509,17 @@ function AppContent() {
         )}
 
         {activeNavView === 'quizzes' && (
-          <NptelQuizView
-            onPreviewPdf={(url, title) => {
-              setActivePreviewDoc({
-                id: 'nptel-preview-' + Date.now(),
-                title: title,
-                filename: title + '.pdf',
-                subject_id: '06_NPTEL_Developing_Soft_Skills_and_Personality_NPTEL109104107',
-                category: 'Assignments',
-                download_url: url,
-                view_url: url,
-                verified: true,
-                size_bytes: 0
-              } as any);
-            }}
-          />
+          <NptelQuizView onPreviewPdf={(url, title) => setActivePreviewDoc(fileAsDocument(url, title, 'NPTEL'))} />
         )}
 
         {activeNavView === 'gate-ece' && (
-          <GateEceView
-            onPreviewPdf={(url, title) => {
-              setActivePreviewDoc({
-                id: 'gate-preview-' + Date.now(),
-                title: title,
-                filename: title.endsWith('.pdf') ? title : title + '.pdf',
-                subject_id: 'GATE_ECE_Vault',
-                category: 'Practice_Material',
-                download_url: url,
-                preview_url: url,
-                view_url: url,
-                verified: true,
-                size_bytes: 0
-              } as any);
-            }}
-            onNavigateHome={() => setActiveNavView('home')}
-          />
+          <GateEceView onPreviewPdf={(url, title) => setActivePreviewDoc(fileAsDocument(url, title, 'GATE'))} />
         )}
 
         {activeNavView === 'practice' && (
           <PracticeVaultView
             documents={catalog.documents}
             onPreview={setActivePreviewDoc}
-            onNavigate={setActiveNavView}
           />
         )}
 
@@ -605,34 +527,35 @@ function AppContent() {
           <DriveExplorer />
         )}
 
-        {activeNavView === 'analytics' && (
+        {activeNavView === 'analytics' && (analyticsData ? (
           <AnalyticsView
             analyticsData={analyticsData}
             selectedSubjectId={selectedSubject === 'ALL' ? '01_Signals_and_Systems_EAEPC302' : selectedSubject}
             onSelectSubject={(subId) => setSelectedSubject(subId)}
           />
-        )}
+        ) : (
+          <LoadState what="exam analytics" error="The analytics file is missing or damaged." onRetry={() => fetchAllData(true)} />
+        ))}
 
-        {activeNavView === 'solutions' && (
+        {activeNavView === 'solutions' && (solutionsData ? (
           <SolutionsView
             solutionsData={solutionsData}
             selectedSubjectId={selectedSubject}
             onSelectSubject={(subId) => setSelectedSubject(subId)}
             onSelectSolution={(sol) => setActiveSolutionModal(sol)}
           />
+        ) : (
+          <LoadState what="the solutions" error="The solutions file is missing or damaged." onRetry={() => fetchAllData(true)} />
+        ))}
+
+        {activePreviewDoc && (
+          <PdfViewerModal key={activePreviewDoc.id} document={activePreviewDoc} onClose={() => setActivePreviewDoc(null)} />
         )}
 
-        {/* In-Browser PDF Viewer Modal */}
-        <PdfViewerModal
-          document={activePreviewDoc}
-          onClose={() => setActivePreviewDoc(null)}
-        />
-
-        {/* AI Solution Viewer Modal */}
-        <SolutionViewerModal
-          solution={activeSolutionModal}
-          onClose={() => setActiveSolutionModal(null)}
-        />
+        {activeSolutionModal && (
+          <SolutionViewerModal solution={activeSolutionModal} onClose={() => setActiveSolutionModal(null)} />
+        )}
+        </Suspense>
 
         {/* Sync & Live Refresh Modal */}
         <SyncModal
@@ -643,37 +566,21 @@ function AppContent() {
           totalDocs={catalog.total_documents}
         />
 
-        {/* Mobile Bottom Navigation Bar (Touch-friendly 4-tab thumb zone) */}
-        <MobileBottomNav
-          activeView={activeNavView}
-          setActiveView={setActiveNavView}
-        />
-
         {/* Google OAuth & Dual-Storage Modal */}
         <AuthModal
           isOpen={isAuthModalOpen}
           onClose={() => setIsAuthModalOpen(false)}
         />
 
-        {/* Footer */}
         <footer className="app-footer">
           <p>
-            NSUT 3rd Semester Academic Repository • Maintained by{' '}
-            <a
-              href="https://github.com/punitr2007"
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{ color: 'var(--accent-primary)', textDecoration: 'none', fontWeight: 600 }}
-            >
-              Punit Ranjan
-            </a>
-          </p>
-          <p style={{ fontSize: '0.78rem', marginTop: '6px', color: 'var(--text-muted)' }}>
-            Catalog auto-synchronized with Google Drive & GitHub. Streaming PDF documents via jsDelivr CDN.
+            NSUT ECE study material, maintained by{' '}
+            <a href="https://github.com/punitr2007" target="_blank" rel="noopener noreferrer">Punit Ranjan</a>. Files sync daily from Google Drive.
           </p>
         </footer>
-      </div>
+      </main>
 
+      <MobileBottomNav activeView={activeNavView} />
       <Analytics />
     </>
   );

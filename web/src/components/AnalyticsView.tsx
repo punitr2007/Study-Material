@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import {
-  BarChart3,
   BookOpen,
   Award,
   Flame,
@@ -76,20 +75,12 @@ export const AnalyticsView: React.FC<AnalyticsViewProps> = ({
   return (
     <div className="analytics-view-container">
       {/* Header Banner */}
-      <div className="analytics-header-banner">
-        <div className="banner-badge-group">
-          <span className="banner-badge">
-            <BarChart3 size={14} className="inline-icon" /> 5-Year Historical Analysis (2021–2026)
-          </span>
-          <span className="banner-badge subtle">
-            {analyticsData.metadata?.historical_data_span || 'Past 5 Years'}
-          </span>
+      <header className="view-head">
+        <div>
+          <h1>Analytics</h1>
+          <p>How often each unit and topic appeared in past papers.</p>
         </div>
-        <h1 className="analytics-page-title">Syllabus Coverage & Exam Weightage Analytics</h1>
-        <p className="analytics-subtitle">
-          Data-driven topic frequency analysis, exam unit distributions, and high-yield question patterns parsed from authentic university examination papers.
-        </p>
-      </div>
+      </header>
 
       {/* Subject Switcher Tabs */}
       <div className="analytics-subject-tabs-container">

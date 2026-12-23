@@ -1,4 +1,5 @@
 import React, { createContext, useContext, useState, useEffect, useCallback, type ReactNode } from 'react';
+import type { User } from 'firebase/auth';
 import type { AuthUser, UserAcademicProgress, SyncState } from '../types/auth';
 import {
   loadLocalProgress,
@@ -10,11 +11,9 @@ import {
   createDefaultProgress,
   PROGRESS_EVENT_NAME
 } from '../services/storage';
-import {
-  signInWithGoogle,
-  logoutUser,
-  subscribeToAuthState
-} from '../services/firebase';
+
+// Firebase is large and only needed for accounts, so it loads after the first paint.
+const firebase = () => import('../services/firebase');
 
 interface AuthContextType {
   user: AuthUser | null;
@@ -26,7 +25,7 @@ interface AuthContextType {
   continueAsGuest: () => void;
   logout: () => Promise<void>;
   deleteAccountData: () => Promise<void>;
-  saveQuizScore: (week: number, score: number, total: number, wrongIds?: string[]) => Promise<void>;
+  saveQuizScore: (week: number, score: number, total: number, wrongIds?: string[], source?: string) => Promise<void>;
   toggleFlagQuestion: (questionId: string) => void;
   toggleBookmarkDoc: (docId: string) => void;
   triggerManualSync: () => Promise<void>;
@@ -62,7 +61,9 @@ export const AuthProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
 
   // Listen to real-time Firebase Auth state changes
   useEffect(() => {
-    const unsubscribe = subscribeToAuthState(async (firebaseUser) => {
+    let cancelled = false;
+    let unsubscribe = () => {};
+    const onUser = async (firebaseUser: User | null) => {
       if (firebaseUser) {
         const authUser: AuthUser = {
           uid: firebaseUser.uid,
@@ -89,9 +90,18 @@ export const AuthProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
           setSyncState('error');
         }
       }
-    });
+    };
 
-    return () => unsubscribe();
+    firebase()
+      .then((fb) => {
+        if (!cancelled) unsubscribe = fb.subscribeToAuthState(onUser);
+      })
+      .catch((err) => console.error('[AuthContext] Account service failed to load:', err));
+
+    return () => {
+      cancelled = true;
+      unsubscribe();
+    };
   }, []);
 
   /**
@@ -100,7 +110,7 @@ export const AuthProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
   const loginWithGoogle = useCallback(async () => {
     try {
       setSyncState('syncing');
-      const rawUser = await signInWithGoogle();
+      const rawUser = await (await firebase()).signInWithGoogle();
       const authUser: AuthUser = {
         uid: rawUser.uid,
         email: rawUser.email,
@@ -141,7 +151,7 @@ export const AuthProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
    */
   const logout = useCallback(async () => {
     try {
-      await logoutUser();
+      await (await firebase()).logoutUser();
     } catch (e) {
       console.warn('[AuthContext] Logout exception:', e);
     }
@@ -156,7 +166,7 @@ export const AuthProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
   const deleteAccountData = useCallback(async () => {
     try {
       if (user) {
-        await logoutUser();
+        await (await firebase()).logoutUser();
       }
     } catch (e) {
       console.warn('[AuthContext] Logout during deletion exception:', e);
@@ -203,9 +213,10 @@ export const AuthProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
     week: number,
     score: number,
     total: number,
-    wrongIds: string[] = []
+    wrongIds: string[] = [],
+    source?: string
   ) => {
-    const updated = recordQuizAttempt(progress, week, score, total, wrongIds);
+    const updated = recordQuizAttempt(progress, week, score, total, wrongIds, source);
     setProgress(updated);
 
     if (user) {
@@ -231,7 +242,8 @@ export const AuthProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
     const updated = toggleFlaggedQuestion(progress, questionId);
     setProgress(updated);
     if (user) {
-      atomicSyncWithCloud(user.uid, updated).catch(console.error);
+      const removed = updated.flaggedQuestionIds.includes(questionId) ? undefined : questionId;
+      atomicSyncWithCloud(user.uid, updated, removed).catch(console.error);
     }
   }, [progress, user]);
 
@@ -242,7 +254,8 @@ export const AuthProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
     const updated = toggleBookmarkedDocument(progress, docId);
     setProgress(updated);
     if (user) {
-      atomicSyncWithCloud(user.uid, updated).catch(console.error);
+      const removed = updated.bookmarkedDocIds.includes(docId) ? undefined : docId;
+      atomicSyncWithCloud(user.uid, updated, removed).catch(console.error);
     }
   }, [progress, user]);
 
