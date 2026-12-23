@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import type { CatalogDocument } from '../types/catalog';
+import { hueStyle, subjectHue } from '../lib/hues';
 import { Eye, Download, Check, Share2 } from 'lucide-react';
 
 interface DocumentCardProps {
@@ -18,7 +19,7 @@ export const DocumentCard: React.FC<DocumentCardProps> = ({ document, onPreview 
   };
 
   return (
-    <div className="doc-card" onClick={() => onPreview(document)} style={{ cursor: 'pointer' }}>
+    <div className="doc-card hue" onClick={() => onPreview(document)} style={{ ...hueStyle(subjectHue(document.subject_id)), cursor: 'pointer' }}>
       <div>
         <div className="card-top">
           <div className="card-tags">
@@ -39,7 +40,7 @@ export const DocumentCard: React.FC<DocumentCardProps> = ({ document, onPreview 
             )}
           </div>
 
-          <div className="file-type-icon">{document.file_type}</div>
+          <div className={`file-type-icon is-${document.file_type.toLowerCase()}`}>{document.file_type}</div>
         </div>
 
         <h3 className="doc-title" title={document.filename}>

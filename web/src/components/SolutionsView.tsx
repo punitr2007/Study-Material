@@ -8,6 +8,7 @@ import {
   Hash,
   X,
 } from 'lucide-react';
+import { hueStyle, subjectHue } from '../lib/hues';
 import type { SolutionsData, QuestionSolution } from '../types/solutions';
 import { KaTeXRenderer } from './KaTeXRenderer';
 
@@ -208,7 +209,8 @@ export const SolutionsView: React.FC<SolutionsViewProps> = ({
           {filteredSolutions.map((item) => (
             <div
               key={item.question_id}
-              className="solution-preview-card"
+              className="solution-preview-card hue"
+              style={hueStyle(subjectHue(item.subject_code))}
               onClick={() => onSelectSolution(item)}
             >
               {/* Card Top Badges */}

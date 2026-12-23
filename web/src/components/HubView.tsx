@@ -1,12 +1,14 @@
 import React from 'react';
 import { ChevronRight } from 'lucide-react';
+import { hueStyle } from '../lib/hues';
 import { DESTINATIONS, type Destination } from '../destinations';
 
 export const DestinationRows: React.FC<{ items: Destination[] }> = ({ items }) => (
   <ul className="rows">
     {items.map((d) => (
       <li key={d.view}>
-        <a className="row-link" href={`#/${d.view}`}>
+        <a className="row-link hue" style={hueStyle(d.hue)} href={`#/${d.view}`}>
+          <d.Icon className="row-icon" size={22} aria-hidden="true" />
           <div>
             <strong>{d.label}</strong>
             <span>{d.note}</span>

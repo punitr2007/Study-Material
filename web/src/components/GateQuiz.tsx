@@ -3,6 +3,7 @@ import type { GateCatalog, GateDatabase, GateFilterType, GateQuestion } from '..
 import { useAuth } from '../context/AuthContext';
 import { useJson } from '../hooks/useJson';
 import type { useQuizSession } from '../hooks/useQuizSession';
+import { subjectHue } from '../lib/hues';
 import { scoreGateExam } from '../lib/grading';
 import { KaTeXRenderer } from './KaTeXRenderer';
 import { LoadState } from './LoadState';
@@ -124,6 +125,7 @@ export const GateQuiz: React.FC<GateQuizProps> = ({ catalog, session, subject, t
           flagged={progress.flaggedQuestionIds}
           onToggleFlag={toggleFlagQuestion}
           autoCheck={autoCheck}
+          hueOf={(q) => subjectHue(q.subjectSlug)}
           renderMeta={(q) => `${q.tagYear}, ${q.topicTitle}. ${TYPE_NAMES[q.type]}, ${q.marks} ${q.marks === 1 ? 'mark' : 'marks'}`}
           renderPrompt={(q) => <KaTeXRenderer content={q.text} />}
           renderSolution={(q) => (

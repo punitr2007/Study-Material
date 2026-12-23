@@ -4,6 +4,7 @@ import type { LectureSummariesDatabase } from '../types/lectures';
 import { useAuth } from '../context/AuthContext';
 import { useJson } from '../hooks/useJson';
 import { useQuizSession } from '../hooks/useQuizSession';
+import { subjectHue } from '../lib/hues';
 import { grade } from '../lib/grading';
 import { attemptKey } from '../services/storage';
 import { KaTeXRenderer } from './KaTeXRenderer';
@@ -159,6 +160,7 @@ export const NptelQuizView: React.FC<NptelQuizViewProps> = ({ onPreviewPdf }) =>
               flagged={progress.flaggedQuestionIds}
               onToggleFlag={toggleFlagQuestion}
               autoCheck={autoCheck}
+              hueOf={(q) => subjectHue(String(q.week))}
               renderMeta={(q) => `Week ${q.week}. ${TYPE_NAMES[q.type]}`}
               renderPrompt={(q) => (
                 <>

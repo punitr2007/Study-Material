@@ -11,6 +11,7 @@ import {
   RefreshCw,
 } from 'lucide-react';
 import { PdfViewerModal } from './PdfViewerModal';
+import { hueStyle, subjectHue } from '../lib/hues';
 import type { CatalogDocument } from '../types/catalog';
 
 interface DriveDoc {
@@ -377,7 +378,7 @@ export const DriveExplorer: React.FC = () => {
       ) : (
         <div className="drive-docs-grid">
           {filteredDocuments.map((doc) => (
-            <div key={doc.id} className="drive-doc-card">
+            <div key={doc.id} className="drive-doc-card hue" style={hueStyle(subjectHue(doc.subject_code))}>
               <div className="drive-card-header">
                 <div className="drive-tags-row">
                   <span className="tag-badge code">{doc.subject_code}</span>

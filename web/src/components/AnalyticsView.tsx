@@ -12,6 +12,7 @@ import {
   Lightbulb,
   FileCheck2,
 } from 'lucide-react';
+import { hueStyle, subjectHue } from '../lib/hues';
 import type { AnalyticsData, SubjectAnalytics } from '../types/analytics';
 
 interface AnalyticsViewProps {
@@ -91,7 +92,8 @@ export const AnalyticsView: React.FC<AnalyticsViewProps> = ({
             return (
               <button
                 key={key}
-                className={`analytics-tab-btn ${isActive ? 'active' : ''}`}
+                className={`analytics-tab-btn hue ${isActive ? 'active' : ''}`}
+                style={hueStyle(subjectHue(key))}
                 onClick={() => onSelectSubject(key)}
               >
                 <span className="tab-code">{s.primary_code}</span>
@@ -258,7 +260,7 @@ export const AnalyticsView: React.FC<AnalyticsViewProps> = ({
 
         <div className="topic-metrics-grid">
           {filteredTopics.map((item, idx) => (
-            <div key={idx} className="topic-metric-card">
+            <div key={idx} className="topic-metric-card hue" style={hueStyle(subjectHue(String(item.unit)))}>
               <div className="metric-header">
                 <span className="unit-pill">Unit {item.unit}</span>
                 <span className={`yield-badge ${getYieldBadgeClass(item.yield_category)}`}>

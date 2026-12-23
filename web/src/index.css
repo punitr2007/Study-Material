@@ -1,45 +1,37 @@
-/* Style: true-black flat. Depth is a lightness step, never a shadow; colour marks selection and results only. */
+/* Style: flat blue-night. Depth is a lightness step, never a shadow.
+   --h is the hue of the current section (set on <html>) or of one subject (set with the `hue` class).
+   Green and red are reserved for right and wrong answers. */
 :root {
   --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
   --font-display: var(--font-sans);
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
 
-  --bg-primary: #0b0c0e;
-  --bg-secondary: #141518;
-  --bg-card: #141518;
-  --bg-card-subtle: #1b1c20;
-  --bg-tertiary: #212327;
-  --bg-card-hover: #212327;
+  --bg-primary: #111a2b;
+  --bg-secondary: #1a2540;
+  --bg-card: #1a2540;
+  --bg-card-subtle: #223052;
+  --bg-tertiary: #2a3a60;
+  --bg-card-hover: #2a3a60;
   --bg-glass: var(--bg-card);
   --bg-glass-card: var(--bg-card);
-  --bg-glass-hover: #2a2c31;
-  --bg-input: #1b1c20;
+  --bg-glass-hover: #34466f;
+  --bg-input: #223052;
 
   --text-primary: #ffffff;
-  --text-secondary: #b9bbc0;
-  --text-muted: #999ba1;
-  --text-inverse: #0b0c0e;
+  --text-secondary: #c3cde2;
+  --text-muted: #a2aeca;
+  --text-inverse: #111a2b;
 
-  --border-color: #26282c;
-  --border-medium: #45484e;
-  --border-subtle: #222428;
+  --border-color: #31426b;
+  --border-medium: #566a99;
+  --border-subtle: #2a3a60;
   --border-focus: var(--accent-primary);
-  --border-card: #222428;
+  --border-card: #2a3a60;
 
-  /* The main button is an inversion of the ground, so the accent stays free for data and selection. */
-  --action: #ffffff;
-  --action-hover: #dcdde0;
-  --action-ink: #0b0c0e;
-
-  --accent-primary: #4cb3f0;
-  --accent-primary-hover: #7cc8f5;
   --accent-glow: transparent;
-  --accent-cyan: #4cb3f0;
-  --accent-emerald: #4ec98a;
+  --accent-emerald: #54d695;
   --accent-amber: #e5a93b;
-  --accent-rose: #f0757f;
-  --accent-violet: #4cb3f0;
-  --tint: rgba(76, 179, 240, 0.13);
+  --accent-rose: #ff8a93;
   --tint-good: rgba(78, 201, 138, 0.14);
   --tint-bad: rgba(240, 117, 127, 0.14);
   --tint-warn: rgba(229, 169, 59, 0.14);
@@ -64,13 +56,13 @@
 }
 
 [data-theme='light'] {
-  --bg-primary: #f3f4f5;
+  --bg-primary: #edf2fb;
   --bg-secondary: #ffffff;
   --bg-card: #ffffff;
-  --bg-card-subtle: #f6f7f8;
-  --bg-tertiary: #eceef0;
-  --bg-card-hover: #eceef0;
-  --bg-glass-hover: #e3e5e8;
+  --bg-card-subtle: #f3f6fc;
+  --bg-tertiary: #e3eaf6;
+  --bg-card-hover: #e3eaf6;
+  --bg-glass-hover: #d5dff0;
   --bg-input: #ffffff;
 
   --text-primary: #111214;
@@ -83,24 +75,39 @@
   --border-subtle: #e4e6e9;
   --border-card: #e4e6e9;
 
-  --action: #111214;
-  --action-hover: #33363b;
-  --action-ink: #ffffff;
-
-  --accent-primary: #0369a1;
-  --accent-primary-hover: #075985;
-  --accent-cyan: #0369a1;
   --accent-emerald: #0f7a45;
   --accent-amber: #8f5a00;
   --accent-rose: #b4232f;
-  --accent-violet: #0369a1;
-  --tint: rgba(3, 105, 161, 0.09);
   --tint-good: rgba(15, 122, 69, 0.1);
   --tint-bad: rgba(180, 35, 47, 0.09);
   --tint-warn: rgba(143, 90, 0, 0.1);
   --shadow-float: 0 12px 32px rgba(0, 0, 0, 0.16);
 
   color-scheme: light;
+}
+
+:root, .hue {
+  --accent-primary: hsl(var(--h, 205) 88% 72%);
+  --accent-primary-hover: hsl(var(--h, 205) 92% 80%);
+  --accent-cyan: var(--accent-primary);
+  --accent-violet: var(--accent-primary);
+  --tint: hsl(var(--h, 205) 70% 60% / 0.2);
+  --hue-field: hsl(var(--h, 205) 48% 24%);
+  --hue-field-hover: hsl(var(--h, 205) 48% 29%);
+  --action: hsl(var(--h, 205) 88% 70%);
+  --action-hover: hsl(var(--h, 205) 92% 78%);
+  --action-ink: hsl(var(--h, 205) 60% 10%);
+}
+
+[data-theme='light'], [data-theme='light'] .hue {
+  --accent-primary: hsl(var(--h, 205) 85% 24%);
+  --accent-primary-hover: hsl(var(--h, 205) 85% 18%);
+  --tint: hsl(var(--h, 205) 80% 45% / 0.14);
+  --hue-field: hsl(var(--h, 205) 75% 88%);
+  --hue-field-hover: hsl(var(--h, 205) 75% 83%);
+  --action: hsl(var(--h, 205) 80% 28%);
+  --action-hover: hsl(var(--h, 205) 80% 22%);
+  --action-ink: #ffffff;
 }
 
 * {
