@@ -1,5 +1,6 @@
 import React from 'react';
 import type { Subject } from '../types/catalog';
+import { hueStyle, subjectHue } from '../lib/hues';
 import { Layers } from 'lucide-react';
 
 interface SubjectTabsProps {
@@ -35,11 +36,12 @@ export const SubjectTabs: React.FC<SubjectTabsProps> = ({
             key={sub.id}
             role="tab"
             aria-selected={isActive}
-            className={`tab-btn ${isActive ? 'active' : ''}`}
+            className={`tab-btn hue ${isActive ? 'active' : ''}`}
+            style={hueStyle(subjectHue(sub.id))}
             onClick={() => onSelectSubject(sub.id)}
             title={sub.title}
           >
-            <span style={{ fontSize: '0.8rem' }}>{sub.code}</span>
+            <span className="tab-code">{sub.code}</span>
             <span>{sub.name}</span>
             <span className="tab-badge">{sub.document_count}</span>
           </button>

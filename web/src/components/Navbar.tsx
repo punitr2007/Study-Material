@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
 import { Menu, Moon, RefreshCw, Sun, User as UserIcon, X } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
-import { DESTINATIONS, type ActiveNavView } from '../destinations';
+import { hueStyle } from '../lib/hues';
+import { DESTINATIONS, viewHue, type ActiveNavView } from '../destinations';
 import { Modal } from './Modal';
 
 const REPO_URL = 'https://github.com/punitr2007/Study-Material';
@@ -23,7 +24,7 @@ export const Navbar: React.FC<NavbarProps> = ({ theme, toggleTheme, activeView, 
   const accountLabel = user ? user.displayName?.split(' ')[0] || 'Account' : 'Sign in';
 
   const links = [{ view: 'home' as ActiveNavView, label: 'Home' }, ...DESTINATIONS].map((d) => (
-    <a key={d.view} href={`#/${d.view}`} aria-current={activeView === d.view ? 'page' : undefined} onClick={() => setMenuOpen(false)}>
+    <a key={d.view} className="hue" style={hueStyle(viewHue(d.view))} href={`#/${d.view}`} aria-current={activeView === d.view ? 'page' : undefined} onClick={() => setMenuOpen(false)}>
       {d.label}
     </a>
   ));

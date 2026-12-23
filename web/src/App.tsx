@@ -2,7 +2,7 @@ import { lazy, Suspense, useState, useEffect, useMemo, useRef } from 'react';
 import type { CatalogData, CatalogDocument, CategoryFilter } from './types/catalog';
 import type { AnalyticsData } from './types/analytics';
 import type { SolutionsData, QuestionSolution } from './types/solutions';
-import { viewFromHash, type ActiveNavView } from './destinations';
+import { viewFromHash, viewHue, type ActiveNavView } from './destinations';
 import { Navbar } from './components/Navbar';
 import { SubjectTabs } from './components/SubjectTabs';
 import { CategoryFilterBar } from './components/CategoryFilter';
@@ -90,6 +90,11 @@ function AppContent() {
     window.addEventListener('hashchange', onHashChange);
     return () => window.removeEventListener('hashchange', onHashChange);
   }, []);
+
+  // Each section has its own colour; on <html> it also reaches dialogs.
+  useEffect(() => {
+    document.documentElement.style.setProperty('--h', String(viewHue(activeNavView)));
+  }, [activeNavView]);
 
   // Sync theme with document attribute & localStorage
   useEffect(() => {

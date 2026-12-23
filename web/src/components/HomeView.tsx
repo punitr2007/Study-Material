@@ -1,9 +1,10 @@
 import React, { useState } from 'react';
-import { ChevronRight, Search } from 'lucide-react';
+import { Search } from 'lucide-react';
 import type { CatalogData } from '../types/catalog';
 import { useAuth } from '../context/AuthContext';
 import { loadPractice } from '../hooks/useQuizSession';
-import { DESTINATIONS } from '../destinations';
+import { DESTINATIONS, viewHue, type ActiveNavView } from '../destinations';
+import { hueStyle, subjectHue } from '../lib/hues';
 import { DestinationRows } from './HubView';
 
 const GATE_TOTAL = 2028;
@@ -21,7 +22,7 @@ const checkedCount = (bank: string) => Object.values(loadPractice(bank).checked)
 export const HomeView: React.FC<HomeViewProps> = ({ catalog, onSearch, onOpenSubject, onOpenAuthModal }) => {
   const { user, progress } = useAuth();
   const [query, setQuery] = useState('');
-  const [practice] = useState(() => [
+  const [practice] = useState((): { view: ActiveNavView; label: string; done: number; total: number }[] => [
     { view: 'gate-ece', label: 'GATE past questions', done: checkedCount('gate'), total: GATE_TOTAL },
     { view: 'quizzes', label: 'NPTEL soft skills', done: checkedCount('nptel'), total: NPTEL_TOTAL },
   ]);
@@ -55,53 +56,39 @@ export const HomeView: React.FC<HomeViewProps> = ({ catalog, onSearch, onOpenSub
         <button type="submit" className="btn-action">Search</button>
       </form>
 
-      <div className="home-grid">
-        <section className="panel">
-          <h2>Practice</h2>
-          <ul className="rows">
-            {practice.map((p) => (
-              <li key={p.view}>
-                <a className="row-link" href={`#/${p.view}`}>
-                  <div className="home-progress">
-                    <strong>{p.label}</strong>
-                    <progress className="qz-progress" value={p.done} max={p.total} aria-label={`${p.label} checked`} />
-                    <span>{p.done.toLocaleString('en-IN')} of {p.total.toLocaleString('en-IN')} checked</span>
-                  </div>
-                  <span className="row-cta">{p.done > 0 ? 'Continue' : 'Start'}</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-          <p className="panel-note">
-            {flagged > 0 && `${flagged} flagged for review. `}
-            {user ? 'Exam scores and flags sync to your account.' : 'Progress is saved on this device.'}{' '}
-            {!user && <button type="button" className="btn-link" onClick={onOpenAuthModal}>Sign in to sync scores and flags</button>}
-          </p>
-        </section>
-
-        <section className="panel">
-          <h2>Subjects</h2>
-          <ul className="rows">
-            {catalog.subjects.map((s) => (
-              <li key={s.id}>
-                <button type="button" className="row-link" onClick={() => onOpenSubject(s.id)}>
-                  <div>
-                    <strong>{s.name}</strong>
-                    <span>{s.code}</span>
-                  </div>
-                  <span className="row-count">{s.document_count} files</span>
-                  <ChevronRight size={18} aria-hidden="true" />
-                </button>
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        <section className="panel">
-          <h2>More</h2>
-          <DestinationRows items={DESTINATIONS.filter((d) => !['materials', 'gate-ece', 'quizzes'].includes(d.view))} />
-        </section>
+      <div className="home-practice">
+        {practice.map((p) => (
+          <a key={p.view} className="practice-card hue" style={hueStyle(viewHue(p.view))} href={`#/${p.view}`}>
+            <h2>{p.label}</h2>
+            <p>{p.done.toLocaleString('en-IN')} of {p.total.toLocaleString('en-IN')} questions checked</p>
+            <progress className="qz-progress" value={p.done} max={p.total} aria-label={`${p.label} checked`} />
+            <span className="btn-action">{p.done > 0 ? 'Continue' : 'Start practising'}</span>
+          </a>
+        ))}
       </div>
+      <p className="panel-note">
+        {flagged > 0 && `${flagged} flagged for review. `}
+        {user ? 'Exam scores and flags sync to your account.' : 'Progress is saved on this device.'}{' '}
+        {!user && <button type="button" className="btn-link" onClick={onOpenAuthModal}>Sign in to sync scores and flags</button>}
+      </p>
+
+      <section>
+        <h2 className="section-title">Subjects</h2>
+        <div className="subject-grid">
+          {catalog.subjects.map((s) => (
+            <button key={s.id} type="button" className="subject-tile hue" style={hueStyle(subjectHue(s.id))} onClick={() => onOpenSubject(s.id)}>
+              <strong>{s.name}</strong>
+              <span>{s.code}</span>
+              <span>{s.document_count} files</span>
+            </button>
+          ))}
+        </div>
+      </section>
+
+      <section className="panel">
+        <h2>More</h2>
+        <DestinationRows items={DESTINATIONS.filter((d) => !['materials', 'gate-ece', 'quizzes'].includes(d.view))} />
+      </section>
     </div>
   );
 };

@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import type { GateCatalog, GateQuestion } from '../types/gate';
+import { hueStyle, subjectHue } from '../lib/hues';
 import { useJson } from '../hooks/useJson';
 import { useQuizSession } from '../hooks/useQuizSession';
 import { GateQuiz } from './GateQuiz';
@@ -71,7 +72,7 @@ export const GateEceView: React.FC<GateEceViewProps> = ({ onPreviewPdf }) => {
 
       {tab === 'booklets' &&
         catalog.subjects.map((s) => (
-          <section key={s.slug} className="panel">
+          <section key={s.slug} className="panel is-subject hue" style={hueStyle(subjectHue(s.slug))}>
             <h2>{s.name}</h2>
             <ul className="rows">
               {s.topics.map((t) => (
@@ -129,6 +130,7 @@ export const GateEceView: React.FC<GateEceViewProps> = ({ onPreviewPdf }) => {
                 <tr>
                   <th scope="col">Subject</th>
                   <th scope="col">Priority</th>
+                  <td className="marks-cell" />
                   <th scope="col" className="num">Marks</th>
                   <th scope="col" className="num">Questions</th>
                   <th scope="col"><span className="sr-only">Practice</span></th>
@@ -138,9 +140,10 @@ export const GateEceView: React.FC<GateEceViewProps> = ({ onPreviewPdf }) => {
                 {WEIGHTAGE.map((row) => {
                   const s = catalog.subjects.find((c) => c.slug === row.slug);
                   return s && (
-                    <tr key={row.slug}>
+                    <tr key={row.slug} className="hue" style={hueStyle(subjectHue(row.slug))}>
                       <th scope="row">{s.name}</th>
                       <td>{['High', 'Medium', 'Low'][row.tier - 1]}</td>
+                      <td className="marks-cell"><span className="marks-bar" style={{ width: `${parseInt(row.marks, 10) * 8}px` }} /></td>
                       <td className="num">{row.marks}</td>
                       <td className="num">{s.questionCount}</td>
                       <td className="num"><button type="button" className="btn-link" onClick={() => solve(s.slug)}>Solve</button></td>

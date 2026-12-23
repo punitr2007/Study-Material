@@ -1,5 +1,6 @@
 import React, { useRef, useState } from 'react';
 import { Check, ChevronLeft, ChevronRight, Flag, LayoutGrid, X } from 'lucide-react';
+import { hueStyle } from '../lib/hues';
 import { grade, isAnswered, type Gradable } from '../lib/grading';
 import { formatTime, type useQuizSession } from '../hooks/useQuizSession';
 import { KaTeXRenderer } from './KaTeXRenderer';
@@ -21,6 +22,8 @@ interface QuizRunnerProps<Q extends RunnerQuestion> {
   onToggleFlag: (id: string) => void;
   /** Reveal the answer as soon as a single-choice option is picked. */
   autoCheck: boolean;
+  /** Colour of the question's subject or week, shown on the card header only. */
+  hueOf: (q: Q) => number;
   renderMeta: (q: Q) => React.ReactNode;
   renderPrompt: (q: Q) => React.ReactNode;
   renderSolution: (q: Q) => React.ReactNode;
@@ -39,6 +42,7 @@ export function QuizRunner<Q extends RunnerQuestion>({
   flagged,
   onToggleFlag,
   autoCheck,
+  hueOf,
   renderMeta,
   renderPrompt,
   renderSolution,
@@ -125,7 +129,7 @@ export function QuizRunner<Q extends RunnerQuestion>({
 
       <div className="qz-layout">
         <article className="qz-card" ref={cardRef}>
-          <header className="qz-card-head">
+          <header className="qz-card-head hue" style={hueStyle(hueOf(question))}>
             <span className="qz-count">
               Question <strong>{index + 1}</strong> of {questions.length}
             </span>
