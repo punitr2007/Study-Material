@@ -173,7 +173,7 @@ function fileList(heading, files, pageText, target, extra = []) {
   if (shown.length === 0) return null;
   const lines = shown.map((f, i) => {
     const code = f.code && !f.title.includes(f.code) ? f.code : '';
-    const details = [code, f.type !== 'PDF' && f.type, f.sizeText].filter(Boolean).join(', ');
+    const details = [code, ...(f.type === 'MD' ? ['web page'] : [f.type !== 'PDF' && f.type, f.sizeText])].filter(Boolean).join(', ');
     return `${first + i + 1}. ${escapeHtml(f.title)}${details && ` (${escapeHtml(details)})`}`;
   });
   const count = `${files.length} ${files.length === 1 ? 'file' : 'files'}${pages > 1 ? `, page ${page + 1} of ${pages}` : ''}`;
@@ -272,14 +272,18 @@ function parse(text) {
     rest = rest.replace(KIND_WORDS[kind], ' ');
     return rest !== before;
   });
+  // Summer papers are mid-sem or end-sem papers too, so there these words only narrow the search.
+  const summer = kinds.includes('summer') ? kinds.filter((kind) => kind === 'mid' || kind === 'end') : [];
   if (kinds.includes('gate')) kinds = ['gate'];
+  else if (kinds.includes('summer')) kinds = ['summer'];
   else if (kinds.includes('papers')) kinds = kinds.flatMap((k) => (k !== 'papers' ? [k] : kinds.some((other) => PAPERS.includes(other)) ? [] : PAPERS));
   // "signals" should also find "signal"
-  const tokens = words(rest).filter((w) => !IGNORED_WORDS.has(w)).map((w) => (w.length > 3 ? w.replace(/s$/, '') : w));
+  const tokens = [...words(rest), ...summer].filter((w) => !IGNORED_WORDS.has(w)).map((w) => (w.length > 3 ? w.replace(/s$/, '') : w));
   return { semester, kinds, tokens };
 }
 
-const matches = (list, token) => list.some((w) => w.startsWith(token) || (token.length > 2 && w.includes(token)));
+/** Whole words for "2" in "unit 2", starts of words for "ml", any part for longer ones. */
+const matches = (list, token) => list.some((w) => w === token || (token.length > 1 && w.startsWith(token)) || (token.length > 2 && w.includes(token)));
 
 function search(lib, { semester, kinds, tokens }) {
   const scored = lib.files
@@ -302,8 +306,9 @@ function answer(lib, text) {
 
   const { semester, kinds, tokens } = parse(query);
   if (kinds[0] === 'gate') {
-    const files = tokens.map((t) => lib.deliveries.get(`y:${t}`)).find(Boolean);
-    if (files) return { files };
+    const year = tokens.find((t) => /^(19|20)\d\d$/.test(t));
+    const files = lib.deliveries.get(`y:${year}`);
+    if (year) return files ? { files } : { next: VIEWS.y() };
     if (tokens.length === 0) return { next: query.includes('topic') ? VIEWS.t(lib) : VIEWS.y() };
   } else if (tokens.length === 0) {
     if (kinds.length === 0) return { next: semester ? VIEWS.s(lib, semester) : VIEWS.m(lib) };

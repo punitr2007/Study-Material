@@ -111,6 +111,12 @@ test('typed questions find the right thing', async () => {
   assert.match(await first('hello'), /^<b>NSUT ECAM study material/);
   assert.match(await first('/gate'), /^<b>GATE EC papers/);
   assert.match(await first('gate topic wise'), /^<b>GATE questions by topic/);
+  assert.match(await first('/gate 2005'), /^<b>GATE EC papers/, 'no official paper for that year');
+  const summer = await first('computer networks summer end sem');
+  assert.match(summer, /Summer End Semester/);
+  assert.doesNotMatch(summer, /Mid Semester|\d{4} End Semester/);
+  assert.doesNotMatch(await first('sns unit 3 notes'), /Unit 2/);
+  assert.match(await first('syllabus sns'), /\(EAEPC302, web page\)/);
   assert.match(await first('/pyq'), /^Which subject/);
   assert.match(await first('x'.repeat(5000)), /^Nothing found/);
 });
