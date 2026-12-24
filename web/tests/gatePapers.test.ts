@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
-import { GATE_PAPERS } from '../src/lib/gatePapers.ts';
+import { GATE_PAPERS } from '../src/lib/gatePapers.mjs';
 
 test('every listed GATE paper and key is in the repository and has questions to solve', () => {
   const bank = JSON.parse(readFileSync(new URL('../public/gate_ece_bank.json', import.meta.url), 'utf8')).questions;

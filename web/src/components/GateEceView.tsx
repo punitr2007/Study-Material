@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import type { GateCatalog, GateQuestion } from '../types/gate';
 import { hueStyle, subjectHue } from '../lib/hues';
-import { GATE_PAPERS } from '../lib/gatePapers';
+import { GATE_PAPERS } from '../lib/gatePapers.mjs';
 import { useJson } from '../hooks/useJson';
 import { useQuizSession } from '../hooks/useQuizSession';
 import { GateQuiz } from './GateQuiz';

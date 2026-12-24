@@ -12,6 +12,9 @@
   "functions": {
     "api/submit.mjs": {
       "includeFiles": "web/public/catalog.json"
+    },
+    "api/telegram.mjs": {
+      "includeFiles": "web/public/{catalog,gate_ece_catalog}.json"
     }
   }
 }
