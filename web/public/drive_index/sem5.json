@@ -1,7 +1,7 @@
 {
   "semester": "sem5",
-  "total_documents": 2,
-  "generated_at": "2026-12-23T03:54:44.093083",
+  "total_documents": 8,
+  "generated_at": "2026-12-24T03:57:44.279582",
   "documents": [
     {
       "id": "1Ib9achQJj-mbvj_iwIqW4whpE2PT4EuD",
@@ -30,6 +30,102 @@
       "preview_url": "https://drive.google.com/file/d/1ycs_nwkD9JESjhe2cGjvv1QLw7ay82kY/preview",
       "download_url": "https://drive.google.com/uc?export=download&id=1ycs_nwkD9JESjhe2cGjvv1QLw7ay82kY",
       "direct_url": "https://drive.usercontent.google.com/download?id=1ycs_nwkD9JESjhe2cGjvv1QLw7ay82kY&export=download&confirm=t"
+    },
+    {
+      "id": "EAEPC501_785",
+      "title": "Syllabus: Digital Communication",
+      "filename": "SYLLABUS.md",
+      "subject_code": "EAEPC501",
+      "code_aliases": [
+        "EAEPC501"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/SYLLABUS.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/SYLLABUS.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/SYLLABUS.md"
+    },
+    {
+      "id": "EAEPC502_786",
+      "title": "Syllabus: Digital Signal Processing",
+      "filename": "SYLLABUS.md",
+      "subject_code": "EAEPC502",
+      "code_aliases": [
+        "EAEPC502"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/SYLLABUS.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/SYLLABUS.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/SYLLABUS.md"
+    },
+    {
+      "id": "EAEPC503_787",
+      "title": "Syllabus: Soft Computing",
+      "filename": "SYLLABUS.md",
+      "subject_code": "EAEPC503",
+      "code_aliases": [
+        "EAEPC503"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC503_Soft_Computing/SYLLABUS.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC503_Soft_Computing/SYLLABUS.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC503_Soft_Computing/SYLLABUS.md"
+    },
+    {
+      "id": "EAEPC504_788",
+      "title": "Syllabus: Embedded System Design",
+      "filename": "SYLLABUS.md",
+      "subject_code": "EAEPC504",
+      "code_aliases": [
+        "EAEPC504"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC504_Embedded_System_Design/SYLLABUS.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC504_Embedded_System_Design/SYLLABUS.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC504_Embedded_System_Design/SYLLABUS.md"
+    },
+    {
+      "id": "EAEPE501_789",
+      "title": "Syllabus: Optoelectronics and Optical Fiber Comm",
+      "filename": "EAEPE501_Optoelectronics_and_Optical_Fiber_Comm.md",
+      "subject_code": "EAEPE501",
+      "code_aliases": [
+        "EAEPE501"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_05_Electives/EAEPE501_Optoelectronics_and_Optical_Fiber_Comm.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_05_Electives/EAEPE501_Optoelectronics_and_Optical_Fiber_Comm.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_05_Electives/EAEPE501_Optoelectronics_and_Optical_Fiber_Comm.md"
+    },
+    {
+      "id": "EAEPE502_790",
+      "title": "Syllabus: Information Theory and Secrecy ML",
+      "filename": "EAEPE502_Information_Theory_and_Secrecy_ML.md",
+      "subject_code": "EAEPE502",
+      "code_aliases": [
+        "EAEPE502"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_05_Electives/EAEPE502_Information_Theory_and_Secrecy_ML.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_05_Electives/EAEPE502_Information_Theory_and_Secrecy_ML.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_05_Electives/EAEPE502_Information_Theory_and_Secrecy_ML.md"
     }
   ]
 }
