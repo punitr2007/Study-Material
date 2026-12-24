@@ -29,6 +29,16 @@
 | 05 | `EPMTC301` | [Mathematics For Machine Learning](05_Mathematics_For_Machine_Learning_EPMTC301/README.md) | Practice Material, downloaded pyqs, Textbooks and References, Assignments and Tutorials, Linear Algebra Done Right |
 | 06 | `NPTEL109104107` | [NPTEL Developing Soft Skills and Personality](06_NPTEL_Developing_Soft_Skills_and_Personality_NPTEL109104107/README.md) | downloaded notes, Assignments, Complete Course Reference, Lecture Slides |
 
+### Other semesters
+
+| Semester | Subjects |
+| :-: | :--- |
+| [4](Semester_04_ECAM/README.md) | [Machine Learning and AI](Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI), [Electronic Design Workshop](Semester_04_ECAM/EAEPC402_Electronic_Design_Workshop), [Electromagnetic Waves and Radiating Systems](Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems), [Microprocessor and Computer Architecture](Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture), [Communication Engineering](Semester_04_ECAM/EAEPC405_Communication_Engineering) |
+| [5](Semester_05_ECAM/README.md) | [Digital Communication](Semester_05_ECAM/EAEPC501_Digital_Communication), [Digital Signal Processing](Semester_05_ECAM/EAEPC502_Digital_Signal_Processing), [Soft Computing](Semester_05_ECAM/EAEPC503_Soft_Computing), [Embedded System Design](Semester_05_ECAM/EAEPC504_Embedded_System_Design) |
+| [6](Semester_06_ECAM/README.md) | [RF and Microwave Engineering](Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering), [Computer Networks](Semester_06_ECAM/EAEPC602_Computer_Networks), [Control Systems](Semester_06_ECAM/EAEPC603_Control_Systems) |
+| [7](Semester_07_ECAM/README.md) | Projects, internships and electives |
+| [8](Semester_08_ECAM/README.md) | Projects, internships and electives |
+
 ---
 
 ## ⚡ Intelligent Google Drive AutoSync Engine

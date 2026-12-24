@@ -1,6 +1,103 @@
 {
   "semester": "sem6",
-  "total_documents": 0,
-  "generated_at": "2026-12-23T03:54:44.093315",
-  "documents": []
+  "total_documents": 6,
+  "generated_at": "2026-12-24T03:57:44.279898",
+  "documents": [
+    {
+      "id": "EAEPC601_792",
+      "title": "Syllabus: RF and Microwave Engineering",
+      "filename": "SYLLABUS.md",
+      "subject_code": "EAEPC601",
+      "code_aliases": [
+        "EAEPC601"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/SYLLABUS.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/SYLLABUS.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/SYLLABUS.md"
+    },
+    {
+      "id": "EAEPC602_793",
+      "title": "Syllabus: Computer Networks",
+      "filename": "SYLLABUS.md",
+      "subject_code": "EAEPC602",
+      "code_aliases": [
+        "EAEPC602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC602_Computer_Networks/SYLLABUS.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/SYLLABUS.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/SYLLABUS.md"
+    },
+    {
+      "id": "EAEPC603_794",
+      "title": "Syllabus: Control Systems",
+      "filename": "SYLLABUS.md",
+      "subject_code": "EAEPC603",
+      "code_aliases": [
+        "EAEPC603"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC603_Control_Systems/SYLLABUS.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC603_Control_Systems/SYLLABUS.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC603_Control_Systems/SYLLABUS.md"
+    },
+    {
+      "id": "EAEPE601_796",
+      "title": "Syllabus: Digital Image Processing with ML",
+      "filename": "EAEPE601_Digital_Image_Processing_with_ML.md",
+      "subject_code": "EAEPE601",
+      "code_aliases": [
+        "EAEPE601"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML.md"
+    },
+    {
+      "id": "EAEPE602_797",
+      "title": "Syllabus: Deep Learning",
+      "filename": "EAEPE602_Deep_Learning.md",
+      "subject_code": "EAEPE602",
+      "code_aliases": [
+        "EAEPE602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning.md"
+    },
+    {
+      "id": "EAEPE603_798",
+      "title": "Syllabus: Optimization Techniques AI ML",
+      "filename": "EAEPE603_Optimization_Techniques_AI_ML.md",
+      "subject_code": "EAEPE603",
+      "code_aliases": [
+        "EAEPE603"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML.md"
+    }
+  ]
 }
