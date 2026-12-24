@@ -1,15 +1,17 @@
 import React, { useState } from 'react';
 import type { GateCatalog, GateQuestion } from '../types/gate';
 import { hueStyle, subjectHue } from '../lib/hues';
+import { GATE_PAPERS } from '../lib/gatePapers';
 import { useJson } from '../hooks/useJson';
 import { useQuizSession } from '../hooks/useQuizSession';
 import { GateQuiz } from './GateQuiz';
 import { LoadState } from './LoadState';
 
-type GateTab = 'practice' | 'booklets' | 'handbooks' | 'syllabus';
+type GateTab = 'practice' | 'papers' | 'booklets' | 'handbooks' | 'syllabus';
 
 const TABS: { id: GateTab; label: string }[] = [
   { id: 'practice', label: 'Practice' },
+  { id: 'papers', label: 'Year papers' },
   { id: 'booklets', label: 'Topic booklets' },
   { id: 'handbooks', label: 'Formula sheets' },
   { id: 'syllabus', label: 'Weightage' },
@@ -39,6 +41,7 @@ export const GateEceView: React.FC<GateEceViewProps> = ({ onPreviewPdf }) => {
   const [tab, setTab] = useState<GateTab>('practice');
   const [subject, setSubject] = useState('ALL');
   const [topic, setTopic] = useState('ALL');
+  const [search, setSearch] = useState('');
 
   if (!catalog) return <LoadState what="the GATE catalog" error={error} onRetry={retry} />;
 
@@ -46,8 +49,9 @@ export const GateEceView: React.FC<GateEceViewProps> = ({ onPreviewPdf }) => {
     setSubject(nextSubject);
     setTopic(nextTopic);
   };
-  const solve = (nextSubject: string, nextTopic?: string) => {
+  const solve = (nextSubject: string, nextTopic?: string, nextSearch = '') => {
     select(nextSubject, nextTopic);
+    setSearch(nextSearch);
     setTab('practice');
     window.scrollTo(0, 0);
   };
@@ -68,7 +72,35 @@ export const GateEceView: React.FC<GateEceViewProps> = ({ onPreviewPdf }) => {
         </nav>
       </header>
 
-      {tab === 'practice' && <GateQuiz catalog={catalog} session={session} subject={subject} topic={topic} onSelect={select} />}
+      {tab === 'practice' && <GateQuiz catalog={catalog} session={session} subject={subject} topic={topic} search={search} onSelect={select} onSearch={setSearch} />}
+
+      {tab === 'papers' && (
+        <section className="panel">
+          <h2>Official papers by year</h2>
+          <p className="panel-note">Question papers and answer keys as published by the IITs and IISc. Solve opens that year's questions with worked solutions, without General Aptitude.</p>
+          <ul className="rows">
+            {GATE_PAPERS.map((p) => (
+              <li key={p.year}>
+                <div>
+                  <strong>GATE EC {p.year}</strong>
+                  <span>{p.keyNote}</span>
+                </div>
+                <div className="row-actions">
+                  <button type="button" className="btn-link" onClick={() => onPreviewPdf(p.paperUrl, `GATE EC ${p.year}: question paper`)}>
+                    Paper<span className="qz-wide">&nbsp;PDF</span>
+                  </button>
+                  {p.keyUrl && (
+                    <button type="button" className="btn-link" onClick={() => onPreviewPdf(p.keyUrl!, `GATE EC ${p.year}: answer key`)}>
+                      Key<span className="qz-wide">&nbsp;PDF</span>
+                    </button>
+                  )}
+                  <button type="button" className="btn-quiet" onClick={() => solve('ALL', 'ALL', `EC ${p.year}`)}>Solve</button>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {tab === 'booklets' &&
         catalog.subjects.map((s) => (

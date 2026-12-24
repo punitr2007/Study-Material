@@ -19,7 +19,9 @@ interface GateQuizProps {
   session: ReturnType<typeof useQuizSession<GateQuestion>>;
   subject: string;
   topic: string;
+  search: string;
   onSelect: (subject: string, topic: string) => void;
+  onSearch: (search: string) => void;
 }
 
 function shuffled<T>(items: T[]): T[] {
@@ -31,11 +33,10 @@ function shuffled<T>(items: T[]): T[] {
   return copy;
 }
 
-export const GateQuiz: React.FC<GateQuizProps> = ({ catalog, session, subject, topic, onSelect }) => {
+export const GateQuiz: React.FC<GateQuizProps> = ({ catalog, session, subject, topic, search, onSelect, onSearch }) => {
   const { data: bank, error, retry } = useJson<GateDatabase>('/gate_ece_bank.json');
   const { progress, toggleFlagQuestion } = useAuth();
   const [type, setType] = useState<GateFilterType>('ALL');
-  const [search, setSearch] = useState('');
   const [autoCheck, setAutoCheck] = useState(false);
 
   const topics = catalog.subjects.find((s) => s.slug === subject)?.topics ?? [];
@@ -84,7 +85,7 @@ export const GateQuiz: React.FC<GateQuizProps> = ({ catalog, session, subject, t
             aria-label="Search questions"
             placeholder="Search, e.g. Norton or 2025"
             value={search}
-            onChange={(e) => setSearch(e.target.value)}
+            onChange={(e) => onSearch(e.target.value)}
           />
           <label className="qz-toggle">
             <input type="checkbox" checked={autoCheck} onChange={(e) => setAutoCheck(e.target.checked)} />
@@ -110,7 +111,7 @@ export const GateQuiz: React.FC<GateQuizProps> = ({ catalog, session, subject, t
             className="btn-action"
             onClick={() => {
               setType('ALL');
-              setSearch('');
+              onSearch('');
               onSelect('ALL', 'ALL');
             }}
           >

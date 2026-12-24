@@ -39,11 +39,29 @@ TEXT_FIXES = {
     1419117: {'solution': [('2,1,3[/latex]', '2,1,3')]},
     1420101: {'solution': [('<bt>', ' ')]},
     1423119: {'text': [('periodic}}', 'periodic}')]},
+    # Option B of the official paper has XZ; the source printed option C twice.
+    1417201: {'options': [(1, r'[latex]\bar{X}Y \bar{Z}+XZ+\bar{Y}Z[/latex]'), (3, r'[latex]\bar{X}\bar{Y}\bar{Z} +XZ+\bar{Y}Z[/latex]')]},
+    1418129: {'options': [(3, r'[latex]\frac{6s+5}{s^{2}+4s+6}[/latex]')]},
+    # The source used one side wall only. The junction has a bottom, two side walls and two end walls.
+    1412151: {'solution': [
+        (r'A&=1 \mu \mathrm{m} \times 0.2 \mu \mathrm{m}=0.2 \times 10^{-12} \mathrm{m}^{2}',
+         r'A&=\underbrace{1 \times 0.2}_{\text{bottom}}+\underbrace{2(1 \times 0.2)}_{\text{sides}}+\underbrace{2(0.2 \times 0.2)}_{\text{ends}}=0.68 \, \mu\mathrm{m}^{2}=0.68 \times 10^{-12} \mathrm{m}^{2}'),
+        (r'11.7 \times 0.2 \times 10^{-12}', r'11.7 \times 0.68 \times 10^{-12}'),
+        (r'2.082 \times 10^{-15}', r'7.08 \times 10^{-15}'),
+        (r'2 \mathrm{pF}', r'7 \mathrm{fF}'),
+    ]},
     1415113: {'solution': [(r'&=\left.\int_{0}', r'&=\int_{0}'), (r'\right|_{0}^{\infty}', r'\Big|_{0}^{\infty}')]},
 }
 
-# Numerical-answer questions that the source lists as an MCQ with a single option.
-NAT_FIXES = {1414108: (7.99, 8.01), 1414122: (7.99, 8.01)}
+# Numerical-answer questions that the source lists as an MCQ with a single option, or with a wrong range.
+NAT_FIXES = {
+    1414108: (7.99, 8.01), 1414122: (7.99, 8.01),
+    # Ranges that disagree with the official IIT answer key.
+    1416305: (0.060, 0.063), 1420124: (6, 6), 1420125: (0.25, 0.25),
+}
+
+# MCQ keys that disagree with the official IIT answer key.
+MCQ_KEY_FIXES = {1412151: 1}
 
 
 def fixed_text(q, field):
@@ -60,6 +78,8 @@ def apply_source_fixes(q):
     if q['id'] in NAT_FIXES:
         q['type'], q['options'] = 'NAT', []
         q['ansMin'], q['ansMax'] = NAT_FIXES[q['id']]
+    if q['id'] in MCQ_KEY_FIXES:
+        q['correct'] = MCQ_KEY_FIXES[q['id']]
 
 
 HANDBOOKS = [
