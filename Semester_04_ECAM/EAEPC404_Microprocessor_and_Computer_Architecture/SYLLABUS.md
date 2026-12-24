@@ -1,14 +1,16 @@
-# Detailed Syllabus & Exam Guide: Microprocessors & Computer Architecture
+# EAEPC404: Microprocessors and Computer Architecture
 
-- **Course Codes**: `EAEPC404` (NEP Scheme) / `EACPC12` (2019 Scheme)
-- **Semester**: IV (B.Tech ECAM — NSUT East Campus)
-- **Pre-Requisites**: Digital Circuits & Systems (`EAEPC305` / `EAEPC08`)
-- **Exam Pattern Verified**: Mid-Sem `1.5h` (`20` marks NEP / `15` Old); End-Sem `3h` (`50` marks NEP / `40` Old)
+> **Unofficial study syllabus.** The units are rebuilt from the question papers in this folder and follow the course outcome (CO) numbers printed on them. Sub-topics are study guidance, not official wording. **Official pages:** `EAEPC404_Official_NSUT_Pages.pdf` holds the NSUT ECAM Semester IV table and the NSUT ECE branch syllabus for the same course (ECECC12). NSUT has not published a separate ECAM text.
 
----
+| Item | Detail |
+| :--- | :--- |
+| Course code | EAEPC404 |
+| Other codes | EACPC12 (2019 scheme) |
+| Semester | IV, B.Tech ECE (AI and ML), NSUT East Campus |
+| L-T-P and credits | 3-0-2, 4 credits (official table, July 2024) |
+| Marks | Mid-sem 20 marks, end-sem 50 marks, practical 30 marks |
 
-## Verified Unit & Course Outcome (CO) Breakdown
-*(Reconstructed directly from Mid-Sem Feb 2025/2026 & End-Sem 2025/2026 `EAEPC404` / `EACPC12` CO-tagged East Campus exams)*
+## Units and course outcomes
 
 ### Unit I (`CO1`): Processor Fundamentals & 8086 Microprocessor Architecture
 - **Architectural Paradigms**: Von Neumann vs. Harvard architecture.
@@ -36,23 +38,16 @@
 - **Memory Hierarchy**: Registers, Cache (mapping & locality of reference), Main Memory, Secondary storage — cost/speed/capacity justification.
 - Virtual memory & DMA / I/O organization concepts.
 
----
+## Recommended books
 
-## Suggested Textbooks & Local Repository Resources
-- **Available Locally in [`Extracted_Contents/Engineering-Books/Computer Architecture/`](../../../Engineering-Books/Computer%20Architecture/)**:
-  - William Stallings, *Computer Organization and Architecture*, 8th Ed. (`William Stallings - Computer Organization and Architecture, Designing for Performance [8th Edition] (2011).pdf`)
-  - John L. Hennessy & David A. Patterson, *Computer Architecture: A Quantitative Approach*, 4th & 5th Ed.
-  - Randal E. Bryant & David R. O'Hallaron, *Computer Systems: A Programmer's Perspective*, 3rd Ed.
-- **Additional Standard Text**: A. K. Ray & K. M. Bhurchandi, *Advanced Microprocessors and Peripherals*; M. Morris Mano, *Computer System Architecture* (for Pass-1/2, instruction cycle, hardwired/microprogrammed control, Booth's).
+The printed titles come from the NSUT ECE syllabus for ECECC12. Links go to free, legal copies.
 
----
-
-## Verified Past Year Question Papers
-- **Local Merged Bundles**:
-  - [`B.TECH - MID SEMESTER - 2026.pdf`](../../../Drive_Downloads/NSUT_East_Papers/B.TECH%20-%20MID%20SEMESTER%20-%202026.pdf) (`p-09`, `EAEPC404`)
-  - [`B.TECH - END SEMESTER - 2026.pdf`](../../../Drive_Downloads/NSUT_East_Papers/B.TECH%20-%20END%20SEMESTER%20-%202026.pdf) (`p-30`–`p-31`, `EAEPC404`)
-  - [`End-Sem, (2025).pdf`](../../../Drive_Downloads/NSUT_East_Papers/End-Sem,%20%282025%29.pdf) (`p-065`–`p-066`, `EACPC12` Reappear)
-  - [`MID-Sem. (2025).pdf`](../../../Drive_Downloads/NSUT_East_Papers/MID-Sem.%20%282025%29.pdf) (`p-44` `EAEPC404` NEP, `p-45` `EACPC12` Old)
-- **Google Drive Direct Links**:
-  - [Feb 2026 Mid-Sem (`EAEPC404`)](https://drive.google.com/file/d/1YQhxSjeM6NwCV33IoDoONhlek3a84NV9/view)
-  - [Feb 2024 Mid-Sem (`EACPC12`)](https://drive.google.com/file/d/1qOirwjxgJs6f1C6pPHXxuMBksWMxt5Oc/view) | [Apr–May 2024 End-Sem (`EACPC12`)](https://drive.google.com/file/d/1RHxHSP56C2UR-4jljXFHMAlp4QZNdAjF/view)
+- D. V. Hall, Microprocessors and Interfacing, 2nd ed.
+- B. B. Brey, The Intel Microprocessors
+- M. M. Mano, Computer System Architecture, 3rd ed.
+- D. A. Patterson, J. L. Hennessy, Computer Architecture: A Quantitative Approach
+- W. Stallings, Computer Organization and Architecture
+- V. Rajaraman, T. Radhakrishnan, Computer Organization and Architecture
+- B. Govindarajulu, Computer Architecture and Organization
+- J. E. Uffenbeck, 8086/8088 Design, Programming and Interfacing
+- [NPTEL course list (search the subject name)](https://nptel.ac.in/courses)

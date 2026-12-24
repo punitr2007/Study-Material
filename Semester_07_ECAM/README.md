@@ -11,20 +11,19 @@
 | **Summer Training / Industrial Internship** *(completed after Sem VI break)* | `2–4` *(pooled in `6` cr Sem VII Training/Project)* | **Prac CA `40`** + **Prac ESE `60`** = `100` *(Dept evaluation, certificate + report + viva)* | [`Summer_Training_and_Internship_Guide.md`](./Summer_Training_and_Internship_Guide.md) |
 | **BTP Stage-I / Project-I** | `4` *(pooled in `6` cr Sem VII Training/Project)* | **Prac CA `40`** *(Mid-Sem Presentation, Report, Supervisor's Assessment)* + **Prac ESE `60`** = `100` | [`BTP_Stage_1_Project_I_Guide.md`](./BTP_Stage_1_Project_I_Guide.md) |
 | **Discipline-Centric Electives (`ED`)** | `4` cr / course | Theory+Prac / Theory+Tut (`100` marks) | [`Sem_07_Electives/`](../ECAM_Electives_and_MOOCs/README.md#semester-vii-electives) |
-| **Open Electives (`EO` / NPTEL MOOCs)** | `4` cr / course | On-campus (`HSEO*` etc.) or 12-week SWAYAM-NPTEL MOOC exam (`>= 40%`) | [`Open_Electives_and_NPTEL_Guide.md`](../ECAM_Electives_and_MOOCs/Open_Electives_and_NPTEL_Guide.md) |
+| **Open Electives (`EO` / NPTEL MOOCs)** | `4` cr / course | On-campus or 12-week SWAYAM-NPTEL MOOC exam (`>= 40%`) | [`Open_Electives_and_NPTEL_Guide.md`](../ECAM_Electives_and_MOOCs/Open_Electives_and_NPTEL_Guide.md) |
 
 ---
 
-## Verified Semester VII Discipline Electives Taught at NSUT East Campus
+## Semester VII Discipline Electives Taught at NSUT East Campus
 
 | Course Code | Course Title | Detailed Guide |
 | :--- | :--- | :--- |
-| **`EAEPE53`** | **Computer Vision** | [`EAEPE53_Computer_Vision.md`](../ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision.md) |
-| **`EAEPE57`** | **Internet of Things (IoT)** | [`EAEPE57_Internet_of_Things.md`](../ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things.md) |
-| **`EAEPE61`** | **Advanced AI and ML** | [`EAEPE61_Advanced_AI_and_ML.md`](../ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE61_Advanced_AI_and_ML.md) |
-| **`EAEPE66`** | **Biometrics** | [`EAEPE66_Biometrics.md`](../ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics.md) |
-| **`EAEPE67`** | **Business Intelligence** | [`EAEPE67_Business_Intelligence.md`](../ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence.md) |
-| **`EPDCE31` / `EPDCE4`** | **Artificial Intelligence in Robotics** *(PhD / UG cross-listed)* | [`EPDCE_AI_in_Robotics.md`](../ECAM_Electives_and_MOOCs/Sem_07_Electives/EPDCE_AI_in_Robotics.md) |
+| **`EAEPE53`** | **Computer Vision** | [`EAEPE53_Computer_Vision.md`](../ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/SYLLABUS.md) |
+| **`EAEPE57`** | **Internet of Things (IoT)** | [`EAEPE57_Internet_of_Things.md`](../ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/SYLLABUS.md) |
+| **`EAEPE61`** | **Advanced AI and ML** | [`EAEPE61_Advanced_AI_and_ML.md`](../ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE61_Advanced_AI_and_ML/SYLLABUS.md) |
+| **`EAEPE66`** | **Biometrics** | [`EAEPE66_Biometrics.md`](../ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/SYLLABUS.md) |
+| **`EAEPE67`** | **Business Intelligence** | [`EAEPE67_Business_Intelligence.md`](../ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/SYLLABUS.md) |
 
 ---
 

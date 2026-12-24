@@ -15,12 +15,14 @@
 
 ---
 
-## Verified Semester VIII Discipline Electives Taught at NSUT East Campus
+## Semester VIII Discipline Electives Taught at NSUT East Campus
 
 | Course Code | Course Title | Detailed Guide |
 | :--- | :--- | :--- |
-| **`EAEPE51`** | **Pattern Recognition** | [`EAEPE51_Pattern_Recognition.md`](../ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE51_Pattern_Recognition.md) |
-| **`EAEPE60`** | **Fuzzy Logic Design** | [`EAEPE60_Fuzzy_Logic_Design.md`](../ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design.md) |
-| **`EAEPE68`** | **Communications Beyond 5G** | [`EAEPE68_Communications_Beyond_5G.md`](../ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE68_Communications_Beyond_5G.md) |
-| **`EAEPE21`** | **Optimization Techniques in AI & ML** *(also offered in Sem VI as `EAEPE603`)* | [`EAEPE603_Optimization_Techniques_AI_ML.md`](../ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML.md) |
-| `EO` Examples | `HSEO102`, `HSEO106`, `BBIEO04` / NPTEL MOOCs | [`Open_Electives_and_NPTEL_Guide.md`](../ECAM_Electives_and_MOOCs/Open_Electives_and_NPTEL_Guide.md) |
+| **`EAEPE51`** | **Pattern Recognition** | [`EAEPE51_Pattern_Recognition.md`](../ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE51_Pattern_Recognition/SYLLABUS.md) |
+| **`EAEPE60`** | **Fuzzy Logic Design** | [`EAEPE60_Fuzzy_Logic_Design.md`](../ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/SYLLABUS.md) |
+| **`EAEPE63`** | **Communications Beyond 5G** | [`EAEPE63_Communications_Beyond_5G.md`](../ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE63_Communications_Beyond_5G/SYLLABUS.md) |
+| **`EAEPE21`** | **Optimization Techniques in AI & ML** *(also offered in Sem VI as `EAEPE603`)* | [`EAEPE603_Optimization_Techniques_AI_ML.md`](../ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/SYLLABUS.md) |
+| **`EPDCE31`** | **Artificial Intelligence in Robotics** | [`EPDCE31_AI_in_Robotics`](../ECAM_Electives_and_MOOCs/Sem_08_Electives/EPDCE31_AI_in_Robotics/SYLLABUS.md) |
+| **`CBCPE24`** | **Artificial Neural Network** | [`CBCPE24_Artificial_Neural_Network`](../ECAM_Electives_and_MOOCs/Sem_08_Electives/CBCPE24_Artificial_Neural_Network/SYLLABUS.md) |
+| `EO` | NPTEL MOOCs | [`Open_Electives_and_NPTEL_Guide.md`](../ECAM_Electives_and_MOOCs/Open_Electives_and_NPTEL_Guide.md) |

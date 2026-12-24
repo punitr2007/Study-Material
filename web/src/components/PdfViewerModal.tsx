@@ -13,6 +13,10 @@ interface PdfViewerModalProps {
 
 export const PdfViewerModal: React.FC<PdfViewerModalProps> = ({ document, onClose }) => {
   const isMarkdown = /\.md$/i.test(document.preview_url);
+  // Browsers cannot show slides or Word files in a frame, so Microsoft's public viewer renders them.
+  const frameUrl = /\.(pptx|docx)$/i.test(document.preview_url)
+    ? `https://view.officeapps.live.com/op/embed.aspx?src=${encodeURIComponent(document.download_url)}`
+    : document.preview_url;
   const [isLoading, setIsLoading] = useState(!isMarkdown);
 
   return (
@@ -40,7 +44,7 @@ export const PdfViewerModal: React.FC<PdfViewerModalProps> = ({ document, onClos
         ) : (
           <>
             {isLoading && <LoadState what="document" />}
-            <iframe src={document.preview_url} title={document.title} className="pdf-iframe" allow="fullscreen" onLoad={() => setIsLoading(false)} />
+            <iframe src={frameUrl} title={document.title} className="pdf-iframe" allow="fullscreen" onLoad={() => setIsLoading(false)} />
           </>
         )}
       </div>

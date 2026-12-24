@@ -1,13 +1,16 @@
-# Detailed Syllabus & Exam Guide: Electronic Design Workshop
+# EAEPC402: Electronic Design Workshop
 
-- **Course Codes**: `EAEPC402` (NEP Scheme) / `EAEPC10` (2019 Scheme)
-- **Semester**: IV (B.Tech ECAM — NSUT East Campus)
-- **Evaluation Category (`Table 1`, PDF)**: **Workshop** — Theory CA `30` + Theory ESE `20` + Practical CA `30` + Practical ESE `20` = `100` *(verified directly from End-Sem May 2025 `EAEPC10`: Time `3 Hours`, Max Marks `20`)*
+> **Unofficial study syllabus.** The units are rebuilt from the question papers in this folder and follow the course outcome (CO) numbers printed on them. Sub-topics are study guidance, not official wording. **Official pages:** `EAEPC402_Official_NSUT_Pages.pdf` holds the NSUT ECAM Semester IV table and the NSUT ECE branch syllabus for the same course (ECECC10). NSUT has not published a separate ECAM text.
 
----
+| Item | Detail |
+| :--- | :--- |
+| Course code | EAEPC402 |
+| Other codes | EAEPC10 (2019 scheme) |
+| Semester | IV, B.Tech ECE (AI and ML), NSUT East Campus |
+| L-T-P and credits | 2-0-4, 4 credits (official table, July 2024) |
+| Marks | End-sem theory 50 marks, practical assessment 30, practical end-sem 20 (no mid-sem). Old scheme end-sem papers carry 20 marks |
 
-## Verified Unit & Topic Breakdown
-*(Extracted from End-Sem May 2025 `EAEPC10` East Campus exam paper — CO1 to CO5)*
+## Units and course outcomes
 
 ### Module 1 (`CO1/CO2`): Software Tooling & Collaborative Prototyping
 - **Version Control (`Git`)**: Core repository workflow, branching, commits, and collaboration features.
@@ -30,12 +33,15 @@
 - **I2C Protocol**: SDA/SCL open-drain lines, 7-bit addressing, R/W bit, ACK/NACK, start/stop data frame structure.
 - **Short-Range Wireless**: Comparison between **Bluetooth Classic** and **Bluetooth Low Energy (BLE)** (power, throughput, GATT profiles, IoT suitability).
 
----
+## Recommended books
 
-## Local Reference Materials
-- [`Extracted_Contents/Engineering-Books/Arduino (Robotics)/Electronics Cookbook - Recipes with Arduino and Raspberry Pi - Simon Monk.pdf`](../../../Engineering-Books/Arduino%20%28Robotics%29/Electronics%20Cookbook%20-%20Recipes%20with%20Arduino%20and%20Raspberry%20Pi%20-%20Simon%20Monk.pdf)
-- [`Extracted_Contents/Engineering-Books/Arduino (Robotics)/Bayle - C Programming for Arduino.pdf`](../../../Engineering-Books/Arduino%20%28Robotics%29/Bayle%20-%20C%20Programming%20for%20Arduino.pdf)
+The printed titles come from the NSUT ECE syllabus for ECECC10. Links go to free, legal copies.
 
-## Verified Past Year Question Papers
-- **Local Bundle**: [`End-Sem, (2025).pdf`](../../../Drive_Downloads/NSUT_East_Papers/End-Sem,%20%282025%29.pdf) (`p-036`, `EAEPC10`, May 2025)
-- **Google Drive**: [Apr–May 2024 End-Sem (`EAEPC10`)](https://drive.google.com/file/d/1LSH4H0ZV5rX43S5P_aREDczu8c6F4kde/view)
+- P. Horowitz, W. Hill, The Art of Electronics, 3rd ed.
+- P. Scherz, S. Monk, Practical Electronics for Inventors, 4th ed.
+- C. Platt, Encyclopedia of Electronic Components, Vol. 1 to 3
+- S. Monk, Programming Arduino, 2nd ed.
+- D. Agans, Debugging
+- S. Monk, D. Amos, Make Your Own PCBs with EAGLE
+- [S. Chacon, B. Straub, Pro Git, 2nd ed. Free](https://git-scm.com/book/en/v2)
+- [NPTEL course list (search the subject name)](https://nptel.ac.in/courses)

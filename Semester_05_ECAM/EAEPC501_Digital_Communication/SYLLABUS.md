@@ -1,15 +1,15 @@
-# Detailed Syllabus & Exam Guide: Digital Communication
+# EAEPC501: Digital Communication
 
-- **Course Codes**: `EAEPC501` (NEP Scheme) / `EAEPC14` (2019 Scheme) *(Cross-listed ECE code: `ECECC502`/`ECECC14`)*
-- **Semester**: V (B.Tech ECAM — NSUT East Campus)
-- **Structure & Credits**: `3L-0T-2P` | **4 Credits**
-- **Pre-Requisites**: Signals & Systems (`EAEPC302`), PTRP (`EAEPC303`), Communication Engineering (`EAEPC405`)
-- **Exam Pattern Verified**: Mid-Sem `1.5h` (`20` marks NEP / `15` Old); End-Sem `3h` (`50` marks NEP / `40` Old)
+> **Unofficial study syllabus.** The units are rebuilt from the question papers in this folder and follow the course outcome (CO) numbers printed on them. Sub-topics are study guidance, not official wording. NSUT has not published an official ECAM syllabus for Semesters V to VIII. Check the current plan with your department.
 
----
+| Item | Detail |
+| :--- | :--- |
+| Course code | EAEPC501 |
+| Other codes | EAEPC14 (2019 scheme) |
+| Semester | V, B.Tech ECE (AI and ML), NSUT East Campus |
+| Marks | Mid-sem 20 marks, end-sem 50 marks |
 
-## Verified Unit & Course Outcome (CO) Breakdown
-*(Reconstructed directly from NSUT East Campus Mid-Sem Sept 2025 & End-Sem Sept/Nov–Dec 2025 `EAEPC501` / `EAEPC14` CO-tagged exams + official curriculum summary)*
+## Units and course outcomes
 
 ### Unit I (`CO1`): Digital Communication Model & Information Theory
 - Block diagram, advantages, limitations & performance limits of digital communication systems.
@@ -41,21 +41,13 @@
 - **Cyclic Codes** (polynomial representation, systematic encoder/syndrome calculator).
 - **Convolutional Codes** (state diagram, trellis diagram) and **Viterbi Decoding**.
 
----
+## Recommended books
 
-## Suggested Textbooks & Local Repository Resources
-- **Available Locally in [`Extracted_Contents/Gate/02_Standard_Textbooks_by_Subject/08_Communications/`](../../../Gate/02_Standard_Textbooks_by_Subject/08_Communications/)**:
-  - Sanjay Sharma, *Communication Systems (Analog & Digital)*
-  - `Detection and Coding in Communication Systems.pdf`
-  - GATE Communications Comprehensive Notes (`Part 1`, `Part 2`, `Part 3`) & `EC Communication System Guide.pdf`
-- **Additional Standard Texts**: Simon Haykin, *Digital Communications* (Wiley); Bernard Sklar, *Digital Communications: Fundamentals and Applications* (Pearson); John G. Proakis & Masoud Salehi, *Digital Communication*.
+Printed titles are standard texts for these topics; the library or a bookshop has them. Links go to free, legal copies.
 
----
-
-## Verified Past Year Question Papers
-- **Local Merged Bundles**:
-  - [`B.TECH - MID SEMESTER - 2025.pdf`](../../../Drive_Downloads/NSUT_East_Papers/B.TECH%20-%20MID%20SEMESTER%20-%202025.pdf) (`p-31` `EAEPC501`, `p-52` `EAEPC14`)
-  - [`B.TECH - END SEMESTER - 2025.pdf`](../../../Drive_Downloads/NSUT_East_Papers/B.TECH%20-%20END%20SEMESTER%20-%202025.pdf) (`p-31`–`p-32` `EAEPC501`, `p-60` `EAEPC14`)
-- **Google Drive Direct Links**:
-  - [Sept 2024 Mid-Sem (`EAEPC14`)](https://drive.google.com/file/d/17WdGwOBJFxuyfCNhXpSs041bg1RbzEKN/view) | [Nov–Dec 2024 End-Sem (`EAEPC14`)](https://drive.google.com/file/d/1S5ZA7TPmlk8S2dy9vk2Dj6285V3vL8w0/view)
-  - [2023 Mid-Sem (`EAEPC14`)](https://drive.google.com/file/d/1NjH0mR_jdzTJ3HSqzG9fkHXl317SIcLt/view) | [2023 End-Sem (`EAEPC14`)](https://drive.google.com/file/d/1fm981EmvrPn0hX7hOTk-bzJZvF-M4Y0l/view)
+- S. Haykin, Digital Communications, Wiley
+- B. Sklar, Digital Communications: Fundamentals and Applications
+- J. G. Proakis, M. Salehi, Digital Communications
+- [MIT OpenCourseWare 6.450, Principles of Digital Communications (R. Gallager). Free notes](https://ocw.mit.edu/courses/6-450-principles-of-digital-communications-i-fall-2006/)
+- [D. MacKay, Information Theory, Inference and Learning Algorithms. Free](https://www.inference.org.uk/mackay/itila/)
+- [NPTEL course list (search the subject name)](https://nptel.ac.in/courses)

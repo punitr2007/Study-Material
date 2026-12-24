@@ -62,13 +62,15 @@ CATEGORY_LABELS = {
     "Lecture_Slides": "Lecture Slides",
     "Lecture_Slides_Prof_Razavi": "Prof. Razavi Slides",
     "Syllabus": "Syllabus & Course Info",
-    "Guides": "Guides"
+    "Guides": "Guides",
+    "Official_Documents": "Official NSUT Documents"
 }
 
 # Folders named "01_..." hold the original Semester 3 subjects. Other semesters use Semester_0N_ECAM/<CODE>_<Name>/,
 # with the same category folders inside (downloaded_pyqs/Mid_Semester, downloaded_notes, Assignments, ...).
 NUMBERED_SUBJECTS_SEMESTER = 3
 ELECTIVES_DIR = "ECAM_Electives_and_MOOCs"
+OFFICIAL_DIR = "ECAM_Official_Scheme_and_Regulations"
 PROGRAMME_GUIDE = "ECAM_COMPLETE_CURRICULUM_AND_REGULATIONS.md"
 
 
@@ -389,7 +391,8 @@ def discover_subjects() -> list:
             files = [("Syllabus", syllabus)] if syllabus.is_file() else []
             add(sem_dir / stem, *split_code(stem), int(sem_dir.name[5]), "elective", files + category_files(sem_dir / stem))
 
-    programme = [("Guides", f) for f in [BASE_DIR / PROGRAMME_GUIDE, *sorted(electives.glob("*.md"))] if f.is_file()]
+    programme = [("Guides", f) for f in [BASE_DIR / PROGRAMME_GUIDE, *sorted(electives.glob("*.md")), BASE_DIR / OFFICIAL_DIR / "README.md"] if f.is_file()]
+    programme += [("Official_Documents", f) for f in sorted((BASE_DIR / OFFICIAL_DIR).glob("*.pdf"))]
     if programme:
         add(electives, "ECAM", "Curriculum and electives", 0, "guide", programme, "Curriculum, regulations and electives")
 
@@ -406,6 +409,8 @@ def document_title(subject: dict, category: str, f_path: Path, rel_path: str) ->
         return f"Syllabus: {subject['name']}"
     if f_path.name == PROGRAMME_GUIDE:
         return "Curriculum and regulations"
+    if f_path.parent.name == OFFICIAL_DIR and f_path.name == "README.md":
+        return "Official documents: what NSUT has published"
     if f_path.name == "README.md":
         return f"Semester {subject['semester']} overview" if subject["semester"] else "Electives overview"
     return clean_display_title(f_path.name, rel_path)

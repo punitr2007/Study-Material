@@ -1,15 +1,15 @@
-# Detailed Syllabus & Exam Guide: RF and Microwave Engineering
+# EAEPC601: RF and Microwave Engineering
 
-- **Course Codes**: `EAEPC601` (NEP Scheme) / `EAEPC20` (2019 Scheme)
-- **Semester**: VI (B.Tech ECAM — NSUT East Campus)
-- **Structure & Credits**: `3L-0T-2P` (standard core structure) | **4 Credits**
-- **Pre-Requisites**: Electromagnetic Waves & Radiating Systems (`EAEPC403` / `EAEPC13`)
-- **Exam Pattern Verified**: Mid-Sem `1.5h` (`20` marks NEP / `15` Old); End-Sem `3h` (`50` marks NEP / `40` Old)
+> **Unofficial study syllabus.** The units are rebuilt from the question papers in this folder and follow the course outcome (CO) numbers printed on them. Sub-topics are study guidance, not official wording. NSUT has not published an official ECAM syllabus for Semesters V to VIII. Check the current plan with your department.
 
----
+| Item | Detail |
+| :--- | :--- |
+| Course code | EAEPC601 |
+| Other codes | EAEPC20 (2019 scheme) |
+| Semester | VI, B.Tech ECE (AI and ML), NSUT East Campus |
+| Marks | Mid-sem 20 marks, end-sem 50 marks |
 
-## Verified Unit & Course Outcome (CO) Breakdown
-*(Reconstructed directly from NSUT East Campus Mid-Sem 2025/2026 & End-Sem 2024/2026 `EAEPC601` & `EAEPC20` CO-tagged exams)*
+## Units and course outcomes
 
 ### Unit I (`CO1`): Microwave Spectrum, Vacuum Tubes & Solid-State Sources
 - Microwave frequency bands, waveguides/resonators, applications of microwave engineering.
@@ -43,22 +43,13 @@
 - Directional coupler parameter measurement setups.
 - Microwave Radar measurements & RF CAD simulation overview (e.g., planar circuit/antenna simulation in HFSS/CST).
 
----
+## Recommended books
 
-## Suggested Textbooks & Local Repository Resources
-- **Available Locally (`Electromagnetics Foundation`)**: [`Extracted_Contents/Gate/02_Standard_Textbooks_by_Subject/09_Electromagnetics/Sadiku - Elements of Electromagnetics.pdf`](../../../Gate/02_Standard_Textbooks_by_Subject/09_Electromagnetics/Sadiku%20-%20Elements%20of%20Electromagnetics.pdf)
-- **Standard Course Textbooks**:
-  1. **David M. Pozar**, *Microwave Engineering*, Wiley *(primary text for $S$-parameters, Smith chart, matching transformers, image/insertion loss filters, Richards/Kuroda!)*.
-  2. **Samuel Y. Liao**, *Microwave Devices and Circuits*, Prentice Hall *(primary text for Klystron, Magnetron, TWT, Gunn, IMPATT!)*.
-  3. **Robert E. Collin**, *Foundations for Microwave Engineering*, Wiley-IEEE Press.
+Printed titles are standard texts for these topics; the library or a bookshop has them. Links go to free, legal copies.
 
----
-
-## Verified Past Year Question Papers
-- **Local Merged Bundles**:
-  - [`B.TECH - MID SEMESTER - 2026.pdf`](../../../Drive_Downloads/NSUT_East_Papers/B.TECH%20-%20MID%20SEMESTER%20-%202026.pdf) (`p-33` `EAEPC601`, `p-36` `EAEPC20`)
-  - [`B.TECH - END SEMESTER - 2026.pdf`](../../../Drive_Downloads/NSUT_East_Papers/B.TECH%20-%20END%20SEMESTER%20-%202026.pdf) (`p-15`–`p-16` `EAEPC601`, `p-12`–`p-13` `EAEPC20`)
-  - [`MID-Sem. (2025).pdf`](../../../Drive_Downloads/NSUT_East_Papers/MID-Sem.%20%282025%29.pdf) (`p-39` `EAEPC20`)
-- **Google Drive Direct Links**:
-  - [Feb 2026 Mid-Sem (`EAEPC601`)](https://drive.google.com/file/d/1ZboxQ2fKxqttYFJ1TViLHVTJxkShvkBu/view) | [Feb 2026 Backlog (`EAEPC20`)](https://drive.google.com/file/d/1WAAOvPDX5x8K_ixsNut5Nk6W8Myb6HE5/view)
-  - [Feb 2024 Mid-Sem (`EAEPC20`)](https://drive.google.com/file/d/1EwwIEMXz_lq60bRwta40SDtbqXlJAXNV/view) | [Apr–May 2024 End-Sem (`EAEPC20`)](https://drive.google.com/file/d/1LyXVjxHTg-Y1NGC6npQMyinV475Jrcy_/view)
+- D. M. Pozar, Microwave Engineering, Wiley
+- S. Y. Liao, Microwave Devices and Circuits
+- R. E. Collin, Foundations for Microwave Engineering
+- [M. Steer, Microwave and RF Design II: Transmission Lines. Free](https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Microwave_and_RF_Design_II_-_Transmission_Lines_%28Steer%29)
+- [M. Steer, Microwave and RF Design III: Networks. Free](https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Microwave_and_RF_Design_III_-_Networks_%28Steer%29)
+- [NPTEL course list (search the subject name)](https://nptel.ac.in/courses)
