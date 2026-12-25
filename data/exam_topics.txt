@@ -1,0 +1,434 @@
+# What counts as "this topic was asked" in a semester paper. Read by analyze_syllabus_weightage.py.
+# One block per course code. Each line: unit :: topic :: pattern (regular expression, on lower-case text).
+# A line "only :: pattern" keeps the papers whose file name or head matches it. Those folders also hold papers of other courses.
+
+[EAEPC302]
+1 :: Energy and power signals :: energy (signal|and|or|of)|power (signal|and energy|or energy)|signal energy
+1 :: Periodic signals and fundamental period :: periodic|fundamental period
+1 :: Even and odd parts :: even (and|or|&) ?odd|odd (and|or|&) ?even|even part|odd part
+1 :: Shifting, scaling and sketching signals :: time.?(shift|scal|revers)|sketch|draw the (signal|waveform)|plot the (signal|following)|transformation operation|construct the signal
+1 :: Unit impulse, step and ramp :: sifting|unit impulse|impulse function|delta function|unit step|ramp
+1 :: System properties: linear, time-invariant, causal, stable :: time.?invarian|memory.?less|causal|invertib|bibo|(linear|non.?linear)(,| or| and| system)
+2 :: Convolution :: convol
+2 :: Impulse and step response of LTI systems :: impulse response|step response|lti system
+3 :: Fourier series :: fourier series|fourier coeffic|\bctfs|\bdtfs
+3 :: Fourier transform and its properties :: fourier trans|\bctft|\bdtft|parseval|duality
+3 :: Sampling and aliasing :: sampling (theorem|rate|freq|period|interval)|nyquist|alias
+3 :: Frequency response and ideal filters :: frequency response|magnitude (and phase|response|spectrum)|low.?pass|band.?pass|high.?pass
+4 :: Laplace transform and ROC :: laplace
+4 :: Inverse Laplace and differential equations :: inverse laplace|differential equation|initial condition
+4 :: Initial and final value theorems :: (initial|final).{0,12}value
+5 :: Z-transform and ROC :: z.?.?transform
+5 :: Difference equations and system function :: difference equation|system function|transfer function
+
+[EAEPC303]
+only :: (eaep|ecec|eiec|vtec)c?c ?(303|06)\b|random process
+1 :: Axioms, conditional probability and Bayes :: bayes|conditional probabilit|total probabilit|axiom|mutually exclusive
+1 :: PDF and CDF of one random variable :: \bpdf\b|\bcdf\b|probability density|distribution function|density function
+1 :: Mean, variance and moments :: \bmean\b|variance|expected value|expectation|moment
+1 :: Moment generating and characteristic functions :: moment.?generating|\bmgf|characteristic function
+1 :: Gaussian distribution :: gaussian|normal(ly)? (distribut|random)|\bq.?function
+1 :: Poisson, binomial and geometric distributions :: poisson|binomial|geometric|bernoulli
+1 :: Exponential, uniform and Rayleigh distributions :: exponential|uniform(ly)?|rayleigh|chi.?square|nakagami
+2 :: Joint and marginal PDF, independence :: joint|marginal|independen
+2 :: Covariance and correlation coefficient :: covarian|correlation coeff|uncorrelated
+3 :: Functions of random variables and Jacobian :: jacobian|transformation of|function of (a |two )?random|pdf of [yzw]\b|z ?= ?x|y ?= ?[a-z0-9]
+3 :: Chebyshev, Markov and Chernoff inequalities :: cheby|chernoff|markov.{0,3}inequal|inequalit
+3 :: Central limit theorem and law of large numbers :: central limit|large number
+4 :: Stationary processes: WSS and SSS :: stationar|\bwss|\bsss
+4 :: Ergodic processes and time averages :: ergodic|time.?averag|ensemble
+4 :: Autocorrelation and cross-correlation :: auto.?corr|cross.?corr
+4 :: Markov chains :: markov chain|transition (prob|matri)|steady.?state prob
+5 :: Power spectral density and Wiener-Khinchin :: power spectr|spectral dens|\bpsd|wiener|khin
+5 :: Random processes through LTI systems :: lti|linear (time|system)|transfer function|impulse response|filter
+5 :: White noise :: white noise|thermal noise|noise
+
+[EAEPC304]
+1 :: Current mirrors: simple, Wilson, Widlar :: current.?(mirror|source)|wilson|widlar|current steering
+1 :: High-frequency response and Miller effect :: high.?freq|miller|frequency response|upper (3|cut)|f_?[htl]\b|3.?db
+1 :: Small-signal models of BJT and MOSFET :: small.?signal|hybrid|t.?model|pi.?model
+1 :: Low-frequency response and coupling capacitors :: low.?freq|coupling cap|bypass cap
+2 :: Differential amplifier and CMRR :: differential|diff.?amp|cmrr|common.?mode
+2 :: Cascode, cascade and Darlington stages :: cascod|cascad|darlington|multi.?stage
+3 :: Op-amp amplifiers, summers and instrumentation amplifier :: instrumentation amp|summing|summer|inverting|voltage follower|difference amp|closed.?loop gain
+3 :: Integrator and differentiator :: integrator|differentiator
+3 :: Active filters :: active filter|butterworth|sallen|low.?pass|high.?pass|band.?(pass|reject)|notch|second.?order
+3 :: OTA circuits :: \bota\b|transconductance amp
+4 :: Schmitt trigger and comparators :: schmitt|comparator|hysteresis
+4 :: Multivibrators and 555 timer :: multivib|555|monostable|astable|duty cycle
+4 :: Log, antilog and precision rectifiers :: \blog|antilog|precision|rectifier|peak detector|multiplier
+4 :: Triangular and square wave generators :: triangular|saw.?tooth|square wave|function generator|waveform gener
+4 :: PLL and VCO :: \bpll\b|phase.?lock|\bvco\b|lock range|capture range
+5 :: Feedback topologies :: feedback|series.?shunt|shunt.?(shunt|series)|series.?series|loop gain
+5 :: Sinusoidal oscillators :: oscillat|barkhausen|wien|colpitts|hartley|crystal
+5 :: Power amplifiers: class A, B, AB :: power amp|class.?(a|b|ab|c)\b|push.?pull|crossover|output stage
+5 :: Stability and compensation :: phase margin|gain margin|compensation|stability
+
+[EAEPC305]
+1 :: Number systems, complements and codes :: 2.?s complement|1.?s complement|binary (number|to|sub|add|equiv|code)|hexa|octal|base ?\d|radix|gray|excess|bcd|parity|hamming
+1 :: Boolean algebra, SOP and POS :: boolean|de.?morgan|\bsop\b|\bpos\b|sum of prod|product of sum|minterm|maxterm|canonical
+1 :: NAND and NOR realisation :: (nand|nor).{0,25}(only|gate|implement|reali)|universal gate
+1 :: Logic families: TTL and CMOS parameters :: logic famil|\bttl|noise margin|fan.?(in|out)|propagation delay|\becl\b
+2 :: K-map and Quine-McCluskey minimisation :: k.?map|karnaugh|quine|mccluskey|tabulation|prime implicant|don.?t care
+2 :: Adders, subtractors and carry look-ahead :: adder|subtract|look.?ahead
+2 :: Multiplexers and demultiplexers :: multiplex|\bmux|demux
+2 :: Decoders and encoders :: decoder|encoder|seven.?seg|7.?seg
+2 :: Comparators and code converters :: comparator|code convert|converter that
+3 :: Flip-flops, latches and conversions :: flip.?flop|latch|\b(jk|sr|d|t).?ff|race.?around|master.?slave
+3 :: Counters :: counter|modulo|\bmod.?\d
+3 :: Shift registers, ring and Johnson counters :: shift.?reg|johnson|ring counter|\bsipo|\bpiso|universal shift
+3 :: State machines: Mealy, Moore, sequence detector :: mealy|moore|state (diag|table|mach|reduc|assign)|\bfsm|sequence (detect|recog)|sequential circuit
+4 :: VHDL or Verilog code :: vhdl|verilog|\bhdl|entity|testbench
+5 :: CMOS gate circuits :: cmos|\bnmos|pmos|transistor.?level
+5 :: DAC and ADC :: \bdac\b|\badc\b|r.?2r|a\/d|d\/a|flash|successive|dual.?slope|digital.?to.?analog|analog.?to.?digital
+5 :: PLA, PAL, ROM, CPLD and FPGA :: \bpla\b|\bpal\b|p?rom\b|cpld|fpga|programmable
+5 :: ASM charts and datapath :: \basm\b|algorithmic state|datapath|\balu\b
+
+[EPMTC301]
+only :: e[ap]mtc ?(301|04)|machine learning
+1 :: Vector spaces and subspaces :: vector space|subspace|span
+1 :: Basis, dimension and linear independence :: basis|bases|dimension|linear(ly)? (in)?dependen
+1 :: Linear transformations, kernel and range :: linear trans|linear map|kernel|null.?(space|ity)|range space|rank.?nullity
+1 :: Matrix of a transformation, change of basis :: matrix (of|representation|associated)|change of basis|transition matrix
+2 :: Inner product, norm and angle :: inner product|\bnorm\b|norms|angle between
+2 :: Gram-Schmidt and QR decomposition :: gram|orthonormal|\bqr\b
+2 :: Orthogonal projection :: projection|orthogonal comp|orthogonal (basis|vector|set)
+2 :: Eigenvalues and diagonalisation :: eigen|diagonali[sz]|characteristic (poly|eq)|cayley
+2 :: Quadratic forms and definite matrices :: quadratic form|definite|canonical form
+3 :: Singular value decomposition :: singular value|\bsvd\b
+3 :: Principal component analysis :: principal comp|\bpca\b|dimensionality red
+3 :: Polar decomposition :: polar
+3 :: Low-rank approximation, pseudo-inverse, least squares :: low.?rank|rank.{0,3}approx|pseudo.?inv|least.?square|cholesky
+4 :: Gradient and directional derivative :: directional|gradient (of|vector)|\bgrad\b
+4 :: Divergence and curl :: divergence|curl|solenoid|irrotation
+4 :: Jacobian, Hessian and Taylor series :: jacobian|hessian|taylor
+4 :: Green, Stokes and Gauss theorems :: green|stoke|gauss
+4 :: Line, surface and volume integrals :: line integral|surface integral|volume integral|work done|conservative
+4 :: Convex sets and functions :: convex
+5 :: Gradient descent and Newton methods :: descent|newton|step.?(size|length)|learning rate
+5 :: Lagrange multipliers and KKT conditions :: lagrang|kkt|kuhn|tucker|constrained|subject to
+5 :: Unconstrained maxima and minima :: maxima|minima|local (max|min)|saddle|stationary point|critical point|extrem
+5 :: Duality :: dual
+5 :: Support vector machines :: support vector|\bsvm\b|hyperplane|margin
+
+[EAEPC401]
+1 :: Learning types and ML workflow :: unsupervised|supervised|workflow|pipeline|types of (machine )?learning
+1 :: Confusion matrix, precision and recall :: confusion|precision|recall|specificity|f1|accuracy
+1 :: Overfitting and bias-variance :: over.?fit|under.?fit|bias|generali[sz]ation|regulari[sz]
+2 :: Linear and logistic regression :: regression|least.?square|gradient descent
+2 :: k-NN, naive Bayes and decision trees :: k.?nn|nearest|bayes|decision tree|entropy|information gain|random forest
+2 :: SVM and dimensionality reduction :: svm|support vector|\bpca\b|principal comp|dimensionality
+3 :: Search: hill climbing, best-first, A* :: hill.?climb|best.?first|\ba ?\*|heuristic|\bbfs|\bdfs|breadth|depth.?first|search
+3 :: Logic and knowledge representation :: predicate|proposition|knowledge rep|quantif|first.?order|inference|turing
+4 :: Clustering and anomaly detection :: cluster|k.?means|anomal
+4 :: Reinforcement learning :: reinforcement|reward|q.?learning
+4 :: Neural networks :: neural|perceptron|back.?prop|activation
+5 :: Designing an ML system for a real case :: spam|loan|fraud|design (an?|the) (ml|machine|system)|case study|cyber
+
+[EAEPC402]
+1 :: Git and version control :: \bgit|version control
+2 :: PCB design :: \bpcb|printed circuit|gerber|footprint
+2 :: 3D printing :: 3.?d print|additive
+3 :: Voltage regulators :: regulator
+3 :: Buck and boost converters :: buck|boost|dc.?dc
+4 :: Arduino, PWM and displays :: arduino|pwm|seven.?seg|7.?seg|microcontroller
+5 :: UART, I2C and SPI :: uart|i2c|\bspi\b|serial
+5 :: Bluetooth and wireless links :: bluetooth|ble\b|wi.?fi|zigbee|wireless
+
+[EAEPC403]
+1 :: Gradient, divergence and curl :: divergence|curl|gradient|stoke|coordinate
+1 :: Coulomb and Gauss laws, electric field :: coulomb|gauss|electric (field|flux)|line charge|point charge|surface charge|volume charge
+1 :: Laplace, Poisson and boundary conditions :: laplace|poisson|boundary|dielectric
+1 :: Magnetic fields: Biot-Savart and Ampere :: biot|ampere|magnetic (field|flux|vector)|inductance
+2 :: Maxwell equations and displacement current :: maxwell|displacement current|faraday|time.?varying|continuity
+2 :: Plane waves, skin depth and polarisation :: plane wave|skin depth|polari[sz]|wave equation|lossy|intrinsic impedance|propagat
+2 :: Poynting theorem :: poynting
+2 :: Reflection and refraction :: reflect|refract|incidence|brewster|snell
+3 :: Transmission lines, VSWR and Smith chart :: transmission line|characteristic impedance|vswr|\bswr|standing wave|smith|stub|quarter
+4 :: Waveguides, TE and TM modes :: wave.?guide|cut.?off|\bte\d|\btm\d|\bte (and|or|mode)|dominant mode
+5 :: Antennas: dipole, gain, directivity :: antenna|dipole|directivity|radiation|effective (area|aperture)|array|friis
+
+[EAEPC404]
+1 :: 8086 architecture and registers :: 8086|\bbiu|\beu\b|flag|register
+1 :: Memory segmentation and physical address :: segment|physical address|effective address
+1 :: Minimum and maximum mode, bus cycle :: (min|max)imum mode|bus (cycle|oper)|timing diagram
+1 :: Assembly programs and addressing modes :: assembly|addressing mode|write (a|an) .{0,20}program|directive|\balp\b|instruction
+2 :: Stack and interrupts :: stack|interrupt|subroutine
+2 :: 8255, 8259 and other interfacing chips :: 8255|8259|8253|8254|8251|8237|\bppi\b|interfac
+3 :: Instruction cycle and control unit :: instruction (cycle|format|code)|control unit|hardwired|micro.?program|fetch
+3 :: Assembler design :: assembler (is|design|pass)|two.?pass|(first|second) pass|pass.?(1|2|one|two)|symbol table
+4 :: Booth multiplication and computer arithmetic :: booth|multiplication|division|floating|arithmetic
+4 :: Pipelining and hazards :: pipelin|hazard|\brisc|\bcisc|parallel
+5 :: Cache and virtual memory :: cache|virtual mem|memory hier|mapping|paging|associative|locality
+5 :: DMA and I/O organisation :: \bdma\b|i\/o|input.?output
+
+[EAEPC405]
+1 :: Need for modulation and channel types :: need (for|of) modulation|channel|advantages of modulation
+1 :: Hilbert transform and distortionless transmission :: hilbert|distortion.?less|pre.?envelope|group delay
+2 :: AM, power and modulation index :: amplitude mod|\bam\b|modulation index|envelope
+2 :: DSB-SC, SSB and VSB :: dsb|\bssb|\bvsb|balanced mod|coherent|suppressed carrier|costas
+2 :: Superheterodyne receiver and FDM :: super.?het|image freq|\bfdm|multiplexing|intermediate freq
+3 :: FM and PM: bandwidth, Carson rule :: \bfm\b|frequency (mod|dev)|angle mod|\bpm\b|phase mod|carson|narrow.?band
+3 :: FM generation and detection :: armstrong|foster|discriminator|slope det|\bpll\b|varactor|indirect method
+4 :: Noise figure and noise temperature :: noise (figure|temp|factor)|friis|thermal noise|shot noise
+4 :: SNR in AM and FM receivers :: signal.?to.?noise|\bsnr|figure of merit|pre.?emph|de.?emph|threshold effect
+5 :: Sampling, PAM, PWM and PPM :: sampling|\bpam|\bpwm|\bppm|nyquist|alias
+5 :: PCM, delta modulation and line codes :: \bpcm|quanti[sz]|delta mod|line cod|manchester|\bnrz|\bami\b
+
+[EAEPC501]
+1 :: Entropy and mutual information :: entropy|mutual info|self.?info|information rate|memoryless
+1 :: Shannon-Fano and Huffman coding :: huffman|shannon.?fano|source cod
+1 :: Channel capacity :: channel capacity|shannon.{0,3}hartley|capacity
+2 :: Sampling: ideal, natural, flat-top :: sampling|flat.?top|nyquist rate|alias|aperture
+2 :: PCM and quantisation noise :: \bpcm|quanti[sz]|compand|\bsqnr
+2 :: Delta modulation and DPCM :: delta mod|dpcm|slope over|granular|adaptive delta|\badm\b
+2 :: Line coding :: line cod|\bnrz|\brz\b|manchester|\bami\b|bipolar
+3 :: ISI, Nyquist criterion and raised cosine :: inter.?symbol|\bisi\b|raised.?cos|pulse shap|nyquist (crit|pulse)
+3 :: Eye pattern and equalisation :: \beye\b|equali[sz]
+3 :: Matched filter and correlation receiver :: matched|correlat|optimum (rec|filter|det)|integrate and dump
+4 :: PSK, FSK, ASK, QPSK and MSK :: psk|\bfsk|\bask\b|\bmsk|\bqam|keying|constellation
+4 :: Bit error probability :: probability of error|error prob|bit error|\bber\b
+4 :: Signal space and Gram-Schmidt :: signal.?space|gram|orthonormal|basis func
+5 :: Linear block and Hamming codes :: block code|hamming|generator matrix|parity.?check|syndrome
+5 :: Cyclic codes :: cyclic|generator poly
+5 :: Convolutional codes and Viterbi :: convolutional|trellis|viterbi
+5 :: Spread spectrum :: spread.?spec|\bdsss|\bfhss|pn seq|processing gain|cdma
+
+[EAEPC502]
+1 :: DFT and its properties :: \bi?dft\b|discrete fourier|\bdtft
+1 :: FFT: DIT and DIF :: \bfft|decimation.?in|butterfly|\bdit\b|\bdif\b|radix
+1 :: Circular and linear convolution :: convol|overlap
+1 :: Z-transform :: z.?transform|region of conv|\broc\b
+2 :: FIR filter design with windows :: \bfir\b|window|hamming|hanning|blackman|kaiser|frequency sampling
+2 :: Linear phase and symmetry :: linear.?phase|symmetr|group delay
+3 :: Bilinear transformation and impulse invariance :: bilinear|impulse.?invarian|warping
+3 :: Butterworth and Chebyshev design :: butterworth|chebyshev|\biir\b|analog filter
+3 :: Direct, cascade and parallel structures :: direct.?form|cascade|parallel (form|reali)|lattice|reali[sz]|structure
+4 :: DSP processors and finite word length :: dsp proc|\btms|harvard|\bmac\b|word.?length|quanti[sz]|round.?off|limit cycle|architecture
+5 :: Decimation and interpolation :: decimat|interpolat|down.?sampl|up.?sampl|multi.?rate|sampling rate
+5 :: Polyphase and QMF filter banks :: polyphase|\bqmf|quadrature mirror|filter bank|sub.?band|noble
+
+[EAEPC503]
+1 :: Soft computing against hard computing :: hard comput|soft comput
+2 :: Fuzzy sets and membership functions :: membership|fuzzy set|alpha.?cut|crisp|fuzzy (union|inter|oper)
+2 :: Fuzzy relations, rules and inference :: fuzzy (rel|rule|infer)|mamdani|sugeno|max.?min|composition
+2 :: Defuzzification :: defuzz|centroid
+3 :: Genetic algorithm steps and operators :: genetic|crossover|mutation|roulette|chromosome|fitness|\bga\b
+4 :: Multi-objective optimisation and Pareto front :: multi.?obj|pareto|nsga|dominat|moea|vega
+5 :: Neurons, perceptron and activation functions :: neuron|perceptron|activation|mcculloch|sigmoid
+5 :: Backpropagation and training :: back.?prop|learning rule|training|hebb|delta rule|gradient
+5 :: Neuro-fuzzy and hybrid systems :: anfis|neuro.?fuzzy|hybrid
+
+[EAEPC504]
+1 :: Embedded system features and design metrics :: characteristic|design metric|\bnre\b|time.?to.?market|(features?|types?|classif|applications?|challenges?|definition|define) .{0,25}embedded system|embedded systems? (and|differ|from|versus|vs)
+1 :: Processor and IC technologies :: general.?purpose proc|\basip|\bgpp|\basic\b|full.?custom|semi.?custom|processor tech|fpga|productivity gap|single.?purpose
+2 :: Memory types and bus protocols :: \brom\b|sram|eeprom|flash|memory|bus prot|handshak|cache
+2 :: RISC, CISC and microcontroller types :: \brisc|\bcisc|harvard|von.?neu|8.?bit|microcontroller
+3 :: AVR registers and ports :: \bavr|atmega|\bport|\bddr|pointer reg
+3 :: I2C, SPI and UART :: \bi2c|\btwi\b|\bspi\b|u?s?art\b|serial
+3 :: Interrupts and ADC :: interrupt|\badc\b
+4 :: Timers and PWM :: timer|\bpwm|prescal|watchdog
+4 :: RTOS and task scheduling :: rtos|real.?time|schedul|rate.?monoton|\bedf\b|deadline|semaphore|deadlock|priority inver
+5 :: Low power, co-design and security :: low.?power|co.?design|co.?simul|partition|security|attack|sleep
+
+[EAEPE501]
+1 :: Numerical aperture, acceptance angle and V-number :: numerical aper|acceptance|v.?number|normali[sz]ed freq|critical angle|\bna\b|total internal
+1 :: Step-index, graded-index and single-mode fibre :: step.?index|graded|single.?mode|multi.?mode|mode field|refractive
+2 :: Attenuation and losses :: attenuat|loss|scatter|bending
+2 :: Dispersion :: dispers|pulse broad|bit.?rate
+2 :: Fibre non-linear effects :: non.?linear|raman|brillouin|four.?wave|self.?phase
+3 :: LED and laser sources :: \bled\b|laser|light.?emitting|population inv|fabry|heteroj|spontaneous|stimulated
+4 :: PIN and avalanche photodiodes :: photo.?d|\bpin\b|p.?i.?n|avalanche|\bapd\b|responsivity|quantum eff
+5 :: Optical amplifiers :: optical amp|\bedfa|\bsoa\b|amplifier
+5 :: WDM and link budget :: \bc?d?wdm|wavelength.?div|link (budget|design)|power budget|rise.?time|coupler
+
+[EAEPE502]
+1 :: Entropy and mutual information :: entropy|mutual info|self.?info
+1 :: Huffman, Lempel-Ziv and prefix codes :: huffman|lempel|prefix|kraft|uniquely|source cod
+2 :: Channel capacity and binary symmetric channel :: capacity|\bbsc\b|binary symm|shannon|channel
+3 :: Hypothesis tests and estimation :: hypothes|likelihood|\bmap\b|monte.?carlo|estimat|\bmle\b|gaussian mix
+4 :: Regression, SVM and neural networks :: regression|\bsvm|support vector|neural|activation|classif
+5 :: Classical ciphers and DES :: cipher|\bdes\b|affine|vigen|substitution|subkey|\baes\b
+5 :: RSA and key distribution :: \brsa\b|public.?key|key (dist|exch|gen)|secrecy|diffie
+
+[EAEPC601]
+1 :: Klystron, magnetron and TWT :: klystron|magnetron|\btwt|travell?ing.?wave tube|velocity mod
+1 :: Gunn, IMPATT and other solid-state sources :: gunn|impatt|tunnel diode|transferred|trapatt|\bpin diode
+2 :: S-parameters :: s.?param|scattering|\[?s\]? ?matrix|reciprocal
+2 :: Directional couplers, tees and circulators :: coupler|\btee\b|magic|circulator|isolator|hybrid|power divider|phase shifter|e.?plane|h.?plane
+2 :: Cavity resonators and waveguides :: resonator|cavity|wave.?guide|cut.?off
+3 :: Impedance matching: stubs and quarter-wave :: matching|stub|quarter|\bl.?(section|network)
+3 :: Smith chart, VSWR and reflection coefficient :: smith|vswr|\bswr|reflection coef|standing wave
+4 :: Microwave filter design :: filter|insertion loss|image param|richard|kuroda|low.?pass
+5 :: Microwave measurements and radar :: measure|radar|slotted|bolometer|power meter|spectrum anal
+5 :: Microwave amplifiers and stability :: amplifier|stability|noise fig|\bmmic|microstrip
+
+[EAEPC602]
+1 :: OSI and TCP/IP layers :: \bosi\b|tcp ?\/ ?ip|reference model|layered
+1 :: Hub, switch, router and other devices :: network devices|\bhub|switch(es)?\b|router|bridge|repeater|gateway
+1 :: Delay, throughput and bandwidth :: throughput|latency|propagation (delay|time)|transmission (delay|time)|bandwidth|round.?trip
+1 :: Ethernet and topologies :: ethernet|802\.|topolog|\blan\b
+2 :: CRC, checksum and Hamming code :: \bcrc|checksum|parity|hamming|error (det|corr)|cyclic red
+2 :: Sliding window: Go-Back-N and Selective Repeat :: go.?back|selective.?rep|sliding|stop.?and.?wait|\barq
+2 :: Framing and HDLC :: fram(e|ing)|hdlc|bit.?stuff|byte.?stuff|\bppp\b
+2 :: ALOHA and CSMA :: aloha|csma|multiple access|token|collision
+3 :: Circuit and packet switching, multiplexing :: circuit.?switch|packet.?switch|message.?switch|multiplex|virtual circuit|datagram
+4 :: IP addressing and subnetting :: subnet|ip(v[46])? ?(addr|head)|\bipv|cidr|class [abc]\b|\bnat\b|\bmask
+4 :: Routing algorithms :: routing|dijkstra|bellman|distance vector|link.?state|\bospf|\bbgp|\brip\b|shortest path
+5 :: TCP, UDP and congestion control :: \btcp\b|\budp|congestion|leaky|token bucket|handshak|transport layer|flow control
+5 :: DNS, HTTP, SMTP and other applications :: \bdns|\bhttp|\bsmtp|\bftp|\bdhcp|application layer|e.?mail|\bsnmp
+5 :: Network security :: security|cryptog|encrypt|firewall|\brsa\b|\bdes\b
+
+[EAEPC603]
+1 :: Transfer function, block diagram and signal flow graph :: transfer function|block diag|signal.?flow|mason|open.?loop|closed.?loop
+1 :: Modelling physical systems :: mechanical|servo|motor|analog(ous|y)|mathematical model|gear|tacho|synchro
+2 :: Time response and steady-state error :: steady.?state|overshoot|settling|rise time|damp|time response|natural freq|error (const|coeff)|transient
+2 :: Routh-Hurwitz stability :: routh|hurwitz|stability|stable
+2 :: Root locus :: root.?loc|breakaway|asymptot|centroid
+3 :: Bode plot :: bode|gain margin|phase margin
+3 :: Nyquist and polar plots :: nyquist|polar plot|encircle
+3 :: Compensators and PID controllers :: compensat|\bpid|controller|lead|\blag\b
+4 :: State-space models :: state.?(space|var|eq|trans|model)|controllab|observab
+
+[EAEPE22]
+1 :: 2G to 5G systems :: \b[2345]g\b|generation|cellular
+1 :: Fading, delay spread and Doppler :: fading|delay spread|doppler|coherence|rayleigh|rician|multi.?path
+3 :: Diversity, Alamouti and MIMO :: diversity|alamouti|space.?time|\bmimo
+3 :: BER over fading channels :: \bber\b|bit error|error prob
+3 :: NOMA and OFDM :: \bnoma|\bofdm
+4 :: Machine learning for wireless :: machine learn|neural|bayes|classif|\bsvm|\bcnn
+
+[EAEPE601]
+1 :: Sampling, resolution and pixel relations :: sampling|quanti[sz]|resolution|connectivity|adjacen|distance|pixel
+1 :: Histogram and grey-level changes :: histogram|gr[ae]y.?level|contrast|gamma
+1 :: Spatial filters and edge operators :: median|spatial filter|laplacian|sobel|prewitt|mask|sharpen|smooth|edge
+2 :: DFT, DCT and other transforms :: \bdft|\bdct|walsh|hadamard|\bkl\b|karhunen|fourier|haar|wavelet
+2 :: Frequency-domain and homomorphic filters :: homomorphic|frequency domain|butterworth|low.?pass|high.?pass
+3 :: Noise models and restoration :: restorat|noise|degrad|wiener|inverse filter
+3 :: Morphology :: erosion|dilation|morpholog|opening|closing
+3 :: Segmentation and thresholding :: segment|threshold|region (grow|split)|watershed|hough
+4 :: Compression :: compress|huffman|run.?length|jpeg|redundan
+5 :: Colour images and learning methods :: colou?r|\brgb|\bhsi|neural|\bcnn|classif|feature
+
+[EAEPE602]
+1 :: Neuron models and perceptron :: mcculloch|perceptron|biological neu|artificial neu|\bxor|linear(ly)? sep
+2 :: Backpropagation and activation functions :: back.?prop|activation|relu|sigmoid|softmax|chain rule
+2 :: Gradient descent, Adam and momentum :: gradient descent|\badam\b|momentum|optimi[sz]er|learning rate|\bsgd|rmsprop
+2 :: Batch normalisation :: batch.?norm|normali[sz]
+2 :: Dropout and regularisation :: dropout|dropconnect|regulari[sz]|over.?fit|early stop
+3 :: CNN layers and calculations :: convolution|\bcnn|pooling|stride|padding|kernel
+3 :: LeNet, AlexNet and other CNN models :: lenet|alexnet|\bvgg|resnet|inception|transfer learn
+4 :: RNN, LSTM and GRU :: \brnn|\blstm|\bgru\b|recurrent|vanishing|sequence
+5 :: Autoencoders and generative models :: auto.?encoder|\bgan\b|generative|\bvae|boltzmann
+5 :: Frameworks and applications :: tensorflow|keras|pytorch|speech|object det|recognition
+
+[EAEPE603]
+1 :: Types of optimisation problems :: classif|constrained|objective function|optimi[sz]ation problem|convex
+1 :: No free lunch theorem and metaheuristics :: free lunch|\bnfl|heuristic
+1 :: Gradient descent and SGD :: gradient|\bsgd|mini.?batch|saddle|learning rate
+2 :: Exploration, exploitation and local optima :: explor|exploit|local opti|global opti
+2 :: Simulated annealing :: anneal|temperature
+3 :: Genetic algorithm :: genetic|crossover|mutation|chromosome|roulette|\bga\b
+3 :: Ant colony optimisation :: ant.?colony|pheromone|\baco\b
+4 :: Particle swarm optimisation :: swarm|\bpso\b|inertia weight
+5 :: Multi-objective and constrained methods :: multi.?obj|pareto|penalty|nsga
+5 :: Hyperparameter tuning :: hyper.?param|tuning
+
+[EAEPE53]
+1 :: Image formation, radiometry and camera geometry :: radiomet|radiance|perspective|camera|image formation|human vis|calibrat
+1 :: Contrast and histogram methods :: histogram|contrast|log trans|enhance|affine|geometric trans
+2 :: Image transforms and spatial filters :: median|fourier|wavelet|\bdct|gabor|spatial filter|transform
+2 :: Segmentation :: segment|threshold|region
+3 :: Edge, corner and line detection :: canny|hough|corner|harris|edge|\bsift|\bhog
+3 :: Shape descriptors and splines :: descriptor|spline|contour|shape|boundary
+4 :: Classifiers and clustering :: regression|\blda\b|discriminant|classif|cluster|c.?means|\bknn|\bsvm|\bcnn|neural
+4 :: Motion, stereo and depth :: stereo|optical flow|motion|depth|epipolar|tracking
+
+[EAEPE57]
+1 :: IoT architecture and layers :: iot (arch|entit|proto)|\bosi\b|protocol stack|reference model
+1 :: Arduino, Raspberry Pi and microcontrollers :: arduino|raspberry|microcontroller|microprocessor|\bgpio
+1 :: Sensors and actuators :: sensor|actuator|transducer
+2 :: M2M communication :: \bm2m|machine.?to.?machine|interoperab
+2 :: 6LoWPAN, BLE, ZigBee and LPWAN :: 6lowpan|bluetooth|\bble\b|zigbee|lora|lpwan|wpan|802\.15|\brfid|wi.?fi|\bnfc
+3 :: CoAP and MQTT :: \bcoap|\bmqtt|publish|\bamqp|\bhttp
+4 :: Security and privacy :: secur|privacy|attack|authenti|encrypt
+5 :: Machine learning and data analytics :: machine learn|analytic|\bml\b|big data|predict
+5 :: Applications and case studies :: smart (home|cit|agri|farm|health)|case study|agricultur|health|cloud
+
+[EAEPE61]
+1 :: Agents and search :: agent|search|heuristic|\ba ?\*
+2 :: Logic and planning :: logic|planning|predicate|proposition|inference
+3 :: Probabilistic reasoning :: bayes|probabil|markov|uncertain|\bhmm
+4 :: Supervised and ensemble learning :: supervised|ensemble|boost|bagging|regression|classif|\bsvm|decision tree
+5 :: Deep and reinforcement learning :: deep|neural|reinforcement|\bcnn|\brnn|transformer|q.?learning|gradient
+
+[EAEPE66]
+1 :: Physiological and behavioural biometrics :: physiolog|behaviou?r
+1 :: Verification against identification :: verificat|identificat|enrol
+2 :: Iris, face and fingerprint recognition :: iris|\bface|facial|finger.?print|minutiae|retina
+2 :: FAR, FRR, EER and ROC :: \bfar\b|\bfrr\b|\beer\b|\broc\b|false (acc|rej|match)|performance
+2 :: Image enhancement :: enhanc|filter|restorat|pre.?process|histogram
+3 :: Palmprint, gait, voice, signature and DNA :: palm|gait|voice|speaker|signature|keystroke|\bdna|hand geom|\bear\b
+4 :: Multibiometrics, normalisation and fusion :: multi.?bio|multi.?modal|fusion|normali[sz]
+5 :: Spoofing, liveness and privacy :: spoof|liveness|attack|secur|privacy|template
+
+[EAEPE67]
+1 :: Decision making and decision support systems :: decision|\bdss
+1 :: BI architecture and analytics :: business intel|\bbi\b|analytics
+2 :: Data warehouse, ETL and schemas :: warehouse|\betl|star|snowflake|data mart|schema|metadata
+2 :: OLAP and OLTP :: \bolap|\boltp|drill|roll.?up|\bcube
+2 :: Dashboards and visualisation :: dashboard|visuali[sz]|\bkpi|scorecard|report
+3 :: Data mining and predictive models :: data mining|cluster|association|predict|neural|\bsvm|nearest|crisp|classif|regression
+3 :: Text, web and search analytics :: text (min|anal)|web|search engine|sentiment|social
+4 :: Linear programming and optimisation :: linear prog|optimi[sz]|simulat|objective function
+4 :: Knowledge management :: knowledge
+
+[CBCPE24]
+1 :: Biological and artificial neurons :: biological|mcculloch|artificial neu|characteristics of (ann|neural)
+1 :: Perceptron and linear separability :: perceptron|separab|\bxor|adaline|cover
+1 :: Activation functions :: activation|sigmoid|tanh|relu
+2 :: Backpropagation and feedforward networks :: back.?prop|feed.?forward|multi.?layer|chain rule|gradient
+2 :: Overfitting and vanishing gradient :: over.?fit|under.?fit|vanishing|regulari[sz]|dropout|hyper.?param
+3 :: Supervised, unsupervised and Hebbian learning :: supervised|hebb|competitive|learning rule
+3 :: RBF networks and SVM :: \brbf|radial|\bsvm|support vector|kernel
+3 :: Self-organising maps and associative memory :: self.?organi|\bsom\b|kohonen|hopfield|associative|\bbam\b
+4 :: CNN :: convolution|\bcnn|pooling
+5 :: RNN and LSTM :: recurrent|\brnn|\blstm|sequence
+5 :: Frameworks and applications :: tensorflow|keras|pytorch|speech|application|\bnlp
+
+[EAEPE51]
+1 :: Probability, covariance and Gaussian density :: covarian|gaussian|normal dist|conditional prob|correlation|multivariate
+2 :: Bayes decision rule and error :: bayes|posterior|minimum.?error|discriminant function|risk
+2 :: Maximum likelihood estimation :: likelihood|\bmle\b|parameter est|\bem\b
+3 :: PCA, LDA and LLE :: \bpca\b|principal|\blda\b|fisher|locally linear|\blle\b|dimensionality
+4 :: Linear classifiers and SVM :: \bsvm|support vector|linear class|perceptron|hyperplane|non.?linear class
+5 :: Clustering and k-NN :: cluster|k.?means|nearest|k.?nn|linkage
+5 :: Neural networks and autoencoders :: neural|auto.?encoder|\brnn|feed.?forward|\bhmm|hidden markov
+
+[EAEPE60]
+1 :: Fuzzy sets and membership functions :: membership|crisp|classical set|fuzzy set
+1 :: Support, core, alpha-cut and cardinality :: \bcore\b|support|cut\b|cardinal|normal(ity)?\b|convex
+1 :: Union, intersection and complement :: union|intersection|complement|bounded|de.?morgan|t.?norm
+2 :: Fuzzy relations and composition :: relation|composition|cartesian|max.?min|max.?prod
+2 :: Rules, linguistic variables and inference :: linguistic|rule|implication|inference|proposition|modus
+3 :: Mamdani and Sugeno systems :: mamdani|sugeno|\btsk
+3 :: Defuzzification :: defuzz|centroid|maxima|weighted average
+4 :: Fuzzy controller design :: controller|\bflc\b|anfis|neuro|design|washing|application
+
+[EAEPE63]
+1 :: 6G vision and network slicing :: \b6g|network of networks|slicing|zero.?touch|vision
+2 :: Terahertz and tactile internet :: tera.?hertz|\bthz|tactile|haptic
+2 :: Massive and cell-free MIMO :: massive|cell.?free|distributed mimo
+2 :: Energy harvesting :: harvest|energy
+3 :: Device-to-device communication :: \bd2d|device.?to.?device
+4 :: Machine learning for networks :: machine learn|\bml\b|\bai\b
+5 :: Beam management and intelligent surfaces :: beam|intelligent surf|\bris\b|holograph|mm.?wave|antenna
+5 :: Satellite and non-terrestrial networks :: satellite|\bleo\b|terrestrial|\bntn|\buav
+
+[EPDCE31]
+1 :: Robot anatomy, joints and degrees of freedom :: degrees? of freedom|\bdof|joint|manipulator|anatomy|end.?effector|classif
+2 :: Kinematics and transformations :: kinematic|denavit|\bd.?h\b|homogen|transformation|rotation|jacobian
+3 :: Sensors, vision and perception :: sensor|vision|percept|lidar|camera
+3 :: Path planning and localisation :: path|planning|\bslam|locali[sz]|navigat|\ba ?\*|potential field
+4 :: Control and actuators :: control|\bpid|actuator|drive|motor
+5 :: Learning methods for robots :: reinforcement|neural|machine learn|supervised|\bai\b|artificial intel|deep

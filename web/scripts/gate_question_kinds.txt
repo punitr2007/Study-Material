@@ -1,0 +1,128 @@
+# What GATE EC questions ask within a topic. Read by compile_gate_data.py.
+# Each line: topic slug :: what is asked :: pattern (regular expression, on the lower-case question and options).
+
+linear_algebra :: Eigenvalues and eigenvectors :: eigen|cayley|characteristic (eq|poly)|m\^\{?4|trace|singular
+linear_algebra :: Solutions of linear equations :: system of linear|linear equation|ax ?= ?b|infinitely many|solution exists
+linear_algebra :: Rank, dependence and basis :: rank|linearly (in)?dependent|basis|linear combination|span
+linear_algebra :: Determinant and matrix algebra :: det|determinant|inverse|transpose|identity matrix|column vector
+calculus :: Double, triple and volume integrals :: iint|\\int.{0,40}\\int|volume|region|dxd|triang|solid|int_d
+calculus :: Line integrals and vector fields :: line integral|contour|closed path|vector (field|function)|curl|irrotational|divergence|normal vector|surface
+calculus :: Maxima, minima and mean value :: minimum|maximum|minima|maxima|\[-2|inequalit
+calculus :: Partial and directional derivatives :: partial|directional|rate of (increase|change)|gradient
+calculus :: Taylor series, limits and convergence :: taylor|series|converge|limit|sum_
+differential_equations :: Second-order equations with constant coefficients :: d\^\{?2\}?y|second.?order|complementary|y''
+differential_equations :: First-order equations :: \\frac\{dy\}\{dx\}|first.?order|integrating factor|families of curves
+differential_equations :: Partial differential equations :: partial
+complex_variables :: Contour integrals and residues :: contour|residue|\\oint|closed (curve|path)|circle
+complex_variables :: Analytic functions :: analytic|cauchy|entire
+complex_variables :: Series and convergence :: series|converg
+probability_and_statistics :: Coins, dice and counting :: coin|dice|ball|toss|box|cards|seat|students
+probability_and_statistics :: Random variables, mean and variance :: random variable|variance|mean|expect|e\[|moment|distribut
+numerical_methods :: Newton-Raphson and Runge-Kutta :: newton|runge|euler|step.?size
+basics_of_network_analysis :: Find a voltage or current :: voltage|current
+basics_of_network_analysis :: Equivalent resistance :: equivalent|resistance (is|across|between)
+network_theorems :: Thevenin and Norton equivalents :: thevenin|norton
+network_theorems :: Maximum power transfer :: maximum power|maximi[sz]es the power
+network_theorems :: Reciprocity and superposition :: port|excitation|superposition|reciproc
+sinusoidal_steady_state :: Phasors, impedance and phase :: phasor|phase|impedance|locus|rms|voltmeter|v_|current
+sinusoidal_steady_state :: Resonance and quality factor :: resonan|quality factor
+sinusoidal_steady_state :: Average power :: average power|power factor|power delivered
+transient_analysis :: Value just after switching, or final value :: 0\^\{?\+|just after|steady.?state|long time|initial
+transient_analysis :: Time constant and response against time :: time constant|time taken|seconds|ms\b|will reach
+two_port_networks :: Z, Y, h and ABCD parameters :: parameter|\[z\]|matrix|abcd|admittance|transmission matrix
+two_port_networks :: S-parameters :: s.?parameter|s_\{11|scattering
+two_port_networks :: Maximum power through a two-port :: maximum power|power transfer
+basics_of_signals_and_systems :: Linearity, causality, stability :: linear|causal|stable|time.?invarian
+basics_of_signals_and_systems :: Period, energy and power :: period|energy|power
+lti_systems_continuous_and_discrete :: Convolution and impulse response :: impulse response|convol|h\[n\]|h\(t\)
+lti_systems_continuous_and_discrete :: Transfer function and difference equation :: transfer function|difference equation|pole
+lti_systems_continuous_and_discrete :: Which systems are LTI, causal or stable :: causal|linear|time.?invariant|definitely
+fourier_series :: Coefficients and symmetry :: coefficient|series|harmonic|symmetr|a_k|periodic
+fourier_transforms_frequency_response_and_correlation :: Transform properties and pairs :: fourier transform|x\(\\omega|x\(f
+fourier_transforms_frequency_response_and_correlation :: Energy, power and Parseval :: energy|power|int_\{?-.?\\infty
+fourier_transforms_frequency_response_and_correlation :: Filter output :: filter|passed|response|output
+sampling :: Nyquist rate :: nyquist|minimum sampling|sampling (rate|frequency)
+sampling :: Aliased output frequencies :: alias|output|sinusoid|filter
+dtfs_dtft_and_dft :: DFT, FFT and circular convolution :: dft|discrete fourier transform|fft|circular|point
+dtfs_dtft_and_dft :: DTFT and frequency response :: dtft|e\^\{?j|discrete.?time fourier
+z_transform :: Region of convergence, poles and zeros :: region of conv|roc|pole|zero
+laplace_transform :: Step response, forced response and stability :: step|response|stable|pole|laplace
+digital_filters :: FIR and IIR filters :: fir|iir|filter
+basic_semiconductor_physics :: Carrier concentration and doping :: concentration|dop|donor|acceptor|intrinsic|dopant
+basic_semiconductor_physics :: Fermi level and band diagrams :: fermi|energy band|band ?diagram|bandgap|band gap
+basic_semiconductor_physics :: Drift, diffusion, mobility and current :: drift|diffusion|mobility|current density|electric field|conductiv
+basic_semiconductor_physics :: Generation, recombination and light :: illuminat|light|lifetime|excess|wavelength|led\b|recombin
+pn_junction_diodes_and_special_diodes :: Built-in potential, depletion width, field :: built|depletion|contact potential|electric field|abrupt|capacit
+pn_junction_diodes_and_special_diodes :: Diode current and breakdown :: reverse saturation|breakdown|forward bias|i-v|ideality|current
+pn_junction_diodes_and_special_diodes :: Solar cells, LEDs and photodiodes :: solar|photo|led\b|light|illuminat
+bjt_and_fet_basics :: MOSFET current, threshold and resistance :: mosfet|nmos|threshold|channel|transconductance|m_\{?1
+bjt_and_fet_basics :: MOS capacitor and C-V curve :: mos capacitor|capacitor|c-v|oxide|inversion
+bjt_and_fet_basics :: BJT gain, regions and Early effect :: bjt|bipolar|base|early|collector|emitter
+diodes_applications :: Rectifiers and capacitor filters :: rectif|ripple|transformer|filter|average
+diodes_applications :: Clippers, clampers and output waveform :: output|waveform|transfer characteristic|clamp|clip|ideal diode|diodes
+diodes_applications :: Zener regulators :: zener|regulat|breakdown
+bjt_analysis :: Bias point: collector voltage and current :: v_\{?ce|collector|v_\{?be|dc |bias|switch
+bjt_analysis :: Small-signal gain :: small.?signal|gain|amplifier|approximation
+fet_and_mosfet_analysis :: Bias point and output voltage :: voltage|current|saturation|bias|threshold
+fet_and_mosfet_analysis :: Small-signal gain and impedance :: small.?signal|gain|impedance|pole|norton equivalent
+fet_and_mosfet_analysis :: Current mirrors and W/L ratios :: w ?/ ?l|\\frac\{w\}\{l\}|mirror|identical|\(w/l
+frequency_response_of_amplifier :: Miller effect and cut-off frequency :: miller|cut.?off|3 ?-?db|frequency
+feedback_amplifiers :: Which feedback type, input and output impedance :: feedback|impedance|trans(imped|conduct)
+operational_amplifiers :: Output voltage or current of an ideal op-amp circuit :: output voltage|v_\{?o|v_\{?out|current
+operational_amplifiers :: Closed-loop gain, finite gain and bandwidth :: gain|open.?loop|closed.?loop
+operational_amplifiers :: Active filters and cut-off frequency :: cut.?off|bode|3 ?-?db|filter|frequency
+operational_amplifiers :: Comparators, Schmitt trigger and oscillators :: saturation|threshold|schmitt|oscillat|zener|comparator
+multivibrators_and_555_timer :: Oscillation frequency and capacitor voltage :: frequency|capacitor voltage|oscillat
+number_systems :: Base conversion and complements :: base|complement|number system
+boolean_algebra :: K-map, SOP and POS minimisation :: map|minim|sop|pos|sum.{0,3}of|product|implicant|simplif|sigma|sum m|prod
+boolean_algebra :: Boolean expression of a gate network :: expression|equivalent|output
+logic_gates :: Function and delay of gate circuits :: circuit|gate|delay|nand|xor
+logic_families :: CMOS gate function :: circuit|logic function|functionality|implemented
+logic_families :: Noise margin and output levels :: noise margin|vout|threshold|pull
+combinational_circuits :: Multiplexer circuits :: multiplex|mux
+combinational_circuits :: Adders and propagation delay :: adder|carry|delay
+combinational_circuits :: Function of a given circuit :: expression|function|identify|output
+sequential_circuits :: Counters, state sequence and output frequency :: counter|sequence|state|frequency|count
+sequential_circuits :: Setup time, hold time and maximum clock :: propagation|set-?up|hold|maximum clock|violat|delay
+sequential_circuits :: Shift registers and latches :: shift|register|latch
+memories :: Address range and decoding :: address|decoder|byte|bit
+memories :: ROM and DRAM cells :: rom\b|dram|array
+adc_and_dac :: Resolution, step size and sampling rate :: resolution|bit|full.?scale|rate|sampling
+finite_state_machine_and_miscellaneous :: State diagrams and flip-flop count :: state|flip-?flop
+basics_of_control_systems_block_diagram_and_sfgs :: Reduce a block diagram or signal flow graph :: block diagram|signal flow|transfer function|y\(s\)
+time_response_analysis :: Steady-state error :: steady.?state error|ramp|error
+time_response_analysis :: Overshoot, damping and step response :: overshoot|damp|step|settling|response|decay
+stability_analysis :: Routh table and range of gain :: routh|range|stable|oscillat|value of k
+stability_analysis :: Number and place of roots :: root|zeros|half|polynomial
+root_locus :: Gain for a wanted pole, breakaway point :: root.?loc|break|pole|gain
+frequency_response_analysis :: Bode plot: slope, gain, transfer function :: bode|db
+frequency_response_analysis :: Nyquist plot and encirclements :: nyquist|encircl|half
+frequency_response_analysis :: Gain margin and phase margin :: margin|phase cross|gain cross
+compensators_and_controllers :: PD, PI and PID controllers :: proportional|controller|pid|k_\{?p|k_\{?d|attitude
+compensators_and_controllers :: Lead and lag compensators :: lag|lead|compensat
+state_space_analysis :: Transfer function from state equations :: transfer function|representation|output equation|realization
+state_space_analysis :: Solution, controllability and stability :: controllab|observab|stable|response|initial
+analog_communication_systems :: FM and PM: deviation and bandwidth :: fm|frequency.?modulat|phase.?modulat|deviation|instantaneous
+analog_communication_systems :: AM: modulation index and power :: amplitude.?modulat|modulation index|am |carrier|envelope|sideband
+analog_communication_systems :: Superheterodyne receiver and image frequency :: heterodyne|image|intermediate
+digital_communication_systems :: PCM, quantisation and bit rate :: pcm|quanti|bit rate|bits per|sampled
+digital_communication_systems :: Zero ISI, pulse shaping and bandwidth :: inter-?symbol|roll-?off|pulse|bandwidth|nyquist
+digital_communication_systems :: Error probability and detection :: error|detect|threshold|matched
+random_signals_and_noise :: Power spectral density and autocorrelation :: spectral density|autocorrelation|r_x|s_x|psd
+random_signals_and_noise :: Noise power, variance and SNR :: noise|variance|snr|power
+random_signals_and_noise :: Error rate of digital modulation :: bit error|qpsk|qam|symbol error|receiver|decision
+random_signals_and_noise :: Mean and distribution of random variables :: random variable|uniform|mean|expectation|probability
+information_theory_and_coding :: Entropy and mutual information :: entropy|mutual|information rate|source
+information_theory_and_coding :: Channel capacity :: capacity|awgn|shannon
+information_theory_and_coding :: Hamming, block and cyclic codes :: hamming|code ?word|generator|parity|\(7|code
+information_theory_and_coding :: Error probability of a channel :: binary symmetric|crossover|error probability|probability that|erroneous|transition
+basics_of_electromagnetics :: Electric field, flux and potential :: electric|charge|potential|capacitor|displacement
+basics_of_electromagnetics :: Magnetic field and force :: magnetic|force|solenoid|wire|trajectory
+basics_of_electromagnetics :: Divergence and curl :: divergence|curl|vector field|a_\{?\\rho
+uniform_plane_waves :: Polarisation :: polari[sz]
+uniform_plane_waves :: Wave number, reflection and skin depth :: propagat|skin|reflect|critical|incident|wavelength|attenuat|magnetic field
+transmission_lines :: Input impedance and matching :: input (end|impedance)|impedance seen|matching|matched|terminated|quarter|\\lambda
+transmission_lines :: Smith chart and reflection :: smith|reflect|standing wave|vswr
+transmission_lines :: Line constants and loss :: lossy|per unit|attenuat|line constant|propagation constant
+waveguides :: Cut-off frequency and modes :: cut.?off|mode|te_|tm_|te\b|phase velocity
+miscellaneous_topics :: Antennas, radar and optical fibres :: antenna|radar|friis|fib|power

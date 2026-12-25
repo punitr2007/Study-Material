@@ -66,10 +66,8 @@ log "Step 3: Compiling catalog.json..."
 python3 generate_catalog.py
 
 # ------------------------------------------------------------------------------
-# 4. Compile 5-year syllabus coverage & exam weightage analytics (Static rules)
+# 4. analytics.json comes from analyze_exam_papers.py, which needs tesseract. It is run on the workstation.
 # ------------------------------------------------------------------------------
-log "Step 4: Compiling analytics.json..."
-python3 analyze_syllabus_weightage.py
 
 # NOTE: LLM-based solution generation (generate_solutions.py) is intentionally
 # EXCLUDED from the phone worker. Solution generation runs on the host RTX 3050

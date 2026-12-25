@@ -53,9 +53,8 @@ jobs:
           python generate_catalog.py
           python build_drive_shards.py
 
-      - name: Generate Syllabus Coverage & Exam Weightage Analytics
-        run: |
-          python analyze_syllabus_weightage.py
+      # NOTE: analyze_exam_papers.py (topics asked in the papers) is not run here either.
+      # It reads scans with tesseract; run it locally after new papers arrive.
 
       # NOTE: generate_solutions.py is intentionally omitted here.
       # AI solution generation is strictly performed on the local GPU workstation

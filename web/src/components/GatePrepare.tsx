@@ -82,13 +82,13 @@ export const GatePrepare: React.FC<GatePrepareProps> = ({ catalog, onOpen, onSol
 
       <section className="panel">
         <h2>Topics that bring the most marks</h2>
-        <p className="panel-note">These {topics.length} topics made up {Math.round(topics.reduce((sum, t) => sum + t.marksAvg, 0))} of the 85 technical marks in an average paper from {from} to {to}.</p>
+        <p className="panel-note"><a href="#/analytics">Analytics</a> has every topic, year by year. These {topics.length} topics made up {Math.round(topics.reduce((sum, t) => sum + t.marksAvg, 0))} of the 85 technical marks in an average paper from {from} to {to}.</p>
         <ul className="rows">
           {topics.map((t) => (
             <li key={`${t.subjectSlug}/${t.slug}`}>
               <div>
                 <strong>{t.title}</strong>
-                <span>{t.subjectName}, {t.marksAvg.toFixed(1)} marks a paper</span>
+                <span>{t.subjectName}, {t.marksAvg.toFixed(1)} marks a paper{t.kinds.length > 0 && `. Mostly: ${t.kinds.slice(0, 2).map(([label]) => label).join('; ')}`}</span>
               </div>
               <div className="row-actions">
                 <button type="button" className="btn-quiet" aria-label={`Solve ${t.title}`} onClick={() => onSolve(t.subjectSlug, t.slug)}>Solve</button>

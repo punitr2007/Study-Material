@@ -1,409 +1,141 @@
 import React, { useState } from 'react';
-import {
-  BookOpen,
-  Award,
-  Flame,
-  CheckCircle2,
-  ChevronDown,
-  ChevronUp,
-  Target,
-  Sparkles,
-  TrendingUp,
-  Lightbulb,
-  FileCheck2,
-} from 'lucide-react';
+import type { CatalogData, CatalogDocument } from '../types/catalog';
+import type { AnalyticsData, Exam } from '../types/analytics';
+import { ENOUGH_PAPERS, EXAMS, countTopics, countUnits, groupByShare, type TopicCount } from '../lib/analytics';
 import { hueStyle, subjectHue } from '../lib/hues';
-import type { AnalyticsData, SubjectAnalytics } from '../types/analytics';
+import { GateAnalysis } from './GateAnalysis';
+import { SemesterPicker } from './SemesterPicker';
 
 interface AnalyticsViewProps {
-  analyticsData: AnalyticsData | null;
-  selectedSubjectId: string;
-  onSelectSubject: (subjectId: string) => void;
-  onOpenSolutionsForTopic?: (topic: string) => void;
+  data: AnalyticsData;
+  catalog: CatalogData;
+  /** 'ALL' or a subject id. */
+  subjectId: string;
+  onSelectSubject: (id: string) => void;
+  onPreview: (doc: CatalogDocument) => void;
+  onSolveGate: (subject: string, topic: string) => void;
 }
 
-export const AnalyticsView: React.FC<AnalyticsViewProps> = ({
-  analyticsData,
-  selectedSubjectId,
-  onSelectSubject,
-}) => {
-  const [expandedUnit, setExpandedUnit] = useState<number | null>(1);
-  const [activeYieldFilter, setActiveYieldFilter] = useState<string>('ALL');
-
-  if (!analyticsData || !analyticsData.subjects) {
-    return (
-      <div className="analytics-loading">
-        <div className="loading-spinner"></div>
-        <p>Loading syllabus coverage & exam weightage analytics...</p>
-      </div>
-    );
-  }
-
-  const subjectKeys = Object.keys(analyticsData.subjects);
-  if (subjectKeys.length === 0) {
-    return (
-      <div className="analytics-loading">
-        <p>No subject analytics available. Please run analysis sync.</p>
-      </div>
-    );
-  }
-
-  const activeSubjectKey =
-    selectedSubjectId && analyticsData.subjects[selectedSubjectId]
-      ? selectedSubjectId
-      : subjectKeys[0];
-  const subject: SubjectAnalytics =
-    analyticsData.subjects[activeSubjectKey] || analyticsData.subjects[subjectKeys[0]];
-
-  const getYieldBadgeClass = (category: string) => {
-    switch (category) {
-      case 'CRITICAL':
-        return 'yield-badge-critical';
-      case 'HIGH':
-        return 'yield-badge-high';
-      case 'MEDIUM':
-        return 'yield-badge-medium';
-      default:
-        return 'yield-badge-emerging';
-    }
-  };
-
-  const filteredTopics = (subject.topic_metrics || []).filter((topic) => {
-    if (activeYieldFilter === 'ALL') return true;
-    return topic.yield_category === activeYieldFilter;
-  });
-
+export const AnalyticsView: React.FC<AnalyticsViewProps> = ({ onSolveGate, ...semester }) => {
+  const [part, setPart] = useState<'semester' | 'gate'>('semester');
   return (
-    <div className="analytics-view-container">
-      {/* Header Banner */}
+    <div className="view">
       <header className="view-head">
         <div>
           <h1>Analytics</h1>
-          <p>How often each unit and topic appeared in past papers.</p>
+          <p>Which topics the papers ask, how often, and in what way.</p>
         </div>
+        <nav className="view-tabs" aria-label="Exam">
+          <button type="button" aria-current={part === 'semester' ? 'page' : undefined} onClick={() => setPart('semester')}>Semester exams</button>
+          <button type="button" aria-current={part === 'gate' ? 'page' : undefined} onClick={() => setPart('gate')}>GATE EC</button>
+        </nav>
       </header>
+      {part === 'gate' ? <GateAnalysis onSolve={onSolveGate} /> : <SemesterAnalysis {...semester} />}
+    </div>
+  );
+};
 
-      {/* Subject Switcher Tabs */}
-      <div className="analytics-subject-tabs-container">
-        <div className="analytics-subject-tabs">
-          {subjectKeys.map((key) => {
-            const s = analyticsData.subjects[key];
-            const isActive = key === activeSubjectKey;
-            return (
-              <button
-                key={key}
-                className={`analytics-tab-btn hue ${isActive ? 'active' : ''}`}
-                style={hueStyle(subjectHue(key))}
-                onClick={() => onSelectSubject(key)}
-              >
-                <span className="tab-code">{s.primary_code}</span>
-                <span className="tab-name">{s.name}</span>
-              </button>
-            );
-          })}
-        </div>
-      </div>
+const SemesterAnalysis: React.FC<Omit<AnalyticsViewProps, 'onSolveGate'>> = ({ data, catalog, subjectId, onSelectSubject, onPreview }) => {
+  const [exam, setExam] = useState<Exam | 'all'>('all');
+  const analysed = catalog.subjects.filter((s) => data.subjects[s.id]);
+  const chosen = analysed.find((s) => s.id === subjectId) ?? analysed[0];
+  if (!chosen) return <section className="panel"><p>No papers have been analysed yet.</p></section>;
 
-      {/* Subject Overview Card */}
-      <div className="subject-overview-card">
-        <div className="overview-header">
-          <div className="overview-header-left">
-            <div className="subject-code-tag-group">
-              <span className="code-pill primary">{subject.primary_code}</span>
-              <span className="code-pill">Structure: {subject.structure || '3-1-0'}</span>
-              <span className="code-pill">Credits: {subject.credits || 4}</span>
-            </div>
-            <h2 className="overview-title">{subject.name}</h2>
-            <div className="aliased-codes-line">
-              <strong>Applicable Exam Paper Codes:</strong>{' '}
-              {(subject.aliased_codes || []).join(', ')}
-            </div>
-          </div>
-          <div className="overview-stat-box">
-            <div className="stat-num">{(subject.topic_metrics || []).length}</div>
-            <div className="stat-label">High-Yield Exam Topics</div>
-            {subject.total_questions_indexed ? (
-              <div className="stat-sublabel">{subject.total_questions_indexed}+ Question Instances</div>
-            ) : null}
-          </div>
-        </div>
+  const subject = data.subjects[chosen.id];
+  const { total, topics } = countTopics(subject, exam);
+  const units = countUnits(subject);
+  const openPaper = (index: number) => {
+    const doc = catalog.documents.find((d) => d.relative_path === subject.papers[index].path);
+    if (doc) onPreview(doc);
+  };
+  const paperName = (index: number) => {
+    const { path, exam: kind, year } = subject.papers[index];
+    // The same exam exists for several branches, told apart by the course code in the file name.
+    return [EXAMS[kind], year, path.split('/').pop()!.match(/[A-Z]{5}\d{2,3}/)?.[0]].filter(Boolean).join(' ');
+  };
+  const groups = total >= ENOUGH_PAPERS ? groupByShare(topics) : [{ title: 'Topics asked', note: 'Too few papers to say which topics are core. Read this as a list of examples.', topics }];
 
-        {/* Course Outcomes */}
-        {(subject.course_outcomes || []).length > 0 && (
-          <div className="course-outcomes-section">
-            <h3 className="section-subheading">
-              <Target size={16} className="inline-icon" /> Course Learning Outcomes (COs)
-            </h3>
-            <div className="co-grid">
-              {subject.course_outcomes.map((co, idx) => (
-                <div key={idx} className="co-item">
-                  <CheckCircle2 size={15} className="co-check" />
-                  <span>{co}</span>
-                </div>
-              ))}
-            </div>
-          </div>
-        )}
-      </div>
-
-      {/* Weightage Comparison Grid */}
-      <div className="weightage-grid">
-        {/* Mid-Sem Weightage */}
-        <div className="weightage-card">
-          <div className="weightage-card-header">
-            <div className="weightage-title-group">
-              <TrendingUp size={18} className="text-accent" />
-              <h3>Mid-Semester Unit Weightage</h3>
-            </div>
-            <span className="weightage-badge midsem">Mid-Sem Target</span>
-          </div>
-          <p className="weightage-desc">
-            Primary focus on foundational units with extensive derivations, proofs, and standard analytical problems.
-          </p>
-          <div className="weightage-bars">
-            {Object.entries(subject.unit_weightage_midsem || {}).map(([unitName, percent]) => (
-              <div key={unitName} className="weightage-bar-item">
-                <div className="bar-label-row">
-                  <span className="bar-unit-name">{unitName}</span>
-                  <span className="bar-percent">{percent}%</span>
-                </div>
-                <div className="bar-track">
-                  <div
-                    className="bar-fill midsem-fill"
-                    style={{ width: `${percent}%` }}
-                  ></div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        {/* End-Sem Weightage */}
-        <div className="weightage-card">
-          <div className="weightage-card-header">
-            <div className="weightage-title-group">
-              <Award size={18} className="text-primary" />
-              <h3>End-Semester Unit Weightage</h3>
-            </div>
-            <span className="weightage-badge endsem">End-Sem Target</span>
-          </div>
-          <p className="weightage-desc">
-            Balanced distribution across all 5 syllabus units with comprehensive transform-domain and multi-stage designs.
-          </p>
-          <div className="weightage-bars">
-            {Object.entries(subject.unit_weightage_endsem || {}).map(([unitName, percent]) => (
-              <div key={unitName} className="weightage-bar-item">
-                <div className="bar-label-row">
-                  <span className="bar-unit-name">{unitName}</span>
-                  <span className="bar-percent">{percent}%</span>
-                </div>
-                <div className="bar-track">
-                  <div
-                    className="bar-fill endsem-fill"
-                    style={{ width: `${percent}%` }}
-                  ></div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
-
-      {/* Structured Exam Preparation Strategy */}
-      {subject.exam_strategy && (
-        <div className="strategy-focus-section">
-          <div className="strategy-focus-card midsem">
-            <div className="strategy-focus-header">
-              <Target size={18} className="text-accent" />
-              <h4>Mid-Semester Strategic Directive</h4>
-            </div>
-            <p className="strategy-focus-text">
-              {subject.exam_strategy.midsem_focus || 'Focus heavily on Unit 1 and Unit 2 definitions and numerical exercises.'}
-            </p>
-          </div>
-          <div className="strategy-focus-card endsem">
-            <div className="strategy-focus-header">
-              <Award size={18} className="text-primary" />
-              <h4>End-Semester Strategic Directive</h4>
-            </div>
-            <p className="strategy-focus-text">
-              {subject.exam_strategy.endsem_focus || 'Cover Units 3 to 5 thoroughly as advanced applications hold over 60% weight.'}
-            </p>
-          </div>
-        </div>
-      )}
-
-      {/* Topic Recurrence & Yield Breakdown */}
-      <div className="topic-analytics-section">
-        <div className="section-header-row">
-          <div>
-            <h2 className="section-title">
-              <Flame size={20} className="inline-icon text-danger" /> High-Yield Exam Topics
-            </h2>
-            <p className="section-desc">
-              Topics ranked by historical exam recurrence percentage and average mark allocation across 5 years of PYQs.
-            </p>
-          </div>
-
-          <div className="yield-filter-group">
-            {['ALL', 'CRITICAL', 'HIGH'].map((cat) => (
-              <button
-                key={cat}
-                className={`yield-filter-btn ${activeYieldFilter === cat ? 'active' : ''}`}
-                onClick={() => setActiveYieldFilter(cat)}
-              >
-                {cat === 'ALL' ? 'All Priorities' : `${cat} Only`}
-              </button>
-            ))}
-          </div>
-        </div>
-
-        <div className="topic-metrics-grid">
-          {filteredTopics.map((item, idx) => (
-            <div key={idx} className="topic-metric-card hue" style={hueStyle(subjectHue(String(item.unit)))}>
-              <div className="metric-header">
-                <span className="unit-pill">Unit {item.unit}</span>
-                <span className={`yield-badge ${getYieldBadgeClass(item.yield_category)}`}>
-                  {item.yield_category} PRIORITY
-                </span>
-              </div>
-
-              <h4 className="topic-name">{item.topic}</h4>
-
-              <div className="metric-stats-row">
-                <div className="recurrence-box">
-                  <span className="recurrence-val">{item.recurrence_rate}%</span>
-                  <span className="recurrence-lbl">Recurrence Rate</span>
-                </div>
-                <div className="marks-box">
-                  <span className="marks-val">~{item.avg_marks_per_exam}</span>
-                  <span className="marks-lbl">Avg Marks / Exam</span>
-                </div>
-              </div>
-
-              <div className="trend-tag">
-                <Sparkles size={13} className="inline-icon" /> {item.exam_frequency_trend}
-              </div>
-
-              {(item.core_concepts || []).length > 0 && (
-                <div className="core-concepts-section">
-                  <span className="concepts-title">Key Derivations & Concepts:</span>
-                  <div className="concept-tags">
-                    {item.core_concepts.map((concept, cIdx) => (
-                      <span key={cIdx} className="concept-tag">
-                        {concept}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              )}
-            </div>
+  return (
+    <div className="view hue" style={hueStyle(subjectHue(chosen.id))}>
+      <SemesterPicker subjects={analysed} value={subject.semester} onChange={(n) => onSelectSubject(analysed.find((s) => s.semester === n)!.id)} />
+      <div className="an-controls">
+        <label>
+          <span className="sr-only">Subject</span>
+          <select value={chosen.id} onChange={(e) => onSelectSubject(e.target.value)}>
+            {analysed.filter((s) => s.semester === subject.semester).map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}
+          </select>
+        </label>
+        <div className="view-tabs" role="group" aria-label="Which papers">
+          {(['all', 'mid', 'end'] as const).map((e) => (
+            <button key={e} type="button" aria-current={exam === e ? 'true' : undefined} onClick={() => setExam(e)}>{e === 'all' ? 'All papers' : EXAMS[e]}</button>
           ))}
         </div>
       </div>
 
-      {/* Official Syllabus Units Accordion */}
-      <div className="syllabus-units-section">
-        <div className="syllabus-section-header">
-          <div>
-            <h2 className="section-title">
-              <BookOpen size={20} className="inline-icon text-accent" /> Official Syllabus Units Breakdown
-            </h2>
-            <p className="section-desc">
-              Complete unit-wise topic lists synced directly from verified university syllabus specifications.
-            </p>
-          </div>
-          <button
-            className="expand-all-btn"
-            onClick={() => setExpandedUnit(expandedUnit === null ? 1 : null)}
-          >
-            {expandedUnit !== null ? 'Collapse All' : 'Expand Unit 1'}
-          </button>
-        </div>
+      <p className="panel-note">
+        Counted in {total} different {exam === 'all' ? '' : `${EXAMS[exam].toLowerCase()} `}{total === 1 ? 'paper' : 'papers'} of {subject.name} ({subject.code}).
+        {' '}A program read the scans, so a badly printed question can be missing. Open a topic to see the papers it was found in.
+      </p>
 
-        <div className="units-accordion">
-          {(subject.units || []).map((unit) => {
-            const isExpanded = expandedUnit === unit.unit_num;
-            return (
-              <div key={unit.unit_num} className="accordion-card">
-                <button
-                  className="accordion-header"
-                  onClick={() =>
-                    setExpandedUnit(isExpanded ? null : unit.unit_num)
-                  }
-                  aria-expanded={isExpanded}
-                >
-                  <div className="accordion-title-left">
-                    <span className="unit-number-tag">Unit {unit.unit_num}</span>
-                    <span className="accordion-unit-title">{unit.title}</span>
-                  </div>
-                  <div className="accordion-right-info">
-                    <span className="topics-count-badge">
-                      {(unit.topics || []).length} Syllabus Topics
-                    </span>
-                    {isExpanded ? <ChevronUp size={18} /> : <ChevronDown size={18} />}
-                  </div>
-                </button>
-
-                {isExpanded && (
-                  <div className="accordion-content">
-                    <ul className="syllabus-topic-list">
-                      {(unit.topics || []).map((t, tIdx) => (
-                        <li key={tIdx} className="syllabus-topic-item">
-                          <span className="topic-bullet">•</span>
-                          <span>{t}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
-              </div>
-            );
-          })}
-        </div>
-      </div>
-
-      {/* Exam Strategy & Recommended Textbooks */}
-      <div className="strategy-textbooks-grid">
-        {/* Strategy Notes */}
-        <div className="strategy-card">
-          <h3 className="sub-card-title">
-            <Lightbulb size={18} className="inline-icon text-accent" /> Preparation Guidelines & Insights
-          </h3>
-          <ul className="strategy-list">
-            {(subject.exam_strategy_notes || [
-              'Solve past 5 years papers repeatedly for 90%+ recurrence questions.',
-              'Derive all standard proofs and state initial assumptions clearly.',
-              'Cross-check final algebraic expressions against textbook examples.'
-            ]).map((note, nIdx) => (
-              <li key={nIdx} className="strategy-item">
-                <span className="strategy-number">{nIdx + 1}</span>
-                <span className="strategy-text">{note}</span>
-              </li>
-            ))}
+      {groups.map((g) => (
+        <section key={g.title} className="panel">
+          <h2>{g.title}</h2>
+          <p className="panel-note">{g.note}</p>
+          <ul className="an-topics">
+            {g.topics.map((t) => <SemesterTopic key={t.topic} topic={t} total={total} paperName={paperName} onOpen={openPaper} />)}
           </ul>
-        </div>
+        </section>
+      ))}
 
-        {/* Reference Textbooks */}
-        <div className="textbooks-card">
-          <h3 className="sub-card-title">
-            <FileCheck2 size={18} className="inline-icon text-primary" /> Prescribed Course Textbooks & Readings
-          </h3>
-          <div className="textbook-items">
-            {(subject.textbooks || []).map((tb, tbIdx) => (
-              <div key={tbIdx} className="textbook-item">
-                <div className="tb-icon-circle">
-                  <BookOpen size={15} />
-                </div>
-                <div className="tb-details">
-                  <span className="tb-title">{tb}</span>
-                  <span className="tb-role">Standard University Reference</span>
-                </div>
-              </div>
-            ))}
-          </div>
+      <section className="panel">
+        <h2>Units in each exam</h2>
+        <p className="panel-note">Papers with at least one question from the unit.</p>
+        <div className="table-scroll">
+          <table className="data-table">
+            <thead>
+              <tr>
+                <th scope="col">Unit</th>
+                <th scope="col" className="num">Mid-sem ({units.mid})</th>
+                <th scope="col" className="num">End-sem ({units.end})</th>
+              </tr>
+            </thead>
+            <tbody>
+              {units.units.map((u) => (
+                <tr key={u.unit}>
+                  <th scope="row">Unit {u.unit}</th>
+                  <td className="num">{u.mid} of {units.mid}</td>
+                  <td className="num">{u.end} of {units.end}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
-      </div>
+      </section>
     </div>
   );
 };
+
+const SemesterTopic: React.FC<{ topic: TopicCount; total: number; paperName: (i: number) => string; onOpen: (i: number) => void }> = ({ topic: t, total, paperName, onOpen }) => (
+  <TopicDetails title={t.topic} note={`Unit ${t.unit}${Object.keys(t.kinds).length > 0 ? `. ${Object.keys(t.kinds).slice(0, 2).join(', ')}` : ''}`} count={t.asked.length} total={total}>
+    {Object.keys(t.kinds).length > 0 && (
+      <p>How it is asked: {Object.entries(t.kinds).map(([kind, n]) => `${kind.toLowerCase()} (${n} ${n === 1 ? 'paper' : 'papers'})`).join(', ')}.</p>
+    )}
+    <div className="an-papers">
+      {t.asked.map((i) => <button key={i} type="button" className="btn-link" onClick={() => onOpen(i)}>{paperName(i)}</button>)}
+    </div>
+  </TopicDetails>
+);
+
+/** One topic with a bar for how many papers asked it. Opens to show the details. */
+export const TopicDetails: React.FC<{ title: string; note: string; count: number; total: number; hue?: number; children: React.ReactNode }> = ({ title, note, count, total, hue, children }) => (
+  <li className={hue === undefined ? undefined : 'hue'} style={hue === undefined ? undefined : hueStyle(hue)}>
+    <details>
+      <summary>
+        <span className="an-name"><strong>{title}</strong><span>{note}</span></span>
+        <span className="an-bar" aria-hidden="true"><span style={{ width: `${(count / total) * 100}%` }} /></span>
+        <span className="an-count">{count} of {total}<span className="sr-only"> papers</span></span>
+      </summary>
+      <div className="an-more">{children}</div>
+    </details>
+  </li>
+);

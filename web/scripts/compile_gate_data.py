@@ -89,6 +89,8 @@ NOT_IN_SYLLABUS = {
 }
 # Marks are averaged over this many of the latest years.
 RECENT_YEARS = 5
+# How often a topic returns, and what is asked in it, is counted from this year on.
+ANALYSIS_FROM = 2016
 
 
 def add_marks(subjects, questions):
@@ -112,6 +114,40 @@ def add_marks(subjects, questions):
             t['lastAsked'] = max(papers[q['tagYear']] for q in questions if all(q[k] == v for k, v in where.items()))
             t['inSyllabus'] = t['slug'] not in NOT_IN_SYLLABUS
     return [last - RECENT_YEARS + 1, last]
+
+
+def add_analysis(subjects, questions):
+    """Adds marks per year and question types to subjects, and to topics how many papers asked them and what for."""
+    kinds = {}
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'gate_question_kinds.txt'), encoding='utf-8') as f:
+        for line in f:
+            if line.strip() and not line.startswith('#'):
+                slug, label, pattern = line.strip().split(' :: ')
+                kinds.setdefault(slug, []).append((label, re.compile(pattern)))
+
+    year = lambda q: int(re.search(r'\d{4}', q['tagYear']).group())
+    counted = [q for q in questions if year(q) >= ANALYSIS_FROM]
+    papers = {q['tagYear']: year(q) for q in counted}
+    last = max(papers.values())
+    for s in subjects:
+        own = [q for q in counted if q['subjectSlug'] == s['slug']]
+        # A year with two or three papers counts with their average.
+        s['marksByYear'] = [
+            round(sum(q['marks'] for q in own if year(q) == y) / sum(v == y for v in papers.values()), 1)
+            for y in range(ANALYSIS_FROM, last + 1)
+        ]
+        s['recentTypes'] = {t: sum(q['type'] == t and year(q) > last - RECENT_YEARS for q in own) for t in ('MCQ', 'MSQ', 'NAT')}
+        for t in s['topics']:
+            asked = [q for q in own if q['topicSlug'] == t['slug']]
+            t['papersAsked'] = len({q['tagYear'] for q in asked})
+            t['recentQuestions'] = len(asked)
+            found = []
+            for label, pattern in kinds.get(t['slug'], []):
+                n = sum(bool(pattern.search(re.sub(r'<[^>]+>', ' ', ' '.join([q['text'], *q['options']])).lower())) for q in asked)
+                if n:
+                    found.append([label, n])
+            t['kinds'] = sorted(found, key=lambda k: -k[1])
+    return {"from": ANALYSIS_FROM, "to": last, "papers": len(papers)}
 
 
 def guide(slug, title, filename, description, category='Guides'):
@@ -363,6 +399,7 @@ def main():
         })
 
     marks_years = add_marks(subjects_meta, all_questions)
+    analysis = add_analysis(subjects_meta, all_questions)
 
     master_bank = {
         "title": "GATE EC (Electronics & Communication Engineering) Master PYQ Bank",
@@ -378,6 +415,7 @@ def main():
         },
         "subjects": subjects_meta,
         "marksYears": marks_years,
+        "analysis": analysis,
         "handbooks": HANDBOOKS,
         "questions": all_questions
     }
@@ -396,6 +434,7 @@ def main():
         },
         "subjects": subjects_meta,
         "marksYears": marks_years,
+        "analysis": analysis,
         "handbooks": HANDBOOKS
     }
 

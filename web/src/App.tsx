@@ -78,6 +78,7 @@ function AppContent() {
   const [selectedSubCategory, setSelectedSubCategory] = useState<string>('ALL');
   const [selectedYear, setSelectedYear] = useState<string>('ALL');
   const [activePreviewDoc, setActivePreviewDoc] = useState<CatalogDocument | null>(null);
+  const [gateStart, setGateStart] = useState<{ subject: string; topic: string }>();
   const [activeSolutionModal, setActiveSolutionModal] = useState<QuestionSolution | null>(null);
 
   const [isSyncModalOpen, setIsSyncModalOpen] = useState(false);
@@ -546,7 +547,7 @@ function AppContent() {
         )}
 
         {activeNavView === 'gate-ece' && (
-          <GateEceView onPreviewPdf={(url, title) => setActivePreviewDoc(fileAsDocument(url, title, 'GATE'))} />
+          <GateEceView start={gateStart} onPreviewPdf={(url, title) => setActivePreviewDoc(fileAsDocument(url, title, 'GATE'))} />
         )}
 
         {activeNavView === 'upload' && (
@@ -570,9 +571,15 @@ function AppContent() {
 
         {activeNavView === 'analytics' && (analyticsData ? (
           <AnalyticsView
-            analyticsData={analyticsData}
-            selectedSubjectId={selectedSubject === 'ALL' ? '01_Signals_and_Systems_EAEPC302' : selectedSubject}
-            onSelectSubject={(subId) => setSelectedSubject(subId)}
+            data={analyticsData}
+            catalog={catalog}
+            subjectId={selectedSubject}
+            onSelectSubject={setSelectedSubject}
+            onPreview={setActivePreviewDoc}
+            onSolveGate={(subject, topic) => {
+              setGateStart({ subject, topic });
+              navigate('gate-ece');
+            }}
           />
         ) : (
           <LoadState what="exam analytics" error="The analytics file is missing or damaged." onRetry={() => fetchAllData(true)} />

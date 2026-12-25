@@ -19,15 +19,17 @@ const TABS: { id: GateTab; label: string }[] = [
 ];
 
 interface GateEceViewProps {
+  /** Subject and topic to open for practice, when another page sent the student here. */
+  start?: { subject: string; topic: string };
   onPreviewPdf: (url: string, title: string) => void;
 }
 
-export const GateEceView: React.FC<GateEceViewProps> = ({ onPreviewPdf }) => {
+export const GateEceView: React.FC<GateEceViewProps> = ({ start, onPreviewPdf }) => {
   const { data: catalog, error, retry } = useJson<GateCatalog>('/gate_ece_catalog.json');
   const session = useQuizSession<GateQuestion>('gate');
   const [tab, setTab] = useState<GateTab>('practice');
-  const [subject, setSubject] = useState('ALL');
-  const [topic, setTopic] = useState('ALL');
+  const [subject, setSubject] = useState(start?.subject ?? 'ALL');
+  const [topic, setTopic] = useState(start?.topic ?? 'ALL');
   const [search, setSearch] = useState('');
 
   if (!catalog) return <LoadState what="the GATE catalog" error={error} onRetry={retry} />;
