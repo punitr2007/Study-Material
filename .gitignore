@@ -7,6 +7,7 @@ __pycache__/
 
 # Temporary sync caches & OCR temp files
 .bundle_cache/
+.paper_text/
 ocr_tmp*
 ocr_slice_tmp*
 *.png

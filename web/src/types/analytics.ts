@@ -1,46 +1,27 @@
-export interface TopicMetric {
+export type Exam = 'mid' | 'end';
+
+export interface AnalysedTopic {
   unit: number;
   topic: string;
-  recurrence_rate: number;
-  yield_category: 'CRITICAL' | 'HIGH' | 'MEDIUM' | 'EMERGING';
-  avg_marks_per_exam: number;
-  exam_frequency_trend: string;
-  core_concepts: string[];
-}
-
-export interface UnitDefinition {
-  unit_num: number;
-  title: string;
-  topics: string[];
+  /** Positions in SubjectAnalytics.papers. */
+  papers: number[];
+  /** How the questions are put, with the number of papers that put them so. */
+  kinds: Record<string, number>;
 }
 
 export interface SubjectAnalytics {
-  subject_id: string;
-  primary_code: string;
-  aliased_codes: string[];
   name: string;
-  structure: string;
-  credits: number;
-  course_outcomes: string[];
-  textbooks: string[];
-  units: UnitDefinition[];
-  unit_weightage_midsem: Record<string, number>;
-  unit_weightage_endsem: Record<string, number>;
-  topic_metrics: TopicMetric[];
-  exam_strategy?: {
-    midsem_focus?: string;
-    endsem_focus?: string;
-  };
-  exam_strategy_notes?: string[];
-  total_questions_indexed?: number;
+  code: string;
+  semester: number;
+  /** Files in the archive, copies and unreadable scans included. */
+  files: number;
+  /** Different papers that could be read, newest first. */
+  papers: { path: string; exam: Exam; year: string }[];
+  topics: AnalysedTopic[];
 }
 
+/** Written by analyze_exam_papers.py. */
 export interface AnalyticsData {
-  metadata: {
-    generated_at: string;
-    curator: string;
-    historical_data_span: string;
-    total_subjects: number;
-  };
+  generated: string;
   subjects: Record<string, SubjectAnalytics>;
 }

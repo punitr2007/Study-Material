@@ -32,7 +32,27 @@
           "pdfAnsUrl": "/gate_booklets/01_engineering_mathematics/linear_algebra_ans.pdf",
           "marksAvg": 2.8,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 14,
+          "recentQuestions": 24,
+          "kinds": [
+            [
+              "Eigenvalues and eigenvectors",
+              13
+            ],
+            [
+              "Rank, dependence and basis",
+              5
+            ],
+            [
+              "Determinant and matrix algebra",
+              5
+            ],
+            [
+              "Solutions of linear equations",
+              3
+            ]
+          ]
         },
         {
           "id": "calculus",
@@ -48,7 +68,31 @@
           "pdfAnsUrl": "/gate_booklets/01_engineering_mathematics/calculus_ans.pdf",
           "marksAvg": 4.4,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 14,
+          "recentQuestions": 46,
+          "kinds": [
+            [
+              "Double, triple and volume integrals",
+              14
+            ],
+            [
+              "Line integrals and vector fields",
+              10
+            ],
+            [
+              "Maxima, minima and mean value",
+              5
+            ],
+            [
+              "Partial and directional derivatives",
+              4
+            ],
+            [
+              "Taylor series, limits and convergence",
+              3
+            ]
+          ]
         },
         {
           "id": "differential_equations",
@@ -64,7 +108,23 @@
           "pdfAnsUrl": "/gate_booklets/01_engineering_mathematics/differential_equations_ans.pdf",
           "marksAvg": 1.2,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 11,
+          "recentQuestions": 14,
+          "kinds": [
+            [
+              "First-order equations",
+              8
+            ],
+            [
+              "Second-order equations with constant coefficients",
+              6
+            ],
+            [
+              "Partial differential equations",
+              2
+            ]
+          ]
         },
         {
           "id": "complex_variables",
@@ -80,7 +140,23 @@
           "pdfAnsUrl": "/gate_booklets/01_engineering_mathematics/complex_variables_ans.pdf",
           "marksAvg": 1.8,
           "lastAsked": 2025,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 10,
+          "recentQuestions": 15,
+          "kinds": [
+            [
+              "Contour integrals and residues",
+              10
+            ],
+            [
+              "Analytic functions",
+              2
+            ],
+            [
+              "Series and convergence",
+              2
+            ]
+          ]
         },
         {
           "id": "numerical_methods",
@@ -96,7 +172,15 @@
           "pdfAnsUrl": "/gate_booklets/01_engineering_mathematics/numerical_methods_ans.pdf",
           "marksAvg": 0.0,
           "lastAsked": 2018,
-          "inSyllabus": false
+          "inSyllabus": false,
+          "papersAsked": 4,
+          "recentQuestions": 4,
+          "kinds": [
+            [
+              "Newton-Raphson and Runge-Kutta",
+              3
+            ]
+          ]
         },
         {
           "id": "probability_and_statistics",
@@ -112,12 +196,42 @@
           "pdfAnsUrl": "/gate_booklets/01_engineering_mathematics/probability_and_statistics_ans.pdf",
           "marksAvg": 1.6,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 13,
+          "recentQuestions": 16,
+          "kinds": [
+            [
+              "Random variables, mean and variance",
+              9
+            ],
+            [
+              "Coins, dice and counting",
+              8
+            ]
+          ]
         }
       ],
       "marksAvg": 11.8,
       "marksMin": 9,
-      "marksMax": 15
+      "marksMax": 15,
+      "marksByYear": [
+        12.7,
+        14.0,
+        14.0,
+        13.0,
+        11.0,
+        11.0,
+        13.0,
+        15.0,
+        11.0,
+        11.0,
+        9.0
+      ],
+      "recentTypes": {
+        "MCQ": 24,
+        "MSQ": 8,
+        "NAT": 8
+      }
     },
     {
       "order": 2,
@@ -140,7 +254,19 @@
           "pdfAnsUrl": "/gate_booklets/02_network_theory/basics_of_network_analysis_ans.pdf",
           "marksAvg": 1.4,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 12,
+          "recentQuestions": 16,
+          "kinds": [
+            [
+              "Find a voltage or current",
+              13
+            ],
+            [
+              "Equivalent resistance",
+              1
+            ]
+          ]
         },
         {
           "id": "graph_theory_and_state_equations",
@@ -156,7 +282,10 @@
           "pdfAnsUrl": "/gate_booklets/02_network_theory/graph_theory_and_state_equations_ans.pdf",
           "marksAvg": 0.0,
           "lastAsked": 2008,
-          "inSyllabus": false
+          "inSyllabus": false,
+          "papersAsked": 0,
+          "recentQuestions": 0,
+          "kinds": []
         },
         {
           "id": "network_functions",
@@ -172,7 +301,10 @@
           "pdfAnsUrl": "/gate_booklets/02_network_theory/network_functions_ans.pdf",
           "marksAvg": 0.2,
           "lastAsked": 2023,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 1,
+          "recentQuestions": 1,
+          "kinds": []
         },
         {
           "id": "network_theorems",
@@ -188,7 +320,23 @@
           "pdfAnsUrl": "/gate_booklets/02_network_theory/network_theorems_ans.pdf",
           "marksAvg": 0.4,
           "lastAsked": 2024,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 6,
+          "recentQuestions": 6,
+          "kinds": [
+            [
+              "Maximum power transfer",
+              3
+            ],
+            [
+              "Thevenin and Norton equivalents",
+              2
+            ],
+            [
+              "Reciprocity and superposition",
+              1
+            ]
+          ]
         },
         {
           "id": "sinusoidal_steady_state",
@@ -204,7 +352,23 @@
           "pdfAnsUrl": "/gate_booklets/02_network_theory/sinusoidal_steady_state_ans.pdf",
           "marksAvg": 1.8,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 9,
+          "recentQuestions": 12,
+          "kinds": [
+            [
+              "Phasors, impedance and phase",
+              12
+            ],
+            [
+              "Resonance and quality factor",
+              2
+            ],
+            [
+              "Average power",
+              1
+            ]
+          ]
         },
         {
           "id": "transient_analysis",
@@ -220,7 +384,19 @@
           "pdfAnsUrl": "/gate_booklets/02_network_theory/transient_analysis_ans.pdf",
           "marksAvg": 1.2,
           "lastAsked": 2024,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 10,
+          "recentQuestions": 15,
+          "kinds": [
+            [
+              "Value just after switching, or final value",
+              10
+            ],
+            [
+              "Time constant and response against time",
+              6
+            ]
+          ]
         },
         {
           "id": "two_port_networks",
@@ -236,12 +412,46 @@
           "pdfAnsUrl": "/gate_booklets/02_network_theory/two_port_networks_ans.pdf",
           "marksAvg": 2.8,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 11,
+          "recentQuestions": 15,
+          "kinds": [
+            [
+              "Z, Y, h and ABCD parameters",
+              13
+            ],
+            [
+              "S-parameters",
+              2
+            ],
+            [
+              "Maximum power through a two-port",
+              2
+            ]
+          ]
         }
       ],
       "marksAvg": 7.8,
       "marksMin": 6,
-      "marksMax": 12
+      "marksMax": 12,
+      "marksByYear": [
+        7.3,
+        5.5,
+        7.0,
+        5.0,
+        7.0,
+        10.0,
+        8.0,
+        12.0,
+        6.0,
+        6.0,
+        7.0
+      ],
+      "recentTypes": {
+        "MCQ": 14,
+        "MSQ": 0,
+        "NAT": 12
+      }
     },
     {
       "order": 3,
@@ -264,7 +474,19 @@
           "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/basics_of_signals_and_systems_ans.pdf",
           "marksAvg": 1.6,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 8,
+          "recentQuestions": 10,
+          "kinds": [
+            [
+              "Period, energy and power",
+              5
+            ],
+            [
+              "Linearity, causality, stability",
+              3
+            ]
+          ]
         },
         {
           "id": "lti_systems_continuous_and_discrete",
@@ -280,7 +502,23 @@
           "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/lti_systems_continuous_and_discrete_ans.pdf",
           "marksAvg": 3.0,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 10,
+          "recentQuestions": 17,
+          "kinds": [
+            [
+              "Convolution and impulse response",
+              10
+            ],
+            [
+              "Which systems are LTI, causal or stable",
+              9
+            ],
+            [
+              "Transfer function and difference equation",
+              2
+            ]
+          ]
         },
         {
           "id": "fourier_series",
@@ -296,7 +534,15 @@
           "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/fourier_series_ans.pdf",
           "marksAvg": 0.8,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 4,
+          "recentQuestions": 5,
+          "kinds": [
+            [
+              "Coefficients and symmetry",
+              5
+            ]
+          ]
         },
         {
           "id": "fourier_transforms_frequency_response_and_correlation",
@@ -312,7 +558,23 @@
           "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/fourier_transforms_frequency_response_and_correlation_ans.pdf",
           "marksAvg": 2.0,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 12,
+          "recentQuestions": 14,
+          "kinds": [
+            [
+              "Energy, power and Parseval",
+              8
+            ],
+            [
+              "Transform properties and pairs",
+              4
+            ],
+            [
+              "Filter output",
+              4
+            ]
+          ]
         },
         {
           "id": "sampling",
@@ -328,7 +590,19 @@
           "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/sampling_ans.pdf",
           "marksAvg": 1.0,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 8,
+          "recentQuestions": 8,
+          "kinds": [
+            [
+              "Nyquist rate",
+              4
+            ],
+            [
+              "Aliased output frequencies",
+              4
+            ]
+          ]
         },
         {
           "id": "dtfs_dtft_and_dft",
@@ -344,7 +618,19 @@
           "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/dtfs_dtft_and_dft_ans.pdf",
           "marksAvg": 2.0,
           "lastAsked": 2025,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 13,
+          "recentQuestions": 17,
+          "kinds": [
+            [
+              "DFT, FFT and circular convolution",
+              8
+            ],
+            [
+              "DTFT and frequency response",
+              6
+            ]
+          ]
         },
         {
           "id": "z_transform",
@@ -360,7 +646,15 @@
           "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/z_transform_ans.pdf",
           "marksAvg": 0.0,
           "lastAsked": 2020,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 5,
+          "recentQuestions": 6,
+          "kinds": [
+            [
+              "Region of convergence, poles and zeros",
+              4
+            ]
+          ]
         },
         {
           "id": "laplace_transform",
@@ -376,7 +670,15 @@
           "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/laplace_transform_ans.pdf",
           "marksAvg": 0.2,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 6,
+          "recentQuestions": 8,
+          "kinds": [
+            [
+              "Step response, forced response and stability",
+              7
+            ]
+          ]
         },
         {
           "id": "digital_filters",
@@ -392,12 +694,38 @@
           "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/digital_filters_ans.pdf",
           "marksAvg": 0.0,
           "lastAsked": 2019,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 3,
+          "recentQuestions": 3,
+          "kinds": [
+            [
+              "FIR and IIR filters",
+              3
+            ]
+          ]
         }
       ],
       "marksAvg": 10.6,
       "marksMin": 6,
-      "marksMax": 16
+      "marksMax": 16,
+      "marksByYear": [
+        9.7,
+        10.5,
+        9.0,
+        9.0,
+        8.0,
+        8.0,
+        6.0,
+        16.0,
+        10.0,
+        7.0,
+        14.0
+      ],
+      "recentTypes": {
+        "MCQ": 23,
+        "MSQ": 6,
+        "NAT": 5
+      }
     },
     {
       "order": 4,
@@ -420,7 +748,27 @@
           "pdfAnsUrl": "/gate_booklets/04_electronic_devices/basic_semiconductor_physics_ans.pdf",
           "marksAvg": 5.2,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 9,
+          "recentQuestions": 26,
+          "kinds": [
+            [
+              "Carrier concentration and doping",
+              21
+            ],
+            [
+              "Drift, diffusion, mobility and current",
+              11
+            ],
+            [
+              "Fermi level and band diagrams",
+              9
+            ],
+            [
+              "Generation, recombination and light",
+              6
+            ]
+          ]
         },
         {
           "id": "pn_junction_diodes_and_special_diodes",
@@ -436,7 +784,23 @@
           "pdfAnsUrl": "/gate_booklets/04_electronic_devices/pn_junction_diodes_and_special_diodes_ans.pdf",
           "marksAvg": 1.4,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 13,
+          "recentQuestions": 26,
+          "kinds": [
+            [
+              "Built-in potential, depletion width, field",
+              13
+            ],
+            [
+              "Diode current and breakdown",
+              12
+            ],
+            [
+              "Solar cells, LEDs and photodiodes",
+              9
+            ]
+          ]
         },
         {
           "id": "bjt_and_fet_basics",
@@ -452,7 +816,23 @@
           "pdfAnsUrl": "/gate_booklets/04_electronic_devices/bjt_and_fet_basics_ans.pdf",
           "marksAvg": 1.8,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 12,
+          "recentQuestions": 26,
+          "kinds": [
+            [
+              "MOS capacitor and C-V curve",
+              13
+            ],
+            [
+              "MOSFET current, threshold and resistance",
+              12
+            ],
+            [
+              "BJT gain, regions and Early effect",
+              7
+            ]
+          ]
         },
         {
           "id": "ic_fabrication",
@@ -468,12 +848,33 @@
           "pdfAnsUrl": "/gate_booklets/04_electronic_devices/ic_fabrication_ans.pdf",
           "marksAvg": 0.0,
           "lastAsked": 2019,
-          "inSyllabus": false
+          "inSyllabus": false,
+          "papersAsked": 2,
+          "recentQuestions": 2,
+          "kinds": []
         }
       ],
       "marksAvg": 8.4,
       "marksMin": 6,
-      "marksMax": 12
+      "marksMax": 12,
+      "marksByYear": [
+        8.7,
+        9.5,
+        9.0,
+        11.0,
+        10.0,
+        9.0,
+        7.0,
+        6.0,
+        12.0,
+        8.0,
+        9.0
+      ],
+      "recentTypes": {
+        "MCQ": 10,
+        "MSQ": 6,
+        "NAT": 11
+      }
     },
     {
       "order": 5,
@@ -496,7 +897,23 @@
           "pdfAnsUrl": "/gate_booklets/05_analog_circuits/diodes_applications_ans.pdf",
           "marksAvg": 2.4,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 12,
+          "recentQuestions": 20,
+          "kinds": [
+            [
+              "Clippers, clampers and output waveform",
+              11
+            ],
+            [
+              "Zener regulators",
+              6
+            ],
+            [
+              "Rectifiers and capacitor filters",
+              3
+            ]
+          ]
         },
         {
           "id": "bjt_analysis",
@@ -512,7 +929,19 @@
           "pdfAnsUrl": "/gate_booklets/05_analog_circuits/bjt_analysis_ans.pdf",
           "marksAvg": 1.2,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 7,
+          "recentQuestions": 13,
+          "kinds": [
+            [
+              "Bias point: collector voltage and current",
+              10
+            ],
+            [
+              "Small-signal gain",
+              8
+            ]
+          ]
         },
         {
           "id": "fet_and_mosfet_analysis",
@@ -528,7 +957,23 @@
           "pdfAnsUrl": "/gate_booklets/05_analog_circuits/fet_and_mosfet_analysis_ans.pdf",
           "marksAvg": 3.0,
           "lastAsked": 2025,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 11,
+          "recentQuestions": 23,
+          "kinds": [
+            [
+              "Bias point and output voltage",
+              21
+            ],
+            [
+              "Small-signal gain and impedance",
+              8
+            ],
+            [
+              "Current mirrors and W/L ratios",
+              8
+            ]
+          ]
         },
         {
           "id": "frequency_response_of_amplifier",
@@ -544,7 +989,15 @@
           "pdfAnsUrl": "/gate_booklets/05_analog_circuits/frequency_response_of_amplifier_ans.pdf",
           "marksAvg": 0.4,
           "lastAsked": 2025,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 4,
+          "recentQuestions": 4,
+          "kinds": [
+            [
+              "Miller effect and cut-off frequency",
+              3
+            ]
+          ]
         },
         {
           "id": "feedback_amplifiers",
@@ -560,7 +1013,15 @@
           "pdfAnsUrl": "/gate_booklets/05_analog_circuits/feedback_amplifiers_ans.pdf",
           "marksAvg": 0.2,
           "lastAsked": 2023,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 3,
+          "recentQuestions": 3,
+          "kinds": [
+            [
+              "Which feedback type, input and output impedance",
+              3
+            ]
+          ]
         },
         {
           "id": "operational_amplifiers",
@@ -576,7 +1037,27 @@
           "pdfAnsUrl": "/gate_booklets/05_analog_circuits/operational_amplifiers_ans.pdf",
           "marksAvg": 3.0,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 13,
+          "recentQuestions": 27,
+          "kinds": [
+            [
+              "Output voltage or current of an ideal op-amp circuit",
+              15
+            ],
+            [
+              "Closed-loop gain, finite gain and bandwidth",
+              8
+            ],
+            [
+              "Comparators, Schmitt trigger and oscillators",
+              6
+            ],
+            [
+              "Active filters and cut-off frequency",
+              5
+            ]
+          ]
         },
         {
           "id": "oscillator_circuits",
@@ -592,7 +1073,10 @@
           "pdfAnsUrl": "/gate_booklets/05_analog_circuits/oscillator_circuits_ans.pdf",
           "marksAvg": 0.0,
           "lastAsked": 2016,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 1,
+          "recentQuestions": 1,
+          "kinds": []
         },
         {
           "id": "multivibrators_and_555_timer",
@@ -608,12 +1092,38 @@
           "pdfAnsUrl": "/gate_booklets/05_analog_circuits/multivibrators_and_555_timer_ans.pdf",
           "marksAvg": 0.4,
           "lastAsked": 2022,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 2,
+          "recentQuestions": 2,
+          "kinds": [
+            [
+              "Oscillation frequency and capacitor voltage",
+              2
+            ]
+          ]
         }
       ],
       "marksAvg": 10.6,
       "marksMin": 8,
-      "marksMax": 13
+      "marksMax": 13,
+      "marksByYear": [
+        9.7,
+        10.5,
+        11.0,
+        11.0,
+        13.0,
+        6.0,
+        13.0,
+        8.0,
+        10.0,
+        12.0,
+        10.0
+      ],
+      "recentTypes": {
+        "MCQ": 22,
+        "MSQ": 4,
+        "NAT": 8
+      }
     },
     {
       "order": 6,
@@ -636,7 +1146,15 @@
           "pdfAnsUrl": "/gate_booklets/06_digital_circuits/number_systems_ans.pdf",
           "marksAvg": 0.6,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 4,
+          "recentQuestions": 4,
+          "kinds": [
+            [
+              "Base conversion and complements",
+              4
+            ]
+          ]
         },
         {
           "id": "boolean_algebra",
@@ -652,7 +1170,19 @@
           "pdfAnsUrl": "/gate_booklets/06_digital_circuits/boolean_algebra_ans.pdf",
           "marksAvg": 1.4,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 7,
+          "recentQuestions": 8,
+          "kinds": [
+            [
+              "Boolean expression of a gate network",
+              6
+            ],
+            [
+              "K-map, SOP and POS minimisation",
+              5
+            ]
+          ]
         },
         {
           "id": "logic_gates",
@@ -668,7 +1198,15 @@
           "pdfAnsUrl": "/gate_booklets/06_digital_circuits/logic_gates_ans.pdf",
           "marksAvg": 0.8,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 5,
+          "recentQuestions": 5,
+          "kinds": [
+            [
+              "Function and delay of gate circuits",
+              5
+            ]
+          ]
         },
         {
           "id": "logic_families",
@@ -684,7 +1222,19 @@
           "pdfAnsUrl": "/gate_booklets/06_digital_circuits/logic_families_ans.pdf",
           "marksAvg": 0.2,
           "lastAsked": 2022,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 6,
+          "recentQuestions": 10,
+          "kinds": [
+            [
+              "CMOS gate function",
+              8
+            ],
+            [
+              "Noise margin and output levels",
+              4
+            ]
+          ]
         },
         {
           "id": "combinational_circuits",
@@ -700,7 +1250,23 @@
           "pdfAnsUrl": "/gate_booklets/06_digital_circuits/combinational_circuits_ans.pdf",
           "marksAvg": 1.4,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 11,
+          "recentQuestions": 13,
+          "kinds": [
+            [
+              "Function of a given circuit",
+              12
+            ],
+            [
+              "Multiplexer circuits",
+              7
+            ],
+            [
+              "Adders and propagation delay",
+              5
+            ]
+          ]
         },
         {
           "id": "sequential_circuits",
@@ -716,7 +1282,23 @@
           "pdfAnsUrl": "/gate_booklets/06_digital_circuits/sequential_circuits_ans.pdf",
           "marksAvg": 3.4,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 11,
+          "recentQuestions": 20,
+          "kinds": [
+            [
+              "Counters, state sequence and output frequency",
+              15
+            ],
+            [
+              "Setup time, hold time and maximum clock",
+              9
+            ],
+            [
+              "Shift registers and latches",
+              4
+            ]
+          ]
         },
         {
           "id": "memories",
@@ -732,7 +1314,19 @@
           "pdfAnsUrl": "/gate_booklets/06_digital_circuits/memories_ans.pdf",
           "marksAvg": 0.4,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 4,
+          "recentQuestions": 4,
+          "kinds": [
+            [
+              "Address range and decoding",
+              3
+            ],
+            [
+              "ROM and DRAM cells",
+              2
+            ]
+          ]
         },
         {
           "id": "adc_and_dac",
@@ -748,7 +1342,15 @@
           "pdfAnsUrl": "/gate_booklets/06_digital_circuits/adc_and_dac_ans.pdf",
           "marksAvg": 1.4,
           "lastAsked": 2025,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 6,
+          "recentQuestions": 7,
+          "kinds": [
+            [
+              "Resolution, step size and sampling rate",
+              6
+            ]
+          ]
         },
         {
           "id": "finite_state_machine_and_miscellaneous",
@@ -764,12 +1366,38 @@
           "pdfAnsUrl": "/gate_booklets/06_digital_circuits/finite_state_machine_and_miscellaneous_ans.pdf",
           "marksAvg": 0.0,
           "lastAsked": 2019,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 5,
+          "recentQuestions": 7,
+          "kinds": [
+            [
+              "State diagrams and flip-flop count",
+              7
+            ]
+          ]
         }
       ],
       "marksAvg": 9.6,
       "marksMin": 5,
-      "marksMax": 13
+      "marksMax": 13,
+      "marksByYear": [
+        6.7,
+        8.5,
+        11.0,
+        8.0,
+        8.0,
+        7.0,
+        11.0,
+        5.0,
+        10.0,
+        9.0,
+        13.0
+      ],
+      "recentTypes": {
+        "MCQ": 19,
+        "MSQ": 5,
+        "NAT": 7
+      }
     },
     {
       "order": 7,
@@ -792,7 +1420,15 @@
           "pdfAnsUrl": "/gate_booklets/07_control_systems/basics_of_control_systems_block_diagram_and_sfgs_ans.pdf",
           "marksAvg": 1.2,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 7,
+          "recentQuestions": 8,
+          "kinds": [
+            [
+              "Reduce a block diagram or signal flow graph",
+              8
+            ]
+          ]
         },
         {
           "id": "time_response_analysis",
@@ -808,7 +1444,19 @@
           "pdfAnsUrl": "/gate_booklets/07_control_systems/time_response_analysis_ans.pdf",
           "marksAvg": 1.6,
           "lastAsked": 2024,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 9,
+          "recentQuestions": 13,
+          "kinds": [
+            [
+              "Overshoot, damping and step response",
+              9
+            ],
+            [
+              "Steady-state error",
+              5
+            ]
+          ]
         },
         {
           "id": "stability_analysis",
@@ -824,7 +1472,19 @@
           "pdfAnsUrl": "/gate_booklets/07_control_systems/stability_analysis_ans.pdf",
           "marksAvg": 1.4,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 9,
+          "recentQuestions": 10,
+          "kinds": [
+            [
+              "Routh table and range of gain",
+              7
+            ],
+            [
+              "Number and place of roots",
+              4
+            ]
+          ]
         },
         {
           "id": "root_locus",
@@ -840,7 +1500,15 @@
           "pdfAnsUrl": "/gate_booklets/07_control_systems/root_locus_ans.pdf",
           "marksAvg": 0.8,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 7,
+          "recentQuestions": 7,
+          "kinds": [
+            [
+              "Gain for a wanted pole, breakaway point",
+              7
+            ]
+          ]
         },
         {
           "id": "frequency_response_analysis",
@@ -856,7 +1524,23 @@
           "pdfAnsUrl": "/gate_booklets/07_control_systems/frequency_response_analysis_ans.pdf",
           "marksAvg": 1.0,
           "lastAsked": 2025,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 12,
+          "recentQuestions": 17,
+          "kinds": [
+            [
+              "Bode plot: slope, gain, transfer function",
+              13
+            ],
+            [
+              "Nyquist plot and encirclements",
+              9
+            ],
+            [
+              "Gain margin and phase margin",
+              2
+            ]
+          ]
         },
         {
           "id": "compensators_and_controllers",
@@ -872,7 +1556,19 @@
           "pdfAnsUrl": "/gate_booklets/07_control_systems/compensators_and_controllers_ans.pdf",
           "marksAvg": 1.2,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 6,
+          "recentQuestions": 6,
+          "kinds": [
+            [
+              "PD, PI and PID controllers",
+              4
+            ],
+            [
+              "Lead and lag compensators",
+              3
+            ]
+          ]
         },
         {
           "id": "state_space_analysis",
@@ -888,12 +1584,42 @@
           "pdfAnsUrl": "/gate_booklets/07_control_systems/state_space_analysis_ans.pdf",
           "marksAvg": 0.8,
           "lastAsked": 2025,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 8,
+          "recentQuestions": 9,
+          "kinds": [
+            [
+              "Transfer function from state equations",
+              4
+            ],
+            [
+              "Solution, controllability and stability",
+              3
+            ]
+          ]
         }
       ],
       "marksAvg": 8.0,
       "marksMin": 7,
-      "marksMax": 10
+      "marksMax": 10,
+      "marksByYear": [
+        8.0,
+        9.0,
+        7.0,
+        9.0,
+        10.0,
+        6.0,
+        8.0,
+        7.0,
+        8.0,
+        10.0,
+        7.0
+      ],
+      "recentTypes": {
+        "MCQ": 19,
+        "MSQ": 2,
+        "NAT": 3
+      }
     },
     {
       "order": 8,
@@ -916,7 +1642,23 @@
           "pdfAnsUrl": "/gate_booklets/08_communication_systems/analog_communication_systems_ans.pdf",
           "marksAvg": 1.6,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 11,
+          "recentQuestions": 21,
+          "kinds": [
+            [
+              "AM: modulation index and power",
+              14
+            ],
+            [
+              "FM and PM: deviation and bandwidth",
+              7
+            ],
+            [
+              "Superheterodyne receiver and image frequency",
+              3
+            ]
+          ]
         },
         {
           "id": "digital_communication_systems",
@@ -932,7 +1674,23 @@
           "pdfAnsUrl": "/gate_booklets/08_communication_systems/digital_communication_systems_ans.pdf",
           "marksAvg": 1.2,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 11,
+          "recentQuestions": 21,
+          "kinds": [
+            [
+              "Zero ISI, pulse shaping and bandwidth",
+              10
+            ],
+            [
+              "Error probability and detection",
+              9
+            ],
+            [
+              "PCM, quantisation and bit rate",
+              7
+            ]
+          ]
         },
         {
           "id": "random_signals_and_noise",
@@ -948,7 +1706,27 @@
           "pdfAnsUrl": "/gate_booklets/08_communication_systems/random_signals_and_noise_ans.pdf",
           "marksAvg": 3.4,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 14,
+          "recentQuestions": 26,
+          "kinds": [
+            [
+              "Noise power, variance and SNR",
+              19
+            ],
+            [
+              "Mean and distribution of random variables",
+              15
+            ],
+            [
+              "Power spectral density and autocorrelation",
+              14
+            ],
+            [
+              "Error rate of digital modulation",
+              5
+            ]
+          ]
         },
         {
           "id": "information_theory_and_coding",
@@ -964,12 +1742,50 @@
           "pdfAnsUrl": "/gate_booklets/08_communication_systems/information_theory_and_coding_ans.pdf",
           "marksAvg": 4.2,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 14,
+          "recentQuestions": 26,
+          "kinds": [
+            [
+              "Hamming, block and cyclic codes",
+              10
+            ],
+            [
+              "Entropy and mutual information",
+              9
+            ],
+            [
+              "Error probability of a channel",
+              9
+            ],
+            [
+              "Channel capacity",
+              5
+            ]
+          ]
         }
       ],
       "marksAvg": 10.4,
       "marksMin": 6,
-      "marksMax": 13
+      "marksMax": 13,
+      "marksByYear": [
+        10.3,
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        15.0,
+        13.0,
+        6.0,
+        11.0,
+        12.0,
+        10.0
+      ],
+      "recentTypes": {
+        "MCQ": 13,
+        "MSQ": 6,
+        "NAT": 15
+      }
     },
     {
       "order": 9,
@@ -992,7 +1808,23 @@
           "pdfAnsUrl": "/gate_booklets/09_electromagnetics/basics_of_electromagnetics_ans.pdf",
           "marksAvg": 2.2,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 11,
+          "recentQuestions": 20,
+          "kinds": [
+            [
+              "Electric field, flux and potential",
+              14
+            ],
+            [
+              "Magnetic field and force",
+              5
+            ],
+            [
+              "Divergence and curl",
+              3
+            ]
+          ]
         },
         {
           "id": "uniform_plane_waves",
@@ -1008,7 +1840,19 @@
           "pdfAnsUrl": "/gate_booklets/09_electromagnetics/uniform_plane_waves_ans.pdf",
           "marksAvg": 1.2,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 10,
+          "recentQuestions": 12,
+          "kinds": [
+            [
+              "Wave number, reflection and skin depth",
+              8
+            ],
+            [
+              "Polarisation",
+              5
+            ]
+          ]
         },
         {
           "id": "transmission_lines",
@@ -1024,7 +1868,23 @@
           "pdfAnsUrl": "/gate_booklets/09_electromagnetics/transmission_lines_ans.pdf",
           "marksAvg": 2.4,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 11,
+          "recentQuestions": 17,
+          "kinds": [
+            [
+              "Input impedance and matching",
+              8
+            ],
+            [
+              "Smith chart and reflection",
+              7
+            ],
+            [
+              "Line constants and loss",
+              4
+            ]
+          ]
         },
         {
           "id": "waveguides",
@@ -1040,7 +1900,15 @@
           "pdfAnsUrl": "/gate_booklets/09_electromagnetics/waveguides_ans.pdf",
           "marksAvg": 0.6,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 7,
+          "recentQuestions": 11,
+          "kinds": [
+            [
+              "Cut-off frequency and modes",
+              10
+            ]
+          ]
         },
         {
           "id": "miscellaneous_topics",
@@ -1056,12 +1924,38 @@
           "pdfAnsUrl": "/gate_booklets/09_electromagnetics/miscellaneous_topics_ans.pdf",
           "marksAvg": 0.8,
           "lastAsked": 2026,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 6,
+          "recentQuestions": 6,
+          "kinds": [
+            [
+              "Antennas, radar and optical fibres",
+              4
+            ]
+          ]
         }
       ],
       "marksAvg": 7.2,
       "marksMin": 6,
-      "marksMax": 10
+      "marksMax": 10,
+      "marksByYear": [
+        8.3,
+        6.5,
+        8.0,
+        8.0,
+        4.0,
+        9.0,
+        6.0,
+        10.0,
+        6.0,
+        8.0,
+        6.0
+      ],
+      "recentTypes": {
+        "MCQ": 11,
+        "MSQ": 6,
+        "NAT": 6
+      }
     },
     {
       "order": 10,
@@ -1084,7 +1978,10 @@
           "pdfAnsUrl": "/gate_booklets/10_microprocessors/basics_of_8085_microprocessor_ans.pdf",
           "marksAvg": 0.0,
           "lastAsked": 2020,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 1,
+          "recentQuestions": 1,
+          "kinds": []
         },
         {
           "id": "instructions_of_8085_microprocessor",
@@ -1100,7 +1997,10 @@
           "pdfAnsUrl": "/gate_booklets/10_microprocessors/instructions_of_8085_microprocessor_ans.pdf",
           "marksAvg": 0.2,
           "lastAsked": 2024,
-          "inSyllabus": true
+          "inSyllabus": true,
+          "papersAsked": 5,
+          "recentQuestions": 5,
+          "kinds": []
         },
         {
           "id": "microprocessor_8085_programming",
@@ -1116,7 +2016,10 @@
           "pdfAnsUrl": "/gate_booklets/10_microprocessors/microprocessor_8085_programming_ans.pdf",
           "marksAvg": 0.0,
           "lastAsked": 2017,
-          "inSyllabus": false
+          "inSyllabus": false,
+          "papersAsked": 1,
+          "recentQuestions": 1,
+          "kinds": []
         },
         {
           "id": "microprocessor_8085_interrupts",
@@ -1132,7 +2035,10 @@
           "pdfAnsUrl": "/gate_booklets/10_microprocessors/microprocessor_8085_interrupts_ans.pdf",
           "marksAvg": 0.0,
           "lastAsked": 2009,
-          "inSyllabus": false
+          "inSyllabus": false,
+          "papersAsked": 0,
+          "recentQuestions": 0,
+          "kinds": []
         },
         {
           "id": "interfacing_and_peripheral_devices",
@@ -1148,18 +2054,44 @@
           "pdfAnsUrl": "/gate_booklets/10_microprocessors/interfacing_and_peripheral_devices_ans.pdf",
           "marksAvg": 0.0,
           "lastAsked": 2016,
-          "inSyllabus": false
+          "inSyllabus": false,
+          "papersAsked": 1,
+          "recentQuestions": 1,
+          "kinds": []
         }
       ],
       "marksAvg": 0.2,
       "marksMin": 0,
-      "marksMax": 1
+      "marksMax": 1,
+      "marksByYear": [
+        1.7,
+        1.5,
+        0.0,
+        0.0,
+        1.0,
+        2.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "recentTypes": {
+        "MCQ": 0,
+        "MSQ": 0,
+        "NAT": 1
+      }
     }
   ],
   "marksYears": [
     2022,
     2026
   ],
+  "analysis": {
+    "from": 2016,
+    "to": 2026,
+    "papers": 14
+  },
   "handbooks": [
     {
       "id": "gate-study-plan",
