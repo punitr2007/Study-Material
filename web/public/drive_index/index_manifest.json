@@ -1,14 +1,14 @@
 {
   "version": "2.1.0",
-  "generated_at": "2026-12-24T03:57:44.280693",
-  "total_documents": 947,
+  "generated_at": "2026-12-25T03:41:05.952188",
+  "total_documents": 1272,
   "semesters": {
     "sem1": 0,
     "sem2": 15,
-    "sem3": 913,
-    "sem4": 5,
-    "sem5": 8,
-    "sem6": 6,
+    "sem3": 996,
+    "sem4": 101,
+    "sem5": 91,
+    "sem6": 69,
     "sem7": 0,
     "sem8": 0,
     "general": 0
@@ -26,14 +26,24 @@
       "document_count": 4
     },
     {
+      "code": "CBCPE24",
+      "name": "Artificial Neural Network",
+      "aliases": [
+        "CBCPE24"
+      ],
+      "branch": "General Engineering",
+      "semester": "sem3",
+      "document_count": 7
+    },
+    {
       "code": "COMTC13",
       "name": "COMTC13 CAMTC13 CBMTC13 CDMTC13 CMMTC13",
       "aliases": [
         "CAMTC13",
-        "CDMTC13",
-        "CMMTC13",
+        "CBMTC13",
         "COMTC13",
-        "CBMTC13"
+        "CMMTC13",
+        "CDMTC13"
       ],
       "branch": "CSE (Computer Science & Engineering)",
       "semester": "sem3",
@@ -43,8 +53,8 @@
       "code": "COMTC305",
       "name": "COMTC305 CAMTC305 CMMTC305 CDMTC305 Probability and Statistics EndSem BTech CourseWork June2026",
       "aliases": [
-        "COMTC305",
         "CAMTC305",
+        "COMTC305",
         "CMMTC305"
       ],
       "branch": "CSE (Computer Science & Engineering)",
@@ -99,7 +109,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem4",
-      "document_count": 1
+      "document_count": 17
     },
     {
       "code": "EAEPC402",
@@ -109,7 +119,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem4",
-      "document_count": 1
+      "document_count": 7
     },
     {
       "code": "EAEPC403",
@@ -119,7 +129,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem4",
-      "document_count": 1
+      "document_count": 33
     },
     {
       "code": "EAEPC404",
@@ -129,7 +139,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem4",
-      "document_count": 1
+      "document_count": 27
     },
     {
       "code": "EAEPC405",
@@ -139,7 +149,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem4",
-      "document_count": 1
+      "document_count": 16
     },
     {
       "code": "EAEPC501",
@@ -149,7 +159,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem5",
-      "document_count": 1
+      "document_count": 26
     },
     {
       "code": "EAEPC502",
@@ -159,7 +169,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem5",
-      "document_count": 1
+      "document_count": 21
     },
     {
       "code": "EAEPC503",
@@ -169,7 +179,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem5",
-      "document_count": 1
+      "document_count": 8
     },
     {
       "code": "EAEPC504",
@@ -179,7 +189,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem5",
-      "document_count": 1
+      "document_count": 13
     },
     {
       "code": "EAEPC601",
@@ -189,7 +199,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem6",
-      "document_count": 1
+      "document_count": 15
     },
     {
       "code": "EAEPC602",
@@ -199,7 +209,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem6",
-      "document_count": 1
+      "document_count": 17
     },
     {
       "code": "EAEPC603",
@@ -209,7 +219,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem6",
-      "document_count": 1
+      "document_count": 10
     },
     {
       "code": "EAEPE22",
@@ -219,7 +229,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem3",
-      "document_count": 1
+      "document_count": 5
     },
     {
       "code": "EAEPE501",
@@ -229,7 +239,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem5",
-      "document_count": 1
+      "document_count": 12
     },
     {
       "code": "EAEPE502",
@@ -239,7 +249,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem5",
-      "document_count": 1
+      "document_count": 9
     },
     {
       "code": "EAEPE51",
@@ -249,7 +259,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem3",
-      "document_count": 1
+      "document_count": 5
     },
     {
       "code": "EAEPE53",
@@ -259,7 +269,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem3",
-      "document_count": 1
+      "document_count": 9
     },
     {
       "code": "EAEPE57",
@@ -269,7 +279,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem3",
-      "document_count": 1
+      "document_count": 22
     },
     {
       "code": "EAEPE60",
@@ -279,7 +289,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem3",
-      "document_count": 1
+      "document_count": 8
     },
     {
       "code": "EAEPE601",
@@ -289,7 +299,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem6",
-      "document_count": 1
+      "document_count": 7
     },
     {
       "code": "EAEPE602",
@@ -299,7 +309,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem6",
-      "document_count": 1
+      "document_count": 9
     },
     {
       "code": "EAEPE603",
@@ -309,7 +319,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem6",
-      "document_count": 1
+      "document_count": 11
     },
     {
       "code": "EAEPE61",
@@ -319,7 +329,17 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem3",
-      "document_count": 1
+      "document_count": 5
+    },
+    {
+      "code": "EAEPE63",
+      "name": "Communications Beyond 5G",
+      "aliases": [
+        "EAEPE63"
+      ],
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "semester": "sem3",
+      "document_count": 6
     },
     {
       "code": "EAEPE66",
@@ -329,7 +349,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem3",
-      "document_count": 1
+      "document_count": 8
     },
     {
       "code": "EAEPE67",
@@ -339,17 +359,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem3",
-      "document_count": 1
-    },
-    {
-      "code": "EAEPE68",
-      "name": "Communications Beyond 5G",
-      "aliases": [
-        "EAEPE68"
-      ],
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "semester": "sem3",
-      "document_count": 1
+      "document_count": 9
     },
     {
       "code": "ECAM",
@@ -359,7 +369,7 @@
       ],
       "branch": "ECE (Electronics & Communication)",
       "semester": "sem3",
-      "document_count": 3
+      "document_count": 8
     },
     {
       "code": "ECECC05",
@@ -396,9 +406,9 @@
       "code": "ECECC08",
       "name": "ECECC08,EIECC08,ICECC08",
       "aliases": [
+        "ECECC08",
         "EIECC08",
-        "ICECC08",
-        "ECECC08"
+        "ICECC08"
       ],
       "branch": "ECE (Electronics & Communication)",
       "semester": "sem3",
@@ -408,9 +418,9 @@
       "code": "ECECC302",
       "name": "ECECC302,VTECC302,EIECE302",
       "aliases": [
+        "ECECC302",
         "VTECC302",
-        "EIECE302",
-        "ECECC302"
+        "EIECE302"
       ],
       "branch": "ECE (Electronics & Communication)",
       "semester": "sem3",
@@ -421,9 +431,9 @@
       "name": "ECECC303,EIECC303,ECECC06,EIECC06,VTECC303",
       "aliases": [
         "EIECC303",
-        "ECECC303",
-        "VTECC303",
         "ECECC06",
+        "VTECC303",
+        "ECECC303",
         "EIECC06"
       ],
       "branch": "ECE (Electronics & Communication)",
@@ -434,8 +444,8 @@
       "code": "ECECC304",
       "name": "ECECC304,EIECC304",
       "aliases": [
-        "ECECC304",
-        "EIECC304"
+        "EIECC304",
+        "ECECC304"
       ],
       "branch": "ECE (Electronics & Communication)",
       "semester": "sem3",
@@ -447,8 +457,8 @@
       "aliases": [
         "VTECC305",
         "EIECC305",
-        "ICECC305",
-        "ECECC305"
+        "ECECC305",
+        "ICECC305"
       ],
       "branch": "ECE (Electronics & Communication)",
       "semester": "sem3",
@@ -485,14 +495,14 @@
       "document_count": 4
     },
     {
-      "code": "EPDCE",
+      "code": "EPDCE31",
       "name": "AI in Robotics",
       "aliases": [
-        "EPDCE"
+        "EPDCE31"
       ],
       "branch": "General Engineering",
       "semester": "sem3",
-      "document_count": 1
+      "document_count": 5
     },
     {
       "code": "EPMTC301",
@@ -527,8 +537,8 @@
       "code": "ITMTC301",
       "name": "ITMTC301,INMTC301,EIMTC301",
       "aliases": [
-        "EIMTC301",
         "ITMTC301",
+        "EIMTC301",
         "INMTC301"
       ],
       "branch": "Information Technology",

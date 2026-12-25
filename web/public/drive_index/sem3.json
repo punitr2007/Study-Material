@@ -1,7 +1,7 @@
 {
   "semester": "sem3",
-  "total_documents": 913,
-  "generated_at": "2026-12-24T03:57:44.267323",
+  "total_documents": 996,
+  "generated_at": "2026-12-25T03:41:05.934307",
   "documents": [
     {
       "id": "1EAfeFyb0ypi15Y-RHCrSa5Gxwz74R5b2",
@@ -116,9 +116,9 @@
       "filename": "ECECC302,VTECC302,EIECE302.pdf",
       "subject_code": "ECECC302",
       "code_aliases": [
+        "ECECC302",
         "VTECC302",
-        "EIECE302",
-        "ECECC302"
+        "EIECE302"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -260,11 +260,11 @@
       "filename": "ECECC302-VTECC302-EIECC302-ECECC05-EIECC05.pdf",
       "subject_code": "ECECC302",
       "code_aliases": [
-        "EIECC302",
+        "ECECC302",
         "VTECC302",
-        "EIECC05",
+        "EIECC302",
         "ECECC05",
-        "ECECC302"
+        "EIECC05"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -338,9 +338,9 @@
       "filename": "ECECC302-EIECC302-VTECC302.pdf",
       "subject_code": "ECECC302",
       "code_aliases": [
-        "EIECC302",
+        "ECECC302",
         "VTECC302",
-        "ECECC302"
+        "EIECC302"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -460,10 +460,10 @@
       "subject_code": "COMTC13",
       "code_aliases": [
         "CAMTC13",
-        "CDMTC13",
-        "CMMTC13",
+        "CBMTC13",
         "COMTC13",
-        "CBMTC13"
+        "CMMTC13",
+        "CDMTC13"
       ],
       "semester": "sem3",
       "branch": "CSE (Computer Science & Engineering)",
@@ -497,9 +497,9 @@
       "subject_code": "COMTC13",
       "code_aliases": [
         "CAMTC13",
-        "COMTC13",
         "CMMTC13",
-        "CDMTC13"
+        "CDMTC13",
+        "COMTC13"
       ],
       "semester": "sem3",
       "branch": "CSE (Computer Science & Engineering)",
@@ -516,9 +516,9 @@
       "subject_code": "ECECC303",
       "code_aliases": [
         "EIECC303",
-        "ECECC303",
-        "VTECC303",
         "ECECC06",
+        "VTECC303",
+        "ECECC303",
         "EIECC06"
       ],
       "semester": "sem3",
@@ -535,10 +535,10 @@
       "filename": "ECECC303,EIECC303,ECECC06,EIECC06.pdf",
       "subject_code": "ECECC303",
       "code_aliases": [
-        "EIECC303",
-        "EIECC06",
         "ECECC303",
-        "ECECC06"
+        "EIECC303",
+        "ECECC06",
+        "EIECC06"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -758,9 +758,9 @@
       "subject_code": "ECECC303",
       "code_aliases": [
         "EIECC303",
-        "ECECC303",
-        "VTECC303",
         "ECECC06",
+        "VTECC303",
+        "ECECC303",
         "EIECC06"
       ],
       "semester": "sem3",
@@ -777,8 +777,8 @@
       "filename": "INECC305-ITECC305-INECC06-ITECC06.pdf",
       "subject_code": "INECC305",
       "code_aliases": [
-        "INECC06",
         "ITECC06",
+        "INECC06",
         "ITECC305",
         "INECC305"
       ],
@@ -812,8 +812,8 @@
       "filename": "COMTC305-CAMTC305-CMMTC305-CDMTC305_Probability-and-Statistics_EndSem_BTech-CourseWork_June2026.pdf",
       "subject_code": "COMTC305",
       "code_aliases": [
-        "COMTC305",
         "CAMTC305",
+        "COMTC305",
         "CMMTC305"
       ],
       "semester": "sem3",
@@ -923,9 +923,9 @@
       "filename": "ECECC303-EIECC303-VTEC303.pdf",
       "subject_code": "ECECC303",
       "code_aliases": [
+        "ECECC303",
         "EIECC303",
-        "VTEC303",
-        "ECECC303"
+        "VTEC303"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -941,9 +941,9 @@
       "filename": "ECECC303-EIECC303-VTECC303.pdf",
       "subject_code": "ECECC303",
       "code_aliases": [
-        "EIECC303",
+        "ECECC303",
         "VTECC303",
-        "ECECC303"
+        "EIECC303"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -1020,8 +1020,8 @@
       "filename": "ECECC304,EIECC304.pdf",
       "subject_code": "ECECC304",
       "code_aliases": [
-        "ECECC304",
-        "EIECC304"
+        "EIECC304",
+        "ECECC304"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -1196,8 +1196,8 @@
       "filename": "ECECC304-EIECC304.pdf",
       "subject_code": "ECECC304",
       "code_aliases": [
-        "ECECC304",
-        "EIECC304"
+        "EIECC304",
+        "ECECC304"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -1276,8 +1276,8 @@
       "filename": "ECECC304-EIECC07.pdf",
       "subject_code": "ECECC304",
       "code_aliases": [
-        "ECECC304",
-        "EIECC07"
+        "EIECC07",
+        "ECECC304"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -1293,9 +1293,9 @@
       "filename": "ECECC08,EIECC08,ICECC08.pdf",
       "subject_code": "ECECC08",
       "code_aliases": [
+        "ECECC08",
         "EIECC08",
-        "ICECC08",
-        "ECECC08"
+        "ICECC08"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -1313,8 +1313,8 @@
       "code_aliases": [
         "VTECC305",
         "EIECC305",
-        "ICECC305",
-        "ECECC305"
+        "ECECC305",
+        "ICECC305"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -1484,9 +1484,9 @@
       "filename": "ECECC08-EIECC08-ICECC08.pdf",
       "subject_code": "ECECC08",
       "code_aliases": [
+        "ECECC08",
         "EIECC08",
-        "ICECC08",
-        "ECECC08"
+        "ICECC08"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -1504,8 +1504,8 @@
       "code_aliases": [
         "VTECC305",
         "EIECC305",
-        "ICECC305",
-        "ECECC305"
+        "ECECC305",
+        "ICECC305"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -1761,8 +1761,8 @@
       "filename": "ITMTC301,INMTC301,EIMTC301.pdf",
       "subject_code": "ITMTC301",
       "code_aliases": [
-        "EIMTC301",
         "ITMTC301",
+        "EIMTC301",
         "INMTC301"
       ],
       "semester": "sem3",
@@ -1907,8 +1907,8 @@
       "filename": "ITMTC301-INMTC301-ITMTC301-EIMTC301.pdf",
       "subject_code": "ITMTC301",
       "code_aliases": [
-        "EIMTC301",
         "ITMTC301",
+        "EIMTC301",
         "INMTC301"
       ],
       "semester": "sem3",
@@ -14158,7 +14158,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/06_NPTEL_Developing_Soft_Skills_and_Personality_NPTEL109104107/downloaded_notes/Week_08_Summary_Notes_Presentation_Skills_and_Integrity.pdf"
     },
     {
-      "id": "SEM4_784",
+      "id": "SEM4_879",
       "title": "Semester 4 overview",
       "filename": "README.md",
       "subject_code": "SEM4",
@@ -14174,7 +14174,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/README.md"
     },
     {
-      "id": "SEM5_791",
+      "id": "SEM5_969",
       "title": "Semester 5 overview",
       "filename": "README.md",
       "subject_code": "SEM5",
@@ -14190,9 +14190,25 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/README.md"
     },
     {
-      "id": "EAEPE22_795",
+      "id": "EAEPE22_1012",
       "title": "Syllabus: Wireless Comm with ML",
-      "filename": "EAEPE22_Wireless_Comm_with_ML.md",
+      "filename": "SYLLABUS.md",
+      "subject_code": "EAEPE22",
+      "code_aliases": [
+        "EAEPE22"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE22_Wireless_Comm_with_ML/SYLLABUS.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE22_Wireless_Comm_with_ML/SYLLABUS.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE22_Wireless_Comm_with_ML/SYLLABUS.md"
+    },
+    {
+      "id": "EAEPE22_1013",
+      "title": "EAEPE22 Question Paper Header",
+      "filename": "EAEPE22_Question_Paper_Header.jpg",
       "subject_code": "EAEPE22",
       "code_aliases": [
         "EAEPE22"
@@ -14201,12 +14217,60 @@
       "branch": "ECAM (Electronics & Communication with AI)",
       "category": "PYQ",
       "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE22_Wireless_Comm_with_ML.md",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE22_Wireless_Comm_with_ML.md",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE22_Wireless_Comm_with_ML.md"
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE22_Wireless_Comm_with_ML/Syllabus/EAEPE22_Question_Paper_Header.jpg",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE22_Wireless_Comm_with_ML/Syllabus/EAEPE22_Question_Paper_Header.jpg",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE22_Wireless_Comm_with_ML/Syllabus/EAEPE22_Question_Paper_Header.jpg"
     },
     {
-      "id": "SEM6_799",
+      "id": "EAEPE22_1014",
+      "title": "EAEPE22 Study Syllabus Unofficial",
+      "filename": "EAEPE22_Study_Syllabus_Unofficial.pdf",
+      "subject_code": "EAEPE22",
+      "code_aliases": [
+        "EAEPE22"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE22_Wireless_Comm_with_ML/Syllabus/EAEPE22_Study_Syllabus_Unofficial.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE22_Wireless_Comm_with_ML/Syllabus/EAEPE22_Study_Syllabus_Unofficial.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE22_Wireless_Comm_with_ML/Syllabus/EAEPE22_Study_Syllabus_Unofficial.pdf"
+    },
+    {
+      "id": "EAEPE22_1015",
+      "title": "2025 End Semester EAEPE22",
+      "filename": "2025_End_Semester_EAEPE22.pdf",
+      "subject_code": "EAEPE22",
+      "code_aliases": [
+        "EAEPE22"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE22_Wireless_Comm_with_ML/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPE22.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE22_Wireless_Comm_with_ML/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPE22.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE22_Wireless_Comm_with_ML/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPE22.pdf"
+    },
+    {
+      "id": "EAEPE22_1016",
+      "title": "2025 Mid Semester EAEPE22",
+      "filename": "2025_Mid_Semester_EAEPE22.pdf",
+      "subject_code": "EAEPE22",
+      "code_aliases": [
+        "EAEPE22"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE22_Wireless_Comm_with_ML/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE22.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE22_Wireless_Comm_with_ML/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE22.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE22_Wireless_Comm_with_ML/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE22.pdf"
+    },
+    {
+      "id": "SEM6_1044",
       "title": "Semester 6 overview",
       "filename": "README.md",
       "subject_code": "SEM6",
@@ -14222,9 +14286,25 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/README.md"
     },
     {
-      "id": "EAEPE53_800",
+      "id": "EAEPE53_1045",
       "title": "Syllabus: Computer Vision",
-      "filename": "EAEPE53_Computer_Vision.md",
+      "filename": "SYLLABUS.md",
+      "subject_code": "EAEPE53",
+      "code_aliases": [
+        "EAEPE53"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/SYLLABUS.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/SYLLABUS.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/SYLLABUS.md"
+    },
+    {
+      "id": "EAEPE53_1046",
+      "title": "EAEPE53 Question Paper Header",
+      "filename": "EAEPE53_Question_Paper_Header.jpg",
       "subject_code": "EAEPE53",
       "code_aliases": [
         "EAEPE53"
@@ -14233,14 +14313,142 @@
       "branch": "ECAM (Electronics & Communication with AI)",
       "category": "PYQ",
       "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision.md",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision.md",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision.md"
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/Syllabus/EAEPE53_Question_Paper_Header.jpg",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/Syllabus/EAEPE53_Question_Paper_Header.jpg",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/Syllabus/EAEPE53_Question_Paper_Header.jpg"
     },
     {
-      "id": "EAEPE57_801",
+      "id": "EAEPE53_1047",
+      "title": "EAEPE53 Study Syllabus Unofficial",
+      "filename": "EAEPE53_Study_Syllabus_Unofficial.pdf",
+      "subject_code": "EAEPE53",
+      "code_aliases": [
+        "EAEPE53"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/Syllabus/EAEPE53_Study_Syllabus_Unofficial.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/Syllabus/EAEPE53_Study_Syllabus_Unofficial.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/Syllabus/EAEPE53_Study_Syllabus_Unofficial.pdf"
+    },
+    {
+      "id": "EAEPE53_1048",
+      "title": "2023 End Semester EAEPE53",
+      "filename": "2023_End_Semester_EAEPE53.pdf",
+      "subject_code": "EAEPE53",
+      "code_aliases": [
+        "EAEPE53"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2023",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/downloaded_pyqs/End_Semester/2023_End_Semester_EAEPE53.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/downloaded_pyqs/End_Semester/2023_End_Semester_EAEPE53.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/downloaded_pyqs/End_Semester/2023_End_Semester_EAEPE53.pdf"
+    },
+    {
+      "id": "EAEPE53_1049",
+      "title": "2024 End Semester EAEPE53",
+      "filename": "2024_End_Semester_EAEPE53.pdf",
+      "subject_code": "EAEPE53",
+      "code_aliases": [
+        "EAEPE53"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE53.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE53.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE53.pdf"
+    },
+    {
+      "id": "EAEPE53_1050",
+      "title": "2025 End Semester EAEPE53",
+      "filename": "2025_End_Semester_EAEPE53.pdf",
+      "subject_code": "EAEPE53",
+      "code_aliases": [
+        "EAEPE53"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPE53.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPE53.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPE53.pdf"
+    },
+    {
+      "id": "EAEPE53_1051",
+      "title": "2023 Mid Semester EAEPE53",
+      "filename": "2023_Mid_Semester_EAEPE53.pdf",
+      "subject_code": "EAEPE53",
+      "code_aliases": [
+        "EAEPE53"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2023",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_EAEPE53.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_EAEPE53.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_EAEPE53.pdf"
+    },
+    {
+      "id": "EAEPE53_1052",
+      "title": "2024 Mid Semester EAEPE53",
+      "filename": "2024_Mid_Semester_EAEPE53.pdf",
+      "subject_code": "EAEPE53",
+      "code_aliases": [
+        "EAEPE53"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPE53.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPE53.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPE53.pdf"
+    },
+    {
+      "id": "EAEPE53_1053",
+      "title": "2025 Mid Semester EAEPE53",
+      "filename": "2025_Mid_Semester_EAEPE53.pdf",
+      "subject_code": "EAEPE53",
+      "code_aliases": [
+        "EAEPE53"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE53.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE53.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE53.pdf"
+    },
+    {
+      "id": "EAEPE57_1054",
       "title": "Syllabus: Internet of Things",
-      "filename": "EAEPE57_Internet_of_Things.md",
+      "filename": "SYLLABUS.md",
+      "subject_code": "EAEPE57",
+      "code_aliases": [
+        "EAEPE57"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/SYLLABUS.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/SYLLABUS.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/SYLLABUS.md"
+    },
+    {
+      "id": "EAEPE57_1055",
+      "title": "EAEPE57 Question Paper Header",
+      "filename": "EAEPE57_Question_Paper_Header.jpg",
       "subject_code": "EAEPE57",
       "code_aliases": [
         "EAEPE57"
@@ -14249,14 +14457,350 @@
       "branch": "ECAM (Electronics & Communication with AI)",
       "category": "PYQ",
       "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things.md",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things.md",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things.md"
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/Syllabus/EAEPE57_Question_Paper_Header.jpg",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/Syllabus/EAEPE57_Question_Paper_Header.jpg",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/Syllabus/EAEPE57_Question_Paper_Header.jpg"
     },
     {
-      "id": "EAEPE61_802",
+      "id": "EAEPE57_1056",
+      "title": "EAEPE57 Study Syllabus Unofficial",
+      "filename": "EAEPE57_Study_Syllabus_Unofficial.pdf",
+      "subject_code": "EAEPE57",
+      "code_aliases": [
+        "EAEPE57"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/Syllabus/EAEPE57_Study_Syllabus_Unofficial.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/Syllabus/EAEPE57_Study_Syllabus_Unofficial.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/Syllabus/EAEPE57_Study_Syllabus_Unofficial.pdf"
+    },
+    {
+      "id": "EAEPE57_1057",
+      "title": "End Sem Important Questions",
+      "filename": "End_Sem_Important_Questions.pdf",
+      "subject_code": "EAEPE57",
+      "code_aliases": [
+        "EAEPE57"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/End_Sem_Important_Questions.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/End_Sem_Important_Questions.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/End_Sem_Important_Questions.pdf"
+    },
+    {
+      "id": "EAEPE57_1058",
+      "title": "Internet of Things Units 1 to 5",
+      "filename": "Internet_of_Things_Units_1_to_5.pdf",
+      "subject_code": "EAEPE57",
+      "code_aliases": [
+        "EAEPE57"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/Internet_of_Things_Units_1_to_5.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/Internet_of_Things_Units_1_to_5.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/Internet_of_Things_Units_1_to_5.pdf"
+    },
+    {
+      "id": "EAEPE57_1059",
+      "title": "IoT Handwritten Notes",
+      "filename": "IoT_Handwritten_Notes.pdf",
+      "subject_code": "EAEPE57",
+      "code_aliases": [
+        "EAEPE57"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Notes",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Handwritten_Notes.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Handwritten_Notes.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Handwritten_Notes.pdf"
+    },
+    {
+      "id": "EAEPE57_1060",
+      "title": "IoT Handwritten Notes 2",
+      "filename": "IoT_Handwritten_Notes_2.pdf",
+      "subject_code": "EAEPE57",
+      "code_aliases": [
+        "EAEPE57"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Notes",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Handwritten_Notes_2.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Handwritten_Notes_2.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Handwritten_Notes_2.pdf"
+    },
+    {
+      "id": "EAEPE57_1061",
+      "title": "IoT Lecture 02 Introduction",
+      "filename": "IoT_Lecture_02_Introduction.pdf",
+      "subject_code": "EAEPE57",
+      "code_aliases": [
+        "EAEPE57"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Lecture_02_Introduction.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Lecture_02_Introduction.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Lecture_02_Introduction.pdf"
+    },
+    {
+      "id": "EAEPE57_1062",
+      "title": "IoT Lecture 08 Architectures Standards",
+      "filename": "IoT_Lecture_08_Architectures_Standards.pdf",
+      "subject_code": "EAEPE57",
+      "code_aliases": [
+        "EAEPE57"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Lecture_08_Architectures_Standards.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Lecture_08_Architectures_Standards.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Lecture_08_Architectures_Standards.pdf"
+    },
+    {
+      "id": "EAEPE57_1063",
+      "title": "IoT Lecture 14 MQTT",
+      "filename": "IoT_Lecture_14_MQTT.pdf",
+      "subject_code": "EAEPE57",
+      "code_aliases": [
+        "EAEPE57"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Lecture_14_MQTT.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Lecture_14_MQTT.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Lecture_14_MQTT.pdf"
+    },
+    {
+      "id": "EAEPE57_1064",
+      "title": "IoT Lecture 15 CoAP",
+      "filename": "IoT_Lecture_15_CoAP.pdf",
+      "subject_code": "EAEPE57",
+      "code_aliases": [
+        "EAEPE57"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Lecture_15_CoAP.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Lecture_15_CoAP.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Lecture_15_CoAP.pdf"
+    },
+    {
+      "id": "EAEPE57_1065",
+      "title": "IoT Lecture 20 6LoWPAN",
+      "filename": "IoT_Lecture_20_6LoWPAN.pdf",
+      "subject_code": "EAEPE57",
+      "code_aliases": [
+        "EAEPE57"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Lecture_20_6LoWPAN.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Lecture_20_6LoWPAN.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Lecture_20_6LoWPAN.pdf"
+    },
+    {
+      "id": "EAEPE57_1066",
+      "title": "IoT Lecture 22 Device Classification with ML",
+      "filename": "IoT_Lecture_22_Device_Classification_with_ML.pdf",
+      "subject_code": "EAEPE57",
+      "code_aliases": [
+        "EAEPE57"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Lecture_22_Device_Classification_with_ML.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Lecture_22_Device_Classification_with_ML.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Lecture_22_Device_Classification_with_ML.pdf"
+    },
+    {
+      "id": "EAEPE57_1067",
+      "title": "IoT Question Bank",
+      "filename": "IoT_Question_Bank.pdf",
+      "subject_code": "EAEPE57",
+      "code_aliases": [
+        "EAEPE57"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Question_Bank.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Question_Bank.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Question_Bank.pdf"
+    },
+    {
+      "id": "EAEPE57_1068",
+      "title": "IoT Sample Questions",
+      "filename": "IoT_Sample_Questions.pdf",
+      "subject_code": "EAEPE57",
+      "code_aliases": [
+        "EAEPE57"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Sample_Questions.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Sample_Questions.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/IoT_Sample_Questions.pdf"
+    },
+    {
+      "id": "EAEPE57_1069",
+      "title": "Mid Sem Important Questions",
+      "filename": "Mid_Sem_Important_Questions.pdf",
+      "subject_code": "EAEPE57",
+      "code_aliases": [
+        "EAEPE57"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/Mid_Sem_Important_Questions.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/Mid_Sem_Important_Questions.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_notes/Mid_Sem_Important_Questions.pdf"
+    },
+    {
+      "id": "EAEPE57_1070",
+      "title": "2023 End Semester EAEPE57",
+      "filename": "2023_End_Semester_EAEPE57.pdf",
+      "subject_code": "EAEPE57",
+      "code_aliases": [
+        "EAEPE57"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2023",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_pyqs/End_Semester/2023_End_Semester_EAEPE57.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_pyqs/End_Semester/2023_End_Semester_EAEPE57.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_pyqs/End_Semester/2023_End_Semester_EAEPE57.pdf"
+    },
+    {
+      "id": "EAEPE57_1071",
+      "title": "2024 End Semester EAEPE57",
+      "filename": "2024_End_Semester_EAEPE57.pdf",
+      "subject_code": "EAEPE57",
+      "code_aliases": [
+        "EAEPE57"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE57.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE57.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE57.pdf"
+    },
+    {
+      "id": "EAEPE57_1072",
+      "title": "2025 End Semester EAEPE57",
+      "filename": "2025_End_Semester_EAEPE57.pdf",
+      "subject_code": "EAEPE57",
+      "code_aliases": [
+        "EAEPE57"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPE57.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPE57.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPE57.pdf"
+    },
+    {
+      "id": "EAEPE57_1073",
+      "title": "2023 Mid Semester EAEPE57",
+      "filename": "2023_Mid_Semester_EAEPE57.pdf",
+      "subject_code": "EAEPE57",
+      "code_aliases": [
+        "EAEPE57"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2023",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_EAEPE57.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_EAEPE57.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_EAEPE57.pdf"
+    },
+    {
+      "id": "EAEPE57_1074",
+      "title": "2024 Mid Semester EAEPE57",
+      "filename": "2024_Mid_Semester_EAEPE57.pdf",
+      "subject_code": "EAEPE57",
+      "code_aliases": [
+        "EAEPE57"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPE57.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPE57.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPE57.pdf"
+    },
+    {
+      "id": "EAEPE57_1075",
+      "title": "2025 Mid Semester EAEPE57",
+      "filename": "2025_Mid_Semester_EAEPE57.pdf",
+      "subject_code": "EAEPE57",
+      "code_aliases": [
+        "EAEPE57"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE57.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE57.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE57.pdf"
+    },
+    {
+      "id": "EAEPE61_1076",
       "title": "Syllabus: Advanced AI and ML",
-      "filename": "EAEPE61_Advanced_AI_and_ML.md",
+      "filename": "SYLLABUS.md",
+      "subject_code": "EAEPE61",
+      "code_aliases": [
+        "EAEPE61"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE61_Advanced_AI_and_ML/SYLLABUS.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE61_Advanced_AI_and_ML/SYLLABUS.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE61_Advanced_AI_and_ML/SYLLABUS.md"
+    },
+    {
+      "id": "EAEPE61_1077",
+      "title": "EAEPE61 Question Paper Header",
+      "filename": "EAEPE61_Question_Paper_Header.jpg",
       "subject_code": "EAEPE61",
       "code_aliases": [
         "EAEPE61"
@@ -14265,14 +14809,78 @@
       "branch": "ECAM (Electronics & Communication with AI)",
       "category": "PYQ",
       "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE61_Advanced_AI_and_ML.md",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE61_Advanced_AI_and_ML.md",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE61_Advanced_AI_and_ML.md"
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE61_Advanced_AI_and_ML/Syllabus/EAEPE61_Question_Paper_Header.jpg",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE61_Advanced_AI_and_ML/Syllabus/EAEPE61_Question_Paper_Header.jpg",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE61_Advanced_AI_and_ML/Syllabus/EAEPE61_Question_Paper_Header.jpg"
     },
     {
-      "id": "EAEPE66_803",
+      "id": "EAEPE61_1078",
+      "title": "EAEPE61 Study Syllabus Unofficial",
+      "filename": "EAEPE61_Study_Syllabus_Unofficial.pdf",
+      "subject_code": "EAEPE61",
+      "code_aliases": [
+        "EAEPE61"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE61_Advanced_AI_and_ML/Syllabus/EAEPE61_Study_Syllabus_Unofficial.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE61_Advanced_AI_and_ML/Syllabus/EAEPE61_Study_Syllabus_Unofficial.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE61_Advanced_AI_and_ML/Syllabus/EAEPE61_Study_Syllabus_Unofficial.pdf"
+    },
+    {
+      "id": "EAEPE61_1079",
+      "title": "2023 End Semester EAEPE61",
+      "filename": "2023_End_Semester_EAEPE61.pdf",
+      "subject_code": "EAEPE61",
+      "code_aliases": [
+        "EAEPE61"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2023",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE61_Advanced_AI_and_ML/downloaded_pyqs/End_Semester/2023_End_Semester_EAEPE61.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE61_Advanced_AI_and_ML/downloaded_pyqs/End_Semester/2023_End_Semester_EAEPE61.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE61_Advanced_AI_and_ML/downloaded_pyqs/End_Semester/2023_End_Semester_EAEPE61.pdf"
+    },
+    {
+      "id": "EAEPE61_1080",
+      "title": "2023 Mid Semester EAEPE61",
+      "filename": "2023_Mid_Semester_EAEPE61.pdf",
+      "subject_code": "EAEPE61",
+      "code_aliases": [
+        "EAEPE61"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2023",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE61_Advanced_AI_and_ML/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_EAEPE61.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE61_Advanced_AI_and_ML/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_EAEPE61.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE61_Advanced_AI_and_ML/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_EAEPE61.pdf"
+    },
+    {
+      "id": "EAEPE66_1081",
       "title": "Syllabus: Biometrics",
-      "filename": "EAEPE66_Biometrics.md",
+      "filename": "SYLLABUS.md",
+      "subject_code": "EAEPE66",
+      "code_aliases": [
+        "EAEPE66"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/SYLLABUS.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/SYLLABUS.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/SYLLABUS.md"
+    },
+    {
+      "id": "EAEPE66_1082",
+      "title": "EAEPE66 Question Paper Header",
+      "filename": "EAEPE66_Question_Paper_Header.jpg",
       "subject_code": "EAEPE66",
       "code_aliases": [
         "EAEPE66"
@@ -14281,14 +14889,126 @@
       "branch": "ECAM (Electronics & Communication with AI)",
       "category": "PYQ",
       "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics.md",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics.md",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics.md"
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/Syllabus/EAEPE66_Question_Paper_Header.jpg",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/Syllabus/EAEPE66_Question_Paper_Header.jpg",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/Syllabus/EAEPE66_Question_Paper_Header.jpg"
     },
     {
-      "id": "EAEPE67_804",
+      "id": "EAEPE66_1083",
+      "title": "EAEPE66 Study Syllabus Unofficial",
+      "filename": "EAEPE66_Study_Syllabus_Unofficial.pdf",
+      "subject_code": "EAEPE66",
+      "code_aliases": [
+        "EAEPE66"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/Syllabus/EAEPE66_Study_Syllabus_Unofficial.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/Syllabus/EAEPE66_Study_Syllabus_Unofficial.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/Syllabus/EAEPE66_Study_Syllabus_Unofficial.pdf"
+    },
+    {
+      "id": "EAEPE66_1084",
+      "title": "2024 End Semester EAEPE66 April",
+      "filename": "2024_End_Semester_EAEPE66_April.pdf",
+      "subject_code": "EAEPE66",
+      "code_aliases": [
+        "EAEPE66"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE66_April.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE66_April.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE66_April.pdf"
+    },
+    {
+      "id": "EAEPE66_1085",
+      "title": "2024 End Semester EAEPE66 November",
+      "filename": "2024_End_Semester_EAEPE66_November.pdf",
+      "subject_code": "EAEPE66",
+      "code_aliases": [
+        "EAEPE66"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE66_November.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE66_November.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE66_November.pdf"
+    },
+    {
+      "id": "EAEPE66_1086",
+      "title": "2025 End Semester EAEPE66",
+      "filename": "2025_End_Semester_EAEPE66.pdf",
+      "subject_code": "EAEPE66",
+      "code_aliases": [
+        "EAEPE66"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPE66.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPE66.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPE66.pdf"
+    },
+    {
+      "id": "EAEPE66_1087",
+      "title": "2024 Mid Semester EAEPE66",
+      "filename": "2024_Mid_Semester_EAEPE66.pdf",
+      "subject_code": "EAEPE66",
+      "code_aliases": [
+        "EAEPE66"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPE66.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPE66.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPE66.pdf"
+    },
+    {
+      "id": "EAEPE66_1088",
+      "title": "2025 Mid Semester EAEPE66",
+      "filename": "2025_Mid_Semester_EAEPE66.pdf",
+      "subject_code": "EAEPE66",
+      "code_aliases": [
+        "EAEPE66"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE66.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE66.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE66.pdf"
+    },
+    {
+      "id": "EAEPE67_1089",
       "title": "Syllabus: Business Intelligence",
-      "filename": "EAEPE67_Business_Intelligence.md",
+      "filename": "SYLLABUS.md",
+      "subject_code": "EAEPE67",
+      "code_aliases": [
+        "EAEPE67"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/SYLLABUS.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/SYLLABUS.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/SYLLABUS.md"
+    },
+    {
+      "id": "EAEPE67_1090",
+      "title": "EAEPE67 Question Paper Header",
+      "filename": "EAEPE67_Question_Paper_Header.jpg",
       "subject_code": "EAEPE67",
       "code_aliases": [
         "EAEPE67"
@@ -14297,28 +15017,124 @@
       "branch": "ECAM (Electronics & Communication with AI)",
       "category": "PYQ",
       "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence.md",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence.md",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence.md"
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/Syllabus/EAEPE67_Question_Paper_Header.jpg",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/Syllabus/EAEPE67_Question_Paper_Header.jpg",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/Syllabus/EAEPE67_Question_Paper_Header.jpg"
     },
     {
-      "id": "EPDCE_805",
-      "title": "Syllabus: AI in Robotics",
-      "filename": "EPDCE_AI_in_Robotics.md",
-      "subject_code": "EPDCE",
+      "id": "EAEPE67_1091",
+      "title": "EAEPE67 Study Syllabus Unofficial",
+      "filename": "EAEPE67_Study_Syllabus_Unofficial.pdf",
+      "subject_code": "EAEPE67",
       "code_aliases": [
-        "EPDCE"
+        "EAEPE67"
       ],
       "semester": "sem3",
-      "branch": "General Engineering",
-      "category": "PYQ",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
       "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EPDCE_AI_in_Robotics.md",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EPDCE_AI_in_Robotics.md",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EPDCE_AI_in_Robotics.md"
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/Syllabus/EAEPE67_Study_Syllabus_Unofficial.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/Syllabus/EAEPE67_Study_Syllabus_Unofficial.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/Syllabus/EAEPE67_Study_Syllabus_Unofficial.pdf"
     },
     {
-      "id": "SEM7_806",
+      "id": "EAEPE67_1092",
+      "title": "2023 End Semester EAEPE67",
+      "filename": "2023_End_Semester_EAEPE67.pdf",
+      "subject_code": "EAEPE67",
+      "code_aliases": [
+        "EAEPE67"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2023",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/downloaded_pyqs/End_Semester/2023_End_Semester_EAEPE67.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/downloaded_pyqs/End_Semester/2023_End_Semester_EAEPE67.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/downloaded_pyqs/End_Semester/2023_End_Semester_EAEPE67.pdf"
+    },
+    {
+      "id": "EAEPE67_1093",
+      "title": "2024 End Semester EAEPE67",
+      "filename": "2024_End_Semester_EAEPE67.pdf",
+      "subject_code": "EAEPE67",
+      "code_aliases": [
+        "EAEPE67"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE67.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE67.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE67.pdf"
+    },
+    {
+      "id": "EAEPE67_1094",
+      "title": "2025 End Semester EAEPE67",
+      "filename": "2025_End_Semester_EAEPE67.pdf",
+      "subject_code": "EAEPE67",
+      "code_aliases": [
+        "EAEPE67"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPE67.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPE67.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPE67.pdf"
+    },
+    {
+      "id": "EAEPE67_1095",
+      "title": "2023 Mid Semester EAEPE67",
+      "filename": "2023_Mid_Semester_EAEPE67.pdf",
+      "subject_code": "EAEPE67",
+      "code_aliases": [
+        "EAEPE67"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2023",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_EAEPE67.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_EAEPE67.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_EAEPE67.pdf"
+    },
+    {
+      "id": "EAEPE67_1096",
+      "title": "2024 Mid Semester EAEPE67",
+      "filename": "2024_Mid_Semester_EAEPE67.pdf",
+      "subject_code": "EAEPE67",
+      "code_aliases": [
+        "EAEPE67"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPE67.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPE67.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPE67.pdf"
+    },
+    {
+      "id": "EAEPE67_1097",
+      "title": "2025 Mid Semester EAEPE67",
+      "filename": "2025_Mid_Semester_EAEPE67.pdf",
+      "subject_code": "EAEPE67",
+      "code_aliases": [
+        "EAEPE67"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE67.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE67.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE67.pdf"
+    },
+    {
+      "id": "SEM7_1098",
       "title": "BTP Stage 1 Project I Guide",
       "filename": "BTP_Stage_1_Project_I_Guide.md",
       "subject_code": "SEM7",
@@ -14334,7 +15150,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_07_ECAM/BTP_Stage_1_Project_I_Guide.md"
     },
     {
-      "id": "SEM7_807",
+      "id": "SEM7_1099",
       "title": "Semester 7 overview",
       "filename": "README.md",
       "subject_code": "SEM7",
@@ -14350,7 +15166,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_07_ECAM/README.md"
     },
     {
-      "id": "SEM7_808",
+      "id": "SEM7_1100",
       "title": "Summer Training and Internship Guide",
       "filename": "Summer_Training_and_Internship_Guide.md",
       "subject_code": "SEM7",
@@ -14366,9 +15182,137 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_07_ECAM/Summer_Training_and_Internship_Guide.md"
     },
     {
-      "id": "EAEPE51_809",
+      "id": "CBCPE24_1101",
+      "title": "Syllabus: Artificial Neural Network",
+      "filename": "SYLLABUS.md",
+      "subject_code": "CBCPE24",
+      "code_aliases": [
+        "CBCPE24"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/CBCPE24_Artificial_Neural_Network/SYLLABUS.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/CBCPE24_Artificial_Neural_Network/SYLLABUS.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/CBCPE24_Artificial_Neural_Network/SYLLABUS.md"
+    },
+    {
+      "id": "CBCPE24_1102",
+      "title": "CBCPE24 Question Paper Header",
+      "filename": "CBCPE24_Question_Paper_Header.jpg",
+      "subject_code": "CBCPE24",
+      "code_aliases": [
+        "CBCPE24"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/CBCPE24_Artificial_Neural_Network/Syllabus/CBCPE24_Question_Paper_Header.jpg",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/CBCPE24_Artificial_Neural_Network/Syllabus/CBCPE24_Question_Paper_Header.jpg",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/CBCPE24_Artificial_Neural_Network/Syllabus/CBCPE24_Question_Paper_Header.jpg"
+    },
+    {
+      "id": "CBCPE24_1103",
+      "title": "CBCPE24 Study Syllabus Unofficial",
+      "filename": "CBCPE24_Study_Syllabus_Unofficial.pdf",
+      "subject_code": "CBCPE24",
+      "code_aliases": [
+        "CBCPE24"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/CBCPE24_Artificial_Neural_Network/Syllabus/CBCPE24_Study_Syllabus_Unofficial.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/CBCPE24_Artificial_Neural_Network/Syllabus/CBCPE24_Study_Syllabus_Unofficial.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/CBCPE24_Artificial_Neural_Network/Syllabus/CBCPE24_Study_Syllabus_Unofficial.pdf"
+    },
+    {
+      "id": "CBCPE24_1104",
+      "title": "2025 End Semester CBCPE24",
+      "filename": "2025_End_Semester_CBCPE24.pdf",
+      "subject_code": "CBCPE24",
+      "code_aliases": [
+        "CBCPE24"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/CBCPE24_Artificial_Neural_Network/downloaded_pyqs/End_Semester/2025_End_Semester_CBCPE24.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/CBCPE24_Artificial_Neural_Network/downloaded_pyqs/End_Semester/2025_End_Semester_CBCPE24.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/CBCPE24_Artificial_Neural_Network/downloaded_pyqs/End_Semester/2025_End_Semester_CBCPE24.pdf"
+    },
+    {
+      "id": "CBCPE24_1105",
+      "title": "2026 End Semester CBCPE24",
+      "filename": "2026_End_Semester_CBCPE24.pdf",
+      "subject_code": "CBCPE24",
+      "code_aliases": [
+        "CBCPE24"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "End_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/CBCPE24_Artificial_Neural_Network/downloaded_pyqs/End_Semester/2026_End_Semester_CBCPE24.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/CBCPE24_Artificial_Neural_Network/downloaded_pyqs/End_Semester/2026_End_Semester_CBCPE24.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/CBCPE24_Artificial_Neural_Network/downloaded_pyqs/End_Semester/2026_End_Semester_CBCPE24.pdf"
+    },
+    {
+      "id": "CBCPE24_1106",
+      "title": "2025 Mid Semester CBCPE24",
+      "filename": "2025_Mid_Semester_CBCPE24.pdf",
+      "subject_code": "CBCPE24",
+      "code_aliases": [
+        "CBCPE24"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/CBCPE24_Artificial_Neural_Network/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_CBCPE24.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/CBCPE24_Artificial_Neural_Network/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_CBCPE24.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/CBCPE24_Artificial_Neural_Network/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_CBCPE24.pdf"
+    },
+    {
+      "id": "CBCPE24_1107",
+      "title": "2026 Mid Semester CBCPE24",
+      "filename": "2026_Mid_Semester_CBCPE24.pdf",
+      "subject_code": "CBCPE24",
+      "code_aliases": [
+        "CBCPE24"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "Mid_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/CBCPE24_Artificial_Neural_Network/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_CBCPE24.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/CBCPE24_Artificial_Neural_Network/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_CBCPE24.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/CBCPE24_Artificial_Neural_Network/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_CBCPE24.pdf"
+    },
+    {
+      "id": "EAEPE51_1108",
       "title": "Syllabus: Pattern Recognition",
-      "filename": "EAEPE51_Pattern_Recognition.md",
+      "filename": "SYLLABUS.md",
+      "subject_code": "EAEPE51",
+      "code_aliases": [
+        "EAEPE51"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE51_Pattern_Recognition/SYLLABUS.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE51_Pattern_Recognition/SYLLABUS.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE51_Pattern_Recognition/SYLLABUS.md"
+    },
+    {
+      "id": "EAEPE51_1109",
+      "title": "EAEPE51 Question Paper Header",
+      "filename": "EAEPE51_Question_Paper_Header.jpg",
       "subject_code": "EAEPE51",
       "code_aliases": [
         "EAEPE51"
@@ -14377,14 +15321,78 @@
       "branch": "ECAM (Electronics & Communication with AI)",
       "category": "PYQ",
       "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE51_Pattern_Recognition.md",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE51_Pattern_Recognition.md",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE51_Pattern_Recognition.md"
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE51_Pattern_Recognition/Syllabus/EAEPE51_Question_Paper_Header.jpg",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE51_Pattern_Recognition/Syllabus/EAEPE51_Question_Paper_Header.jpg",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE51_Pattern_Recognition/Syllabus/EAEPE51_Question_Paper_Header.jpg"
     },
     {
-      "id": "EAEPE60_810",
+      "id": "EAEPE51_1110",
+      "title": "EAEPE51 Study Syllabus Unofficial",
+      "filename": "EAEPE51_Study_Syllabus_Unofficial.pdf",
+      "subject_code": "EAEPE51",
+      "code_aliases": [
+        "EAEPE51"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE51_Pattern_Recognition/Syllabus/EAEPE51_Study_Syllabus_Unofficial.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE51_Pattern_Recognition/Syllabus/EAEPE51_Study_Syllabus_Unofficial.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE51_Pattern_Recognition/Syllabus/EAEPE51_Study_Syllabus_Unofficial.pdf"
+    },
+    {
+      "id": "EAEPE51_1111",
+      "title": "2024 End Semester EAEPE51",
+      "filename": "2024_End_Semester_EAEPE51.pdf",
+      "subject_code": "EAEPE51",
+      "code_aliases": [
+        "EAEPE51"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE51_Pattern_Recognition/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE51.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE51_Pattern_Recognition/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE51.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE51_Pattern_Recognition/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE51.pdf"
+    },
+    {
+      "id": "EAEPE51_1112",
+      "title": "2024 Mid Semester EAEPE51",
+      "filename": "2024_Mid_Semester_EAEPE51.pdf",
+      "subject_code": "EAEPE51",
+      "code_aliases": [
+        "EAEPE51"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE51_Pattern_Recognition/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPE51.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE51_Pattern_Recognition/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPE51.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE51_Pattern_Recognition/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPE51.pdf"
+    },
+    {
+      "id": "EAEPE60_1113",
       "title": "Syllabus: Fuzzy Logic Design",
-      "filename": "EAEPE60_Fuzzy_Logic_Design.md",
+      "filename": "SYLLABUS.md",
+      "subject_code": "EAEPE60",
+      "code_aliases": [
+        "EAEPE60"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/SYLLABUS.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/SYLLABUS.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/SYLLABUS.md"
+    },
+    {
+      "id": "EAEPE60_1114",
+      "title": "EAEPE60 Question Paper Header",
+      "filename": "EAEPE60_Question_Paper_Header.jpg",
       "subject_code": "EAEPE60",
       "code_aliases": [
         "EAEPE60"
@@ -14393,28 +15401,284 @@
       "branch": "ECAM (Electronics & Communication with AI)",
       "category": "PYQ",
       "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design.md",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design.md",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design.md"
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/Syllabus/EAEPE60_Question_Paper_Header.jpg",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/Syllabus/EAEPE60_Question_Paper_Header.jpg",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/Syllabus/EAEPE60_Question_Paper_Header.jpg"
     },
     {
-      "id": "EAEPE68_811",
-      "title": "Syllabus: Communications Beyond 5G",
-      "filename": "EAEPE68_Communications_Beyond_5G.md",
-      "subject_code": "EAEPE68",
+      "id": "EAEPE60_1115",
+      "title": "EAEPE60 Study Syllabus Unofficial",
+      "filename": "EAEPE60_Study_Syllabus_Unofficial.pdf",
+      "subject_code": "EAEPE60",
       "code_aliases": [
-        "EAEPE68"
+        "EAEPE60"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/Syllabus/EAEPE60_Study_Syllabus_Unofficial.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/Syllabus/EAEPE60_Study_Syllabus_Unofficial.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/Syllabus/EAEPE60_Study_Syllabus_Unofficial.pdf"
+    },
+    {
+      "id": "EAEPE60_1116",
+      "title": "2024 End Semester EAEPE60",
+      "filename": "2024_End_Semester_EAEPE60.pdf",
+      "subject_code": "EAEPE60",
+      "code_aliases": [
+        "EAEPE60"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE60.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE60.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE60.pdf"
+    },
+    {
+      "id": "EAEPE60_1117",
+      "title": "2026 End Semester EAEPE60",
+      "filename": "2026_End_Semester_EAEPE60.pdf",
+      "subject_code": "EAEPE60",
+      "code_aliases": [
+        "EAEPE60"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPE60.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPE60.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPE60.pdf"
+    },
+    {
+      "id": "EAEPE60_1118",
+      "title": "2024 Mid Semester EAEPE60",
+      "filename": "2024_Mid_Semester_EAEPE60.pdf",
+      "subject_code": "EAEPE60",
+      "code_aliases": [
+        "EAEPE60"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPE60.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPE60.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPE60.pdf"
+    },
+    {
+      "id": "EAEPE60_1119",
+      "title": "2025 Mid Semester EAEPE60",
+      "filename": "2025_Mid_Semester_EAEPE60.pdf",
+      "subject_code": "EAEPE60",
+      "code_aliases": [
+        "EAEPE60"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE60.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE60.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE60.pdf"
+    },
+    {
+      "id": "EAEPE60_1120",
+      "title": "2026 Mid Semester EAEPE60",
+      "filename": "2026_Mid_Semester_EAEPE60.pdf",
+      "subject_code": "EAEPE60",
+      "code_aliases": [
+        "EAEPE60"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPE60.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPE60.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPE60.pdf"
+    },
+    {
+      "id": "EAEPE63_1121",
+      "title": "Syllabus: Communications Beyond 5G",
+      "filename": "SYLLABUS.md",
+      "subject_code": "EAEPE63",
+      "code_aliases": [
+        "EAEPE63"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE63_Communications_Beyond_5G/SYLLABUS.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE63_Communications_Beyond_5G/SYLLABUS.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE63_Communications_Beyond_5G/SYLLABUS.md"
+    },
+    {
+      "id": "EAEPE63_1122",
+      "title": "EAEPE63 Question Paper Header",
+      "filename": "EAEPE63_Question_Paper_Header.jpg",
+      "subject_code": "EAEPE63",
+      "code_aliases": [
+        "EAEPE63"
       ],
       "semester": "sem3",
       "branch": "ECAM (Electronics & Communication with AI)",
       "category": "PYQ",
       "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE68_Communications_Beyond_5G.md",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE68_Communications_Beyond_5G.md",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE68_Communications_Beyond_5G.md"
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE63_Communications_Beyond_5G/Syllabus/EAEPE63_Question_Paper_Header.jpg",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE63_Communications_Beyond_5G/Syllabus/EAEPE63_Question_Paper_Header.jpg",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE63_Communications_Beyond_5G/Syllabus/EAEPE63_Question_Paper_Header.jpg"
     },
     {
-      "id": "SEM8_812",
+      "id": "EAEPE63_1123",
+      "title": "EAEPE63 Study Syllabus Unofficial",
+      "filename": "EAEPE63_Study_Syllabus_Unofficial.pdf",
+      "subject_code": "EAEPE63",
+      "code_aliases": [
+        "EAEPE63"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE63_Communications_Beyond_5G/Syllabus/EAEPE63_Study_Syllabus_Unofficial.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE63_Communications_Beyond_5G/Syllabus/EAEPE63_Study_Syllabus_Unofficial.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE63_Communications_Beyond_5G/Syllabus/EAEPE63_Study_Syllabus_Unofficial.pdf"
+    },
+    {
+      "id": "EAEPE63_1124",
+      "title": "2025 End Semester EAEPE63",
+      "filename": "2025_End_Semester_EAEPE63.pdf",
+      "subject_code": "EAEPE63",
+      "code_aliases": [
+        "EAEPE63"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE63_Communications_Beyond_5G/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPE63.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE63_Communications_Beyond_5G/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPE63.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE63_Communications_Beyond_5G/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPE63.pdf"
+    },
+    {
+      "id": "EAEPE63_1125",
+      "title": "2025 Mid Semester EAEPE63",
+      "filename": "2025_Mid_Semester_EAEPE63.pdf",
+      "subject_code": "EAEPE63",
+      "code_aliases": [
+        "EAEPE63"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE63_Communications_Beyond_5G/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE63.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE63_Communications_Beyond_5G/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE63.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE63_Communications_Beyond_5G/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE63.pdf"
+    },
+    {
+      "id": "EAEPE63_1126",
+      "title": "2024 Summer Mid Semester EAEPE63",
+      "filename": "2024_Summer_Mid_Semester_EAEPE63.pdf",
+      "subject_code": "EAEPE63",
+      "code_aliases": [
+        "EAEPE63"
+      ],
+      "semester": "sem3",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE63_Communications_Beyond_5G/downloaded_pyqs/Summer_Semester/2024_Summer_Mid_Semester_EAEPE63.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE63_Communications_Beyond_5G/downloaded_pyqs/Summer_Semester/2024_Summer_Mid_Semester_EAEPE63.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE63_Communications_Beyond_5G/downloaded_pyqs/Summer_Semester/2024_Summer_Mid_Semester_EAEPE63.pdf"
+    },
+    {
+      "id": "EPDCE31_1127",
+      "title": "Syllabus: AI in Robotics",
+      "filename": "SYLLABUS.md",
+      "subject_code": "EPDCE31",
+      "code_aliases": [
+        "EPDCE31"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EPDCE31_AI_in_Robotics/SYLLABUS.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EPDCE31_AI_in_Robotics/SYLLABUS.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EPDCE31_AI_in_Robotics/SYLLABUS.md"
+    },
+    {
+      "id": "EPDCE31_1128",
+      "title": "EPDCE31 Question Paper Header",
+      "filename": "EPDCE31_Question_Paper_Header.jpg",
+      "subject_code": "EPDCE31",
+      "code_aliases": [
+        "EPDCE31"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EPDCE31_AI_in_Robotics/Syllabus/EPDCE31_Question_Paper_Header.jpg",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EPDCE31_AI_in_Robotics/Syllabus/EPDCE31_Question_Paper_Header.jpg",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EPDCE31_AI_in_Robotics/Syllabus/EPDCE31_Question_Paper_Header.jpg"
+    },
+    {
+      "id": "EPDCE31_1129",
+      "title": "EPDCE31 Study Syllabus Unofficial",
+      "filename": "EPDCE31_Study_Syllabus_Unofficial.pdf",
+      "subject_code": "EPDCE31",
+      "code_aliases": [
+        "EPDCE31"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EPDCE31_AI_in_Robotics/Syllabus/EPDCE31_Study_Syllabus_Unofficial.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EPDCE31_AI_in_Robotics/Syllabus/EPDCE31_Study_Syllabus_Unofficial.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EPDCE31_AI_in_Robotics/Syllabus/EPDCE31_Study_Syllabus_Unofficial.pdf"
+    },
+    {
+      "id": "EPDCE31_1130",
+      "title": "2025 End Semester EPDCE31",
+      "filename": "2025_End_Semester_EPDCE31.pdf",
+      "subject_code": "EPDCE31",
+      "code_aliases": [
+        "EPDCE31"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EPDCE31_AI_in_Robotics/downloaded_pyqs/End_Semester/2025_End_Semester_EPDCE31.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EPDCE31_AI_in_Robotics/downloaded_pyqs/End_Semester/2025_End_Semester_EPDCE31.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EPDCE31_AI_in_Robotics/downloaded_pyqs/End_Semester/2025_End_Semester_EPDCE31.pdf"
+    },
+    {
+      "id": "EPDCE31_1131",
+      "title": "2025 Mid Semester EPDCE31",
+      "filename": "2025_Mid_Semester_EPDCE31.pdf",
+      "subject_code": "EPDCE31",
+      "code_aliases": [
+        "EPDCE31"
+      ],
+      "semester": "sem3",
+      "branch": "General Engineering",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EPDCE31_AI_in_Robotics/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EPDCE31.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EPDCE31_AI_in_Robotics/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EPDCE31.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_08_Electives/EPDCE31_AI_in_Robotics/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EPDCE31.pdf"
+    },
+    {
+      "id": "SEM8_1132",
       "title": "BTP Stage 2 Major Project Guide",
       "filename": "BTP_Stage_2_Major_Project_Guide.md",
       "subject_code": "SEM8",
@@ -14430,7 +15694,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_08_ECAM/BTP_Stage_2_Major_Project_Guide.md"
     },
     {
-      "id": "SEM8_813",
+      "id": "SEM8_1133",
       "title": "Semester 8 overview",
       "filename": "README.md",
       "subject_code": "SEM8",
@@ -14446,7 +15710,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_08_ECAM/README.md"
     },
     {
-      "id": "SEM8_814",
+      "id": "SEM8_1134",
       "title": "Six Month Internship and Placement Rules",
       "filename": "Six_Month_Internship_and_Placement_Rules.md",
       "subject_code": "SEM8",
@@ -14462,7 +15726,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_08_ECAM/Six_Month_Internship_and_Placement_Rules.md"
     },
     {
-      "id": "ECAM_815",
+      "id": "ECAM_1135",
       "title": "Curriculum and regulations",
       "filename": "ECAM_COMPLETE_CURRICULUM_AND_REGULATIONS.md",
       "subject_code": "ECAM",
@@ -14478,7 +15742,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_COMPLETE_CURRICULUM_AND_REGULATIONS.md"
     },
     {
-      "id": "ECAM_816",
+      "id": "ECAM_1136",
       "title": "Open Electives and NPTEL Guide",
       "filename": "Open_Electives_and_NPTEL_Guide.md",
       "subject_code": "ECAM",
@@ -14494,7 +15758,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Open_Electives_and_NPTEL_Guide.md"
     },
     {
-      "id": "ECAM_817",
+      "id": "ECAM_1137",
       "title": "Electives overview",
       "filename": "README.md",
       "subject_code": "ECAM",
@@ -14508,6 +15772,70 @@
       "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/README.md",
       "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/README.md",
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/README.md"
+    },
+    {
+      "id": "ECAM_1138",
+      "title": "Official documents: what NSUT has published",
+      "filename": "README.md",
+      "subject_code": "ECAM",
+      "code_aliases": [
+        "ECAM"
+      ],
+      "semester": "sem3",
+      "branch": "ECE (Electronics & Communication)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Official_Scheme_and_Regulations/README.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Official_Scheme_and_Regulations/README.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Official_Scheme_and_Regulations/README.md"
+    },
+    {
+      "id": "ECAM_1139",
+      "title": "NSUT ECAM Scheme Semesters 1 to 4 with Semester 3 Syllabus July 2024",
+      "filename": "NSUT_ECAM_Scheme_Semesters_1_to_4_with_Semester_3_Syllabus_July_2024.pdf",
+      "subject_code": "ECAM",
+      "code_aliases": [
+        "ECAM"
+      ],
+      "semester": "sem3",
+      "branch": "ECE (Electronics & Communication)",
+      "category": "Syllabus",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Official_Scheme_and_Regulations/NSUT_ECAM_Scheme_Semesters_1_to_4_with_Semester_3_Syllabus_July_2024.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Official_Scheme_and_Regulations/NSUT_ECAM_Scheme_Semesters_1_to_4_with_Semester_3_Syllabus_July_2024.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Official_Scheme_and_Regulations/NSUT_ECAM_Scheme_Semesters_1_to_4_with_Semester_3_Syllabus_July_2024.pdf"
+    },
+    {
+      "id": "ECAM_1140",
+      "title": "NSUT ECAM Scheme and Examination 2019",
+      "filename": "NSUT_ECAM_Scheme_and_Examination_2019.pdf",
+      "subject_code": "ECAM",
+      "code_aliases": [
+        "ECAM"
+      ],
+      "semester": "sem3",
+      "branch": "ECE (Electronics & Communication)",
+      "category": "PYQ",
+      "year": "2019",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Official_Scheme_and_Regulations/NSUT_ECAM_Scheme_and_Examination_2019.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Official_Scheme_and_Regulations/NSUT_ECAM_Scheme_and_Examination_2019.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Official_Scheme_and_Regulations/NSUT_ECAM_Scheme_and_Examination_2019.pdf"
+    },
+    {
+      "id": "ECAM_1142",
+      "title": "NSUT Regulations for BTech Programmes",
+      "filename": "NSUT_Regulations_for_BTech_Programmes.pdf",
+      "subject_code": "ECAM",
+      "code_aliases": [
+        "ECAM"
+      ],
+      "semester": "sem3",
+      "branch": "ECE (Electronics & Communication)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Official_Scheme_and_Regulations/NSUT_Regulations_for_BTech_Programmes.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Official_Scheme_and_Regulations/NSUT_Regulations_for_BTech_Programmes.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Official_Scheme_and_Regulations/NSUT_Regulations_for_BTech_Programmes.pdf"
     }
   ]
 }

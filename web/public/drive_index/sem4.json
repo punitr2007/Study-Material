@@ -1,7 +1,7 @@
 {
   "semester": "sem4",
-  "total_documents": 5,
-  "generated_at": "2026-12-24T03:57:44.279269",
+  "total_documents": 101,
+  "generated_at": "2026-12-25T03:41:05.947535",
   "documents": [
     {
       "id": "EAEPC401_779",
@@ -20,7 +20,263 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/SYLLABUS.md"
     },
     {
-      "id": "EAEPC402_780",
+      "id": "EAEPC401_780",
+      "title": "EAEPC401 Official NSUT Pages",
+      "filename": "EAEPC401_Official_NSUT_Pages.pdf",
+      "subject_code": "EAEPC401",
+      "code_aliases": [
+        "EAEPC401"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/Syllabus/EAEPC401_Official_NSUT_Pages.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/Syllabus/EAEPC401_Official_NSUT_Pages.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/Syllabus/EAEPC401_Official_NSUT_Pages.pdf"
+    },
+    {
+      "id": "EAEPC401_781",
+      "title": "EAEPC401 Question Paper Header",
+      "filename": "EAEPC401_Question_Paper_Header.jpg",
+      "subject_code": "EAEPC401",
+      "code_aliases": [
+        "EAEPC401"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/Syllabus/EAEPC401_Question_Paper_Header.jpg",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/Syllabus/EAEPC401_Question_Paper_Header.jpg",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/Syllabus/EAEPC401_Question_Paper_Header.jpg"
+    },
+    {
+      "id": "EAEPC401_782",
+      "title": "EAEPC401 Study Syllabus Unofficial",
+      "filename": "EAEPC401_Study_Syllabus_Unofficial.pdf",
+      "subject_code": "EAEPC401",
+      "code_aliases": [
+        "EAEPC401"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/Syllabus/EAEPC401_Study_Syllabus_Unofficial.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/Syllabus/EAEPC401_Study_Syllabus_Unofficial.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/Syllabus/EAEPC401_Study_Syllabus_Unofficial.pdf"
+    },
+    {
+      "id": "EAEPC401_783",
+      "title": "Machine Learning Handwritten Notes",
+      "filename": "Machine_Learning_Handwritten_Notes.pdf",
+      "subject_code": "EAEPC401",
+      "code_aliases": [
+        "EAEPC401"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Notes",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_notes/Machine_Learning_Handwritten_Notes.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_notes/Machine_Learning_Handwritten_Notes.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_notes/Machine_Learning_Handwritten_Notes.pdf"
+    },
+    {
+      "id": "EAEPC401_784",
+      "title": "Machine Learning Notes Part 1",
+      "filename": "Machine_Learning_Notes_Part_1.pdf",
+      "subject_code": "EAEPC401",
+      "code_aliases": [
+        "EAEPC401"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Notes",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_notes/Machine_Learning_Notes_Part_1.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_notes/Machine_Learning_Notes_Part_1.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_notes/Machine_Learning_Notes_Part_1.pdf"
+    },
+    {
+      "id": "EAEPC401_785",
+      "title": "Machine Learning Notes Part 2",
+      "filename": "Machine_Learning_Notes_Part_2.pdf",
+      "subject_code": "EAEPC401",
+      "code_aliases": [
+        "EAEPC401"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Notes",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_notes/Machine_Learning_Notes_Part_2.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_notes/Machine_Learning_Notes_Part_2.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_notes/Machine_Learning_Notes_Part_2.pdf"
+    },
+    {
+      "id": "EAEPC401_786",
+      "title": "Unit 1 and 2 Class Notes",
+      "filename": "Unit_1_and_2_Class_Notes.pdf",
+      "subject_code": "EAEPC401",
+      "code_aliases": [
+        "EAEPC401"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Notes",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_notes/Unit_1_and_2_Class_Notes.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_notes/Unit_1_and_2_Class_Notes.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_notes/Unit_1_and_2_Class_Notes.pdf"
+    },
+    {
+      "id": "EAEPC401_787",
+      "title": "Unit 3 to 5 Class Notes",
+      "filename": "Unit_3_to_5_Class_Notes.pdf",
+      "subject_code": "EAEPC401",
+      "code_aliases": [
+        "EAEPC401"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Notes",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_notes/Unit_3_to_5_Class_Notes.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_notes/Unit_3_to_5_Class_Notes.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_notes/Unit_3_to_5_Class_Notes.pdf"
+    },
+    {
+      "id": "EAEPC401_788",
+      "title": "2024 End Semester EACPC09",
+      "filename": "2024_End_Semester_EACPC09.pdf",
+      "subject_code": "EAEPC401",
+      "code_aliases": [
+        "EAEPC401"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_pyqs/End_Semester/2024_End_Semester_EACPC09.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_pyqs/End_Semester/2024_End_Semester_EACPC09.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_pyqs/End_Semester/2024_End_Semester_EACPC09.pdf"
+    },
+    {
+      "id": "EAEPC401_789",
+      "title": "2025 End Semester EAEPC401 EACPC09",
+      "filename": "2025_End_Semester_EAEPC401_EACPC09.pdf",
+      "subject_code": "EAEPC401",
+      "code_aliases": [
+        "EAEPC401"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC401_EACPC09.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC401_EACPC09.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC401_EACPC09.pdf"
+    },
+    {
+      "id": "EAEPC401_790",
+      "title": "2026 End Semester EAEPC401",
+      "filename": "2026_End_Semester_EAEPC401.pdf",
+      "subject_code": "EAEPC401",
+      "code_aliases": [
+        "EAEPC401"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC401.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC401.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC401.pdf"
+    },
+    {
+      "id": "EAEPC401_791",
+      "title": "2024 Mid Semester EACPC09",
+      "filename": "2024_Mid_Semester_EACPC09.pdf",
+      "subject_code": "EAEPC401",
+      "code_aliases": [
+        "EAEPC401"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EACPC09.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EACPC09.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EACPC09.pdf"
+    },
+    {
+      "id": "EAEPC401_792",
+      "title": "2025 Mid Semester EAEPC401 EACPC09",
+      "filename": "2025_Mid_Semester_EAEPC401_EACPC09.pdf",
+      "subject_code": "EAEPC401",
+      "code_aliases": [
+        "EAEPC401"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC401_EACPC09.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC401_EACPC09.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC401_EACPC09.pdf"
+    },
+    {
+      "id": "EAEPC401_793",
+      "title": "2026 Mid Semester EAEPC401",
+      "filename": "2026_Mid_Semester_EAEPC401.pdf",
+      "subject_code": "EAEPC401",
+      "code_aliases": [
+        "EAEPC401"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC401.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC401.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC401.pdf"
+    },
+    {
+      "id": "EAEPC401_794",
+      "title": "2026 Summer End Semester ECCOC603 ECE Branch",
+      "filename": "2026_Summer_End_Semester_ECCOC603_ECE_Branch.pdf",
+      "subject_code": "EAEPC401",
+      "code_aliases": [
+        "EAEPC401"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_pyqs/Summer_Semester/2026_Summer_End_Semester_ECCOC603_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_pyqs/Summer_Semester/2026_Summer_End_Semester_ECCOC603_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_pyqs/Summer_Semester/2026_Summer_End_Semester_ECCOC603_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC401_795",
+      "title": "2026 Summer End Semester ECCSC11 ECE Branch",
+      "filename": "2026_Summer_End_Semester_ECCSC11_ECE_Branch.pdf",
+      "subject_code": "EAEPC401",
+      "code_aliases": [
+        "EAEPC401"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_pyqs/Summer_Semester/2026_Summer_End_Semester_ECCSC11_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_pyqs/Summer_Semester/2026_Summer_End_Semester_ECCSC11_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI/downloaded_pyqs/Summer_Semester/2026_Summer_End_Semester_ECCSC11_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC402_796",
       "title": "Syllabus: Electronic Design Workshop",
       "filename": "SYLLABUS.md",
       "subject_code": "EAEPC402",
@@ -36,7 +292,103 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC402_Electronic_Design_Workshop/SYLLABUS.md"
     },
     {
-      "id": "EAEPC403_781",
+      "id": "EAEPC402_797",
+      "title": "EAEPC402 Official NSUT Pages",
+      "filename": "EAEPC402_Official_NSUT_Pages.pdf",
+      "subject_code": "EAEPC402",
+      "code_aliases": [
+        "EAEPC402"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC402_Electronic_Design_Workshop/Syllabus/EAEPC402_Official_NSUT_Pages.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC402_Electronic_Design_Workshop/Syllabus/EAEPC402_Official_NSUT_Pages.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC402_Electronic_Design_Workshop/Syllabus/EAEPC402_Official_NSUT_Pages.pdf"
+    },
+    {
+      "id": "EAEPC402_798",
+      "title": "EAEPC402 Question Paper Header",
+      "filename": "EAEPC402_Question_Paper_Header.jpg",
+      "subject_code": "EAEPC402",
+      "code_aliases": [
+        "EAEPC402"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC402_Electronic_Design_Workshop/Syllabus/EAEPC402_Question_Paper_Header.jpg",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC402_Electronic_Design_Workshop/Syllabus/EAEPC402_Question_Paper_Header.jpg",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC402_Electronic_Design_Workshop/Syllabus/EAEPC402_Question_Paper_Header.jpg"
+    },
+    {
+      "id": "EAEPC402_799",
+      "title": "EAEPC402 Study Syllabus Unofficial",
+      "filename": "EAEPC402_Study_Syllabus_Unofficial.pdf",
+      "subject_code": "EAEPC402",
+      "code_aliases": [
+        "EAEPC402"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC402_Electronic_Design_Workshop/Syllabus/EAEPC402_Study_Syllabus_Unofficial.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC402_Electronic_Design_Workshop/Syllabus/EAEPC402_Study_Syllabus_Unofficial.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC402_Electronic_Design_Workshop/Syllabus/EAEPC402_Study_Syllabus_Unofficial.pdf"
+    },
+    {
+      "id": "EAEPC402_800",
+      "title": "2024 End Semester EAEPC10",
+      "filename": "2024_End_Semester_EAEPC10.pdf",
+      "subject_code": "EAEPC402",
+      "code_aliases": [
+        "EAEPC402"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC402_Electronic_Design_Workshop/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC10.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC402_Electronic_Design_Workshop/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC10.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC402_Electronic_Design_Workshop/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC10.pdf"
+    },
+    {
+      "id": "EAEPC402_801",
+      "title": "2025 End Semester EAEPC10",
+      "filename": "2025_End_Semester_EAEPC10.pdf",
+      "subject_code": "EAEPC402",
+      "code_aliases": [
+        "EAEPC402"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC402_Electronic_Design_Workshop/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC10.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC402_Electronic_Design_Workshop/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC10.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC402_Electronic_Design_Workshop/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC10.pdf"
+    },
+    {
+      "id": "EAEPC402_802",
+      "title": "2026 End Semester EAEPC402",
+      "filename": "2026_End_Semester_EAEPC402.pdf",
+      "subject_code": "EAEPC402",
+      "code_aliases": [
+        "EAEPC402"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC402_Electronic_Design_Workshop/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC402.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC402_Electronic_Design_Workshop/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC402.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC402_Electronic_Design_Workshop/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC402.pdf"
+    },
+    {
+      "id": "EAEPC403_803",
       "title": "Syllabus: Electromagnetic Waves and Radiating Systems",
       "filename": "SYLLABUS.md",
       "subject_code": "EAEPC403",
@@ -52,7 +404,519 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/SYLLABUS.md"
     },
     {
-      "id": "EAEPC404_782",
+      "id": "EAEPC403_804",
+      "title": "EAEPC403 Official NSUT Pages",
+      "filename": "EAEPC403_Official_NSUT_Pages.pdf",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/Syllabus/EAEPC403_Official_NSUT_Pages.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/Syllabus/EAEPC403_Official_NSUT_Pages.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/Syllabus/EAEPC403_Official_NSUT_Pages.pdf"
+    },
+    {
+      "id": "EAEPC403_805",
+      "title": "EAEPC403 Question Paper Header",
+      "filename": "EAEPC403_Question_Paper_Header.jpg",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/Syllabus/EAEPC403_Question_Paper_Header.jpg",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/Syllabus/EAEPC403_Question_Paper_Header.jpg",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/Syllabus/EAEPC403_Question_Paper_Header.jpg"
+    },
+    {
+      "id": "EAEPC403_806",
+      "title": "EAEPC403 Study Syllabus Unofficial",
+      "filename": "EAEPC403_Study_Syllabus_Unofficial.pdf",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/Syllabus/EAEPC403_Study_Syllabus_Unofficial.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/Syllabus/EAEPC403_Study_Syllabus_Unofficial.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/Syllabus/EAEPC403_Study_Syllabus_Unofficial.pdf"
+    },
+    {
+      "id": "EAEPC403_807",
+      "title": "EMFT Lecture 1",
+      "filename": "EMFT_Lecture_1.pptx",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Lecture_1.pptx",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Lecture_1.pptx",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Lecture_1.pptx"
+    },
+    {
+      "id": "EAEPC403_808",
+      "title": "EMFT Lecture 2",
+      "filename": "EMFT_Lecture_2.pptx",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Lecture_2.pptx",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Lecture_2.pptx",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Lecture_2.pptx"
+    },
+    {
+      "id": "EAEPC403_809",
+      "title": "EMFT Lecture 3",
+      "filename": "EMFT_Lecture_3.pptx",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Lecture_3.pptx",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Lecture_3.pptx",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Lecture_3.pptx"
+    },
+    {
+      "id": "EAEPC403_810",
+      "title": "EMFT Lecture 5",
+      "filename": "EMFT_Lecture_5.pptx",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Lecture_5.pptx",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Lecture_5.pptx",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Lecture_5.pptx"
+    },
+    {
+      "id": "EAEPC403_811",
+      "title": "EMFT Lecture 6",
+      "filename": "EMFT_Lecture_6.pptx",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Lecture_6.pptx",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Lecture_6.pptx",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Lecture_6.pptx"
+    },
+    {
+      "id": "EAEPC403_812",
+      "title": "EMFT Lecture 7",
+      "filename": "EMFT_Lecture_7.pptx",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Lecture_7.pptx",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Lecture_7.pptx",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Lecture_7.pptx"
+    },
+    {
+      "id": "EAEPC403_813",
+      "title": "EMFT Lecture 8",
+      "filename": "EMFT_Lecture_8.pptx",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Lecture_8.pptx",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Lecture_8.pptx",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Lecture_8.pptx"
+    },
+    {
+      "id": "EAEPC403_814",
+      "title": "EMFT Lecture Magnetostatics 1",
+      "filename": "EMFT_Lecture_Magnetostatics_1.pptx",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Lecture_Magnetostatics_1.pptx",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Lecture_Magnetostatics_1.pptx",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Lecture_Magnetostatics_1.pptx"
+    },
+    {
+      "id": "EAEPC403_815",
+      "title": "EMFT Magnetostatics 2",
+      "filename": "EMFT_Magnetostatics_2.pptx",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Magnetostatics_2.pptx",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Magnetostatics_2.pptx",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Magnetostatics_2.pptx"
+    },
+    {
+      "id": "EAEPC403_816",
+      "title": "EMFT Magnetostatics 3",
+      "filename": "EMFT_Magnetostatics_3.pptx",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Magnetostatics_3.pptx",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Magnetostatics_3.pptx",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Magnetostatics_3.pptx"
+    },
+    {
+      "id": "EAEPC403_817",
+      "title": "EMFT Time harmonic 1",
+      "filename": "EMFT_Time_harmonic_1.pptx",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Time_harmonic_1.pptx",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Time_harmonic_1.pptx",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Time_harmonic_1.pptx"
+    },
+    {
+      "id": "EAEPC403_818",
+      "title": "EMFT Time harmonic 2",
+      "filename": "EMFT_Time_harmonic_2.pptx",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Time_harmonic_2.pptx",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Time_harmonic_2.pptx",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Time_harmonic_2.pptx"
+    },
+    {
+      "id": "EAEPC403_819",
+      "title": "EMFT Time harmonic 3",
+      "filename": "EMFT_Time_harmonic_3.pptx",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Time_harmonic_3.pptx",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Time_harmonic_3.pptx",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Time_harmonic_3.pptx"
+    },
+    {
+      "id": "EAEPC403_820",
+      "title": "EMFT Time harmonic 4",
+      "filename": "EMFT_Time_harmonic_4.pptx",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Time_harmonic_4.pptx",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Time_harmonic_4.pptx",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Time_harmonic_4.pptx"
+    },
+    {
+      "id": "EAEPC403_821",
+      "title": "EMFT Time harmonic 5",
+      "filename": "EMFT_Time_harmonic_5.pptx",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Time_harmonic_5.pptx",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Time_harmonic_5.pptx",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Time_harmonic_5.pptx"
+    },
+    {
+      "id": "EAEPC403_822",
+      "title": "EMFT Time harmonic 6",
+      "filename": "EMFT_Time_harmonic_6.pptx",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Time_harmonic_6.pptx",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Time_harmonic_6.pptx",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_notes/EMFT_Time_harmonic_6.pptx"
+    },
+    {
+      "id": "EAEPC403_823",
+      "title": "2024 End Semester EAEPC13",
+      "filename": "2024_End_Semester_EAEPC13.pdf",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC13.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC13.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC13.pdf"
+    },
+    {
+      "id": "EAEPC403_824",
+      "title": "2025 End Semester EAEPC13 February Reappear",
+      "filename": "2025_End_Semester_EAEPC13_February_Reappear.pdf",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC13_February_Reappear.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC13_February_Reappear.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC13_February_Reappear.pdf"
+    },
+    {
+      "id": "EAEPC403_825",
+      "title": "2025 End Semester EAEPC403",
+      "filename": "2025_End_Semester_EAEPC403.pdf",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC403.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC403.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC403.pdf"
+    },
+    {
+      "id": "EAEPC403_826",
+      "title": "2026 End Semester EAEPC13",
+      "filename": "2026_End_Semester_EAEPC13.pdf",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC13.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC13.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC13.pdf"
+    },
+    {
+      "id": "EAEPC403_827",
+      "title": "2026 End Semester EAEPC403",
+      "filename": "2026_End_Semester_EAEPC403.pdf",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC403.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC403.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC403.pdf"
+    },
+    {
+      "id": "EAEPC403_828",
+      "title": "2026 End Semester ECECC10 ECE Branch",
+      "filename": "2026_End_Semester_ECECC10_ECE_Branch.pdf",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/End_Semester/2026_End_Semester_ECECC10_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/End_Semester/2026_End_Semester_ECECC10_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/End_Semester/2026_End_Semester_ECECC10_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC403_829",
+      "title": "2024 Mid Semester EAEPC13",
+      "filename": "2024_Mid_Semester_EAEPC13.pdf",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPC13.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPC13.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPC13.pdf"
+    },
+    {
+      "id": "EAEPC403_830",
+      "title": "2025 Mid Semester EAEPC13",
+      "filename": "2025_Mid_Semester_EAEPC13.pdf",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC13.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC13.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC13.pdf"
+    },
+    {
+      "id": "EAEPC403_831",
+      "title": "2025 Mid Semester EAEPC403",
+      "filename": "2025_Mid_Semester_EAEPC403.pdf",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC403.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC403.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC403.pdf"
+    },
+    {
+      "id": "EAEPC403_832",
+      "title": "2025 Mid Semester ECECC10 ECE Branch",
+      "filename": "2025_Mid_Semester_ECECC10_ECE_Branch.pdf",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECC10_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECC10_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECC10_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC403_833",
+      "title": "2026 Mid Semester EAEPC13",
+      "filename": "2026_Mid_Semester_EAEPC13.pdf",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC13.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC13.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC13.pdf"
+    },
+    {
+      "id": "EAEPC403_834",
+      "title": "2026 Mid Semester EAEPC403",
+      "filename": "2026_Mid_Semester_EAEPC403.pdf",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC403.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC403.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC403.pdf"
+    },
+    {
+      "id": "EAEPC403_835",
+      "title": "2026 Mid Semester ECECC10 ECE Branch",
+      "filename": "2026_Mid_Semester_ECECC10_ECE_Branch.pdf",
+      "subject_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_ECECC10_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_ECECC10_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_ECECC10_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC404_836",
       "title": "Syllabus: Microprocessor and Computer Architecture",
       "filename": "SYLLABUS.md",
       "subject_code": "EAEPC404",
@@ -68,7 +932,423 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/SYLLABUS.md"
     },
     {
-      "id": "EAEPC405_783",
+      "id": "EAEPC404_837",
+      "title": "EAEPC404 Official NSUT Pages",
+      "filename": "EAEPC404_Official_NSUT_Pages.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/Syllabus/EAEPC404_Official_NSUT_Pages.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/Syllabus/EAEPC404_Official_NSUT_Pages.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/Syllabus/EAEPC404_Official_NSUT_Pages.pdf"
+    },
+    {
+      "id": "EAEPC404_838",
+      "title": "EAEPC404 Question Paper Header",
+      "filename": "EAEPC404_Question_Paper_Header.jpg",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/Syllabus/EAEPC404_Question_Paper_Header.jpg",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/Syllabus/EAEPC404_Question_Paper_Header.jpg",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/Syllabus/EAEPC404_Question_Paper_Header.jpg"
+    },
+    {
+      "id": "EAEPC404_839",
+      "title": "EAEPC404 Study Syllabus Unofficial",
+      "filename": "EAEPC404_Study_Syllabus_Unofficial.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/Syllabus/EAEPC404_Study_Syllabus_Unofficial.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/Syllabus/EAEPC404_Study_Syllabus_Unofficial.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/Syllabus/EAEPC404_Study_Syllabus_Unofficial.pdf"
+    },
+    {
+      "id": "EAEPC404_840",
+      "title": "8086 Addressing Modes",
+      "filename": "8086_Addressing_Modes.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/8086_Addressing_Modes.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/8086_Addressing_Modes.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/8086_Addressing_Modes.pdf"
+    },
+    {
+      "id": "EAEPC404_841",
+      "title": "8086 Architecture",
+      "filename": "8086_Architecture.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/8086_Architecture.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/8086_Architecture.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/8086_Architecture.pdf"
+    },
+    {
+      "id": "EAEPC404_842",
+      "title": "8086 Features",
+      "filename": "8086_Features.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/8086_Features.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/8086_Features.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/8086_Features.pdf"
+    },
+    {
+      "id": "EAEPC404_843",
+      "title": "8086 Handwritten Notes",
+      "filename": "8086_Handwritten_Notes.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Notes",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/8086_Handwritten_Notes.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/8086_Handwritten_Notes.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/8086_Handwritten_Notes.pdf"
+    },
+    {
+      "id": "EAEPC404_844",
+      "title": "8086 Introduction",
+      "filename": "8086_Introduction.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/8086_Introduction.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/8086_Introduction.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/8086_Introduction.pdf"
+    },
+    {
+      "id": "EAEPC404_845",
+      "title": "Computer Organization Unit 1",
+      "filename": "Computer_Organization_Unit_1.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Computer_Organization_Unit_1.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Computer_Organization_Unit_1.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Computer_Organization_Unit_1.pdf"
+    },
+    {
+      "id": "EAEPC404_846",
+      "title": "Computer Organization Unit 2",
+      "filename": "Computer_Organization_Unit_2.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Computer_Organization_Unit_2.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Computer_Organization_Unit_2.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Computer_Organization_Unit_2.pdf"
+    },
+    {
+      "id": "EAEPC404_847",
+      "title": "Computer Organization Unit 4",
+      "filename": "Computer_Organization_Unit_4.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Computer_Organization_Unit_4.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Computer_Organization_Unit_4.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Computer_Organization_Unit_4.pdf"
+    },
+    {
+      "id": "EAEPC404_848",
+      "title": "Computer Organization Unit 5",
+      "filename": "Computer_Organization_Unit_5.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Computer_Organization_Unit_5.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Computer_Organization_Unit_5.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Computer_Organization_Unit_5.pdf"
+    },
+    {
+      "id": "EAEPC404_849",
+      "title": "Memory and Interfacing Handwritten Notes",
+      "filename": "Memory_and_Interfacing_Handwritten_Notes.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Notes",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Memory_and_Interfacing_Handwritten_Notes.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Memory_and_Interfacing_Handwritten_Notes.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Memory_and_Interfacing_Handwritten_Notes.pdf"
+    },
+    {
+      "id": "EAEPC404_850",
+      "title": "Microprocessor All Units",
+      "filename": "Microprocessor_All_Units.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Microprocessor_All_Units.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Microprocessor_All_Units.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Microprocessor_All_Units.pdf"
+    },
+    {
+      "id": "EAEPC404_851",
+      "title": "Unit 3 8255 Interface",
+      "filename": "Unit_3_8255_Interface.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Unit_3_8255_Interface.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Unit_3_8255_Interface.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Unit_3_8255_Interface.pdf"
+    },
+    {
+      "id": "EAEPC404_852",
+      "title": "Unit 3 Handwritten Notes",
+      "filename": "Unit_3_Handwritten_Notes.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Notes",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Unit_3_Handwritten_Notes.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Unit_3_Handwritten_Notes.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Unit_3_Handwritten_Notes.pdf"
+    },
+    {
+      "id": "EAEPC404_853",
+      "title": "Unit 3 Interfacing Memory and IO",
+      "filename": "Unit_3_Interfacing_Memory_and_IO.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Unit_3_Interfacing_Memory_and_IO.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Unit_3_Interfacing_Memory_and_IO.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_notes/Unit_3_Interfacing_Memory_and_IO.pdf"
+    },
+    {
+      "id": "EAEPC404_854",
+      "title": "2024 End Semester EACPC12",
+      "filename": "2024_End_Semester_EACPC12.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/End_Semester/2024_End_Semester_EACPC12.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/End_Semester/2024_End_Semester_EACPC12.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/End_Semester/2024_End_Semester_EACPC12.pdf"
+    },
+    {
+      "id": "EAEPC404_855",
+      "title": "2025 End Semester EACPC12",
+      "filename": "2025_End_Semester_EACPC12.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/End_Semester/2025_End_Semester_EACPC12.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/End_Semester/2025_End_Semester_EACPC12.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/End_Semester/2025_End_Semester_EACPC12.pdf"
+    },
+    {
+      "id": "EAEPC404_856",
+      "title": "2025 End Semester EAEPC404",
+      "filename": "2025_End_Semester_EAEPC404.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC404.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC404.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC404.pdf"
+    },
+    {
+      "id": "EAEPC404_857",
+      "title": "2026 End Semester EAEPC404",
+      "filename": "2026_End_Semester_EAEPC404.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC404.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC404.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC404.pdf"
+    },
+    {
+      "id": "EAEPC404_858",
+      "title": "2024 Mid Semester EACPC12",
+      "filename": "2024_Mid_Semester_EACPC12.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EACPC12.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EACPC12.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EACPC12.pdf"
+    },
+    {
+      "id": "EAEPC404_859",
+      "title": "2025 Mid Semester EACPC12",
+      "filename": "2025_Mid_Semester_EACPC12.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EACPC12.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EACPC12.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EACPC12.pdf"
+    },
+    {
+      "id": "EAEPC404_860",
+      "title": "2025 Mid Semester EAEPC404",
+      "filename": "2025_Mid_Semester_EAEPC404.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC404.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC404.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC404.pdf"
+    },
+    {
+      "id": "EAEPC404_861",
+      "title": "2026 Mid Semester EAEPC404",
+      "filename": "2026_Mid_Semester_EAEPC404.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC404.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC404.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC404.pdf"
+    },
+    {
+      "id": "EAEPC404_862",
+      "title": "2024 Summer End Semester EACPC12",
+      "filename": "2024_Summer_End_Semester_EACPC12.pdf",
+      "subject_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/Summer_Semester/2024_Summer_End_Semester_EACPC12.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/Summer_Semester/2024_Summer_End_Semester_EACPC12.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture/downloaded_pyqs/Summer_Semester/2024_Summer_End_Semester_EACPC12.pdf"
+    },
+    {
+      "id": "EAEPC405_863",
       "title": "Syllabus: Communication Engineering",
       "filename": "SYLLABUS.md",
       "subject_code": "EAEPC405",
@@ -82,6 +1362,262 @@
       "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC405_Communication_Engineering/SYLLABUS.md",
       "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/SYLLABUS.md",
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/SYLLABUS.md"
+    },
+    {
+      "id": "EAEPC405_864",
+      "title": "EAEPC405 Official NSUT Pages",
+      "filename": "EAEPC405_Official_NSUT_Pages.pdf",
+      "subject_code": "EAEPC405",
+      "code_aliases": [
+        "EAEPC405"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC405_Communication_Engineering/Syllabus/EAEPC405_Official_NSUT_Pages.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/Syllabus/EAEPC405_Official_NSUT_Pages.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/Syllabus/EAEPC405_Official_NSUT_Pages.pdf"
+    },
+    {
+      "id": "EAEPC405_865",
+      "title": "EAEPC405 Question Paper Header",
+      "filename": "EAEPC405_Question_Paper_Header.jpg",
+      "subject_code": "EAEPC405",
+      "code_aliases": [
+        "EAEPC405"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC405_Communication_Engineering/Syllabus/EAEPC405_Question_Paper_Header.jpg",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/Syllabus/EAEPC405_Question_Paper_Header.jpg",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/Syllabus/EAEPC405_Question_Paper_Header.jpg"
+    },
+    {
+      "id": "EAEPC405_866",
+      "title": "EAEPC405 Study Syllabus Unofficial",
+      "filename": "EAEPC405_Study_Syllabus_Unofficial.pdf",
+      "subject_code": "EAEPC405",
+      "code_aliases": [
+        "EAEPC405"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC405_Communication_Engineering/Syllabus/EAEPC405_Study_Syllabus_Unofficial.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/Syllabus/EAEPC405_Study_Syllabus_Unofficial.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/Syllabus/EAEPC405_Study_Syllabus_Unofficial.pdf"
+    },
+    {
+      "id": "EAEPC405_867",
+      "title": "Data Communication Notes",
+      "filename": "Data_Communication_Notes.pdf",
+      "subject_code": "EAEPC405",
+      "code_aliases": [
+        "EAEPC405"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Notes",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_notes/Data_Communication_Notes.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_notes/Data_Communication_Notes.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_notes/Data_Communication_Notes.pdf"
+    },
+    {
+      "id": "EAEPC405_868",
+      "title": "Elements of Communication Systems",
+      "filename": "Elements_of_Communication_Systems.pdf",
+      "subject_code": "EAEPC405",
+      "code_aliases": [
+        "EAEPC405"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_notes/Elements_of_Communication_Systems.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_notes/Elements_of_Communication_Systems.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_notes/Elements_of_Communication_Systems.pdf"
+    },
+    {
+      "id": "EAEPC405_869",
+      "title": "Modulation and PCM Notes",
+      "filename": "Modulation_and_PCM_Notes.pdf",
+      "subject_code": "EAEPC405",
+      "code_aliases": [
+        "EAEPC405"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Notes",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_notes/Modulation_and_PCM_Notes.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_notes/Modulation_and_PCM_Notes.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_notes/Modulation_and_PCM_Notes.pdf"
+    },
+    {
+      "id": "EAEPC405_870",
+      "title": "Scilab Practical Programs",
+      "filename": "Scilab_Practical_Programs.pdf",
+      "subject_code": "EAEPC405",
+      "code_aliases": [
+        "EAEPC405"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_notes/Scilab_Practical_Programs.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_notes/Scilab_Practical_Programs.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_notes/Scilab_Practical_Programs.pdf"
+    },
+    {
+      "id": "EAEPC405_871",
+      "title": "2024 End Semester EAEPC11",
+      "filename": "2024_End_Semester_EAEPC11.pdf",
+      "subject_code": "EAEPC405",
+      "code_aliases": [
+        "EAEPC405"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC11.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC11.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC11.pdf"
+    },
+    {
+      "id": "EAEPC405_872",
+      "title": "2025 End Semester EAEPC405",
+      "filename": "2025_End_Semester_EAEPC405.pdf",
+      "subject_code": "EAEPC405",
+      "code_aliases": [
+        "EAEPC405"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC405.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC405.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC405.pdf"
+    },
+    {
+      "id": "EAEPC405_873",
+      "title": "2026 End Semester EAEPC405",
+      "filename": "2026_End_Semester_EAEPC405.pdf",
+      "subject_code": "EAEPC405",
+      "code_aliases": [
+        "EAEPC405"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC405.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC405.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC405.pdf"
+    },
+    {
+      "id": "EAEPC405_874",
+      "title": "2026 End Semester ECECC13 ECE Branch",
+      "filename": "2026_End_Semester_ECECC13_ECE_Branch.pdf",
+      "subject_code": "EAEPC405",
+      "code_aliases": [
+        "EAEPC405"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_pyqs/End_Semester/2026_End_Semester_ECECC13_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_pyqs/End_Semester/2026_End_Semester_ECECC13_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_pyqs/End_Semester/2026_End_Semester_ECECC13_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC405_875",
+      "title": "2024 Mid Semester EAEPC11",
+      "filename": "2024_Mid_Semester_EAEPC11.pdf",
+      "subject_code": "EAEPC405",
+      "code_aliases": [
+        "EAEPC405"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPC11.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPC11.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPC11.pdf"
+    },
+    {
+      "id": "EAEPC405_876",
+      "title": "2024 Mid Semester ECECC405 EIECC405 ECE Branch",
+      "filename": "2024_Mid_Semester_ECECC405_EIECC405_ECE_Branch.pdf",
+      "subject_code": "EAEPC405",
+      "code_aliases": [
+        "EAEPC405"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_ECECC405_EIECC405_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_ECECC405_EIECC405_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_ECECC405_EIECC405_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC405_877",
+      "title": "2026 Mid Semester EAEPC405",
+      "filename": "2026_Mid_Semester_EAEPC405.pdf",
+      "subject_code": "EAEPC405",
+      "code_aliases": [
+        "EAEPC405"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC405.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC405.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC405.pdf"
+    },
+    {
+      "id": "EAEPC405_878",
+      "title": "2026 Mid Semester ECECC13 ECE Branch",
+      "filename": "2026_Mid_Semester_ECECC13_ECE_Branch.pdf",
+      "subject_code": "EAEPC405",
+      "code_aliases": [
+        "EAEPC405"
+      ],
+      "semester": "sem4",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_ECECC13_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_ECECC13_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_04_ECAM/EAEPC405_Communication_Engineering/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_ECECC13_ECE_Branch.pdf"
+    },
+    {
+      "id": "ECAM_1141",
+      "title": "NSUT ECE Branch Scheme with Semester 4 Syllabus",
+      "filename": "NSUT_ECE_Branch_Scheme_with_Semester_4_Syllabus.pdf",
+      "subject_code": "ECAM",
+      "code_aliases": [
+        "ECAM"
+      ],
+      "semester": "sem4",
+      "branch": "ECE (Electronics & Communication)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Official_Scheme_and_Regulations/NSUT_ECE_Branch_Scheme_with_Semester_4_Syllabus.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Official_Scheme_and_Regulations/NSUT_ECE_Branch_Scheme_with_Semester_4_Syllabus.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Official_Scheme_and_Regulations/NSUT_ECE_Branch_Scheme_with_Semester_4_Syllabus.pdf"
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
   "semester": "sem6",
-  "total_documents": 6,
-  "generated_at": "2026-12-24T03:57:44.279898",
+  "total_documents": 69,
+  "generated_at": "2026-12-25T03:41:05.950598",
   "documents": [
     {
-      "id": "EAEPC601_792",
+      "id": "EAEPC601_970",
       "title": "Syllabus: RF and Microwave Engineering",
       "filename": "SYLLABUS.md",
       "subject_code": "EAEPC601",
@@ -20,7 +20,231 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/SYLLABUS.md"
     },
     {
-      "id": "EAEPC602_793",
+      "id": "EAEPC601_971",
+      "title": "EAEPC601 Question Paper Header",
+      "filename": "EAEPC601_Question_Paper_Header.jpg",
+      "subject_code": "EAEPC601",
+      "code_aliases": [
+        "EAEPC601"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/Syllabus/EAEPC601_Question_Paper_Header.jpg",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/Syllabus/EAEPC601_Question_Paper_Header.jpg",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/Syllabus/EAEPC601_Question_Paper_Header.jpg"
+    },
+    {
+      "id": "EAEPC601_972",
+      "title": "EAEPC601 Study Syllabus Unofficial",
+      "filename": "EAEPC601_Study_Syllabus_Unofficial.pdf",
+      "subject_code": "EAEPC601",
+      "code_aliases": [
+        "EAEPC601"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/Syllabus/EAEPC601_Study_Syllabus_Unofficial.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/Syllabus/EAEPC601_Study_Syllabus_Unofficial.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/Syllabus/EAEPC601_Study_Syllabus_Unofficial.pdf"
+    },
+    {
+      "id": "EAEPC601_973",
+      "title": "2024 End Semester EAEPC20",
+      "filename": "2024_End_Semester_EAEPC20.pdf",
+      "subject_code": "EAEPC601",
+      "code_aliases": [
+        "EAEPC601"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC20.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC20.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC20.pdf"
+    },
+    {
+      "id": "EAEPC601_974",
+      "title": "2025 End Semester ECECC501 ECE Branch",
+      "filename": "2025_End_Semester_ECECC501_ECE_Branch.pdf",
+      "subject_code": "EAEPC601",
+      "code_aliases": [
+        "EAEPC601"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/End_Semester/2025_End_Semester_ECECC501_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/End_Semester/2025_End_Semester_ECECC501_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/End_Semester/2025_End_Semester_ECECC501_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC601_975",
+      "title": "2026 End Semester EAEPC20",
+      "filename": "2026_End_Semester_EAEPC20.pdf",
+      "subject_code": "EAEPC601",
+      "code_aliases": [
+        "EAEPC601"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC20.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC20.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC20.pdf"
+    },
+    {
+      "id": "EAEPC601_976",
+      "title": "2026 End Semester EAEPC601",
+      "filename": "2026_End_Semester_EAEPC601.pdf",
+      "subject_code": "EAEPC601",
+      "code_aliases": [
+        "EAEPC601"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC601.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC601.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC601.pdf"
+    },
+    {
+      "id": "EAEPC601_977",
+      "title": "2024 Mid Semester EAEPC20",
+      "filename": "2024_Mid_Semester_EAEPC20.pdf",
+      "subject_code": "EAEPC601",
+      "code_aliases": [
+        "EAEPC601"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPC20.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPC20.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPC20.pdf"
+    },
+    {
+      "id": "EAEPC601_978",
+      "title": "2025 Mid Semester EAEPC20",
+      "filename": "2025_Mid_Semester_EAEPC20.pdf",
+      "subject_code": "EAEPC601",
+      "code_aliases": [
+        "EAEPC601"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC20.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC20.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC20.pdf"
+    },
+    {
+      "id": "EAEPC601_979",
+      "title": "2025 Mid Semester ECECC20 ECE Branch",
+      "filename": "2025_Mid_Semester_ECECC20_ECE_Branch.pdf",
+      "subject_code": "EAEPC601",
+      "code_aliases": [
+        "EAEPC601"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECC20_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECC20_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECC20_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC601_980",
+      "title": "2025 Mid Semester ECECC501 ECE Branch",
+      "filename": "2025_Mid_Semester_ECECC501_ECE_Branch.pdf",
+      "subject_code": "EAEPC601",
+      "code_aliases": [
+        "EAEPC601"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECC501_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECC501_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECC501_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC601_981",
+      "title": "2026 Mid Semester EAEPC20",
+      "filename": "2026_Mid_Semester_EAEPC20.pdf",
+      "subject_code": "EAEPC601",
+      "code_aliases": [
+        "EAEPC601"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC20.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC20.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC20.pdf"
+    },
+    {
+      "id": "EAEPC601_982",
+      "title": "2026 Mid Semester EAEPC601",
+      "filename": "2026_Mid_Semester_EAEPC601.pdf",
+      "subject_code": "EAEPC601",
+      "code_aliases": [
+        "EAEPC601"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC601.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC601.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC601.pdf"
+    },
+    {
+      "id": "EAEPC601_983",
+      "title": "2026 Mid Semester ECECC501 ECE Branch",
+      "filename": "2026_Mid_Semester_ECECC501_ECE_Branch.pdf",
+      "subject_code": "EAEPC601",
+      "code_aliases": [
+        "EAEPC601"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_ECECC501_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_ECECC501_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_ECECC501_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC601_984",
+      "title": "2026 Summer End Semester ECECC501 ECE Branch",
+      "filename": "2026_Summer_End_Semester_ECECC501_ECE_Branch.pdf",
+      "subject_code": "EAEPC601",
+      "code_aliases": [
+        "EAEPC601"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/Summer_Semester/2026_Summer_End_Semester_ECECC501_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/Summer_Semester/2026_Summer_End_Semester_ECECC501_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering/downloaded_pyqs/Summer_Semester/2026_Summer_End_Semester_ECECC501_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC602_985",
       "title": "Syllabus: Computer Networks",
       "filename": "SYLLABUS.md",
       "subject_code": "EAEPC602",
@@ -36,7 +260,263 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/SYLLABUS.md"
     },
     {
-      "id": "EAEPC603_794",
+      "id": "EAEPC602_986",
+      "title": "EAEPC602 Question Paper Header",
+      "filename": "EAEPC602_Question_Paper_Header.jpg",
+      "subject_code": "EAEPC602",
+      "code_aliases": [
+        "EAEPC602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC602_Computer_Networks/Syllabus/EAEPC602_Question_Paper_Header.jpg",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/Syllabus/EAEPC602_Question_Paper_Header.jpg",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/Syllabus/EAEPC602_Question_Paper_Header.jpg"
+    },
+    {
+      "id": "EAEPC602_987",
+      "title": "EAEPC602 Study Syllabus Unofficial",
+      "filename": "EAEPC602_Study_Syllabus_Unofficial.pdf",
+      "subject_code": "EAEPC602",
+      "code_aliases": [
+        "EAEPC602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC602_Computer_Networks/Syllabus/EAEPC602_Study_Syllabus_Unofficial.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/Syllabus/EAEPC602_Study_Syllabus_Unofficial.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/Syllabus/EAEPC602_Study_Syllabus_Unofficial.pdf"
+    },
+    {
+      "id": "EAEPC602_988",
+      "title": "Computer Networks Notes",
+      "filename": "Computer_Networks_Notes.pdf",
+      "subject_code": "EAEPC602",
+      "code_aliases": [
+        "EAEPC602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Notes",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_notes/Computer_Networks_Notes.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_notes/Computer_Networks_Notes.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_notes/Computer_Networks_Notes.pdf"
+    },
+    {
+      "id": "EAEPC602_989",
+      "title": "2024 End Semester EAEPC19",
+      "filename": "2024_End_Semester_EAEPC19.pdf",
+      "subject_code": "EAEPC602",
+      "code_aliases": [
+        "EAEPC602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC19.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC19.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC19.pdf"
+    },
+    {
+      "id": "EAEPC602_990",
+      "title": "2024 End Semester ECECC19 ECE Branch",
+      "filename": "2024_End_Semester_ECECC19_ECE_Branch.pdf",
+      "subject_code": "EAEPC602",
+      "code_aliases": [
+        "EAEPC602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/End_Semester/2024_End_Semester_ECECC19_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/End_Semester/2024_End_Semester_ECECC19_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/End_Semester/2024_End_Semester_ECECC19_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC602_991",
+      "title": "2025 End Semester ECECC19 ECE Branch",
+      "filename": "2025_End_Semester_ECECC19_ECE_Branch.pdf",
+      "subject_code": "EAEPC602",
+      "code_aliases": [
+        "EAEPC602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/End_Semester/2025_End_Semester_ECECC19_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/End_Semester/2025_End_Semester_ECECC19_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/End_Semester/2025_End_Semester_ECECC19_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC602_992",
+      "title": "2026 End Semester EAEPC602",
+      "filename": "2026_End_Semester_EAEPC602.pdf",
+      "subject_code": "EAEPC602",
+      "code_aliases": [
+        "EAEPC602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC602.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC602.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC602.pdf"
+    },
+    {
+      "id": "EAEPC602_993",
+      "title": "2026 End Semester ECECC602 ECECC19 ECE Branch",
+      "filename": "2026_End_Semester_ECECC602_ECECC19_ECE_Branch.pdf",
+      "subject_code": "EAEPC602",
+      "code_aliases": [
+        "EAEPC602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/End_Semester/2026_End_Semester_ECECC602_ECECC19_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/End_Semester/2026_End_Semester_ECECC602_ECECC19_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/End_Semester/2026_End_Semester_ECECC602_ECECC19_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC602_994",
+      "title": "2024 Mid Semester EAEPC19",
+      "filename": "2024_Mid_Semester_EAEPC19.pdf",
+      "subject_code": "EAEPC602",
+      "code_aliases": [
+        "EAEPC602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPC19.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPC19.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPC19.pdf"
+    },
+    {
+      "id": "EAEPC602_995",
+      "title": "2024 Mid Semester ECECC19 ECE Branch",
+      "filename": "2024_Mid_Semester_ECECC19_ECE_Branch.pdf",
+      "subject_code": "EAEPC602",
+      "code_aliases": [
+        "EAEPC602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_ECECC19_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_ECECC19_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_ECECC19_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC602_996",
+      "title": "2025 Mid Semester EAEPC19",
+      "filename": "2025_Mid_Semester_EAEPC19.pdf",
+      "subject_code": "EAEPC602",
+      "code_aliases": [
+        "EAEPC602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC19.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC19.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC19.pdf"
+    },
+    {
+      "id": "EAEPC602_997",
+      "title": "2025 Mid Semester ECECC19 ECE Branch",
+      "filename": "2025_Mid_Semester_ECECC19_ECE_Branch.pdf",
+      "subject_code": "EAEPC602",
+      "code_aliases": [
+        "EAEPC602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECC19_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECC19_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECC19_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC602_998",
+      "title": "2026 Mid Semester EAEPC602",
+      "filename": "2026_Mid_Semester_EAEPC602.pdf",
+      "subject_code": "EAEPC602",
+      "code_aliases": [
+        "EAEPC602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC602.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC602.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC602.pdf"
+    },
+    {
+      "id": "EAEPC602_999",
+      "title": "2026 Mid Semester ECECC602 ECECC19 ECE Branch",
+      "filename": "2026_Mid_Semester_ECECC602_ECECC19_ECE_Branch.pdf",
+      "subject_code": "EAEPC602",
+      "code_aliases": [
+        "EAEPC602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_ECECC602_ECECC19_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_ECECC602_ECECC19_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_ECECC602_ECECC19_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC602_1000",
+      "title": "2026 Summer End Semester ECECC19 ECE Branch",
+      "filename": "2026_Summer_End_Semester_ECECC19_ECE_Branch.pdf",
+      "subject_code": "EAEPC602",
+      "code_aliases": [
+        "EAEPC602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/Summer_Semester/2026_Summer_End_Semester_ECECC19_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/Summer_Semester/2026_Summer_End_Semester_ECECC19_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/Summer_Semester/2026_Summer_End_Semester_ECECC19_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC602_1001",
+      "title": "2026 Summer Mid Semester ECECC19 ECE Branch",
+      "filename": "2026_Summer_Mid_Semester_ECECC19_ECE_Branch.pdf",
+      "subject_code": "EAEPC602",
+      "code_aliases": [
+        "EAEPC602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/Summer_Semester/2026_Summer_Mid_Semester_ECECC19_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/Summer_Semester/2026_Summer_Mid_Semester_ECECC19_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC602_Computer_Networks/downloaded_pyqs/Summer_Semester/2026_Summer_Mid_Semester_ECECC19_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC603_1002",
       "title": "Syllabus: Control Systems",
       "filename": "SYLLABUS.md",
       "subject_code": "EAEPC603",
@@ -52,25 +532,281 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC603_Control_Systems/SYLLABUS.md"
     },
     {
-      "id": "EAEPE601_796",
+      "id": "EAEPC603_1003",
+      "title": "EAEPC603 Question Paper Header",
+      "filename": "EAEPC603_Question_Paper_Header.jpg",
+      "subject_code": "EAEPC603",
+      "code_aliases": [
+        "EAEPC603"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "PYQ",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC603_Control_Systems/Syllabus/EAEPC603_Question_Paper_Header.jpg",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC603_Control_Systems/Syllabus/EAEPC603_Question_Paper_Header.jpg",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC603_Control_Systems/Syllabus/EAEPC603_Question_Paper_Header.jpg"
+    },
+    {
+      "id": "EAEPC603_1004",
+      "title": "EAEPC603 Study Syllabus Unofficial",
+      "filename": "EAEPC603_Study_Syllabus_Unofficial.pdf",
+      "subject_code": "EAEPC603",
+      "code_aliases": [
+        "EAEPC603"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC603_Control_Systems/Syllabus/EAEPC603_Study_Syllabus_Unofficial.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC603_Control_Systems/Syllabus/EAEPC603_Study_Syllabus_Unofficial.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC603_Control_Systems/Syllabus/EAEPC603_Study_Syllabus_Unofficial.pdf"
+    },
+    {
+      "id": "EAEPC603_1005",
+      "title": "2024 End Semester EAEPC18",
+      "filename": "2024_End_Semester_EAEPC18.pdf",
+      "subject_code": "EAEPC603",
+      "code_aliases": [
+        "EAEPC603"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC603_Control_Systems/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC18.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC603_Control_Systems/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC18.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC603_Control_Systems/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC18.pdf"
+    },
+    {
+      "id": "EAEPC603_1006",
+      "title": "2025 End Semester EAEPC18",
+      "filename": "2025_End_Semester_EAEPC18.pdf",
+      "subject_code": "EAEPC603",
+      "code_aliases": [
+        "EAEPC603"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC603_Control_Systems/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC18.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC603_Control_Systems/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC18.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC603_Control_Systems/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC18.pdf"
+    },
+    {
+      "id": "EAEPC603_1007",
+      "title": "2026 End Semester EAEPC18",
+      "filename": "2026_End_Semester_EAEPC18.pdf",
+      "subject_code": "EAEPC603",
+      "code_aliases": [
+        "EAEPC603"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC603_Control_Systems/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC18.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC603_Control_Systems/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC18.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC603_Control_Systems/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPC18.pdf"
+    },
+    {
+      "id": "EAEPC603_1008",
+      "title": "2026 End Semester ECICC18 ECE Branch",
+      "filename": "2026_End_Semester_ECICC18_ECE_Branch.pdf",
+      "subject_code": "EAEPC603",
+      "code_aliases": [
+        "EAEPC603"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC603_Control_Systems/downloaded_pyqs/End_Semester/2026_End_Semester_ECICC18_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC603_Control_Systems/downloaded_pyqs/End_Semester/2026_End_Semester_ECICC18_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC603_Control_Systems/downloaded_pyqs/End_Semester/2026_End_Semester_ECICC18_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC603_1009",
+      "title": "2025 Mid Semester EAEPC18",
+      "filename": "2025_Mid_Semester_EAEPC18.pdf",
+      "subject_code": "EAEPC603",
+      "code_aliases": [
+        "EAEPC603"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC603_Control_Systems/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC18.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC603_Control_Systems/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC18.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC603_Control_Systems/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC18.pdf"
+    },
+    {
+      "id": "EAEPC603_1010",
+      "title": "2026 Mid Semester EAEPC18",
+      "filename": "2026_Mid_Semester_EAEPC18.pdf",
+      "subject_code": "EAEPC603",
+      "code_aliases": [
+        "EAEPC603"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC603_Control_Systems/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC18.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC603_Control_Systems/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC18.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC603_Control_Systems/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC18.pdf"
+    },
+    {
+      "id": "EAEPC603_1011",
+      "title": "2026 Mid Semester EAEPC603",
+      "filename": "2026_Mid_Semester_EAEPC603.pdf",
+      "subject_code": "EAEPC603",
+      "code_aliases": [
+        "EAEPC603"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_06_ECAM/EAEPC603_Control_Systems/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC603.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC603_Control_Systems/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC603.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_06_ECAM/EAEPC603_Control_Systems/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPC603.pdf"
+    },
+    {
+      "id": "EAEPE601_1017",
       "title": "Syllabus: Digital Image Processing with ML",
-      "filename": "EAEPE601_Digital_Image_Processing_with_ML.md",
+      "filename": "SYLLABUS.md",
       "subject_code": "EAEPE601",
       "code_aliases": [
         "EAEPE601"
       ],
       "semester": "sem6",
       "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "PYQ",
+      "category": "Syllabus",
       "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML.md",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML.md",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML.md"
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML/SYLLABUS.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML/SYLLABUS.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML/SYLLABUS.md"
     },
     {
-      "id": "EAEPE602_797",
+      "id": "EAEPE601_1018",
+      "title": "EAEPE601 Study Syllabus Unofficial",
+      "filename": "EAEPE601_Study_Syllabus_Unofficial.pdf",
+      "subject_code": "EAEPE601",
+      "code_aliases": [
+        "EAEPE601"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML/Syllabus/EAEPE601_Study_Syllabus_Unofficial.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML/Syllabus/EAEPE601_Study_Syllabus_Unofficial.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML/Syllabus/EAEPE601_Study_Syllabus_Unofficial.pdf"
+    },
+    {
+      "id": "EAEPE601_1019",
+      "title": "2025 End Semester ECECE522 ECE Branch",
+      "filename": "2025_End_Semester_ECECE522_ECE_Branch.pdf",
+      "subject_code": "EAEPE601",
+      "code_aliases": [
+        "EAEPE601"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML/downloaded_pyqs/End_Semester/2025_End_Semester_ECECE522_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML/downloaded_pyqs/End_Semester/2025_End_Semester_ECECE522_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML/downloaded_pyqs/End_Semester/2025_End_Semester_ECECE522_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPE601_1020",
+      "title": "2025 Mid Semester ECECE522 ECE Branch",
+      "filename": "2025_Mid_Semester_ECECE522_ECE_Branch.pdf",
+      "subject_code": "EAEPE601",
+      "code_aliases": [
+        "EAEPE601"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECE522_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECE522_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECE522_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPE601_1021",
+      "title": "2026 Mid Semester ECECE522 ECE Branch",
+      "filename": "2026_Mid_Semester_ECECE522_ECE_Branch.pdf",
+      "subject_code": "EAEPE601",
+      "code_aliases": [
+        "EAEPE601"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_ECECE522_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_ECECE522_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_ECECE522_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPE601_1022",
+      "title": "2026 Summer End Semester ECECE522 ECE Branch",
+      "filename": "2026_Summer_End_Semester_ECECE522_ECE_Branch.pdf",
+      "subject_code": "EAEPE601",
+      "code_aliases": [
+        "EAEPE601"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML/downloaded_pyqs/Summer_Semester/2026_Summer_End_Semester_ECECE522_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML/downloaded_pyqs/Summer_Semester/2026_Summer_End_Semester_ECECE522_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML/downloaded_pyqs/Summer_Semester/2026_Summer_End_Semester_ECECE522_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPE601_1023",
+      "title": "2026 Summer Mid Semester ECECE522 ECE Branch",
+      "filename": "2026_Summer_Mid_Semester_ECECE522_ECE_Branch.pdf",
+      "subject_code": "EAEPE601",
+      "code_aliases": [
+        "EAEPE601"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML/downloaded_pyqs/Summer_Semester/2026_Summer_Mid_Semester_ECECE522_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML/downloaded_pyqs/Summer_Semester/2026_Summer_Mid_Semester_ECECE522_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML/downloaded_pyqs/Summer_Semester/2026_Summer_Mid_Semester_ECECE522_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPE602_1024",
       "title": "Syllabus: Deep Learning",
-      "filename": "EAEPE602_Deep_Learning.md",
+      "filename": "SYLLABUS.md",
+      "subject_code": "EAEPE602",
+      "code_aliases": [
+        "EAEPE602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/SYLLABUS.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/SYLLABUS.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/SYLLABUS.md"
+    },
+    {
+      "id": "EAEPE602_1025",
+      "title": "EAEPE602 Question Paper Header",
+      "filename": "EAEPE602_Question_Paper_Header.jpg",
       "subject_code": "EAEPE602",
       "code_aliases": [
         "EAEPE602"
@@ -79,14 +815,142 @@
       "branch": "ECAM (Electronics & Communication with AI)",
       "category": "PYQ",
       "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning.md",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning.md",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning.md"
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/Syllabus/EAEPE602_Question_Paper_Header.jpg",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/Syllabus/EAEPE602_Question_Paper_Header.jpg",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/Syllabus/EAEPE602_Question_Paper_Header.jpg"
     },
     {
-      "id": "EAEPE603_798",
+      "id": "EAEPE602_1026",
+      "title": "EAEPE602 Study Syllabus Unofficial",
+      "filename": "EAEPE602_Study_Syllabus_Unofficial.pdf",
+      "subject_code": "EAEPE602",
+      "code_aliases": [
+        "EAEPE602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/Syllabus/EAEPE602_Study_Syllabus_Unofficial.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/Syllabus/EAEPE602_Study_Syllabus_Unofficial.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/Syllabus/EAEPE602_Study_Syllabus_Unofficial.pdf"
+    },
+    {
+      "id": "EAEPE602_1027",
+      "title": "2024 End Semester EAEPE20",
+      "filename": "2024_End_Semester_EAEPE20.pdf",
+      "subject_code": "EAEPE602",
+      "code_aliases": [
+        "EAEPE602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE20.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE20.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE20.pdf"
+    },
+    {
+      "id": "EAEPE602_1028",
+      "title": "2025 End Semester EAEPE20",
+      "filename": "2025_End_Semester_EAEPE20.pdf",
+      "subject_code": "EAEPE602",
+      "code_aliases": [
+        "EAEPE602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPE20.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPE20.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPE20.pdf"
+    },
+    {
+      "id": "EAEPE602_1029",
+      "title": "2026 End Semester EAEPE602",
+      "filename": "2026_End_Semester_EAEPE602.pdf",
+      "subject_code": "EAEPE602",
+      "code_aliases": [
+        "EAEPE602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPE602.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPE602.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPE602.pdf"
+    },
+    {
+      "id": "EAEPE602_1030",
+      "title": "2024 Mid Semester EAEPE20",
+      "filename": "2024_Mid_Semester_EAEPE20.pdf",
+      "subject_code": "EAEPE602",
+      "code_aliases": [
+        "EAEPE602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPE20.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPE20.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPE20.pdf"
+    },
+    {
+      "id": "EAEPE602_1031",
+      "title": "2025 Mid Semester EAEPE20",
+      "filename": "2025_Mid_Semester_EAEPE20.pdf",
+      "subject_code": "EAEPE602",
+      "code_aliases": [
+        "EAEPE602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE20.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE20.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE20.pdf"
+    },
+    {
+      "id": "EAEPE602_1032",
+      "title": "2026 Mid Semester EAEPE602",
+      "filename": "2026_Mid_Semester_EAEPE602.pdf",
+      "subject_code": "EAEPE602",
+      "code_aliases": [
+        "EAEPE602"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPE602.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPE602.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPE602.pdf"
+    },
+    {
+      "id": "EAEPE603_1033",
       "title": "Syllabus: Optimization Techniques AI ML",
-      "filename": "EAEPE603_Optimization_Techniques_AI_ML.md",
+      "filename": "SYLLABUS.md",
+      "subject_code": "EAEPE603",
+      "code_aliases": [
+        "EAEPE603"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/SYLLABUS.md",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/SYLLABUS.md",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/SYLLABUS.md"
+    },
+    {
+      "id": "EAEPE603_1034",
+      "title": "EAEPE603 Question Paper Header",
+      "filename": "EAEPE603_Question_Paper_Header.jpg",
       "subject_code": "EAEPE603",
       "code_aliases": [
         "EAEPE603"
@@ -95,9 +959,153 @@
       "branch": "ECAM (Electronics & Communication with AI)",
       "category": "PYQ",
       "year": null,
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML.md",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML.md",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML.md"
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/Syllabus/EAEPE603_Question_Paper_Header.jpg",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/Syllabus/EAEPE603_Question_Paper_Header.jpg",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/Syllabus/EAEPE603_Question_Paper_Header.jpg"
+    },
+    {
+      "id": "EAEPE603_1035",
+      "title": "EAEPE603 Study Syllabus Unofficial",
+      "filename": "EAEPE603_Study_Syllabus_Unofficial.pdf",
+      "subject_code": "EAEPE603",
+      "code_aliases": [
+        "EAEPE603"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Syllabus",
+      "year": null,
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/Syllabus/EAEPE603_Study_Syllabus_Unofficial.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/Syllabus/EAEPE603_Study_Syllabus_Unofficial.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/Syllabus/EAEPE603_Study_Syllabus_Unofficial.pdf"
+    },
+    {
+      "id": "EAEPE603_1036",
+      "title": "2024 End Semester EAEPE21",
+      "filename": "2024_End_Semester_EAEPE21.pdf",
+      "subject_code": "EAEPE603",
+      "code_aliases": [
+        "EAEPE603"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE21.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE21.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPE21.pdf"
+    },
+    {
+      "id": "EAEPE603_1037",
+      "title": "2025 End Semester EAEPE21",
+      "filename": "2025_End_Semester_EAEPE21.pdf",
+      "subject_code": "EAEPE603",
+      "code_aliases": [
+        "EAEPE603"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPE21.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPE21.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPE21.pdf"
+    },
+    {
+      "id": "EAEPE603_1038",
+      "title": "2026 End Semester EAEPE21",
+      "filename": "2026_End_Semester_EAEPE21.pdf",
+      "subject_code": "EAEPE603",
+      "code_aliases": [
+        "EAEPE603"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPE21.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPE21.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPE21.pdf"
+    },
+    {
+      "id": "EAEPE603_1039",
+      "title": "2026 End Semester EAEPE603",
+      "filename": "2026_End_Semester_EAEPE603.pdf",
+      "subject_code": "EAEPE603",
+      "code_aliases": [
+        "EAEPE603"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPE603.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPE603.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/downloaded_pyqs/End_Semester/2026_End_Semester_EAEPE603.pdf"
+    },
+    {
+      "id": "EAEPE603_1040",
+      "title": "2024 Mid Semester EAEPE21",
+      "filename": "2024_Mid_Semester_EAEPE21.pdf",
+      "subject_code": "EAEPE603",
+      "code_aliases": [
+        "EAEPE603"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPE21.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPE21.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPE21.pdf"
+    },
+    {
+      "id": "EAEPE603_1041",
+      "title": "2025 Mid Semester EAEPE21",
+      "filename": "2025_Mid_Semester_EAEPE21.pdf",
+      "subject_code": "EAEPE603",
+      "code_aliases": [
+        "EAEPE603"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE21.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE21.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPE21.pdf"
+    },
+    {
+      "id": "EAEPE603_1042",
+      "title": "2026 Mid Semester EAEPE21",
+      "filename": "2026_Mid_Semester_EAEPE21.pdf",
+      "subject_code": "EAEPE603",
+      "code_aliases": [
+        "EAEPE603"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPE21.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPE21.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPE21.pdf"
+    },
+    {
+      "id": "EAEPE603_1043",
+      "title": "2026 Mid Semester EAEPE603",
+      "filename": "2026_Mid_Semester_EAEPE603.pdf",
+      "subject_code": "EAEPE603",
+      "code_aliases": [
+        "EAEPE603"
+      ],
+      "semester": "sem6",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPE603.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPE603.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EAEPE603.pdf"
     }
   ]
 }
