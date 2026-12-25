@@ -1,6 +1,6 @@
-# 📖 GATE Electronics & Communication Engineering (EC) Master Formula Handbook
+# GATE EC Formula Handbook
 
-A concise, high-density mathematical and conceptual formula reference across all core GATE ECE subjects.
+Key formulas of the GATE EC subjects. Section 10 covers the topics added in the 2027 syllabus.
 
 ---
 
@@ -167,7 +167,7 @@ A concise, high-density mathematical and conceptual formula reference across all
   - Parabolic Input: $e_{ss} = \frac{1}{K_a}$
 - **Nyquist Stability Criterion:**
   $$N = P - Z$$
-  - $N$: Number of clockwise encirclements of $(-1 + j0)$.
+  - $N$: Number of counter-clockwise encirclements of $(-1 + j0)$. Count clockwise ones as negative.
   - $P$: Number of open-loop poles in RHS plane.
   - $Z$: Number of closed-loop poles in RHS plane ($Z = 0$ for stable closed loop).
 - **State Space Model:**
@@ -194,7 +194,7 @@ A concise, high-density mathematical and conceptual formula reference across all
 - **Bit Error Probability ($P_e$ with AWGN):**
   - BPSK: $P_e = Q\left(\sqrt{\frac{2E_b}{N_0}}\right)$
   - BFSK (Coherent): $P_e = Q\left(\sqrt{\frac{E_b}{N_0}}\right)$
-  - BASK (Coherent): $P_e = Q\left(\sqrt{\frac{E_b}{2N_0}}\right)$
+  - BASK (Coherent, on-off): $P_e = Q\left(\sqrt{\frac{E_b}{N_0}}\right)$ with $E_b$ as the average energy per bit. In terms of the energy $E_1$ of the "1" pulse, this is $Q\left(\sqrt{\frac{E_1}{2N_0}}\right)$.
   - QPSK: $P_b = Q\left(\sqrt{\frac{2E_b}{N_0}}\right)$ (same bit error rate as BPSK, half bandwidth)
 
 ---
@@ -226,3 +226,33 @@ A concise, high-density mathematical and conceptual formula reference across all
   - Directivity of Half-Wave Dipole: $D \approx 1.64 \approx 2.15\text{ dBi}$
   - Friis Transmission Formula: $\frac{P_r}{P_t} = G_t G_r \left(\frac{\lambda}{4\pi R}\right)^2$
 
+---
+
+## 10. Topics Added in the GATE 2027 Syllabus
+
+- **Correlation and Regression:**
+  $$r = \frac{\text{Cov}(X,Y)}{\sigma_X \sigma_Y}, \quad -1 \le r \le 1, \qquad y - \bar{y} = r\frac{\sigma_Y}{\sigma_X}(x - \bar{x}) \quad (\text{line of } y \text{ on } x)$$
+  - The slopes of the two regression lines satisfy $b_{yx}\, b_{xy} = r^2$.
+- **FIR Filters:**
+  - Linear phase when $h[n] = \pm h[N-1-n]$ for length $N$. Group delay is $\frac{N-1}{2}$ samples.
+  - A causal FIR filter has all its poles at $z = 0$, so it is always stable.
+- **IIR Filters from an Analog Design:**
+  - Bilinear transformation: $s = \frac{2}{T}\,\frac{1 - z^{-1}}{1 + z^{-1}}, \quad \Omega = \frac{2}{T}\tan\left(\frac{\omega}{2}\right)$ (no aliasing, but the frequency axis is warped)
+  - Impulse invariance: a pole at $s = s_k$ moves to $z = e^{s_k T}$ (aliasing is possible)
+- **Energy Bands:**
+  $$m^* = \frac{\hbar^2}{d^2E/dk^2}, \qquad \lambda\,(\mu\text{m}) = \frac{1.24}{E_g\,(\text{eV})}$$
+- **Constant-Field MOSFET Scaling (factor $\kappa > 1$):**
+  - $L$, $W$, $t_{ox}$ and all voltages become $\frac{1}{\kappa}$ times; doping becomes $\kappa$ times.
+  - $C_{ox}$ per unit area becomes $\kappa$ times; drain current and gate delay become $\frac{1}{\kappa}$ times.
+  - Power per transistor becomes $\frac{1}{\kappa^2}$ times; power per unit area does not change.
+- **Phase Margin of a Two-Pole Op-Amp (unity feedback, crossover at $\omega_c$):**
+  $$PM = 180^\circ - \tan^{-1}\frac{\omega_c}{\omega_{p1}} - \tan^{-1}\frac{\omega_c}{\omega_{p2}} \approx 90^\circ - \tan^{-1}\frac{\omega_c}{\omega_{p2}} \quad (\omega_{p1} \ll \omega_c)$$
+- **Dominant-Pole (Miller) Compensation of a Two-Stage Op-Amp:**
+  $$\omega_{p1} \approx \frac{1}{g_{m2} R_1 R_2 C_c}, \qquad \omega_{unity} \approx \frac{g_{m1}}{C_c}$$
+  - $R_1$ and $R_2$ are the output resistances of the first and second stage; $C_c$ is the compensation capacitor.
+- **PID Controller:**
+  $$G_c(s) = K_p + \frac{K_i}{s} + K_d s$$
+  - Integral action raises the system type by one and reduces steady-state error. Derivative action adds phase lead and damping.
+- **Source Coding:**
+  $$H = -\sum_i p_i \log_2 p_i, \qquad H \le \bar{L}_{Huffman} < H + 1, \qquad \eta = \frac{H}{\bar{L}}$$
+  - Kraft inequality for a binary prefix code: $\sum_i 2^{-l_i} \le 1$

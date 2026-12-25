@@ -194,3 +194,13 @@ test('opening the function registers the webhook with the secret, and the texts 
   refuse = { setWebhook: 401 };
   assert.equal((await GET()).status, 502);
 });
+
+test('GATE study guides and syllabus are found', async () => {
+  for (const text of ['/formulas', 'gate syllabus', 'gate 2027 syllabus', 'gate guide', 'gate study plan']) {
+    const [{ method, body }] = await type(text);
+    assert.equal(method, 'sendMessage', text);
+    assert.match(body.text, /GATE EC study plan/, text);
+  }
+  assert.equal((await type('/formulas'))[0].body.text.includes('GATE 2027 EC syllabus (official)'), true);
+  assert.deepEqual((await type('gate 2024')).map((c) => c.method).filter((m) => m === 'sendDocument').length, 2, 'papers still come by year');
+});

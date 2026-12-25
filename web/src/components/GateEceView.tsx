@@ -4,31 +4,18 @@ import { hueStyle, subjectHue } from '../lib/hues';
 import { GATE_PAPERS } from '../lib/gatePapers.mjs';
 import { useJson } from '../hooks/useJson';
 import { useQuizSession } from '../hooks/useQuizSession';
+import { GatePrepare, HandbookRow, isGuide } from './GatePrepare';
 import { GateQuiz } from './GateQuiz';
 import { LoadState } from './LoadState';
 
-type GateTab = 'practice' | 'papers' | 'booklets' | 'handbooks' | 'syllabus';
+type GateTab = 'practice' | 'prepare' | 'papers' | 'booklets' | 'handbooks';
 
 const TABS: { id: GateTab; label: string }[] = [
   { id: 'practice', label: 'Practice' },
+  { id: 'prepare', label: 'Prepare' },
   { id: 'papers', label: 'Year papers' },
   { id: 'booklets', label: 'Topic booklets' },
   { id: 'handbooks', label: 'Formula sheets' },
-  { id: 'syllabus', label: 'Weightage' },
-];
-
-/** Typical marks per subject in the 2015-2026 papers. */
-const WEIGHTAGE: { slug: string; tier: number; marks: string }[] = [
-  { slug: '01_engineering_mathematics', tier: 1, marks: '13' },
-  { slug: '08_communication_systems', tier: 1, marks: '10 to 12' },
-  { slug: '02_network_theory', tier: 1, marks: '9 to 11' },
-  { slug: '04_electronic_devices', tier: 1, marks: '9 to 11' },
-  { slug: '05_analog_circuits', tier: 2, marks: '8 to 10' },
-  { slug: '06_digital_circuits', tier: 2, marks: '8 to 10' },
-  { slug: '07_control_systems', tier: 2, marks: '8 to 10' },
-  { slug: '03_signals_and_systems', tier: 2, marks: '7 to 9' },
-  { slug: '09_electromagnetics', tier: 2, marks: '7 to 9' },
-  { slug: '10_microprocessors', tier: 3, marks: '1 to 3' },
 ];
 
 interface GateEceViewProps {
@@ -74,6 +61,8 @@ export const GateEceView: React.FC<GateEceViewProps> = ({ onPreviewPdf }) => {
 
       {tab === 'practice' && <GateQuiz catalog={catalog} session={session} subject={subject} topic={topic} search={search} onSelect={select} onSearch={setSearch} />}
 
+      {tab === 'prepare' && <GatePrepare catalog={catalog} onOpen={onPreviewPdf} onSolve={solve} />}
+
       {tab === 'papers' && (
         <section className="panel">
           <h2>Official papers by year</h2>
@@ -111,7 +100,7 @@ export const GateEceView: React.FC<GateEceViewProps> = ({ onPreviewPdf }) => {
                 <li key={t.slug}>
                   <div>
                     <strong>{t.title}</strong>
-                    <span>{t.questionCount} questions</span>
+                    <span>{t.questionCount} questions, last asked in {t.lastAsked}{!t.inSyllabus && '. Not in the 2027 syllabus'}</span>
                   </div>
                   <div className="row-actions">
                     {t.pdfQuesUrl && (
@@ -136,55 +125,8 @@ export const GateEceView: React.FC<GateEceViewProps> = ({ onPreviewPdf }) => {
         <section className="panel">
           <h2>Formula sheets</h2>
           <ul className="rows">
-            {(catalog.handbooks ?? []).map((h) => (
-              <li key={h.id}>
-                <div>
-                  <strong>{h.title}</strong>
-                  <span>{h.description}</span>
-                </div>
-                <div className="row-actions">
-                  <a className="btn-link" href={h.url} download={h.filename}>Download</a>
-                  <button type="button" className="btn-quiet" onClick={() => onPreviewPdf(h.url, h.title)}>Open</button>
-                </div>
-              </li>
-            ))}
+            {(catalog.handbooks ?? []).filter((h) => !isGuide(h)).map((h) => <HandbookRow key={h.id} handbook={h} onOpen={onPreviewPdf} />)}
           </ul>
-        </section>
-      )}
-
-      {tab === 'syllabus' && (
-        <section className="panel">
-          <h2>Marks by subject</h2>
-          <p className="panel-note">Typical marks out of 100 in the 2015 to 2026 papers. General Aptitude adds 15 marks and is not in this bank.</p>
-          <div className="table-scroll">
-            <table className="data-table">
-              <thead>
-                <tr>
-                  <th scope="col">Subject</th>
-                  <th scope="col">Priority</th>
-                  <td className="marks-cell" />
-                  <th scope="col" className="num">Marks</th>
-                  <th scope="col" className="num">Questions</th>
-                  <th scope="col"><span className="sr-only">Practice</span></th>
-                </tr>
-              </thead>
-              <tbody>
-                {WEIGHTAGE.map((row) => {
-                  const s = catalog.subjects.find((c) => c.slug === row.slug);
-                  return s && (
-                    <tr key={row.slug} className="hue" style={hueStyle(subjectHue(row.slug))}>
-                      <th scope="row">{s.name}</th>
-                      <td>{['High', 'Medium', 'Low'][row.tier - 1]}</td>
-                      <td className="marks-cell"><span className="marks-bar" style={{ width: `${parseInt(row.marks, 10) * 8}px` }} /></td>
-                      <td className="num">{row.marks}</td>
-                      <td className="num">{s.questionCount}</td>
-                      <td className="num"><button type="button" className="btn-link" onClick={() => solve(s.slug)}>Solve</button></td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-          </div>
         </section>
       )}
     </div>

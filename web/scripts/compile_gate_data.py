@@ -82,14 +82,64 @@ def apply_source_fixes(q):
         q['correct'] = MCQ_KEY_FIXES[q['id']]
 
 
+# Topics of the bank that the official GATE 2027 EC syllabus no longer names.
+NOT_IN_SYLLABUS = {
+    'numerical_methods', 'graph_theory_and_state_equations', 'ic_fabrication',
+    'microprocessor_8085_programming', 'microprocessor_8085_interrupts', 'interfacing_and_peripheral_devices',
+}
+# Marks are averaged over this many of the latest years.
+RECENT_YEARS = 5
+
+
+def add_marks(subjects, questions):
+    """Adds average marks per paper in the latest years to every subject and topic. Returns the years covered."""
+    papers = {}  # paper name -> year; some years had several papers
+    for q in questions:
+        papers[q['tagYear']] = int(re.search(r'\d{4}', q['tagYear']).group())
+    last = max(papers.values())
+    recent = [p for p, year in papers.items() if year > last - RECENT_YEARS]
+
+    def marks(paper, **where):
+        return sum(q['marks'] for q in questions if q['tagYear'] == paper and all(q[k] == v for k, v in where.items()))
+
+    for s in subjects:
+        per_paper = [marks(p, subjectSlug=s['slug']) for p in recent]
+        s['marksAvg'] = round(sum(per_paper) / len(recent), 1)
+        s['marksMin'], s['marksMax'] = min(per_paper), max(per_paper)
+        for t in s['topics']:
+            where = {'subjectSlug': s['slug'], 'topicSlug': t['slug']}
+            t['marksAvg'] = round(sum(marks(p, **where) for p in recent) / len(recent), 1)
+            t['lastAsked'] = max(papers[q['tagYear']] for q in questions if all(q[k] == v for k, v in where.items()))
+            t['inSyllabus'] = t['slug'] not in NOT_IN_SYLLABUS
+    return [last - RECENT_YEARS + 1, last]
+
+
+def guide(slug, title, filename, description, category='Guides'):
+    return {"id": slug, "title": title, "filename": filename, "url": f"/gate_guides/{filename}", "category": category, "description": description}
+
+
 HANDBOOKS = [
+    guide("gate-study-plan", "GATE EC study plan", "GATE_EC_Study_Plan.md",
+          "A 7-week plan up to the 2027 exam, and a 12-month plan that follows the ECAM semesters."),
+    guide("gate-exam-pattern", "GATE 2027 exam pattern and marking", "GATE_2027_Exam_Pattern.md",
+          "Dates, marks and negative marking, and how to handle MCQ, MSQ and numerical questions."),
+    guide("gate-past-papers-guide", "How to use GATE past papers", "How_to_Use_GATE_Past_Papers.md",
+          "Three rounds of practice, and a mistake log that shows what to fix."),
+    guide("gate-syllabus-changes", "What changed in the GATE 2027 EC syllabus", "GATE_2027_EC_Syllabus_Changes.md",
+          "Seven topics added, one dropped, and old question topics you can skip."),
+    guide("gate-free-lectures", "Free lectures for GATE EC", "GATE_EC_Free_Lectures.md",
+          "NPTEL courses and YouTube playlists for each subject."),
+    guide("gate-2027-ec-syllabus", "GATE 2027 EC syllabus (official)", "GATE_2027_EC_Syllabus_Official.pdf",
+          "Published by IIT Madras, the organising institute.", "Syllabus"),
+    guide("gate-2027-ga-syllabus", "GATE 2027 General Aptitude syllabus (official)", "GATE_2027_GA_Syllabus_Official.pdf",
+          "15 of the 100 marks. The same for every branch.", "Syllabus"),
     {
         "id": "gate-formula-handbook",
-        "title": "GATE ECE Complete High-Density Formula Handbook",
+        "title": "GATE ECE formula handbook",
         "filename": "GATE_ECE_Complete_Formula_Handbook.md",
         "url": "/gate_handbooks/GATE_ECE_Complete_Formula_Handbook.md",
         "category": "Handbooks",
-        "description": "Comprehensive markdown formula sheet covering all 9 technical subjects with key formulas, shortcuts, and theorems."
+        "description": "Key formulas of all nine subjects, with the topics added in the 2027 syllabus."
     },
     {
         "id": "calculus-cheat-sheet",
@@ -129,7 +179,7 @@ HANDBOOKS = [
         "filename": "Intel_8085_Microprocessor_Instructions_Detail.pdf",
         "url": "/gate_handbooks/Intel_8085_Microprocessor_Instructions_Detail.pdf",
         "category": "Microprocessors",
-        "description": "Complete opcode table, addressing modes, T-states, machine cycles, flag register behavior, and interrupt vectors."
+        "description": "Opcodes, addressing modes, T-states, flags and interrupts. The GATE 2027 syllabus does not name the 8085, so use this for college exams."
     }
 ]
 
@@ -312,6 +362,8 @@ def main():
             "topics": subject_topics
         })
 
+    marks_years = add_marks(subjects_meta, all_questions)
+
     master_bank = {
         "title": "GATE EC (Electronics & Communication Engineering) Master PYQ Bank",
         "exam": "GATE EC",
@@ -325,6 +377,7 @@ def main():
             "MSQ": total_msqs
         },
         "subjects": subjects_meta,
+        "marksYears": marks_years,
         "handbooks": HANDBOOKS,
         "questions": all_questions
     }
@@ -342,6 +395,7 @@ def main():
             "MSQ": total_msqs
         },
         "subjects": subjects_meta,
+        "marksYears": marks_years,
         "handbooks": HANDBOOKS
     }
 
