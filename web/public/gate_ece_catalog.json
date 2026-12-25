@@ -29,7 +29,10 @@
           "msqCount": 2,
           "natCount": 14,
           "pdfQuesUrl": "/gate_booklets/01_engineering_mathematics/linear_algebra_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/01_engineering_mathematics/linear_algebra_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/01_engineering_mathematics/linear_algebra_ans.pdf",
+          "marksAvg": 2.8,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "calculus",
@@ -42,7 +45,10 @@
           "msqCount": 2,
           "natCount": 27,
           "pdfQuesUrl": "/gate_booklets/01_engineering_mathematics/calculus_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/01_engineering_mathematics/calculus_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/01_engineering_mathematics/calculus_ans.pdf",
+          "marksAvg": 4.4,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "differential_equations",
@@ -55,7 +61,10 @@
           "msqCount": 2,
           "natCount": 5,
           "pdfQuesUrl": "/gate_booklets/01_engineering_mathematics/differential_equations_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/01_engineering_mathematics/differential_equations_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/01_engineering_mathematics/differential_equations_ans.pdf",
+          "marksAvg": 1.2,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "complex_variables",
@@ -68,7 +77,10 @@
           "msqCount": 2,
           "natCount": 8,
           "pdfQuesUrl": "/gate_booklets/01_engineering_mathematics/complex_variables_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/01_engineering_mathematics/complex_variables_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/01_engineering_mathematics/complex_variables_ans.pdf",
+          "marksAvg": 1.8,
+          "lastAsked": 2025,
+          "inSyllabus": true
         },
         {
           "id": "numerical_methods",
@@ -81,7 +93,10 @@
           "msqCount": 0,
           "natCount": 4,
           "pdfQuesUrl": "/gate_booklets/01_engineering_mathematics/numerical_methods_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/01_engineering_mathematics/numerical_methods_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/01_engineering_mathematics/numerical_methods_ans.pdf",
+          "marksAvg": 0.0,
+          "lastAsked": 2018,
+          "inSyllabus": false
         },
         {
           "id": "probability_and_statistics",
@@ -94,9 +109,15 @@
           "msqCount": 0,
           "natCount": 18,
           "pdfQuesUrl": "/gate_booklets/01_engineering_mathematics/probability_and_statistics_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/01_engineering_mathematics/probability_and_statistics_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/01_engineering_mathematics/probability_and_statistics_ans.pdf",
+          "marksAvg": 1.6,
+          "lastAsked": 2026,
+          "inSyllabus": true
         }
-      ]
+      ],
+      "marksAvg": 11.8,
+      "marksMin": 9,
+      "marksMax": 15
     },
     {
       "order": 2,
@@ -116,7 +137,10 @@
           "msqCount": 0,
           "natCount": 16,
           "pdfQuesUrl": "/gate_booklets/02_network_theory/basics_of_network_analysis_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/02_network_theory/basics_of_network_analysis_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/02_network_theory/basics_of_network_analysis_ans.pdf",
+          "marksAvg": 1.4,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "graph_theory_and_state_equations",
@@ -129,7 +153,10 @@
           "msqCount": 0,
           "natCount": 0,
           "pdfQuesUrl": "/gate_booklets/02_network_theory/graph_theory_and_state_equations_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/02_network_theory/graph_theory_and_state_equations_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/02_network_theory/graph_theory_and_state_equations_ans.pdf",
+          "marksAvg": 0.0,
+          "lastAsked": 2008,
+          "inSyllabus": false
         },
         {
           "id": "network_functions",
@@ -142,7 +169,10 @@
           "msqCount": 0,
           "natCount": 0,
           "pdfQuesUrl": "/gate_booklets/02_network_theory/network_functions_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/02_network_theory/network_functions_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/02_network_theory/network_functions_ans.pdf",
+          "marksAvg": 0.2,
+          "lastAsked": 2023,
+          "inSyllabus": true
         },
         {
           "id": "network_theorems",
@@ -155,7 +185,10 @@
           "msqCount": 0,
           "natCount": 8,
           "pdfQuesUrl": "/gate_booklets/02_network_theory/network_theorems_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/02_network_theory/network_theorems_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/02_network_theory/network_theorems_ans.pdf",
+          "marksAvg": 0.4,
+          "lastAsked": 2024,
+          "inSyllabus": true
         },
         {
           "id": "sinusoidal_steady_state",
@@ -168,7 +201,10 @@
           "msqCount": 0,
           "natCount": 11,
           "pdfQuesUrl": "/gate_booklets/02_network_theory/sinusoidal_steady_state_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/02_network_theory/sinusoidal_steady_state_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/02_network_theory/sinusoidal_steady_state_ans.pdf",
+          "marksAvg": 1.8,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "transient_analysis",
@@ -181,7 +217,10 @@
           "msqCount": 0,
           "natCount": 17,
           "pdfQuesUrl": "/gate_booklets/02_network_theory/transient_analysis_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/02_network_theory/transient_analysis_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/02_network_theory/transient_analysis_ans.pdf",
+          "marksAvg": 1.2,
+          "lastAsked": 2024,
+          "inSyllabus": true
         },
         {
           "id": "two_port_networks",
@@ -194,9 +233,15 @@
           "msqCount": 0,
           "natCount": 9,
           "pdfQuesUrl": "/gate_booklets/02_network_theory/two_port_networks_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/02_network_theory/two_port_networks_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/02_network_theory/two_port_networks_ans.pdf",
+          "marksAvg": 2.8,
+          "lastAsked": 2026,
+          "inSyllabus": true
         }
-      ]
+      ],
+      "marksAvg": 7.8,
+      "marksMin": 6,
+      "marksMax": 12
     },
     {
       "order": 3,
@@ -216,7 +261,10 @@
           "msqCount": 2,
           "natCount": 2,
           "pdfQuesUrl": "/gate_booklets/03_signals_and_systems/basics_of_signals_and_systems_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/basics_of_signals_and_systems_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/basics_of_signals_and_systems_ans.pdf",
+          "marksAvg": 1.6,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "lti_systems_continuous_and_discrete",
@@ -229,7 +277,10 @@
           "msqCount": 2,
           "natCount": 6,
           "pdfQuesUrl": "/gate_booklets/03_signals_and_systems/lti_systems_continuous_and_discrete_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/lti_systems_continuous_and_discrete_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/lti_systems_continuous_and_discrete_ans.pdf",
+          "marksAvg": 3.0,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "fourier_series",
@@ -242,7 +293,10 @@
           "msqCount": 1,
           "natCount": 1,
           "pdfQuesUrl": "/gate_booklets/03_signals_and_systems/fourier_series_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/fourier_series_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/fourier_series_ans.pdf",
+          "marksAvg": 0.8,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "fourier_transforms_frequency_response_and_correlation",
@@ -255,7 +309,10 @@
           "msqCount": 0,
           "natCount": 10,
           "pdfQuesUrl": "/gate_booklets/03_signals_and_systems/fourier_transforms_frequency_response_and_correlation_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/fourier_transforms_frequency_response_and_correlation_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/fourier_transforms_frequency_response_and_correlation_ans.pdf",
+          "marksAvg": 2.0,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "sampling",
@@ -268,7 +325,10 @@
           "msqCount": 0,
           "natCount": 4,
           "pdfQuesUrl": "/gate_booklets/03_signals_and_systems/sampling_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/sampling_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/sampling_ans.pdf",
+          "marksAvg": 1.0,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "dtfs_dtft_and_dft",
@@ -281,7 +341,10 @@
           "msqCount": 1,
           "natCount": 14,
           "pdfQuesUrl": "/gate_booklets/03_signals_and_systems/dtfs_dtft_and_dft_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/dtfs_dtft_and_dft_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/dtfs_dtft_and_dft_ans.pdf",
+          "marksAvg": 2.0,
+          "lastAsked": 2025,
+          "inSyllabus": true
         },
         {
           "id": "z_transform",
@@ -294,7 +357,10 @@
           "msqCount": 0,
           "natCount": 4,
           "pdfQuesUrl": "/gate_booklets/03_signals_and_systems/z_transform_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/z_transform_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/z_transform_ans.pdf",
+          "marksAvg": 0.0,
+          "lastAsked": 2020,
+          "inSyllabus": true
         },
         {
           "id": "laplace_transform",
@@ -307,7 +373,10 @@
           "msqCount": 0,
           "natCount": 4,
           "pdfQuesUrl": "/gate_booklets/03_signals_and_systems/laplace_transform_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/laplace_transform_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/laplace_transform_ans.pdf",
+          "marksAvg": 0.2,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "digital_filters",
@@ -320,9 +389,15 @@
           "msqCount": 0,
           "natCount": 2,
           "pdfQuesUrl": "/gate_booklets/03_signals_and_systems/digital_filters_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/digital_filters_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/03_signals_and_systems/digital_filters_ans.pdf",
+          "marksAvg": 0.0,
+          "lastAsked": 2019,
+          "inSyllabus": true
         }
-      ]
+      ],
+      "marksAvg": 10.6,
+      "marksMin": 6,
+      "marksMax": 16
     },
     {
       "order": 4,
@@ -342,7 +417,10 @@
           "msqCount": 4,
           "natCount": 16,
           "pdfQuesUrl": "/gate_booklets/04_electronic_devices/basic_semiconductor_physics_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/04_electronic_devices/basic_semiconductor_physics_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/04_electronic_devices/basic_semiconductor_physics_ans.pdf",
+          "marksAvg": 5.2,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "pn_junction_diodes_and_special_diodes",
@@ -355,7 +433,10 @@
           "msqCount": 0,
           "natCount": 18,
           "pdfQuesUrl": "/gate_booklets/04_electronic_devices/pn_junction_diodes_and_special_diodes_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/04_electronic_devices/pn_junction_diodes_and_special_diodes_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/04_electronic_devices/pn_junction_diodes_and_special_diodes_ans.pdf",
+          "marksAvg": 1.4,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "bjt_and_fet_basics",
@@ -368,7 +449,10 @@
           "msqCount": 2,
           "natCount": 20,
           "pdfQuesUrl": "/gate_booklets/04_electronic_devices/bjt_and_fet_basics_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/04_electronic_devices/bjt_and_fet_basics_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/04_electronic_devices/bjt_and_fet_basics_ans.pdf",
+          "marksAvg": 1.8,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "ic_fabrication",
@@ -381,9 +465,15 @@
           "msqCount": 0,
           "natCount": 1,
           "pdfQuesUrl": "/gate_booklets/04_electronic_devices/ic_fabrication_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/04_electronic_devices/ic_fabrication_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/04_electronic_devices/ic_fabrication_ans.pdf",
+          "marksAvg": 0.0,
+          "lastAsked": 2019,
+          "inSyllabus": false
         }
-      ]
+      ],
+      "marksAvg": 8.4,
+      "marksMin": 6,
+      "marksMax": 12
     },
     {
       "order": 5,
@@ -403,7 +493,10 @@
           "msqCount": 1,
           "natCount": 18,
           "pdfQuesUrl": "/gate_booklets/05_analog_circuits/diodes_applications_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/05_analog_circuits/diodes_applications_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/05_analog_circuits/diodes_applications_ans.pdf",
+          "marksAvg": 2.4,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "bjt_analysis",
@@ -416,7 +509,10 @@
           "msqCount": 0,
           "natCount": 15,
           "pdfQuesUrl": "/gate_booklets/05_analog_circuits/bjt_analysis_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/05_analog_circuits/bjt_analysis_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/05_analog_circuits/bjt_analysis_ans.pdf",
+          "marksAvg": 1.2,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "fet_and_mosfet_analysis",
@@ -429,7 +525,10 @@
           "msqCount": 1,
           "natCount": 11,
           "pdfQuesUrl": "/gate_booklets/05_analog_circuits/fet_and_mosfet_analysis_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/05_analog_circuits/fet_and_mosfet_analysis_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/05_analog_circuits/fet_and_mosfet_analysis_ans.pdf",
+          "marksAvg": 3.0,
+          "lastAsked": 2025,
+          "inSyllabus": true
         },
         {
           "id": "frequency_response_of_amplifier",
@@ -442,7 +541,10 @@
           "msqCount": 0,
           "natCount": 1,
           "pdfQuesUrl": "/gate_booklets/05_analog_circuits/frequency_response_of_amplifier_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/05_analog_circuits/frequency_response_of_amplifier_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/05_analog_circuits/frequency_response_of_amplifier_ans.pdf",
+          "marksAvg": 0.4,
+          "lastAsked": 2025,
+          "inSyllabus": true
         },
         {
           "id": "feedback_amplifiers",
@@ -455,7 +557,10 @@
           "msqCount": 0,
           "natCount": 0,
           "pdfQuesUrl": "/gate_booklets/05_analog_circuits/feedback_amplifiers_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/05_analog_circuits/feedback_amplifiers_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/05_analog_circuits/feedback_amplifiers_ans.pdf",
+          "marksAvg": 0.2,
+          "lastAsked": 2023,
+          "inSyllabus": true
         },
         {
           "id": "operational_amplifiers",
@@ -468,7 +573,10 @@
           "msqCount": 2,
           "natCount": 21,
           "pdfQuesUrl": "/gate_booklets/05_analog_circuits/operational_amplifiers_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/05_analog_circuits/operational_amplifiers_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/05_analog_circuits/operational_amplifiers_ans.pdf",
+          "marksAvg": 3.0,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "oscillator_circuits",
@@ -481,7 +589,10 @@
           "msqCount": 0,
           "natCount": 0,
           "pdfQuesUrl": "/gate_booklets/05_analog_circuits/oscillator_circuits_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/05_analog_circuits/oscillator_circuits_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/05_analog_circuits/oscillator_circuits_ans.pdf",
+          "marksAvg": 0.0,
+          "lastAsked": 2016,
+          "inSyllabus": true
         },
         {
           "id": "multivibrators_and_555_timer",
@@ -494,9 +605,15 @@
           "msqCount": 0,
           "natCount": 1,
           "pdfQuesUrl": "/gate_booklets/05_analog_circuits/multivibrators_and_555_timer_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/05_analog_circuits/multivibrators_and_555_timer_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/05_analog_circuits/multivibrators_and_555_timer_ans.pdf",
+          "marksAvg": 0.4,
+          "lastAsked": 2022,
+          "inSyllabus": true
         }
-      ]
+      ],
+      "marksAvg": 10.6,
+      "marksMin": 8,
+      "marksMax": 13
     },
     {
       "order": 6,
@@ -516,7 +633,10 @@
           "msqCount": 0,
           "natCount": 2,
           "pdfQuesUrl": "/gate_booklets/06_digital_circuits/number_systems_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/06_digital_circuits/number_systems_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/06_digital_circuits/number_systems_ans.pdf",
+          "marksAvg": 0.6,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "boolean_algebra",
@@ -529,7 +649,10 @@
           "msqCount": 2,
           "natCount": 0,
           "pdfQuesUrl": "/gate_booklets/06_digital_circuits/boolean_algebra_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/06_digital_circuits/boolean_algebra_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/06_digital_circuits/boolean_algebra_ans.pdf",
+          "marksAvg": 1.4,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "logic_gates",
@@ -542,7 +665,10 @@
           "msqCount": 1,
           "natCount": 2,
           "pdfQuesUrl": "/gate_booklets/06_digital_circuits/logic_gates_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/06_digital_circuits/logic_gates_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/06_digital_circuits/logic_gates_ans.pdf",
+          "marksAvg": 0.8,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "logic_families",
@@ -555,7 +681,10 @@
           "msqCount": 1,
           "natCount": 1,
           "pdfQuesUrl": "/gate_booklets/06_digital_circuits/logic_families_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/06_digital_circuits/logic_families_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/06_digital_circuits/logic_families_ans.pdf",
+          "marksAvg": 0.2,
+          "lastAsked": 2022,
+          "inSyllabus": true
         },
         {
           "id": "combinational_circuits",
@@ -568,7 +697,10 @@
           "msqCount": 0,
           "natCount": 3,
           "pdfQuesUrl": "/gate_booklets/06_digital_circuits/combinational_circuits_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/06_digital_circuits/combinational_circuits_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/06_digital_circuits/combinational_circuits_ans.pdf",
+          "marksAvg": 1.4,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "sequential_circuits",
@@ -581,7 +713,10 @@
           "msqCount": 1,
           "natCount": 11,
           "pdfQuesUrl": "/gate_booklets/06_digital_circuits/sequential_circuits_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/06_digital_circuits/sequential_circuits_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/06_digital_circuits/sequential_circuits_ans.pdf",
+          "marksAvg": 3.4,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "memories",
@@ -594,7 +729,10 @@
           "msqCount": 0,
           "natCount": 0,
           "pdfQuesUrl": "/gate_booklets/06_digital_circuits/memories_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/06_digital_circuits/memories_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/06_digital_circuits/memories_ans.pdf",
+          "marksAvg": 0.4,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "adc_and_dac",
@@ -607,7 +745,10 @@
           "msqCount": 0,
           "natCount": 5,
           "pdfQuesUrl": "/gate_booklets/06_digital_circuits/adc_and_dac_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/06_digital_circuits/adc_and_dac_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/06_digital_circuits/adc_and_dac_ans.pdf",
+          "marksAvg": 1.4,
+          "lastAsked": 2025,
+          "inSyllabus": true
         },
         {
           "id": "finite_state_machine_and_miscellaneous",
@@ -620,9 +761,15 @@
           "msqCount": 0,
           "natCount": 3,
           "pdfQuesUrl": "/gate_booklets/06_digital_circuits/finite_state_machine_and_miscellaneous_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/06_digital_circuits/finite_state_machine_and_miscellaneous_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/06_digital_circuits/finite_state_machine_and_miscellaneous_ans.pdf",
+          "marksAvg": 0.0,
+          "lastAsked": 2019,
+          "inSyllabus": true
         }
-      ]
+      ],
+      "marksAvg": 9.6,
+      "marksMin": 5,
+      "marksMax": 13
     },
     {
       "order": 7,
@@ -642,7 +789,10 @@
           "msqCount": 0,
           "natCount": 2,
           "pdfQuesUrl": "/gate_booklets/07_control_systems/basics_of_control_systems_block_diagram_and_sfgs_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/07_control_systems/basics_of_control_systems_block_diagram_and_sfgs_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/07_control_systems/basics_of_control_systems_block_diagram_and_sfgs_ans.pdf",
+          "marksAvg": 1.2,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "time_response_analysis",
@@ -655,7 +805,10 @@
           "msqCount": 1,
           "natCount": 12,
           "pdfQuesUrl": "/gate_booklets/07_control_systems/time_response_analysis_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/07_control_systems/time_response_analysis_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/07_control_systems/time_response_analysis_ans.pdf",
+          "marksAvg": 1.6,
+          "lastAsked": 2024,
+          "inSyllabus": true
         },
         {
           "id": "stability_analysis",
@@ -668,7 +821,10 @@
           "msqCount": 0,
           "natCount": 7,
           "pdfQuesUrl": "/gate_booklets/07_control_systems/stability_analysis_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/07_control_systems/stability_analysis_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/07_control_systems/stability_analysis_ans.pdf",
+          "marksAvg": 1.4,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "root_locus",
@@ -681,7 +837,10 @@
           "msqCount": 0,
           "natCount": 5,
           "pdfQuesUrl": "/gate_booklets/07_control_systems/root_locus_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/07_control_systems/root_locus_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/07_control_systems/root_locus_ans.pdf",
+          "marksAvg": 0.8,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "frequency_response_analysis",
@@ -694,7 +853,10 @@
           "msqCount": 0,
           "natCount": 10,
           "pdfQuesUrl": "/gate_booklets/07_control_systems/frequency_response_analysis_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/07_control_systems/frequency_response_analysis_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/07_control_systems/frequency_response_analysis_ans.pdf",
+          "marksAvg": 1.0,
+          "lastAsked": 2025,
+          "inSyllabus": true
         },
         {
           "id": "compensators_and_controllers",
@@ -707,7 +869,10 @@
           "msqCount": 0,
           "natCount": 2,
           "pdfQuesUrl": "/gate_booklets/07_control_systems/compensators_and_controllers_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/07_control_systems/compensators_and_controllers_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/07_control_systems/compensators_and_controllers_ans.pdf",
+          "marksAvg": 1.2,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "state_space_analysis",
@@ -720,9 +885,15 @@
           "msqCount": 1,
           "natCount": 1,
           "pdfQuesUrl": "/gate_booklets/07_control_systems/state_space_analysis_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/07_control_systems/state_space_analysis_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/07_control_systems/state_space_analysis_ans.pdf",
+          "marksAvg": 0.8,
+          "lastAsked": 2025,
+          "inSyllabus": true
         }
-      ]
+      ],
+      "marksAvg": 8.0,
+      "marksMin": 7,
+      "marksMax": 10
     },
     {
       "order": 8,
@@ -742,7 +913,10 @@
           "msqCount": 2,
           "natCount": 19,
           "pdfQuesUrl": "/gate_booklets/08_communication_systems/analog_communication_systems_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/08_communication_systems/analog_communication_systems_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/08_communication_systems/analog_communication_systems_ans.pdf",
+          "marksAvg": 1.6,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "digital_communication_systems",
@@ -755,7 +929,10 @@
           "msqCount": 1,
           "natCount": 19,
           "pdfQuesUrl": "/gate_booklets/08_communication_systems/digital_communication_systems_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/08_communication_systems/digital_communication_systems_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/08_communication_systems/digital_communication_systems_ans.pdf",
+          "marksAvg": 1.2,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "random_signals_and_noise",
@@ -768,7 +945,10 @@
           "msqCount": 2,
           "natCount": 23,
           "pdfQuesUrl": "/gate_booklets/08_communication_systems/random_signals_and_noise_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/08_communication_systems/random_signals_and_noise_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/08_communication_systems/random_signals_and_noise_ans.pdf",
+          "marksAvg": 3.4,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "information_theory_and_coding",
@@ -781,9 +961,15 @@
           "msqCount": 1,
           "natCount": 20,
           "pdfQuesUrl": "/gate_booklets/08_communication_systems/information_theory_and_coding_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/08_communication_systems/information_theory_and_coding_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/08_communication_systems/information_theory_and_coding_ans.pdf",
+          "marksAvg": 4.2,
+          "lastAsked": 2026,
+          "inSyllabus": true
         }
-      ]
+      ],
+      "marksAvg": 10.4,
+      "marksMin": 6,
+      "marksMax": 13
     },
     {
       "order": 9,
@@ -803,7 +989,10 @@
           "msqCount": 1,
           "natCount": 9,
           "pdfQuesUrl": "/gate_booklets/09_electromagnetics/basics_of_electromagnetics_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/09_electromagnetics/basics_of_electromagnetics_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/09_electromagnetics/basics_of_electromagnetics_ans.pdf",
+          "marksAvg": 2.2,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "uniform_plane_waves",
@@ -816,7 +1005,10 @@
           "msqCount": 2,
           "natCount": 7,
           "pdfQuesUrl": "/gate_booklets/09_electromagnetics/uniform_plane_waves_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/09_electromagnetics/uniform_plane_waves_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/09_electromagnetics/uniform_plane_waves_ans.pdf",
+          "marksAvg": 1.2,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "transmission_lines",
@@ -829,7 +1021,10 @@
           "msqCount": 2,
           "natCount": 12,
           "pdfQuesUrl": "/gate_booklets/09_electromagnetics/transmission_lines_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/09_electromagnetics/transmission_lines_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/09_electromagnetics/transmission_lines_ans.pdf",
+          "marksAvg": 2.4,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "waveguides",
@@ -842,7 +1037,10 @@
           "msqCount": 1,
           "natCount": 9,
           "pdfQuesUrl": "/gate_booklets/09_electromagnetics/waveguides_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/09_electromagnetics/waveguides_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/09_electromagnetics/waveguides_ans.pdf",
+          "marksAvg": 0.6,
+          "lastAsked": 2026,
+          "inSyllabus": true
         },
         {
           "id": "miscellaneous_topics",
@@ -855,9 +1053,15 @@
           "msqCount": 0,
           "natCount": 4,
           "pdfQuesUrl": "/gate_booklets/09_electromagnetics/miscellaneous_topics_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/09_electromagnetics/miscellaneous_topics_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/09_electromagnetics/miscellaneous_topics_ans.pdf",
+          "marksAvg": 0.8,
+          "lastAsked": 2026,
+          "inSyllabus": true
         }
-      ]
+      ],
+      "marksAvg": 7.2,
+      "marksMin": 6,
+      "marksMax": 10
     },
     {
       "order": 10,
@@ -877,7 +1081,10 @@
           "msqCount": 0,
           "natCount": 1,
           "pdfQuesUrl": "/gate_booklets/10_microprocessors/basics_of_8085_microprocessor_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/10_microprocessors/basics_of_8085_microprocessor_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/10_microprocessors/basics_of_8085_microprocessor_ans.pdf",
+          "marksAvg": 0.0,
+          "lastAsked": 2020,
+          "inSyllabus": true
         },
         {
           "id": "instructions_of_8085_microprocessor",
@@ -890,7 +1097,10 @@
           "msqCount": 0,
           "natCount": 1,
           "pdfQuesUrl": "/gate_booklets/10_microprocessors/instructions_of_8085_microprocessor_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/10_microprocessors/instructions_of_8085_microprocessor_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/10_microprocessors/instructions_of_8085_microprocessor_ans.pdf",
+          "marksAvg": 0.2,
+          "lastAsked": 2024,
+          "inSyllabus": true
         },
         {
           "id": "microprocessor_8085_programming",
@@ -903,7 +1113,10 @@
           "msqCount": 0,
           "natCount": 0,
           "pdfQuesUrl": "/gate_booklets/10_microprocessors/microprocessor_8085_programming_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/10_microprocessors/microprocessor_8085_programming_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/10_microprocessors/microprocessor_8085_programming_ans.pdf",
+          "marksAvg": 0.0,
+          "lastAsked": 2017,
+          "inSyllabus": false
         },
         {
           "id": "microprocessor_8085_interrupts",
@@ -916,7 +1129,10 @@
           "msqCount": 0,
           "natCount": 0,
           "pdfQuesUrl": "/gate_booklets/10_microprocessors/microprocessor_8085_interrupts_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/10_microprocessors/microprocessor_8085_interrupts_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/10_microprocessors/microprocessor_8085_interrupts_ans.pdf",
+          "marksAvg": 0.0,
+          "lastAsked": 2009,
+          "inSyllabus": false
         },
         {
           "id": "interfacing_and_peripheral_devices",
@@ -929,19 +1145,85 @@
           "msqCount": 0,
           "natCount": 1,
           "pdfQuesUrl": "/gate_booklets/10_microprocessors/interfacing_and_peripheral_devices_ques.pdf",
-          "pdfAnsUrl": "/gate_booklets/10_microprocessors/interfacing_and_peripheral_devices_ans.pdf"
+          "pdfAnsUrl": "/gate_booklets/10_microprocessors/interfacing_and_peripheral_devices_ans.pdf",
+          "marksAvg": 0.0,
+          "lastAsked": 2016,
+          "inSyllabus": false
         }
-      ]
+      ],
+      "marksAvg": 0.2,
+      "marksMin": 0,
+      "marksMax": 1
     }
+  ],
+  "marksYears": [
+    2022,
+    2026
   ],
   "handbooks": [
     {
+      "id": "gate-study-plan",
+      "title": "GATE EC study plan",
+      "filename": "GATE_EC_Study_Plan.md",
+      "url": "/gate_guides/GATE_EC_Study_Plan.md",
+      "category": "Guides",
+      "description": "A 7-week plan up to the 2027 exam, and a 12-month plan that follows the ECAM semesters."
+    },
+    {
+      "id": "gate-exam-pattern",
+      "title": "GATE 2027 exam pattern and marking",
+      "filename": "GATE_2027_Exam_Pattern.md",
+      "url": "/gate_guides/GATE_2027_Exam_Pattern.md",
+      "category": "Guides",
+      "description": "Dates, marks and negative marking, and how to handle MCQ, MSQ and numerical questions."
+    },
+    {
+      "id": "gate-past-papers-guide",
+      "title": "How to use GATE past papers",
+      "filename": "How_to_Use_GATE_Past_Papers.md",
+      "url": "/gate_guides/How_to_Use_GATE_Past_Papers.md",
+      "category": "Guides",
+      "description": "Three rounds of practice, and a mistake log that shows what to fix."
+    },
+    {
+      "id": "gate-syllabus-changes",
+      "title": "What changed in the GATE 2027 EC syllabus",
+      "filename": "GATE_2027_EC_Syllabus_Changes.md",
+      "url": "/gate_guides/GATE_2027_EC_Syllabus_Changes.md",
+      "category": "Guides",
+      "description": "Seven topics added, one dropped, and old question topics you can skip."
+    },
+    {
+      "id": "gate-free-lectures",
+      "title": "Free lectures for GATE EC",
+      "filename": "GATE_EC_Free_Lectures.md",
+      "url": "/gate_guides/GATE_EC_Free_Lectures.md",
+      "category": "Guides",
+      "description": "NPTEL courses and YouTube playlists for each subject."
+    },
+    {
+      "id": "gate-2027-ec-syllabus",
+      "title": "GATE 2027 EC syllabus (official)",
+      "filename": "GATE_2027_EC_Syllabus_Official.pdf",
+      "url": "/gate_guides/GATE_2027_EC_Syllabus_Official.pdf",
+      "category": "Syllabus",
+      "description": "Published by IIT Madras, the organising institute."
+    },
+    {
+      "id": "gate-2027-ga-syllabus",
+      "title": "GATE 2027 General Aptitude syllabus (official)",
+      "filename": "GATE_2027_GA_Syllabus_Official.pdf",
+      "url": "/gate_guides/GATE_2027_GA_Syllabus_Official.pdf",
+      "category": "Syllabus",
+      "description": "15 of the 100 marks. The same for every branch."
+    },
+    {
       "id": "gate-formula-handbook",
-      "title": "GATE ECE Complete High-Density Formula Handbook",
+      "title": "GATE ECE formula handbook",
       "filename": "GATE_ECE_Complete_Formula_Handbook.md",
       "url": "/gate_handbooks/GATE_ECE_Complete_Formula_Handbook.md",
       "category": "Handbooks",
-      "description": "Comprehensive markdown formula sheet covering all 9 technical subjects with key formulas, shortcuts, and theorems."
+      "description": "Key formulas of all nine subjects, with the topics added in the 2027 syllabus."
     },
     {
       "id": "calculus-cheat-sheet",
@@ -981,7 +1263,7 @@
       "filename": "Intel_8085_Microprocessor_Instructions_Detail.pdf",
       "url": "/gate_handbooks/Intel_8085_Microprocessor_Instructions_Detail.pdf",
       "category": "Microprocessors",
-      "description": "Complete opcode table, addressing modes, T-states, machine cycles, flag register behavior, and interrupt vectors."
+      "description": "Opcodes, addressing modes, T-states, flags and interrupts. The GATE 2027 syllabus does not name the 8085, so use this for college exams."
     }
   ]
 }

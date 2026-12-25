@@ -33,6 +33,11 @@ export interface GateTopic {
   mcqCount: number;
   msqCount: number;
   natCount: number;
+  /** Average marks per paper in the years of GateCatalog.marksYears. */
+  marksAvg: number;
+  lastAsked: number;
+  /** Whether the current official syllabus still covers the topic. */
+  inSyllabus: boolean;
   pdfQuesUrl?: string;
   pdfAnsUrl?: string;
 }
@@ -43,6 +48,9 @@ export interface GateSubject {
   slug: string;
   topicsCount: number;
   questionCount: number;
+  marksAvg: number;
+  marksMin: number;
+  marksMax: number;
   topics: GateTopic[];
 }
 
@@ -68,6 +76,8 @@ export interface GateCatalog {
     MSQ: number;
   };
   subjects: GateSubject[];
+  /** First and last year behind the marks averages. */
+  marksYears: [number, number];
   handbooks?: GateHandbook[];
 }
 

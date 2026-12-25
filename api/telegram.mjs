@@ -28,7 +28,7 @@ const COMMANDS = [
   ['practice', 'Assignments and practice, e.g. /practice probability'],
   ['gate', 'GATE EC paper and official key, e.g. /gate 2024'],
   ['topics', 'GATE questions by topic, with solutions'],
-  ['formulas', 'GATE formula sheets'],
+  ['formulas', 'GATE study guides and formula sheets'],
   ['help', 'How to use this bot'],
 ];
 
@@ -127,7 +127,7 @@ async function loadLibrary() {
     files: [['questions', t.pdfQuesUrl], ['solutions', t.pdfAnsUrl]].filter(([, url]) => url)
       .map(([part, url]) => gateFile(`GATE ${t.title}: ${part}`, `GATE EC, ${s.name}`, `${CDN}/web/public${url}`)),
   })));
-  const formulas = gate.handbooks.map((h) => gateFile(h.title, 'GATE formula sheets', `${CDN}/web/public${h.url}`));
+  const formulas = gate.handbooks.map((h) => gateFile(h.title, 'GATE guides and formula sheets', `${CDN}/web/public${h.url}`));
 
   const files = [...subjects.flatMap((s) => s.files.map((f) => ({ ...f, subjectWords: s.words }))), ...[...papers, ...topics].flatMap((x) => x.files), ...formulas]
     .map((f) => ({ subjectWords: [], ...f, words: words(`${f.title} ${f.filename} ${f.year} ${f.group === 'gate' ? f.from : ''}`) }));
@@ -196,7 +196,7 @@ const VIEWS = {
         ...semesterButtons(lib, (n) => `s:${n}`),
         [button('GATE papers by year', 'y')],
         [button('GATE questions by topic', 't')],
-        [button('GATE formula sheets', 'f')],
+        [button('GATE guides and formula sheets', 'f')],
         programme ? [button('Curriculum and rules', `u:${programme.key}`)] : [],
         [button('Open the website', SITE)],
       ]
@@ -236,7 +236,7 @@ const VIEWS = {
 
   y: () => view('<b>GATE EC papers</b>\nOfficial papers from the IITs and IISc. Choose a year to get the paper and its key.', [
     ...rows(GATE_PAPERS.map((p) => button(String(p.year), `y:${p.year}`)), 4),
-    [button('Questions by topic', 't'), button('Formula sheets', 'f')],
+    [button('Questions by topic', 't'), button('Guides and formulas', 'f')],
     [MENU],
   ]),
 
@@ -249,7 +249,7 @@ const VIEWS = {
     ]);
   },
 
-  f: (lib, page) => fileList('<b>GATE formula sheets</b>', lib.formulas, page, (n) => `f:${n}`),
+  f: (lib, page) => fileList('<b>GATE guides and formula sheets</b>', lib.formulas, page, (n) => `f:${n}`),
 
   q(lib, page, text) {
     const query = parse(text ?? '');
@@ -307,6 +307,7 @@ function answer(lib, text) {
   const { semester, kinds, tokens } = parse(query);
   if (kinds[0] === 'gate') {
     const year = tokens.find((t) => /^(19|20)\d\d$/.test(t));
+    if (/\b(syllab(us|i)|guides?)\b/.test(query) && tokens.every((t) => t === year || t === 'guide')) return { next: VIEWS.f(lib) };
     const files = lib.deliveries.get(`y:${year}`);
     if (year) return files ? { files } : { next: VIEWS.y() };
     if (tokens.length === 0) return { next: query.includes('topic') ? VIEWS.t(lib) : VIEWS.y() };
