@@ -23,6 +23,7 @@ import { AuthProvider } from './context/AuthContext';
 import { Search, X } from 'lucide-react';
 import { Analytics } from '@vercel/analytics/react';
 
+const ExamQuestionsView = lazy(() => import('./components/ExamQuestionsView').then((m) => ({ default: m.ExamQuestionsView })));
 const AnalyticsView = lazy(() => import('./components/AnalyticsView').then((m) => ({ default: m.AnalyticsView })));
 const SolutionsView = lazy(() => import('./components/SolutionsView').then((m) => ({ default: m.SolutionsView })));
 const SolutionViewerModal = lazy(() => import('./components/SolutionViewerModal').then((m) => ({ default: m.SolutionViewerModal })));
@@ -78,6 +79,9 @@ function AppContent() {
   const [selectedSubCategory, setSelectedSubCategory] = useState<string>('ALL');
   const [selectedYear, setSelectedYear] = useState<string>('ALL');
   const [activePreviewDoc, setActivePreviewDoc] = useState<CatalogDocument | null>(null);
+  /** Courses whose papers can be read question by question. */
+  const [questionCodes, setQuestionCodes] = useState<string[]>([]);
+  const [questionTopic, setQuestionTopic] = useState<string>();
   const [gateStart, setGateStart] = useState<{ subject: string; topic: string }>();
   const [activeSolutionModal, setActiveSolutionModal] = useState<QuestionSolution | null>(null);
 
@@ -143,14 +147,16 @@ function AppContent() {
           return null;
         });
 
-      const [catData, anaData, solData] = await Promise.all([
+      const [catData, anaData, solData, codes] = await Promise.all([
         load<CatalogData>('catalog'),
         optional<AnalyticsData>('analytics'),
         optional<SolutionsData>('solutions'),
+        optional<string[]>('pyq/index'),
       ]);
       setCatalog(catData);
       if (anaData) setAnalyticsData(anaData);
       if (solData) setSolutionsData(solData);
+      if (codes) setQuestionCodes(codes);
 
       setError(null);
     } catch (err: any) {
@@ -550,6 +556,20 @@ function AppContent() {
           <GateEceView start={gateStart} onPreviewPdf={(url, title) => setActivePreviewDoc(fileAsDocument(url, title, 'GATE'))} />
         )}
 
+        {activeNavView === 'exam-questions' && (
+          <ExamQuestionsView
+            catalog={catalog}
+            codes={questionCodes}
+            subjectId={selectedSubject}
+            topic={questionTopic}
+            onSelectSubject={(id) => {
+              setQuestionTopic(undefined);
+              setSelectedSubject(id);
+            }}
+            onPreview={setActivePreviewDoc}
+          />
+        )}
+
         {activeNavView === 'upload' && (
           <UploadView
             catalog={catalog}
@@ -579,6 +599,12 @@ function AppContent() {
             onSolveGate={(subject, topic) => {
               setGateStart({ subject, topic });
               navigate('gate-ece');
+            }}
+            questionCodes={questionCodes}
+            onShowQuestions={(id, topic) => {
+              setSelectedSubject(id);
+              setQuestionTopic(topic);
+              navigate('exam-questions');
             }}
           />
         ) : (

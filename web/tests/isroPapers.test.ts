@@ -10,7 +10,7 @@ test('the ISRO list and the folder hold the same files, small enough to preview'
   const listed = ISRO_PAPERS.flatMap((g) => g.papers).flatMap((p) => [p.paperUrl, p.keyUrl].filter(Boolean)).map((url) => url!.split('/ISRO_Previous_Year_Papers/')[1]);
   const stored = readdirSync(folder, { recursive: true }).map(String).filter((f) => f.includes('/') && f.endsWith('.pdf'));
   assert.deepEqual(listed.sort(), stored.sort());
-  assert.deepEqual(readdirSync(folder).sort(), ['ICRB_2026_FAQ_Eligibility.pdf', 'README.md', 'Scientist_Engineer_SC', 'Technical_Assistant']);
+  assert.deepEqual(readdirSync(folder).sort(), ['ICRB_2026_FAQ_Eligibility.pdf', 'Questions', 'README.md', 'Scientist_Engineer_SC', 'Technical_Assistant']);
   const readme = readFileSync(new URL('README.md', folder), 'utf8');
   for (const file of stored) {
     assert.ok(statSync(new URL(file, folder)).size <= PREVIEW_LIMIT, file);
