@@ -1,0 +1,148 @@
+Total no. of Pages: 4 Rollno.......... i 2b | A bank uses a Decision Tree to classify users. The moclél capiures too much
+-B-Tech 6* Semester I noise, so they zapply Pruning and then upgrade to a Random Forest.
+END-SEMESTER EXAMINATION, April-May, 2026 (i) A root node with Entropy 1.0 is split into Child A (70% of data} with
+N, April-May, Eatropy 0.4 and Child B (30% of data) with Entropy 0.2. Calculate the
+Information Gain.
+(ii) Explain how Post-pruning removes Overfitting by comparing the tree's
+performance on Training vs. Test data after removing a branch.
+
+Course Title: Machine Learning and Artificial Intelligence Duration: 03 Hours
+
+Course Code: ECCOC603 Max. Marks: 50
+
+2¢ | A continuous valued Temperature attribute needs to be discretized.
+e [2 [ [ [ [ [0 []s
+s o 1o [ i e
+
+(i) Find the best partition points for Cold — Warth and Warm — Hot.
+(i) Using these partitions, predict the class label for Temp =24,
+
+Note: - Attempt all. questions in the given order only. Missing data/information (if any), maybe
+suitably assumed & mentioned in the answer.
+
+N Gwe a0 |
+e N
+
+Explain the concept of adjusted R-square. How can R-Square be used to
+achieve early stopping, when the relative priorities of features are known.
+
+'
+12,
+3
+(iii) Briefly state how discretization helps in classification using Naive
+Bayes.
+
+R T S N
+
+3a | Convert to CNF: I
+
+1b | A multi-class classification model is trained on an imbalanced dataset where 12
+90% samples belong to one class. The model achieves 90% accuracy on the
+majority class. Analyze this situation by explaining:
+
+e Why is accuracy for the majority class a misleading indicator of the
+model’s overall performance?
+
+e Which performance metric may be used to assess the model’s overall
+
+performance?
+
+o There are genres and musics
+® Any music belongs to some genre
+
+Ie | What is the purpose of cross-validation? During 5-fold cross-validation, a 1.2 o There exists a singer whom everyone likes to listen
+model gives the following accuracies: 60%, 85%, 62%, 88%, 61%.
+e What could be the reason for the wide variation in accuracy?
+e Justify why or why not the final accuracy should be:
+" - the best result of 88%
+
+- the accuracy on the entire dataset reserving a portion for testing
+
+m Attempt any 2 parts of the following —
+
+{i) Describe the "S-shape" of the Sigmoid Curve. Why does it never reach II
+
+o Ifa singer practices regularly, she performs well
+For all genres'of music, there is some singer who practices it
+
+3b | Differentiate between forward and backward chaining methods of
+inferencing. ' Identify which of them is more suitable for the following
+applications, justifying your choice:
+
+® You want to explore all possible layouts of a new garden, keeping in
+mind multiple goals
+
+® You want to prove or disprove a specific hypothesis
+
+exactly O or 17
+(ii) A model uses y = -2x + 10. If x increases by 3 units, what is the change
+iny?
+
+(ifi) An SVM model uses the decision function (¥} = 2%, + 3%, —6
+Evaluate f (x) for the point (2,1) and determine its predicted class based on
+the sign (+1 or —1). Also, explain what the decision boundary represents
+and what it means if a point lies exactly on it,
+
+What is Resolution and how does it help in building Al based Systems?
+Consider these facts and prove using Resolution: "John likes peanuts.”
+
+o John likes all kinds of food.
+
+e Apples are food.
+
+e Anything anyone eats is food.
+o Bill eats peanuts.
+{:} Attempt any 2 parts of the following T l ! I 5b | A robot is learning to find the shortest path in a grid to 2 "Goal" state while 2,5
+e ————————————————————— A T+ S e —l' w— avoiding "Traps." It uses Reinforcement Learning to optimize its path.
+4a | A hill climbing algorithm gets stuck at a solution whete all neight.oring | 5 |24
+
+(i) Define the Q-value in the context of the Q-table. What specific
+Jinformation does a single cell in this table represent for the robot? Also
+explain the use of the Discount factor?
+
+(it) During training, the robot receives a Reward of +100 for the Goal and
+-100 for 2 Trap. Explain how these rewards help the agent update its Policy
+over time.
+
+states have lower value, but it is not the best possible solution. Explain this
+situation and suggest one method to overcome it.
+
+How does simulated annealing allow apparently worse moves sometimes?
+
+4b | For the graph shown below, use the A* algorithm to'find the best path.
+Show each step of the algorithm, status of the various queucs involved, and
+parents,
+
+A bank uses a Neural Network to decide loan approvals (Approved vs.
+Rejected).
+
+(i) The mode! has high training accuracy but low test accuracy. Identify the
+Bias-Variance state of this model and suggest one regularization-like
+technique to fix it.
+
+(i) Out .of 500 total applications, 100 are "High Risk." If the model
+correctly catches 70 High-Risk cases, calculate the Sensitivity.
+
+I
+
+4c | Consider using Minimax with alpha beta praning for adversarial search.
+Ittustrate with examples, the situation when
+
+e alpha pruning can be dane
+o when beta pruning can be done.
+
+What impact does alpha beta pruning have on the overall complexity of the
+algorithm? Does the starting search direction matter for reducing the (i) over
+complexity (ii} final result?
+
+Q5 | Attempt any 2 parts of the following --
+5
+
+A company is developing ML solutions for different scenarios. What may be Ii
+
+the most suitable approach for pre-processing, classification, and
+regularization in the following cases? Justify.
+
+(i) The dataset is small with clearly separable classes.
+(if) The dataset is very large with complex image paiterns.
+{iv) There is no historical dataset

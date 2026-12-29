@@ -1,0 +1,127 @@
+Total no. of Pages: ....... Rollno. ....cccoevvininnnn
+
+Degree: B. Tech. Semester: 3 - Course work
+END-SEMESTER EXAMINATION, Nov-Dec 2023
+Course Title: Probability Theory and Stochastic Process
+Course Code: ECECCO6/EIECCO06
+Time: 03 Hours Max. Marks: 50
+Note: - Attempt all the five questions. Missing data/ information (if any), maybe suitably assumed
+& mentioned in the answer. '
+
+Q. No. Question Marks | CO |
+Q1 Attempt any 2 parts of the followin; |
+1a 2+3
+
+(i) Two baskets, basket 1 and basket 2, contain, respectively, two white and one
+black ball, and one white and five black balls. One ball is transferred from
+basket 1 to basket 2 and then one ball is drawn from the latter. Suppose the
+drawn ball happens to be white. What is the probability that the transferred
+ball was black?
+
+(ii) Let X be the random variable with the following pdf.
+
+fx(X) = %e""' for all x
+Find CDF of Y if Y=X?
+1b (i) Let X be a random variable whose probability density function is given by 3+2
+
+1
+-2 e
+Fx(0) = e X+2e", x>0
+
+0 , otherwise
+Write down the moment generating function for X and use the same to
+compute the first and second moments of X.
+Ic (i) Suppose X has the Moment Generating Function: 4+1
+
+-1 1
+my(t) = (1 —-2¢)72 fort<-?:
+
+Find the first and second moments of X.
+(ii) Define the law of total probability.
+
+Q2 Attempt any 2 parts of the following
+2a Let (X,Y) be a bivarate r.v. with the joint pdf 243
+¥3
+Fxy x,9) = *‘——xz;: el —00<x <00, —00<y< o,
+
+Are X and Y independent? Are X and Y uncorrelated? Justify your
+answer.
+2b (i) Let X~exp (f;) and Y~exp (B;) be independent RVs. 3+2 2
+(a) Find the joint density of X and Y
+(b) Calculate P(X <Y)
+(©) If Z =X —2Y, find E(Z) and Var(2)
+(ii) The joint p.m.f of a bivarate r.v. (X,Y) is given by:
+_(kx?y, x, =12y =123
+Pxv(x1 )= { 0 I, otherwisel
+Find the marginal pmf’s of X and Y. Are X and Y independent?
+
+ISR RS R—
+2¢ Suppose that X and ¥ are random variables such that Var(X)=9, Var(¥)=| 5 2
+4, and pxy=1/6. Determine Var(X +Y) and
+Var(X — 3Y + 4).
+Q3 Attempt any 2 parts of the following
+3a State and proof central limit theorem 1+4 3
+3b Find the pdf f,(y) for the following cases: 2+3 3
+
+(i) Y = €*,and X is a uniform random variable over 01
+(i) ¥ = X%, where X is a uniform random variable over (—1,2). Sketch the
+r T 7
+
+3c Consider a random variable X having probability density function fx(x) =0 for | 5 3
+x<0. For such random variable proof, the following inequality
+
+PX=k)= M wherekis a positive constant
+k
+
+Q4 Attempt any 2 parts of the following
+
+4a Define Wide Sense Stationary Process. Consider X(¢) = A cos(wt + 6). Is | 1+2+2 r
+X(£) a WSS process for the following cases? Justify your answer.
+(i) 4 and w are constants and & is a uniform random variable over (-, 7).
+(ii) @ and @ are constants and 4 is a random variable.
+
+4b (i) Define Gaussian Random Process and mention at least 4 properties.
+(i) Write down at least four properties of Auto correlation and cross-
+correlation function
+
+4c (i) Define Ergodic Random Process. Given X(t) = 4 cos(wt + 6). Aand @ are | 3 4
+constants and @ is a uniform random variable over (-, 7). Is X(t) ergodic in
+both mean and autocorrelation? Justify your answer.
+(i) Let X(t) = Acos(wt) + Bsin(wt)and Y(£) = Bcos(wt) — Asin(wt) .
+A and B are independent random variables both with zero mean and variance
+
+5 4
+
+0% and @ is a constant. Find Ryy (7). 2
+Q5 Attempt any 2 parts of the following 1
+Sa (i) Distinguish between White Noise and Band-Limited White Noise with | 3 5
+
+respect to their Power Spectral Density and Autocorrelation Function.
+(ii) Consider an ideal bandpass filter with frequency characteristics as below:
+
+He)
+Wa et 2
+
+— o we “«
+
+The input to this filter is a white noise process. Determine the total noise power
+
+at the output,
+5b Proof that if a WSS random process passing through an LTI system the output | 5 5
+random process is also a WSS random process using suitable
+mathematical expressions.
+(i) A WSS random process X(t) with autocorrelation function Ry(v) = e™2i®, [ 2 5
+where ais a real positive constant, is applied to the input of an LTI system with
+
+impulse response h(t) = e Pu(t), where bis a real positive constant. Find
+Ry (7) for output Y(¢).
+
+Sc
+
+(i) The input X() to the RC filter shown below is a white noise process.
+R 3
+
+X(e) c Il: Y
+
+Determine the power spectrum and auto-correlation of Y(t)
+

@@ -1,0 +1,57 @@
+Total no. of Pages: 2 Rollno. .cccoeveeiinnnannnn. e
+
+Degree: BTech Semester: 4" — Course work
+MID-SEMESTER EXAMINATION, February, 2024
+Course Title: Machine Learning and Artificial Intelligence
+Course Code: EACPC09
+Duration: 1:30 Hours Max. Marks: 15
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe
+suitably assumed & mentioned in the answer.
+
+Q. Question
+No. B o
+1a | Explain the significance of Cross Validation in Machine learning 1.5
+
+systems. Compare the performance of K-fold Cross validation
+technique with Holdout Cross Validation.
+
+1b | Explain bias and variance in machine learning. Illustrate bias -
+variance trade-off with example.
+2a | The performance of a classifier is given as per the confusion matrix
+below.
+
+Predicted Class
+| Actual 15
+
+Class
+
+Calculate:
+i.  True Positive rate of each class
+ii. Weighted average Recall of the classifier
+iii.  Error rate of the classifier
+
+2b | Compare supervised learning with unsupervised learning. 1.5 | CO3
+
+3a | What do you mean by support vectors? How do you find an 1.5 | CO4
+optimized hyperplane that maximizes the margin between the
+classes in the training data?
+
+3b | Explain K-nearest neighbour classification algorithm with a 1.5 | CO4
+
+suitable diagram. How is the algorithm modified for regression?
+
+4a | Explain Naive Bayes classifier with a suitable example. 1.5 [ CO4
+
+Explain Decision Tree algorithm with an example. Assume simple 1.5 | CO4
+and suitable dataset on your own.
+
+1.5 | CO4
+
+Explain the operation of perceptron and its training with a2 neat |
+diagram.
+
+Apply K-means clustering algorithm and divide the below given 1.5 | CO4
+two-dimensional data set into two clusters.
+
+(1,1, 2,1); (2,3), 3,2), (4,3), (5:5)

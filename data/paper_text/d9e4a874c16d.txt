@@ -1,0 +1,35 @@
+Total no. of Pages ... Rollno..................
+SIXTH SEMESTER-B.TECH.-ECE
+MID-SEMESTER EXAMINATION, FEBRUARY, 2024
+Course Code: - ECICC18
+Course Title: - Control Systems
+Time- 1% Hours Max. Marks- 15
+Nete: - Attempt all questions. Missing data/ information (if any), may be suitably
+assumed & mentioned in the answer.
+Question
+Define the regenerative feedback control system?
+Enumerate the advantages and disadvantages of open-loop and closed-loop systems
+in context with the sensitivity of the system.
+
+3 |Coupsider the following second-order transfer function:
+K
+
+Gp(s) = (t15+1) (1,541
+
+3a_[For a unit impulse input, find the output response as a function of time.
+
+| 3b_|Compute the peak time and its corresponding system response.
+
+l 4a [Derive differential equations governing the behaviour of an armature controlled d.c.|[1]
+
+servomotor.
+
+| 4b [Derive the transfer function of an armature controlled d.c. servomotor and draw the block 2]
+! diagram of it.
+
+5b |Obtain the transfer function C(s)/R(s) of system shown in Fig. 2 using Mason’s gain
+formula
+
+B
+
+Page tof 1

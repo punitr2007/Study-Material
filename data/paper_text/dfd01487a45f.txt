@@ -1,0 +1,63 @@
+-
+
+o?-;/e}w (U”‘Awk
+
+Total no. of Pages: Roll.Notiwvmmnimnirmmanves
+
+NETAJI SUBHAS UNIVERSITY OF TECHNOLOGY
+THIRD SEMESTER-B'.TECH.(ECE & EIOT)
+
+SUMMER SEMESTER (MID-SEMESTER) EXAMINATION, June, 2024
+Course Code: ECECC06/ EIECC06
+Course Title: P, bability\Theory and Random Process ?
+z e LYo oo
+Time: 1:30 Hours b‘““’d%w"&l A PRRLLY Max. Marks: 25
+
+Note: Attempt all questions. Missing data/information (if any), may be suitably assumed & mentioned in the
+answer.
+
+S.No. | Question '
+1.(a) | For the given table construct CDF and PDF with proper explanation.
+[x [0 [1
+P(x) | 1/8 1/8
+
+Three companies X, Y and Z supply computers to an organization. The percentage of | 3
+
+(b)
+I_variancc of random variable X.
+I' 2.(a)
+computers supplied by them and the probability of those being defective are tabulated below
+
+Organization % of computers Probability ~ of
+supplies being defective
+= | 60% 0.01
+
+Y 30% 0.02 |
+Z 10% 0.03 |
+
+Given that a computer is defective, calculate the probability that it was supplied by Y
+
+(b) Let X is a random variable and its PDF is given by: Co1
+1
+{3 0<x<1
+fx(x) = { 2x?
+x 4|~7— 1€x<2
+k 0 otherwise
+Calculate: (i) CDF (ii) E[X]
+2 Calculate mean and variance of standard binomial distribution function CO1
+(b) A random variable X has density function given below Co1
+_(Kx* 0<x<2
+f®) = { 0 otherwise
+Find: (i) K (ii) P(1, <X< 2) (iil) PX< 2) (iv) PX > 1)
+4.(a) | Let X and Y be Joint continous random variables with joint PDF is given below CO2
+' Fay ):{Cx+1 x,y=20andx+y<1
+iy 0 otherwise
+(i) Find the constant C (ii) Find the marginal PDFs fx(x) and fy(y)
+(b) Establish the relation between correlation and covariance of random variables X and Y Co2
+5.a) | Let Z= aX+bY, where a and b are arbitrary constants. Show that if X and Y are independent, Cco2
+then
+c2=a’cl+b o/’
+(b) Discuss the Joint probability distribution function (PDF) and commutative distribution | 3 Co2
+
+function (CDF), Also discuss the properties of joint CDF and joint PDF.
+

@@ -1,0 +1,94 @@
+Rollno. ........ooooeiiii,
+
+Degree: B.Tech. Summer Semester
+END-SEMESTER EXAMINATION, June 2026
+
+Course Title: Analog and Digital Communication
+“Course Code: ITECC405 /£ ) g cc 4S8
+Duration: 3:00 Hours - Max. Marks: 50
+
+Note: - Attempt any 2(out of 3) parts in all 5 questions. Missing data/information (if any), may be
+suitably assumed & mentioned in the answer.
+
+x(-t)
+
+05
+
+1 CO1
+: 2 4 ) i
+T T P S R ————— — —
+
+(b)State and explain the Hilbert Transform with its key properties.
+Determine the Hilbert Transform of: 0s
+
+x(t) = sinc(t)
+
+(c)Determine the pre-envelope g+(t) corresponding to the following
+signal: o
+g(t) = [1 +k cos(2nfut)] cos(2nf.t)
+
+where k < 1 is a constant.
+
+(a)Evaluate the performance of the amplitude modulation (DSB-AM)
+scheme in the presence of additive white Gaussian noise, assuming a
+coherent (synchronous) demodulator is used. Derive the expression for
+the output SNR.
+
+0s
+
+C02
+
+(b)The carrier c(t) = A cos(2r x 10 t) is angle modulated (FM) by a
+sinusoidal signal m(t), with the following parameters: .
+
+c(t) =Acos(2rx x 10°t), m(t) = 4cos(2000xt), k_f=1500 Hz/V
+‘Determine the frequency deviation Af and modulation index p.
+
+05
+Questions
+
+2 (c)Derive the expression for the canonical (time-domain) representation
+of an SSB signal obtained by transmitting only the lower sideband (LSB).
+Sketch the spectrum.
+
+(a)Explain the BPSK generation and detection using relevant waveforms. 05
+(b) State and explain the Sampling Theorem for low-pass signals. Define
+. .. 05
+the Nyquist rate and Nyquist interval. Cco3
+
+(c) Find the Nyquist rates and Nyquist Interval for these signals.
+1. x(t)=7sinc(40t)cos(150xt) 0s
+1. x(t)=4sinc(500t)*cos(200 mnt).
+
+(a)For the binary data stream 101110 10 1, sketch the waveforms for
+the following line codes: (1) Unipolar NRZ, (ii) Polar NRZ, (iii)
+Manchester. Compare the three schemes with respect to bandwidth,
+presence of DC component, and self-synchronization capability.
+
+{(b)Consider the signal set:
+
+si)=1, s(t)=tT, 0<t<T
+Using Gram-Schmidt orthogonalization, obtain a set of orthonormal basis
+functions and represent each signal as a vector in the resulting signal
+space.
+
+(c)Derive the relationship between Hartley, Nats, Bits “
+
+(a)A discrete memoryless source has output-alphabet {ai, as, as, a4, as, as}
+with probabilities {0.3, 0.15, 0.15, 0.2, 0.1,0.1}.
+
+CO4
+
+() Design a Huffman code for this source.
+
+(i1) Determine the average codeword length and the coding efficiency.
+
+'(b)What is Entropy? Derive an equation for maximum Entropy? ﬂ CO5
+
+(c)A (6, 3) linear block code has the parity check matrix:
+H=[101100;011010;111001] (rowsof H)
+
+(1) Find the generator matrix G.
+
+(i1) Find the codeword corresponding to the data bits 101.
+

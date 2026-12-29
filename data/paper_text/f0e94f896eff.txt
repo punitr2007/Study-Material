@@ -1,0 +1,69 @@
+Roll no.
+
+Total no. of Pages: 1.
+vV SEMESTER B. Tech.
+
+MID-SEMESTER EXAMINATION, September- 2026
+
+Course Code. ECECC504
+Course Titfe- Embedded System Design
+
+. Max. Marks- 20
+
+Time- 1 Hr 30 Mins
+maybe suitably
+
+Note: - Attempt all questions. Missing data/ information if any,
+
+assumed & mentioned in the answer.
+
+Using the 6-box model, justify why the Gillette Fusion Power
+razor can be classified as an embedded system.
+
+Provide examples of input sensors used to measure
+
+ternperature, sound, tnagnetic field, and the acidity of a liquid
+
+in an embedded system.
+
+‘What is a Brown-Out Detector
+operates..
+(WDT) play in embedded
+
+2b | What role does a Watchdog Timer (
+applications? IHustrate your explapation with an example-or
+
+examples. )
+Describe the different techniques used for generating clock
+signals in various microcontroller architectures.
+3b | Explain what is meant by the "Run Time Clock Scalability"
+feature found in some microcontrollers, and describe its
+
+purpose.
+
+In what scenarios is a pull-up rosistor used? Also explain the
+distinction between a "wea " and a "strong” pull-u resistor.
+‘4b | Suppose a microcontrolier lacks a built-in Power-On Reset’
+
+(POR) feature. Design a circuit that adds this functionality,
+
+given that Ve =+5V and the RESET pin must be held low for
+
+at least 10 ms to reset the sysiem. ,
+sa | An embedded system receives an input signal ranging from 0
+to SV. Propose an nelectronic glue" circuit thiat can detect
+
+| when this input voltage falls between 2.5V and 4V, so the
+
+(BOD)? Explain how it
+
+ecific action.
+
+bedded computer can triggeras$ i
+
+o5 at'95% efficiency,
+
+b | A DC-DC boost converter operat
+| producing a 5V oufput across a 10 Q load, with an input
+| vots ge that varies betwe 2V and 4V, Estimate the resulting
+

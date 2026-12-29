@@ -1,0 +1,363 @@
+? %3
+s _Totalno. of pages 1 Roll no. '
+
+B.Tech. ll! Semester (ECE/EloT)
+
+MID-SEMESTER EXAMINATION, SEPTEMBER 2022
+
+Course Code: ECECCO8/EIECC08
+Course Title: DIGITAL CIRCUITS AND SYSTEMS
+
+Time: 1:30 Hours Max. Marks: 15
+
+Note:. Attempt all questions. Missing datafinformation (if any), may be suitably assumed and
+mentioned in the answer.
+
+oo Jown T [o0|
+
+Simplify the following Boolean function 7 with the don’t-care conditions d
+and express in the SOP form
+
+F(A,B,C,D)=X(5,6,7,12, 14,15) and d(A, B,C,D) =X (3,9,11)
+(a) Express in the SOP form
+
+(b) Express in the POS form
+
+(a) Implement the expression obtained in Q1 using NOR gates only.
+
+(b) If X=1 in the logic equation
+[XHZ{Y'HZ +XY ")} ]{ X+Z'(X+Y)}=1, then determine the value
+of Z.
+
+Reduce the following Boolean expressions using boolean laws
+(a) F(wxyz)=(xy + 2z) +z+xy+wz
+(b) F(A,B,C.D)=AB(D + CD) + B(A + ACD)
+
+Perform subtraction on the given numbers
+(a) 100010.001 - 111.11 using the 2’s complement
+(b) 163.25 - 745 using the 9's complement
+
+(a) Draw a basic CMOS inverter circuit.
+(b) Find the Maxterms of the following expression
+F(w,x,y,2) = (W+x")(w'+y+2")(x+y'+2")
+
+1.5+ |CO2
+1.5
+CO1
+
+-
+
+Scanned with CamScanner
+@? 2y (3D FN) |
+
+Total no. of pages 1 Roll no.
+B.Tech. Il Semester (EE/ICE)
+
+MID-SEMESTER EXAMINATION, SEPTEMBER 2022
+
+Course Code: ICECCO08/ EEECCO08
+Course Title: DIGITAL CIRCUITS AND SYSTEMS
+
+Time: 1:30 Hours Max. Marks: 25
+
+Note: Attempt all questions. Missing data/information (if any), may be suitably assumed and
+mentioned in the answer.
+
+oo Jawmn —— Tume o0 |
+
+Simplify the following Boolean function F with the don’t-care conditions d
+2.5
+
+and express in the SOP form
+2.5+ Co3
+
+2.5
+
+F(A,B,C,D)=ZX(5,6,7, 12, 14,15) and d(A, B,C, D) =X (3,9,11)
+(a) Express in the SOP form
+
+(b) Express in the POS form
+
+(a) Implement the expression obtained in Q1 using NOR gates only.
+
+(b) If X=1 in the logic equation
+[XAZ{Y'HZ +XY )} { X'+Z'(X+Y)}=1, then determine the value
+of Z.
+
+CO1
+
+Reduce the following Boolean expressions using boolean laws 25+ .| CO1
+(@) Fwxyz)=(xy + 2z) tz+xy+wz 25
+(b) F(4,B,C.D)=AB(D+CD)+B(A + ACD)
+
+Perform subtraction on the given numbers 2.5+ CO1
+(a) 100010.001 - 111,11 using the 2's complement 25
+(b) 163.25 - 745 using the 9's complement
+
+(a) Draw a basic CMOS inverter circuit. |25+ |co2
+( 2.5
+Co1
+
+Scanned with CamScanner
+Total No. of Pages > \\)‘\>\ RoliNe.____ @
+
+B.TECH g
+END SEMESTER EXAMINATION, DECEMBER 2021
+
+gowu Code: ICECCO8/ECECCOSEIECCOR/ EEECC08
+
+Title: Digital Circuits & Systems
+
+Time: 3 Hys Max Marks: 40 &'
+
+1 ;
+Note: ned in the
+O‘B-&Ananp( all the five questions. Missing data/information (if any), may be suitably assumed and mentioned in i \
+
+| Convert the following unsigned numbers:
+i (10110.11),- 0
+I (65477)0-(hs
+ii. __ Given V(224)= (13),. Calculate the value of the radix r.
+b Perform the following operations using 2's complement method
+| (8) 48 —23(b) 23 - 48
+
+Design a combinational circuit with three inputs X, Y and Z & three
+outputs A, B and C and explain its functioning?
+
+Scanned with CamScanner
+Scanned with CamScanner
+[
+'
+b Total no. of pages |
+
+Roll no
+' B.Tech. 1y Semester (ECE/EloT)
+' MID-SEMESTER EXAMINATION, SEPTEMBER 2023
+. Course Code: ECECCOS/EIECCO8
+Course Title: DIGITAL CIRCUITS AND SYSTEMS
+J
+) Time: 1:30 Hours Max. Marks: 15
+Nolc: Attempt all questions. Missing data/information (ifany), may be suitably assumed and mentioned
+; in the answer.
+
+A combinational circuit with three inputs, x, v, 1+ Ccol
+B, and C .When the binary input is 0, 1, 2, or
+greater than the input. When The binary input
+
+output is two less than the input,
+
+and z, and three outputs, A,
+3, the binary output is one
+is 4,5, 6, or 7, the binary
+
+(a) Draw the truth table.
+(b) Implement by using NAND+gates only
+
+The following Boolean function
+
+0.5+ CO3
+F(A;B,C,D)=X(1,2,5,7, 8,10, 11, 13, 15)
+
+(a) Draw the truth table
+(b) Implement it by using 4X1 MUX and external gates.
+
+(a) Convert 110011 from gray:code to binary.
+(b) Perform subtraction using 2's complement
+11000.001 - 110.11
+
+1+ Cco1
+
+(a) Draw the circuit of CMOS two input NAND gate. 1.5+
+(b) Represent the function in Canonical standard Sum of Product form. | 1.5
+
+Flwzy.z)=(w+2+y)(+22)+ g5
+
+Scanned with CamScanner
+aeinan 1
+
+f n i L) " \
+
+Total no, of (
++ Ol pages |
+B.Te Ro
+Tech. 1 Semester (ECE/ET0T) s -
+
+MID-SEMESTER EXAMINATION. SEPTEMBER 2023
+
+g°"m~ Code: ECECCOS/EIECCO8
+ourse Title: DIGITAL CIRCUITS AND SYSTEMS
+
+Time: 1:30 Hours Max, Marks: 1§
+
+) te: Attempt all Questions. Missing data/information (if any), may be suitably assumed and mentioned
+in the answer.
+
+A combinational circuit with three inputs, x, y, and z, and three outputs, A,
+B, and C .When the binary input is 0, 1, 2, or 3, the binary output is one
+greater than the input. When The binary input is 4, 5, 6, or 7, the binary
+output is two less than the input.
+
+(a) Draw the truth table.
+(b) Implement by using NANDsgates only
+
+The following Boolean function
+F(A,B,C,D)=2(1,2,578,10,11,13,15)
+
+(a) Draw the truth table .
+(b) Implement it by using 4X1 MUX and external gates.
+
+(a) Convert 110011 from gray code to binary.
+(b) Perform subtraction using 2’s complement
+11000.001 - 110.11
+
+two input NAND gate.
+
+- . Qs
+@ ‘Draw the mmfof CM. anonical standard Sum'of Product form.
+
+'4 mxwk(wwﬂw)fﬁ-ﬁ 2z) + 4%
+
+-
+
+Total no. of pages 1 Roll ”G'\«Q.L.
+B.Tech. Il Semester (EE/ICE) w
+MID-SEMESTER EXAMINATION, SEPTEMBER 2023
+
+Course Code: ICECC08/ EEECC08
+Course Title: DIGITAL CIRCUITS AND SYSTEMS
+
+Time: 1:30 Hours Max. Marks: 25
+
+Note: Attempt all questions. Missing data/information (if any), may be suitably assumed and mentioned
+in the answer
+
+Acombmalionalcircunwilhlhminputs x, ¥, and z, and three outputs, A, | 2+
+B, and C .When the binary input is 0, 1, 2, or 3, the binary output is one | 3
+greater than the input. When The binary input is 4, 5, 6, or 7, the binary
+output is two less than the input.
+
+(a) Draw the truth table.
+
+(b) Implement by using NAND gates only
+
+: : I
+The following Boolean function }
+F(A,B,C,D)=X(1,2,5,7,8,10, 1, 13, 15)
+Draw the truth table
+' fﬁ Implement it by using 4X1 MUX and external gates.
+
+Scanned with Camscanner
+. V Rollmo.________
+. B Total no, of pages 2
+
+<lech, 11y Semester (EE/ICE)
+' MBER 2023
+' END-SEMESTER EXAMINATION, NOVE
+
+ # »
+
+: (.:uru (:ode: ICECC08/ EEECCO8
+
+Urse Title: DIGrTAL CIRCUITS AND SYSTEMS
+)
+
+' Time: 3:00 Hours Max. Marks: 50
+
+ole; Missing data/information (if any), may be suitably assumed and mentioned in the answer.
+
+S
+
+(‘.’) I?csign @ combinational logic circuit that detcts the presence of any of the
+S1x illegal code groups in the 2421 code by providing a logic-1 output.
+Implement it by using NOR gates only.
+(P) Explain the following parameters:
+(1) Figure of merit
+(ii) Fan-in
+(iii) Power supply requirements
+(iv) Noise Margin
+(¢) Draw the circuit diagram for a CMOS circuit that realizes the Boolean
+expression
+F0, 2, 4, 2) = [(w + 25 vz
+ety
+Attempt any TWO parts
+
+(a) Using the Quine-McClusky (Tabulation) method minim: _
+given below having don't care terms finmize the function Cco|
+
+flw,2,y,2) = 3(1,5,6,12,13. 14
+| 2 3,14) + d(0, 2, 4)
+
+M-Mﬁplteu:‘ ! »
+
+Scanned with CamScanner
+ROV =
+
+Total no. of pages 2
+
+B.Tech
+< LI Semester (ECE/EToT)
+
+R 2023
+C END-SEMESTER I-‘.,\'M“"NATION‘ NOVEMNR
+
+ourse : EC
+Bourie n(::’:-. l:-,l(‘lv.‘(,‘(‘(m/l-‘,lli(‘(‘oﬁ
+: DIGITAL CIRCUITS AND SYSTEMS
+Max. Marks: 40
+
+swer.
+
+Fime: 3:00 Hours
+y assumed and M
+
+Note: Missi
+: Missi ,
+ng data/information (if any), may be suitabl
+
+Q-No. Question
+
+Aﬂﬂmx.m.ﬂ.nlﬂi
+
+(a) Desi LA
+
+SiX :llcgg:; “ngmbmm,ona] logi presence of any of the
+e groups in the 2421 a logic-1 output:
+
+Impl
+plement it by using NOR gates only.
+
+¢ circuit that detects the
+code by providing
+
+(b) Explain th
+s ¢ following param :
+(1) Figure of merit o ki
+(ii) Fan-in
+(ii1) Power supply requirem
+
+- l i
+(iv) Noise Margu); "
+
+(c) an th - 5 .
+e circuit diagram for a CMOS circuit that realizes the Boolean
+
+expression
+
+F ‘
+(w, x, Y, z) == [(w < x-ja -t gz]
+
+Attempt any TWO parts
+(2) Using the Quine-
+: McClusky i |
+: . (Tabulation) method minimize the fun
+. - function
+
+flw,2,y,2) = Z( +
+ey s 1’5!6
+< ' 112,13,14) 4 d(0,2,4)
+
+P
+
+Scanned with CamScanner
+Scanned with CamScanner
+Scanned with CamScanner

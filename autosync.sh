@@ -120,10 +120,7 @@ main() {
         echo "Options:"
         echo "  (no args)           Run incremental sync for individual & merged PYQs and auto-push to GitHub"
         echo "  --no-push           Sync and organize documents locally without pushing to GitHub"
-        echo "  --force             Force re-download and re-parsing of all resources"
-        echo "  --dry-run           Preview files to sync without downloading or pushing"
-        echo "  --skip-bundles      Only sync single-subject question papers"
-        echo "  --skip-individual   Only sync whole-semester merged bundles"
+        echo "  --dry-run           Read new papers and show where they would go, without changing files or pushing"
         echo "  --watch [SECONDS]   Run continuously in loop (default: 3600s / 1h)"
         echo "  --index-only        Skip downloads and rebuild subject Readmes / Master index"
         exit 0

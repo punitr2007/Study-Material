@@ -1,0 +1,61 @@
+/6] /¢ (S-77)
+
+Total no. of pages - 2 ROlINO. ...ccevvviiiniannnns
+
+SEMESTER — B.TECH. (4" sem)
+MID-SEMESTER EXAMINATION, JUNE, 2026
+
+Course Code ~ ECCSC11
+Course Title - Machine Learning and Artificial Intelligence
+
+Time- 1.5 hours _ © Max. Marks— 15
+
+Note: - Attempt both two questions from each section. Missing data/information (if any) may
+be suitably assumed & mentioned in the answer.
+
+Question
+
+1(a) |Describe the fundamental differences between supervised and Co1
+unsupervised machine learning algorithms. Provide examples of
+cach type and explain when each would be most appropriate to
+
+] | use.
+
+"Bxplain the bias-variance tradeoff, How does it impact model
+performance.
+
+Describe K-fold cross validation with example.
+
+b) | Discuss the role of the k'efnel function in SVMs and provide Co3
+examples of commonly used kernel functions.
+
+3(a) | Explain the agent environment interaction with real time example Co1
+in rginf()_;‘cgment learning?
+
+What is the difference bet{iréen classification and Regression ? CO2
+Explain with numerical example.
+
+4(2) | Differentiate between binary and multi-
+
+' class classification with | 1.5 | CO3
+suitable examples,
+
+[P
+4(b) | Discuss the importance of hyperparameter tuning in machine CcOo3
+learning models.
+
+S(a) ‘l.’érform one iteration of K-Means clustering for the dataset: (2,4), CO4
+(3,3), (8,7), (10,9) with initial cgntroids (2,4) and (10,9). '
+
+'
+
+Given the following applications, identify which ML approach
+
+5(b) | will work best? Justify in two lines.
+
+e -Sorting out online hate speeches from normal speeches
+
+e Training an autonomous vehicle to drive
+
+¢ Predicting which modules a student should choose in an
+online course which gives the choice

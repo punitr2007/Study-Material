@@ -1,0 +1,146 @@
+Total No. of pages: 2 RollNo.cooooooiiii,
+
+B.TECH.-Fourth SEMESTER
+END-SEMESTER THEORY EXAMINATION,
+April-May 2026
+
+Course Code-CMMTC13
+Course Title-Applied Linear Algebra
+Time: 3:00 hours : Max Marks-50
+
+Note: Attempt oll the five questions. Missing data/information (if any),
+maybe suitably assumed & mentioned in the answer.
+
+Q. No. Question ) Marks | CO
+
+Q.1. Attempt any 2 parts of the followihg
+i -
+
+1(a) Let V = {{z,y) € R? : z,y > 0} with operations defined 5 COt
+by (z1,31) ® (22, 92) = (2172, 1132) and @ © (z,y) = (z%,3%),
+o € R. Show that (V, &, ®) forms a vector space over R.
+1(b) Check whether the set S = {(z + 1)%,z(z +1),z2 + 3} isa 5 CO1
+| basis of the space P2(R) or not. .
+
+1{c) Prove that the sets A = {(x,,2) € R® 1 — y + 22 = 0} and 5 CcO2
+B = {#(1,-1,2) : t € R} are subspaces of R3. Determine
+whether R3 is the direct sum of A and B or not.
+
+Q.2. Attempt any 2 parts of the following
+2(a) Verify rank-nullity theorem for the matrix 5 co2
+| 1 1 2 3
+A=1|3 4 -1 2|.
+| -1 -2 5 4| | |
+2(b) Let T : P3(R) — P3(R) be a linear transformation such 5 CO2
+
+that T (f(z)) = f"(2) — 4f'(z) + f(z). Find the associated
+matrix [T}z for the basis 8 = {z,1+z,z + 2% 2%}
+
+‘ 2(c) Show that the linear transformations T, 5 € R? — R? 5 CO2
+given by T(z,y) = (z — y,z +y) and S(z,y) = (2z,3y)
+are invertible. Also, find (7'08)7*.
+
+Q.3. Attempt any 2 parts of the following
+3(a) Find the Jordan canonical form of the matrix
+01 0 0
+0 0 1 0
+A=lo 0 0 1| 5 |COs
+
+\ -1 4 -6 4
+
+3(b)
+
+2 00
+
+Diagonalize the matrix A= | 1 2 1 | and also evaluate
+-1 01
+
+the matrix norms || All3, || Alls and || Alleo-
+
+5
+
+CcOo3
+
+3(c)
+
+Verify the Cayley-Hamilton theorem for the matrix
+4 2 =2
+
+A=| -5 3 2 | and hence compute A7,
+-2 4 1
+
+Cco3
+
+Q4.
+
+Attempt any 2 parts of the following
+
+4(a)
+
+Find an orthonormal basis for the space R? by applying the
+Gram-Schmidt process to the vectors (1,0,1), (1,0,-1)
+and (0, 3,4).
+
+5
+
+co4
+
+4(b)
+
+Define unitary and normal operators. Verify that the matrix
+
+A=F,
+K3
+
+;1 is normal. Diagonalize A by a unitary matrix U.
+
+4(c)
+
+Write properties of an inner product space V' and prove
+that ||z + y||2 + l& — yll? = 2[|=]? + 2|jy||?, where a,y € V.
+
+5
+
+CO4
+
+CO4
+
+Q.5.
+
+Attempt any 2 parts of the following
+
+5(a)
+
+5(b)
+
+5(c)
+
+Verify that the function H : R® x R® - R defined by
+H (1,29, 23), (Y1, 92, y3)) = w191 + 3w2y1 — T1ys + 22392
+is a bilinear form. Also, find its matrix representation
+
+with respect to the basis 3 = {(1,0,0),(1,1.0),(1,1.1)}.
+
+CO5
+
+Find the rank, signature and index for the matrices
+representing each of the following quadratic forms:
+(4) 2% + 6y + 242,
+
+(41) 2% — 2y* — 322 + 42y + 6wz — By=z.
+
+5
+
+CO5
+
+Let H : R® x R® — R be defined by H(z,y) = 2T Ay,
+
+2 1 -1
+where A=|3 0 4 |.Decompose H into the sum
+-1 -4 5 )
+
+of a symmetric and a skew—symmetric bilinear forms. Also,
+find the quadratic form associated with the symmetric part.
+
+CO5
+

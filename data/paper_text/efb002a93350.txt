@@ -1,0 +1,49 @@
+Total No. of pages:1 Roll'-No........ceorn.
+
+Degree: B.Tech. Semester: III - Course work
+MID-SEMESTER EXAMINATION, SEPTEMBER. 2026
+Course Title: Mathematics for Signal Processing and Communication
+Course Code: ECMTC04
+
+Time: 1:30 Hours Max. Marks: 25
+Note: Attempt all questions in given order only. Missing data,/ information (if any), maybe
+suitably assumed and mentioned in the answer..
+
+[Q. No. | Question _ T Marks | CO |
+la | Prove that theset H = {A € M3(R) : trace(4) = 0} formsasub- | 2.5 | COl
+group of the group (M3(R),+) of all 3 x 3 real matrices under ’
+matrix addition.
+
+|
+1b Let 25 | CO1
+
+be a group under matrix multiplication. Determine the order of
+| the.group G. Also, find the order of cach element of G.
+2a Define a cyclic group. Determine whether the group U (11)is| 25 |CO1
+cyclic. Justify your answer.
+
+2b Let f : Z13 — Zy5 be defined by f(z) = 3z (mod 12). Prove that | 2.5 | CO1
+[ is a group homomorphism. Hence, find ker(f).
+
+3a | Define the term Integral Domain. Show that Zs forms an | 2.5 | COL
+integral domain. Whether Zs also forms a field? |
+
+3b | Determine whether the set W = {(2,y,2) € R¥| 13z + 6y = 22} | 2.5 | CO2
+forms a subspace of R3.
+
+4a Investigate the linear independence or dependence of the set of | 2.5 | CO2
+vectors zy = (2,0,0), 22 = (2,2,2), 3 = (0,0,1), 4, = (0,1,0)
+in R®. ) |
+
+4b | Consider the vector space P2 of polynomials of degree at most | 2.5 | CO2
+2. Is the set {142,z + 2% 1+ 22} forms a spanning set for the
+vector space Py? Juslify your answer.
+
+5a. | Define T : R* — R* by T(ay,a2) = (20; + 3ag, 2a, — ay). Show | 2.5 | CO2
+
+that T is a linear transformation.
+
+5b Using Rank Nullity Theorem, show that the linear transforma- | 2.5 | CO2 ]
+tion T : R® — R given by T'(z,y,2) = (z — y,y — 2,2 — 7.0) is
+not bijective.
+

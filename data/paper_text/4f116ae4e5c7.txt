@@ -1,0 +1,95 @@
+Total no. of Pages: 2 ROl NO. cvvreiiiciiiiierieie e
+
+Degree: B.Tech, Semester: Third-Course work
+END-SEMESTER EXAMINATION, Nov-Dec, 2023
+
+Course Code: ECMTC04
+Course Title: Mathematics for Signal Processing and Communication
+
+Duration: 03 Hours Max. Marks: 50
+
+Note: Attempt all the five questions. Missing data/ information (if any), may be suitably assumed &
+mentioned in the answer.
+
+Attempt any 2 parts of the following:
+
+Define abelian group. Show that if a, b are any two elements of a group (G,*),
+then (ab)? = a®b? if and only if G is abelian.
+
+m Prove that the intersection of two subgroups of a group G is a subgroup of G.
+
+Ic Define ring homomorphism. Let z be a complex no. so that z = a + ib for some
+a,b € R, and Z = a — ib be its complex conjugate. Prove that ¢: C = C, defined
+
+as
+
+¢(z) =12 Yz€eC,
+is a ring homomorphism with respect to addition and multiplication.
+
+Q2 Attempt any 2 parts of the following:
+
+2a If the vectors (0,1,x), (x,1,0), (1,x,1) of the vector space R3(R) are linearly
+dependent, then find the value of x. '
+
+2b If {1y, Up, u3} is a basis of R3(R), then show that {uy +uz, Uz +us, Us + u} is
+also a basis of R*(R).
+
+2c State Rank-Nullity theorem. Let T:R*(R) = R*(R) is a linear transformation
+
+defined as
+T(a,b,¢) = (a—b+2c,2a+b—c,—a—2b) v (a,b,c) € R®.
+Find the rank and nullity of T.
+
+Attempt any 2 parts of the following:
+
+If 7 = xi + y] + zk and 7 = [¥], then show that .
+div(grad r™) = m(m+ 1r™2,
+3b Evaluate the surface integral
+
+/] (vzt + zxf + xyk). ds,
+s
+where S s the surface of the sphere x2 + 2 + 22 = a2 in the first octant.
+
+3c Use Green'’s theorem to evaluate
+
+f (2x% = y2)dx + (22 + y))dy,
+c
+
+where C is the boundary of the area enclosed by the x-axis and the upper half of
+
+CO3
+the circle x? + y2 = 2,
+Attempt any 2 parts of the following:
+
+Determine the analytic function f(z) = u + iv, if v = In(x? + y2) + x — 2y. -
+
+4b .
+CO4
+and the residue at each pole.
+) Attempt any 2 parts of the following:
+
+5a A string is stretched between the fixed points (0,0) and (/, 0) and released at rest | COS |
+from position y = y, sin ™%, Find the displacement y(x, t).
+
+3b Solve heat equation 3t = @ 5o given that u(0,1) = u(l, £) = 0 and u(x, 0) = Cos
+x, where [ is the length of the bar.
+
+Se Solve the Laplace equation 2% =+ gﬁ = 0 satisfying the following conditions: Cos
+u(0,7) = u(L,¥) = u(x,0) = 0 and u(x, a) = sin ("nx)
+
+Evaluate the following integral using Cauchy’s integral formula:
+(i ¢ 22 > dz, Cis the circle |z = 1.
+
+(Il) §C
+
+22427
+
+dz, C isthe circle |z — 1] = 3,
+
+(z+1)2
+
+4c State Residue Theorem. Determine the poles of the function
+
+ZZ
+&= he=2
+

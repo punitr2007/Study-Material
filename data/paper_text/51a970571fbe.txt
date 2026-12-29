@@ -1,0 +1,144 @@
+Total no. of pages 3 )
+
+Roli no.
+B.Tech. IV Semester ECE (VLSI/ EIoT)
+
+END-SEMESTER EXAMINATION, APRIL-MAY 2026
+
+Course Code: VTECC405 / EIECC405
+Course Title: ANALOG AND DIGITAL COMMUNICATION
+
+Time: 3:00 Hours
+
+Note: Attempt all Questions. Missin
+in the answer,
+
+Max. Marks: 50
+
+g data/information (if any), may be suitably assumed and mentioned
+
+(@ A signal is given as x(t) = sinc(t) . Find the
+
+Hilbert Transform of x(t).
+Find the pre-envelope of x(t).
+
+(b) Find the various fre
+
+quency components, and their amplitudes in the signal
+given as- ‘ :
+
+St ="50[1 + 0.7 cos(6000mt) — 0.3 cos
+
+(1000mt)] sin 6 X 10%wz)
+Draw the spectrum. Also evaluate the modulated
+
+and sideband powers,
+(c) Derive the expression of the SSB wave when only USB is transmitted.
+
+t n I
+(a) An angle modulated signal is given as
+st) = 10cos(21rfct + 5sin3000mt + 10sin 2000mt)
+
+Find the power of the modulated signal and also find the frequency deviation,
+Also find the modulation jndex and bandwidth,
+
+(b) For the message signal m(t) shown in fig.1. Find the méximum
+instantaneous frequency,
+
+if for the carrier frequency of 10° Hz, m(t) is (i)
+Frequency modulated wi
+
+th k& = 5 Hz/V (ii) Phase modulated with phase
+deviation constant kp = 3rad/V.
+
+B
+
+(¢) Draw the block diagram of the
+
+PLL demodulator of FM sj
+filter, VCOQ and multipliers and-exp
+
+gnals using loop
+lain its working,
+
+Attempt any TWQ parts
+
+() Find the Nyquist rate of
+¥, (@), ¥,(t) and y(t) , for the given system shown in Fig. 1,
+
+&<2)
+Y=y (7}y,(2)
+
+8,(4) L)
+
+Where hl(t) = hz(t) = §(t) and Gl(w) and G2 (w) are given as:
+
+G (@)
+
+) 3m x HOa:’
+(b) A speech signal is sampled at a rate of 8 kHz and is uniformly quantized
+using a 6-bit quantizer over a voltage range of +2V. Determine the quantization
+
+step size. Also calculate the signal-to-quantization-noise ratio (SQNR) in dB.
+
+(c) Consider a sine wave of frequency fm and amplitude Am that is applied to a
+delta modulator with levels +8. Show that slope overload distortion occurs if
+Am > ﬁ, where T_is sampling time. What is the maximum possible
+power that can be transmitted without overload distortions?
+
+Attempt any TWO parts
+
+(a) Consider the signal s(t) shown in F igure
+
+g e} a0 . EA L
+1 1 1t- 1
+' T T ! ;] T 4
+3
+
+4
+07 0 2r 07
+3 3
+
+Starting with sI(t), use Gram-Schmidt orthogonalization to obtain an
+
+orthonormal basis for the signal set {s1(t), s2(t), s3(t), s4(t)}. Find the vectors
+8i,i=1,2,3,4 corresponding to the orthonormal basis,
+
+(b) Derive the expression of the probability of error for Coherent BPSK under
+
+C0o4
+AWGN noise,
+
+(¢) A matched filter has the frequency response
+
+1 — e~ ¥2xfT
+87} = g
+
+Co4
+
+(1) Determine the impulse response h(t). (ii) Determine the signal waveform to
+which the filter is matched.
+Attempt any TWO parts
+(a) A discrete memoryless source with output alphabet{a }, where i=1,.,7, and CO5
+
+the co_tresponding probabilities {0.08, 0.2, 0.12, 0.15, 0.03, 0.02, 0.4} istobe
+transmitted with no errors to a destination.
+
+(i) What is the minimum rate required for transmission of this source?
+
+(ii) Design Huffman code for this source. What is the average codeword length
+of the code? Find efficicncy.
+
+(b) Given a (6, 3) linear block code with the following parity check matrix H
+. CO5
+101100
+H=]011010
+111001
+
+(i) Find G. (ii) Find the codeword for the data bit 101. (iii) Suppose that the
+received code is 110110. Find the transmitted code.
+
+{c) Explain in detail the concept of prefix coding. Also state the Shannon’s Cos
+theorem for source coding.
+
+

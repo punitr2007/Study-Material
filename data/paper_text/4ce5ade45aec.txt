@@ -1,0 +1,148 @@
+Date :
+Total no. of Pages : 03 Roll No.
+
+V SEMESTER B.Tech (ECE) .
+END-SEMESTER EXAMINATION NOV-DEC 2023
+
+Course Code : ECECC14 Course Title : Digital Ccmmunication
+Time: 3:00 Hrs : ] Max Marks: 40
+Note: - Attempt all questions in thé given order only. Missing data/information (if
+iny), maybe suitably assumed & mentioned in the answer.
+
+—1\?' Question Marks | CO
+0.
+Q1 Attempt any 2 parts of the following
+
+la (i) Discuss the generation and detection of Coherent Binary PSK | 3 01 |
+Signals with suitable block diagrams and equations.
+
+(ii) State the conditions for orthonormal basis functions. 2
+1B i) Derive (%) for a Matched Filter where E is the energy of the 3 01
+o
+input signal is and 5/2is the power spectral density of the
+input noise.
+
+(id) Find the probability of bit error for the coherent matched )
+filter detection of the equally likely Binary FSK signals.
+
+$1(t) = 0.5 cos 20007t
+
+S2{t) = 0.5¢c0s5 20207t .
+Here the two-sided AWGN power spectral density is
+NO/2=0.0001. Assume that the symbol duration is T=0.01
+seconds.
+(i) In the on-off keying version of an ASK system, symbol 1 is |3 01
+represented by transmitting a sinusoidal carrier of amplitude
+V2E,/Ny where Ej is the signal energy per bit and T, is the bit
+duration. Symbol O is represented by switching off the carrier.
+Assume that symbols 1 and O occur with equal probability.
+For an AWGN channel, determine the average probability of
+error for Coherent reception.
+
+1c
+
+(i) Discuss matched filter receiver and maximum likelihood | 2
+detection _ ]
+Q 2 Attempt any 2 parts of the following
+2a (i) Explain M-ary PSK with suitable equations and block |3 02
+diagrams and the draw constellation diagram for 8-PSK.
+
+et i) Given binary sequence; 1 0 0 1 0 0 1 1. Find the|2
+
+corresponding DPSK ' transmitted phase in radiang if the
+reference bit is 1.
+0, 1
+
+e e e T A e LT VT T3 5 A AT S 1 ey B T 7% Sy~ = YIRS = 3 %m oo
+
+2b | (i} Explain the working of DPSK transmitter and receiver with | 3 02 ' . [04 Attempt any 2 parts of the following ]
+
+suitable block diagrams and eguations. ) : 4a | (i) Derive Nyquist's Criterion for Distortion less Baseband l#inary 3 04
+
+Transmissicn. What is an ideal Nyquist Channel?
+
+(i) Comment on the bandwidth efficiency of M-ary PSK signals.
+
+What is the behaviour when M is increased? 2 (if) Draw the power spectra for Unipolar NRZ and Bipolar|RZ if
+
+2c | (i Discuss the M-ary QAM in detail. Draw its constellation |5 02 the frequency is normalized with respect to the bit rate and the
+
+diagram and derive its Probability of error: Compare M-ary average power is normalized to unity. i 12
+
+PSK and M-ary OAM i) Derive the probability of error for M-ary PAM system.; 3 04
+Q 3 Attempt any 2 parts of the following i
+3a | (i) Consider a systematic block code whose -parity-check | 3 03 i) Define the concept of Spread spectrum. Draw and explain | 2
+
+equations are given as - PN sequence generation for spread spectum with genérator
+
+Pl=ml + m2 + m4 block diagram. Also explain the Processing gain in spread
+P2 =ml +m3 + m4 spectrum, i
+
+P3 =ml + m2 + m3 4c (i) Consider a Ducbinary coding with precoding wher% the 04
+P4 =m2 +m3 + m4 7 binary data sequence 0010110 and the injtialization I#it is
+Where ‘m;’ are message digits and p are check digits. i
+
+chosen arbitrarily to be 1. Write down the corresponding
+(a) Find the generator matrix and the parity check matrix Precoded sequence and Duobinary Encoder sutput.
+for this code.
+
+(b} How many errors can the code correct? P
+(c}. Is the vector 10101010 a codeword? R
+
+(il). & binary PAM wave is to be transmitted over a baseband
+channel with an' absolute maximum bandwidth of 75 i The
+bit duration is 10microsecs. Find a raised cosine specf i that
+satisfies these requirements.
+
+(ii) Define-Mutual Information. State the properties of Mutual
+
+Information. 2 Q 5 Attempt any 2 parts of the followin i
+3b | (i} Consider a Discrete Memory less Source X with two symbols 03 S5a | (i) A pseudo-noise (PN) sequence is generated using a fee
+
+Xy and x, with P(x,) = 0.9 and P(x,) = 0.1. If the second order | 3
+extension of the DMS X, denoted by X2 is formed by taking ! ...
+two symbols at a time and encoded using Shannon Fano
+
+technique. Find the entropy and efficiency of this extension
+code.
+
+c{::‘ck 05
+shift register of length m=4. The chip rate is 107 chips per
+
+second. Find the following parameters: PN sequence len s
+
+Chip duration of the PN sequence and PN sequence period |
+
+(i) Explain Direct Sequence Spread Binary PSK System.
+5b | (i) State the properties of Maximal Length sequences. j 05
+
+(ij) Consider a (5,1) linear block code defined by the generator
+matrix G= (1111 1]. If received code word is r=[0 1 1 1|2
+
+{ii) In a DS/FBSK system, i:he feedback shift register to gengrate
+1}, find the corresponcing syndrome.
+
+the PN sequence has length m=19. If the minimum reqhired
+E,/Ny =9. Calculate the following system parameter$ in |2
+decibels: Processing Gain and Anti-Jam margin. ; .
+() Explain the Multi-Carrier CDMA scheme using suilable | 3 05
+diagrams for transmitter, receiver and power spectruh of
+transmitted signal. |
+
+3c i) Iustrate Huffman encoding for the following DMS and |3 ;|03 5c
+calculate the gverage information.
+3 X,
+
+X Xe
+
+(i) Consider a telegraph source having two symbols, dot and
+dash. The dot duration is of 0.2 secs. The dash duration is
+thrice the dot duration. Dots occur twice as frequently and
+
+the time between symbols is 0.2 secs. Calculate the average
+information rate of the telegraph source.
+
+ii) Distinguish between forward and reverse channel jn CDMA [ 2
+
+2 ) FrAREE 3
+

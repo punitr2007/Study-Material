@@ -1,0 +1,97 @@
+       Total no. of Pages:2                Roll. Nofl.
+                                                                                         2.    Attempt any two parts
+                           1flrd SEMESTER, B. TECH (MOT)
+                                                                                         (a)   Draw the high frequency model of MO PET and explain        5   1b02
+          END-SEMESTER THEORY EXAMINATION, NOV-DEC,2024                                        the significance of all the parameters.
+       Course Code: EIECC3O4
+       Course Title: Microelectronics circuits and applications                          (b)   For common source amplifier, draw fi e high frequency      5   ~DO2
+       Time: 3:00 Hours                                   Max. Marks: 50                       equivalent circuit and determine the ~pression for the
+       Note: Missing data/information if any, may be suitably assumed &                        voltage gain.
+       mentioned in the answer.
+                                                                                         (c)   For the common source amplifier, :hown in Fig.2,           S   dDO2
+                                                                                               determine the voltage gain, given that~ V00 3V. Vi,,
+Q.No.                                Question                              Marks   CO          IV~I = 0.6V, ~t~C0~ = 200gA I V2, ia~C~ = 65gA 412~ For
+                                                                                               all transistors L = 0.4 im and W 4 p Also, the Early
+                                                                                                                               =       .
+
+
+I           Attempt any two parts                                                              voltages of nMOS and PMOS transisto a are VM = 20V,
+                                                                                               IVAPI = 1OV and Ircr— 100 ~iA.
+(a)         Explain the operation of a current mirror as an active load.   5       COl            *vTh~
+
+(I,)        For the cascode amplifier, by appropriate equivalent           5       COl
+            circuit determine the exfressions for small signal output
+            resistance.
+                                                                                                                                               .t
+(c)         For differential to single ended converter shown in Fig. 1,    5       COl                                                         .f
+            determine the relation between the (WI) of the four
+            transistors to enable the circuit to provide V0 = (Vi V2).-~
+                                                                                                                                              V0
+                                    44,                                                                                                       ,,
+
+                                                ~1~12
+
+
+                    ‘~
+                                                                ‘J,
+                                                                 ,,                      3.    Attemptanytwoparts                                              I
+                     ~1
+
+                                                        .4
+                                                          .5.
+
+
+
+                                                         1’
+                                                                                         (a)   Explain three most significant advan: ges of negative
+                                                                                               feedback in amplifiers with properjusti cation.
+                                                                                                                                                         5    a03
+                          .-v”                                                           (b)   For the series-series feedback configura: on, determineR11 ~
+                                                                                               and Rof, where the symbols have their u ial meanings.
+                                                                                                                                                              a03
+                                                                                                                                                               —
+                                  Fig.1
+(c)   For the non-inve ting amplifier shown in Fig.3, the open    5   C03   (c)   Explain the operation and transfer characteristics of push-   5   C04
+                                                                                  pull amplifier.
+      loop gain ‘A’ ol the op-amp is A a       where (Ot is the
+
+      gain bandwidth roduct equal to 2itt 106. Determine the
+      bandwidth of tl close-loop amplifier by deriving the                  5.    Attempt any two parts
+      formua used.
+                                                                            (a)   For the Hartley oscillator shown in Figs, derive the          5   C05
+                                                                                  expressions for the condition of oscillation and the
+                                                                                  frequency of oscillation.
+                    +
+
+
+
+
+                                 Fig.3                                                                                         ?
+                                                                                                  L,~
+4.    Attempt any two ~arts
+
+                                                                                                              Fig.5
+(a)   Compare the sir ,le, Widler and Wilson current mirrors      5   C04
+      in terms of the error in the current gain and output                  (b)   Draw the circuit diagram of astable multivibrator using       5   CO5
+      resistances.                                                                either op-amp or 555-IC timer and explain its operation.
+                                                                                  Also, determine the expression for the frequency of the
+(b)   For the MOS cas Dde current mirror shown in Fig.4, draw     5   C04         generated square wave.
+      the small sign    model and hence, determine the
+      approximate exp ~ssion for the output resistance.                     (c)   For the KilN filter shown in Fig.6 determine the centre       5   COS
+                         -4”,
+                                                                                  frequency of Band Pass Filter (BPF), given that L
+                                                                                  lOkQ,R1=R2 lOOkflandCj=C2= lnF.
+                           I                                                                                             R.
+                    ‘I
+
+
+
+
+                                                                                  ‘~‘   I
+
+
+
+
+                                                                                                        ~             Vocw~)
+N                               Fig.4                                                                       Fig.6
+

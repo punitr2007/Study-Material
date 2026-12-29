@@ -1,0 +1,48 @@
+|t
+
+Total No. of Pages: | RONNO. ....vvereen
+SIXTH SEMESTER B. Tech (CSDA)
+MID-SEMESTER EXAMINATION, FEBRUARY-2025
+
+CBCPE24: Artificial Neural Network
+
+Total: 1:30 Hrs. Max Marks: 15
+
+Note: Attempt all questions. Each question carries equal marks. Assume suitable missing
+
+data, if any. 1
+
+S. Question Marks | CO
+
+o . i ies ar L5 col
+
+1(a) | Define a neural network. What are its important propertics and . B
+capabilities? ; " .
+
+1(b) | Describe a non-linear model of a neuron in terms of its basic 1.5 -
+
+components and equations.
+2(a) | Give examples of single-layer and multi-layer feed-forward neural
+
+1.5
+networks. | col
+15 | col
+
+2(b) | Give architectural graph of a neural network with 6 inputs, a hidden
+
+layer of 4 neurons and an output layer of two neurons. o
+3(a) | Describe the working of Rosenblatt’s perceptron as a classifier. 1.5 Co1
+3(b) | What is the perceptron convergence theorem? Discuss its utility. 1.5 CO1
+4(a) | Show how a single neuron can be used to implement some of the 1.5 CcO2
+basic logic functions?
+4(b) | Give an example of a logic function which can’t be implemented cOo2
+using a single neuron but can be implanted using a multi-layer 1.5
+neural network.
+5(a) | Describe the forward and backward passes used in back propagation | 1.5 | CO2
+
+algorithm. .
+5(b) | What are the stopping criteria used in back propagation algorithm? 1.5 Cco2 |
+
+= i
+
+(¥ Scanned with OKEN Scanner

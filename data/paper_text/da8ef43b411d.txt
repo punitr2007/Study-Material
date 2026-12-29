@@ -1,0 +1,94 @@
+Pageiof2
+
+Date: 22.09.2023 Roll No.
+III SEMESTER B.Tech (ECE, EIOT)
+MID-SEMESTER EXAMINATION 2023
+
+Course Code : ECECCO5 / EIECCO05 Course Title : Signals & Systems
+Time: 1:30 Hrs Max Marks: 25
+
+Note: - Attempt all questions in the given order only. Missing data/information
+(if any), maybe suitably assumed & mentioned in the answer.
+
+Questions Cco
+
+Q Determine whether the following discrete-time signal is
+periodic or not. If the signal is periodic, determine its
+tal ti .
+. fundamental t}ﬁle perlod]srm o o 04 co1
+x[n] = 2exp ( ) + exp —) 2exp ( ) + exp ( )
+Is this a power or energy signal?
+
+Given the signal x(t) as shown in following Figure.
+Sketch x(l—%t).
+
+x{t) 01 Ccol1
+
+P
+
+the system described by
+
+Q Determine  whether
+y() = f:“ x(r — a)dt (where ‘@’ is a constant) is o1 co1
+o i. Stable
+
+ii. Causal
+Given that y[n] = Ziz_s 2Xx[n—1Lk]. Find the impulse
+response of the system. Is the system LTI? Is this
+system stable and causal?
+
+Give one example for each, if possible:
+i. One of two LTI systems is unstable but their
+
+composite is stable.
+
+ii. Two systems are time variant but their composite is
+
+time invariant.
+iii. One of two LTI systems is non-causal and their
+
+.| composite.is_cansal S R ST NS A A
+iv. Two LTI systems are unstable but their composite is
+
+stable.
+
+04 Co1
+
+04 co2
+
+Page2of2
+
+x(t) = 2u(t) — 4u(t — 1)?
+
+a| (1—e 2u(t). What is the response to an input of | 04
+
+b | Express —;—f:ox(f) [6(z — 2) + 8(z + 2)]dr in terms of x(t) 01 co1l
+Q & The unit step response of an LTI system is y(@) =
+CO2
+
+p(t) = x(3t) *y(3t — 6) in terms of z(t).
+
+1
+2
+
+system stable, Causal?
+
+the system is BIBO stable or not. Why?
+
+*Rkwk
+
+Given that z(t) = x(£) »y(t), express
+
+Consider a discrete-time LTI system with impulse
+n
+
+response h(n) = (—) u(n). Determine the response to | 04 co2
+
+the following input x(n) = (=1)"e/™ for ull n. Is the
+
+A system is excited by a discrete-time unit-ramp
+
+(nu[n]) function and the response is unbounded. From | g1 co2
+these facts alone, it is impossible to determine whether
+
+01 co2

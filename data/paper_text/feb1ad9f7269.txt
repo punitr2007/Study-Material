@@ -1,0 +1,118 @@
+Total No. of pages: 2 RollNo.:....cocovvvnnini.
+
+Third SEMESTER-B.TECH.
+END-SEMESTER THEORY EXAMINATION,
+Nov-Dec 2024
+
+Course Code-CMMTC303
+Course Title-Applied Lincar Algebra,
+Time: 3:00 hours Max Marks-50
+
+Note: Attempt all the five questions. Missing dula/information (if any),
+maybe suitably assumed & mentioned in the answer.
+
+Question .
+Attempt any 2 parts of the following T
+
+1(a) Show that the set A is a vector space over R, where 5 co1
+A={(z,y,2) |z +y+2:=0=2z+y +z}.
+
+1(b) Find. the bases of row, column and null spaces for the matrix
+
+-2 -5 1 -1 -8
+-3 3 4
+-7
+
+A=
+
+Find the basis and the dimension of the subspaces U + V CO1
+and U NV of RS, where
+
+U= span{ (1,3,-2,2,3), (1,4,-3,4,2),(2,3,-1,-2,9)} and
+V= span{ (1,3,0,2,1), (1,5,-6,6,3),(2,5,3,2,1)}.
+Attempt any 2 parts of the following
+
+Verify rank-nullity theorem for a linear transformation CO2
+T : R’ — R3 such that
+
+T(z,y,2,5,t) = (+2y+ 2z + s+ t,x + 2+ 3z + 25 — ¢,
+3z + 6y + 82+ 55— t).
+
+Let T : P3s(R) = P3(R) be a linear transformation such that Cc02
+T (f(z)) = f’(z) — 4f'(z) + f(z). Find the associated matrix
+[T]g for the basis 8 = {z,1 + z,z + 2, z3}.
+
+Show that 7' : R3 — R3 is an invertible linear transformation
+such that T(x,y,2) = (22,42 — y,2z + 3y — z) and find the
+| formulas for 7
+
+Classify all possible Jordan canonical forms of a 5 x 5 matrix
+A that has a single eigenvalue A of algebraic multiplicity 5.
+5 —4 4
+
+3(b) { Diagonalize the matrix 4= | 12 —11 12 | and also evaluate
+
+3(c)
+
+4 -4 5
+l[All1, [|All2 and [ A[loo.
+
+Use Cayley-Hamilton theorem to find the inverse of the matrix
+
+4 3 1
+A=12 1 -2 | and hence deduce the value of A5 — 644 + 643
+1 2 1
+
+—11A% 4 24 + 31
+Attempt any 2 parts of the following
+
+Consider the space P3(R) endowed with the inner product
+(f(z),g(z)) = ]_1l f(t)g(t)dt. Find its orthonormal basis using Gram
+Schmidt process and also find orthogonal projection of A{z) == z + 1
+
+Let V be a finite dimensional inner product space over *he field F
+and let 8 = {v1,v2,...,vs} be an orthonormal subsef, of V.
+Then for all 2,y € V; prove the following:
+
+@) I )] < ll=ll - llyll -
+
+i) llzl® > 7, [z, w2
+
+4(a)
+on P (R).
+4(b)
+4(c)
+Q5.
+
+Let T:V — V, where V is a finite dimensional inner product space
+
+over some field F. Prove the following:
+
+(4) Every eigenvalue of T is real, if T is a se}f-adjoint operator.
+
+(#¢) T — Al is normal, if T is 5 normal oprsrator, where A € F.
+
+(@) (T(z), T(y)) = {z,y} Y,y € V, if T" is a unitary operator.
+Attempt any 2 pzoés of the following
+
+5(a)
+
+5(b)
+
+Verify that the functior. H : R® x T3 — R is a bilinear form, where
+H ((a1,a2,a3), (b1, 52, b3)) = a1by, — 2a1bp + azby — agbs
+
+and compute its matrix representation with respect to the basis
+B={(1,0,1),(1.9,-1), (0,1,0)}.
+
+Find the rank, signatiire and index for the matrices representing each
+of the following qu-idratic forms:
+
+(1) =f + danz & 322,
+
+(i6) 2 = 27% - S0 + dmiwa + w12 — Bamas
+Deternine the critical point and its wature for the following functions:
+@ Jla,y) = 32" —ay+y".
+
+51 CO3
+

@@ -1,0 +1,71 @@
+Date: Roll No.
+III SEMESTER B.Tech (ECE, EIOT) )
+MID-SEMESTER EXAMINATION 2021
+Course Code- ECECCOS / EIECCO05
+Course Title- Signals & Systems
+
+Time: 1:30 Hrs Max Marks: 25
+
+Attempt all questions. Missing data / information (If any) may be suitably assumed
+& mentioned in the answer.
+
+Q. Mark
+No. _ Questions 4 p co
+Q You are given an LT} system. The response of the system to an input
+1 2ft) o ) -Ule=) #lit)
+18 function Y4 )
+
+What is the response of the syslem to the inputin Mf#)as shown in fig.)
+interms of Y1)
+
+03 CO2
+
+T Y I T
+
+Suppose that x(t)= 1 0<t<1
+= 0 elsewhere
+
+and impulse response of the system, h(t) = x (E) 0<sa<1 02
+Determine and sketch y(t) = x(t) * h(t).
+
+A discrete time periodic signal with time period N is appliec!
+
+as input to an L7l system with impulse response h[n] = 03 co1
+exp(—|n|). Is the output signal periodic? If yes what is the COo2
+
+time period.
+
+Let hin] be the impluse response of a causal and stable
+discrete time LTI system. Comment on the stability and o5 Yok
+causality of the cascade of 2 LTI sytems with impulse
+
+responses h[n] and h[-n].
+
+03 |co1
+
+S | [
+-1 =0.5 05 2 25 ¢
+-2 l_
+
+(b)
+
+The Energy of x(t) above is Ex, what is the energy of 2 y(t-2). 02 |co1
+
+Express x[n] = [u[-n + 3] — u[n]].[6[n + 1] + 6[n + 4]] in terms | o
+
+, : 6g o1
+of shifted impulse functions.
+
+Consider a discrete-time system whose input x[n] and out put col
+
+b| are related as y[n] = £, 2¢" x[k + 1]. Is the system LTI?... 09 | -
+co2.
+Let x(t) be a periodic signal whose Fourier series coefficients
+are '
+% X,=2n=0 .| o3
+il . | cos
+=j (%) , otherwise #
+Find x(t). - )
+b | What are the fourier series coefficients of d—:ft—). U | co3
+
+Fkkkk

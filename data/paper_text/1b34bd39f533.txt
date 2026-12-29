@@ -1,0 +1,99 @@
+;L
+
+nsivoal datieet s '.Jiv;z:*. as xtiiioud
+
+wial nar oi i Roll no. .. N e o
+|3% A onc-dim
+Degree: B.Tech Semester: Y — Course work | ageumed 10 be generatod frem a Gaussian Mixbire Model ERT AL i )
+
+| with two components, such having ¢qual prior provabilitics axd | | i
+
+. END—S_EMEST]‘.R !&X;;AMINATION(Odd), Nov-Dee 2025 Kknown variance of 72 = 1. For the initial parameters values, & i l |
+
+‘ourse Title: Information Theory and Secrecy Analysis with ML 1= Py =05, = L 3. ‘ ‘
+
+- Course Code: EAEPES02/ EAEPE02 1. Perform one iteration to updated means. \
+Time: 3 Hours Max. Marks: 50 2. Interpret how the updated means move toward the true
+cluster centres afier this itcration.
+
+Nete: - Attempt all five questions. Missing data/information, if any, maybe suitably assumed
+& mentioned in the answer. '
+B 1= J x2dx
+o
+
+Question
+Attempt any 2 parts of the following using Monte Carlo sampling.
+A source cmits symbols with probabilitics |. Derive the Monte Carlo estimator for | when samples are
+pP= {(]_5'0,25,0,125,0,125], | drawn uniformly from {0,1].
+
+2. Using 5 random samples x = {0.2,04, 0.5,0.8,0.9).
+
+The corresponding codeword lengths are { = (1,2,3,3). -
+
+1. Calculate the average codeword length. ' compute the cstimated value of I.
+2. Determine the entropy. 3. Determine the absolute error and relative error of the
+
+3. Calculate coding clficiency. Monte Carlo estimate compared to the exact analytical
+
+A contimuous random variable X has the pdf _ value of the integral.
+) Attempt any 2 parts of the following 3
+Explain how the gradient descent method is used to minimize
+
+flx)=de~?, xz0
+” N1
+where, A = 2 and E(x) = 3. MSE in lincar regression to oblain the optimized parameters of the
+
+1. Verify that f(x) is a valid pdf. | model with a suitable graph showing convergence.
+2. Find the difTerential entropy. b | Determines the optimal hyperplanc by ‘maximizing the margin
+Derive the expression for Average Mutual Information between | under suitablc constraints in SVM, and describe how the use of a
+two random variables X and Y, showing that | Ikemel function cnables it to handle non-lincarly separable data.
+
+1(X: Y) = H(X) + H(Y, ) = H(X,Y) %3¢ Tn a ncural newwork classificr, the output y(x; w) is interpreted as
+arts of the following P(t=11xw). Explain how minimizing the cross-entropy error
+
+A communication system must transmit data at R=10 Mbp;(;:cr function corresponds to maximizing the likelihood of the
+
+an AWGN channel with SNR = 15 dB. Find the minimum
+
+required bandwidth. Also determine channel capacity for infinite | « j ' '
+
+bandwidth? i i Sa F,;pla!nm the working ©0
+
+Derive an expression for the capacity of a Binary Symmetric | $ Q> | %_4_5011 m. i ‘ i
+
+Channel (BSl(,?) in terms of the crossover probability  p. ; | s ‘Dcscrfbe the s’tcp‘s{‘ qn;\vollved'l;n key generation,
+
+] i i i i | tion in the algorithm
+
+Explain how the ity varies with p.  [— p the = '7_‘__1!____ —
+
+A DMC has the following transition probability matrix: ("8 [ Explainhow ublic key algorithms ensure secure
+lO.B 0.2]
+
+POYX) = gy 09
+
+Assuming equal input probabilitics, find the following!
+
+1. Output probabilities XY)
+
+2. Mutual information 1X;Y)
+apacity C.
+
+—
+[ 3¢ Estimate the intcgral,
+
+? | jobenetdis
+Q5 | Aucmpt any 2 parts of the following
+f the International Data Encryption
+
+2c
+
+T Explain the principle of Occam
+model seloction.
+inciple favour simpler qudsc\'«! when
+
+2. Wh does this principle
+y mdelsanﬁcmmdmbew’
+
+‘sanrindwmwnof
+

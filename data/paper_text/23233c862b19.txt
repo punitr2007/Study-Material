@@ -1,0 +1,56 @@
+Total no. of Pages’             .                                                    Roll no   .
+
+
+
+
+                                     Degree: B.TECH Semester: 6th ECAM
+                               END-SEMESTER EXAMINATION, APRIl-MAY, 2024.                                                     -
+
+
+
+
+                                    Course Title: Optimization Techniq~ies in Al & ML
+                                                 Course Code: EAEPE21
+Duration: 03 Hours                                                                                  Max. Marks: 40
+Note: Attempt all questions in the gi~ien order only. Missing data/information (if any), maybe
+                -
+
+
+suitably assumed & mentioned in the answer.
+ Q. No.                                                        Question                                               Marks        CO
+  Q 1 Altempt any 2 parts of the following
+   Ia               What is the need of optimization? Write an algorithm for a mathematical optimization                4          COl
+                    problem.
+   lb               For certain optimization problems, equality constrain is not explicitly included. Give reasons      4          CO 1
+                    with example.
+   ic               How are optimization problems classified? Explain with example for each type.                       4          CO 1
+  Q2                Attempt any 2 parts of the following
+  2a                Why is it important to strike right balance between exploitation and .exploration in a              4         C02
+                    metaheurjstjc approach? Explain with an example.
+  2b                Explain the optimization algorithm which is inspired by a metallurgical process. Write down        4          C02
+        .           the steps of algorithm.
+  2e                Initialize the parameters to minimize the function X2-4X+4 using Simulated Annealing and           4          C02
+                    compute for 3 iterations.
+  Q3                Attempt any 2 parts of the following
+  3a                How pheromones Are used for optimization in ACO algorithm? Explain in detail.                      4          C02,3
+  3b                Explain standard genetic algorithm. Also discuss the effect of choice of probability of            4          C03
+                    mutation and probability of crossover in an algorithm,
+
+  Sc                Briefly discuss different variants of GA. Explain the rolô of genetic operatdrs in adaptive GA.    4          C03
+  Q4                Attempt any 2 parts of the following
+  4a                Write and explain the pseudo code for P50 algorithm. What are its advantages compared to           4          C04
+                    other traditional algorithms.
+  4b                Explain the terms intensification and diversification. How are they related mathematically in a    4          C04
+                    PSO algorithm.
+  40                Explain multi-objective optimization with example. Also discuss the concept of Pareto              4          C04,5
+                    optimality.
+  Q$                Attempt any 2 parts of the following
+  5a                Consider a simple multi-objective optimization problem with two objectives:                        4          C05
+            ~       Objective 1 (Maximize): fj(x) =x, x= [0,7]
+                    Objective 2 (Minimize): f2(x) = (x-2)2, x= [0,7]
+                    Find the Pareto optimal front for this pioblern.
+  Sb                What are the different methods to transform multi-objective problem into a single objective        4          CO5
+                    problem? Explain any one in detail.
+  Sc                How non-dominated sorting and crowding distance are used for parent selection and other            4          CO5
+                    operations in NSGA-2? Explain in detail.
+

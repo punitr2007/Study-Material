@@ -1,0 +1,55 @@
+Total no. of pages-01 Roll No............
+
+6"-Semester B.Tech Course
+MID-SEMESTER EXAMINATION, FEBRUARY-MARCH, 2025
+
+€cECC20
+Course Code: YD | ElECC20
+Course Title: RF and Mierowave Engineering
+Time: 1.5 hours Maximum Marks: 15
+
+Note: Attempt all questions in given order only. Missing data/ information (if any), maybe suitably
+assumed & mentioned in the answer.
+
+| QNo. | Questions . _ [ Marks | CO
+‘ Q.1(a) | What is the Gunn effect? How is a Gunn diode used for microwave | 1.5 1
+L generation? ) )
+| Q.1(b) A two-cavity klystron amplifier operates at a frequency of 10 GHz with | 1.5 I
+
+a beam voitage of 30 kV. The beam current is 20 mA, and the input RF
+power is 10 mW. Calculate:
+
+(a; The uutput power if the efficiency of the klystron is 237,
+
+| {b) The gain of the amplifier in dB.
+
+'Q2() 1 Explain the working of a Schottky diode. Why are Schottky diodes [15 1
+
+|
+preferred for RF applications?
+ Q.2(b) | Amagnetron operates at 2.45 GHz with an output power of 800W. I | 1.5 |1
+| the efficiency of the magnetron is 70%, calculate the input DC power
+
+required.
+
+Q.3 (a) | AnIMPATT dicde has a drift region length of 5 micrometers. The IRE E 1
+electron drift velocity is 1.5x107 cm/s. Calculate the operating
+frequency of the diode.
+
+Q.3(b) | What are Scattering Parameters? Define the properties of S- 15 |2 -
+
+B | parameters. |
+
+Q4(a) | A two-port microwave network has the following S-parameters: | 1.5 |2
+
+$11=0.2, 521=0.8, §,,=0.8, S2,=0.
+‘ | Check whether the network is reciprocal and lossless.
+
+Q4 (b) | Write the S-matrix for a Magic Tee and explain its properties.  « 1.5 2
+. -
+Q.5(a) | What is a Multi-Section Chebyshev Transformer? How is it different 15 3 \
+‘ | from the Binomial Transformer? l
+Q.5(b) | What is Impedance Matching? Why is it important in RF and 1.5 |3
+
+microwave circuits? i |
+

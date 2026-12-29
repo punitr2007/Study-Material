@@ -1,0 +1,73 @@
+Total no. of Pages 02 Roll No. " [transformer. Derive the empirical design equations for the |
+
+B.Tech. Vt: SEMESTER (ECE) . characteristic impedances (Z,, Zz, ... Zx) of an Iﬁ—section b;nomial
+i the bi ial i the reflection
+END-SEMESTER EXAMINATION (Odd), Nov.-Dec.2025 i;“e’;;{ ‘:;fte' using the binomial exzpansion o Fe ‘
+Course Code- ECECC501 Course Title- RF and Microwave Engineering | Design a three-section Chebyshev transformer to match a 500hm| 5 | €08
+¢ |load to a 100chm line with I;; = 0.05, also calculate its fractional
+bandwidth.
+
+Time: 3 Hours Max Marks: 50
+Attempt all five questions. Missing data / information, If any, may be suitably assumed &
+
+rQ4 Attempt any two parts
+(i) Design a constant-k symmetrical-T high-pass filter with a cutoff | 3+2=5 ' co4
+
+mentioned in the answer. . frequency of 2 GHz and charaterstic impedance of 50 ohm. Plot the
+Q n a | charaterstic impedance with frequency of designed filter over pass
+No. : Questions Marks | CO | band (Exact values at 2 GHz, 4 GHz and 8 GHz).
+Q1 | Attempt any two parts (ii) Write short note on Microstrip lines. -
+) — ? Write Short notes on 5 co4
+
+() Explain the limitations of conventional tubes at microwave {
+! ) frequencies.
+
+{ii) Explain the amplification process of helix type TWT amplifier with
+
+schematic diagram.
+
+Describe the construction and working principle of a cylindrical 5 L)
+p | magnetron. Derive the Hull cut-off condition showing the
+
+relationship between the magnetic field strength, anode voltage, and
+
+radius of electron orbit for the onset of oscillations.
+
+b | (i)- Step impedance low pass filter design
+
+5 co1 (ii)-Kuroda’s identities
+
+| Design a low-pass filter for fabrication using stubs.
+specifications include a cutoff frequency of 2.5 GHz, an impedance of
+75 ohm, and a third-order 3 dB equal-ripple passband response.
+
+| co1 (go=1, g1 =3.3487, g2 = 0.7117, ga = 3.3487 and ga = 1)
+
+Q5 | Attempt any two parts
+
+The 5 co4
+
+Exploin the principle of operation of a G U P e e 5 { (i) Explain the frequency measurement using frequency meter in a 5 cos
+¢ | transferred electron effect. Explain how Two-Valley Model of the col a r'x?lcrowav.e workbench setup. . ] . .
+Gunn diode gives rise to negative differential resistance with neat (ii) Explain the measurements of insertion loss and isolation of an
+diagrams L isolator in a microwave workbench setup. o
+02 | Attempt any parts - - b | Explain the method of measuring wavelength of the microwave 5 cos
+TExplain the concept and significance of Scattering Parameters in [ co2 signal ustag picrowaye worihend seiup. 7 s cos
+microwave network analysis. Derive the reflection and transmission c EXplalfl R e own impedance using 2 2
+2 | coefficients in terms of S-parameters of two-port network and L Sra s, — 2 :
+discuss their important properties for reciprocal and lossless
+networks.
+
+What are E and H plane tees, using Scattering matrix of H plane tee 5 co2
+outline its basic properties and explain how it can be used as a
+power divider.
+Discuss directional coupler with its practical application and also S co2
+€| derive the scattering matrix (S-matrix) of an ideal directional
+coupler.
+rQS Attempt any two parts
+Explain the principle, operation, and design of a Quarter-Wave | 5 €03’
+2 | Transformer used for impedance matching. Derive the condition for
+perfect matching and discuss its bandwidth limitation.
+| Explain the need for multi-section impedance transformers and| 5 cos3
+describe how they improve bandwidth compared to a single-section
+

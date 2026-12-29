@@ -1,0 +1,58 @@
+Lol no ol Page
+wool Pages: L Roll no
+
+Degree: BV eely ECAM Semester: 1hird Sem
+END-SEMESTER l",X/\MINA'I‘I()N. April-May 2026
+Course Title: Digital Circuits and Systems
+Course Code: EAEPC305
+
+Duration: 2:00 Hours Max. Marks: 50
+Note: - Attempt all questions in the given order only, Missing data/information (if any), maybe suitably
+assumed & mentioned in the answer.
+
+SNoo [ Question ' T Marks [CO
+
+RES ﬁ Implement XOR gate using NAND gates only. 5 €Ot |
+
+b - Explain different Number systems and perform binary subtraction | 5 | COT |
+| using 2°s complement: |
+
+1101011 - 1010110 i
+
+| |
+
+¢ - Briefly describe propagation delay, power dissipation, speed—power | 5 |co ;.
+
+| broduct, fan-out and noise margin parameters, in respect to logical
+| families.
+
+” |
+
+Q2 | Attempt any two parts of the following i
+.1 2a Simplify the following Boolean function using K-map: 5 cOo2
+| F(4,B,C,D) = £m(0,2,5,7,8,10,13,15)
+' 2b | Designa4:1 MUX using basic gates and explain its operation. 5 1 co2
+) 2¢ | Implement BCD to 7-segment decoder using 4:16 decoder? 5 | C0o2 l
+1 Q3 Attempt any two parts of the following
+! 3a Draw state transition diagram of synchronous sequential logic circuit f_5 CO3
+;‘ using Mealy model that detects three consecutive ones from an input
+! | data stream, X and signals detection by making output, ¥ = 1.
+T . Implement circuit diagram using JK flip-flops.
+' 3b | Design MOD-10 asynchronous counter. 5 TCO3 |
+3¢ | What is Race around condition. Discuss various methods to | 5 CO3
+{» - 1} overcome race around condition. oy
+[ Q4 | Attempt any two parts of the following I_t— B
+s 4: | Explain behavioral and structural modeling in VHDL, 5 CO4
+| b " Write VHDL code for Full Adder. 5 Co4
+; f S=ADB®Cy
+: l . -
+
+T4 ; D_i_s_cus_s VHDL libraries and packages. } 5 |Co4 |
+Q5 _| Attempt any two parts of the following ___|
+5a_ | Explain transistor-level schematic of CMOS inverter. |5 COs
+' Sh | Explain Digital to Analog Converter (DAC) with block diagram. 5 CO5
+i i Determine number of states required in FSM detecting sequence | 5 COs
+
+oy P.T.O.
+
+G Scanned with OKEN Scanner

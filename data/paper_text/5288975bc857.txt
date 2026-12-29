@@ -1,0 +1,137 @@
+Total No. of Pages: 2 Roll No.
+
+Degree: B.Tech. (ECE) Semester: VI— Course Work
+END-SEMESTER EXAMINATION, May, 2026
+
+Course Code- ECECC602/ECECC19 Course Title- Computer Networks
+
+Duration: 3 Hours Max Marks: 50
+
+Note: All questions are compulsory. Attempt any two parts from each question. Missing data, if any,
+may be suitably assumed and stated.
+
+No. | . Questions Marks | CO
+
+Question 1
+
+A message of 1,000,000 bits is to be transmitted over a 1 Mbps link with a propagation
+
+delay of 10 ms between source and destination. Compare the total transmission time |
+(2) | for: (a) Circuit switching with a 500 ms setup time, (b) Message switching, and (c) 5 | CO1
+
+Packet switching with packet size of 1000 bits and 4 intermediate nodes. Show all
+
+calculations and state which technique is fastest in this scenario.
+
+——
+
+Describe the functions of all seven layers of the OSI model. For each of the following,
+®) identify the OSI layer responsible and justify: (i) converting bits to electrical signals,
+
+(ii) ensuring reliable end-to-end delivery, (iii) routing a packet across networks, (iv)
+establishing a session between two applications, (v) data encryption.
+
+5 | col
+
+—ter
+
+A Gigabit Ethernet (1600 Mbps) LAN has a maximum cable length of 100 m and a ;
+
+© propagation speed of 2 x 10® m/s. (a) Calculate the propagation delay for the 5 coi |
+maximum cable length. (b) Determine the minimum frame size required for [
+CSMA/CD to work correctly (justify using the collision detection condition).
+
+Question 2
+
+An M/M/1 queue models a packet switch: arrival rate A = 40 packets/s, service rate pT
+@ = 50 packets/s. (i) Find the mean number of packets in the system (L), mean time in
+the system (W), and the probability that there are more than 5 packets in the system. “
+
+5 | COo2
+(ii) Repeat part (i) for M/M/1/10
+
+A satellite communicatjon link has a bandwidth of 1 Mbps and a one-way propagation
+delay of 270 ms. The frame size is 1000 bits and the probability of frame error is P = ‘
+0.001. (a) Calculate the efficiency of Stop-and-Wait ARQ. (b) Determine the ‘
+
+(b) | minimum window size required to achieve 100% channel utilization using Selective 5 CcO2
+Repeat ARQ. (c) How many bits are needed for the sequence number field in
+Selective Repeat ARQ? (d) Compare the throughput of Go-Back-N vs. Selective
+Repeat for this link when window size = 8.
+
+In a local area network using CSMA/CD, 5 stations shate a 16 Mbps channel. (a) Pure
+(¢) | ALOHA: if the total offered load G = 0.4, find the throughput S. What is the S CO2
+maxjmum throughput and at what load? (b) Slotted ALOHA: repeat for G =0.4.
+
+Question 3
+
+| During the busy hour, 1400 calls were offered to a trunk group of 100 trunks, out of |
+which 14-calls were blocked. The average holding time of each call is 3 minutes.
+Determine:
+@ | (2) Offered traffic 5 |cos)
+(b) Carried traffic |
+
+(c) Grade of Service ) ‘
+2
+
+No. Questions Marks  CO
+
+{d) Blocking probability. 7 '"' = . — ]
+
+Explain the T1 and E1 digital carrier standards. Draw the T1 frame structure showing
+(b) | all fields, and calculate the total bit rate showing how 24 DS-0 channels at 64 kbps 5 CO3
+| each give 1.544 Mbps. -
+
+| A three-stage TST (Time-Space-Time) switch serves 256 time slots on 8 incoming
+TDM buses. (a) Draw and label the TST architecture, identifying the role of each
+
+© stage. (b) Compute the blocking probability for this switch if inlet occupancy is 40%
+and there is a concentration via a factor of 2 between 1% and 2™ stage. (c) Derive the
+condition for strict non-blocking operation and find the minimum number of center-
+stage modules k.
+
+5 COo3
+
+4
+
+Question 4
+
+[Apply Dijkstra’s shortest path algorithm on the following network graph (edge
+weights represent delay in ms): A-B(4), A~C(2), B-C(1), B-D(5), C-D(8), C-E(10),
+(a) | D-E(2), D-F(6), E-F(3). Find the shortest path tree from source node A to all other 5 CO4
+nodes. Present the step-by-step details and clearly indicate the final shortest paths and
+their costs.
+
+An ISP is allocated the block 192.168.20.0/23. It must create the following subnets:
+w Subnet P: 200 hosts, Subnet Q: 150 hosts, Subnet R: 60 hosts, Subnet S: 30 hosts,
+(b) | Subnet T: 14 hosts. (a) For each subnet assign: network address, subnet mask, first 5 CO4
+usable host, last usable host, and broadcast address. (b) What is the total number of
+IP addresses remaining?
+
+Compare Link State Routing (as used in OSPF) and Distance Vector Routing (as used ‘
+{¢) | in RIP). Also explain how the count-to-infinity problem arises in Distance Vector 5 | CO4
+| routing. |
+
+Question 5
+
+A TCP connection begins with ssthresh = 32 MSS and cwnd = 1 MSS. A timeout
+oceurs at the end of transmission round 9. Three duplicate ACKs are received at the ‘
+
+| (a) |end of round 15. (a) Trace the values of ewnd and ssthresh for rounds 1 through 20, 5 | COs
+labeling each phase (Slow Start, Congestion Avoidance, Fast Retransmit/Fast ‘
+Recovery).
+
+Explain Leaky Bucket. A Leaky Bucket traffic shaper has an output rate of 500 |
+
+bytes/ms and a bucket capacity of 2000 bytes. Packets arrive as follows: t=0 ms: 800
+(b) | B, =2 ms: 1500 B, =5 ms: 700 B, =7 ms: 1200 B. For each arriving packet, 5 CO5 |
+
+determine: bucket level before arrival, bytes accepted, bytes dropped, and departure
+
+| time,
+
+| Draw and explain the TCP segment header and UDP datagram header. Identify the |
+(c) | fields in the TCP header used for: (i) connection establishment, (ii) flow control, 5 CO5 J
+(iii) error detection, :
+
+— End of Question Paper —

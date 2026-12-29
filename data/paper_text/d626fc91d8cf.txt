@@ -1,0 +1,101 @@
+Total no. of Pages: 2 RON NO. vestisssvissvsvansvenss s
+
+Degree: B.Tech. Semester: Fourth
+END-SEMESTER EXAMINATION, APRIL-MAY 2025
+
+Course Code: ECCSC11
+
+Course Title: Machine Learning and Artificial Intelligence ‘
+Duration: 03 Hours : 1 Max. Marks: 40
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe suitably
+assumed & mentioned in the answer.
+
+—
+a4 1
+
+Q.No.
+
+la
+
+Question
+Attempt any 2 parts of the following
+What is cross-validation and why is it used in machine leaming model evaluation?
+
+Write a short note on the following with the help of an example:
+i) Overfitting
+ii Underfitting
+le What are the different elements of reinforcement learning, explain with the help of a 4 3
+diagram.
+Attempt any 2 parts of the following
+7a | Differentiate between classification and clustering.
+Draw the cluster of the following 8 peints into 5 clusters using the k-means algorithm
+with Euclidean distance. B
+The points are: ;
+2b | B1=(2,10),B2=(3,9),B3=(4,8),B4=(5, 5), B5=(6,4),B6=(7,3), B7= (8,2), 4
+' B8=(9,1)
+Take the initial cluster centers as:
+B2=(3,9), B4=(5,5), and B6 = (7, 3).
+5 What is the role of a decision tree in classification tas
+¢ | feature to split, explain with the help of an exam nle.
+Q3 | Attempt any 2 parts of the following
+Prove that the following set of propositions is unsatisfiable using resolution:
+« PVQ
+3a e P 4 2
+e —Q
+Explain each resolution step.
+Mateh the following terms with their correct descriptions:
+Term Description
+A Soundness 1. The ability to derive all true conclusions from premises. ]
+3b | B.Completeness 2. All derived conclusions are logically valid.
+C. Resolution 3. A rule of inference used in theorem proving.
+4, Measures a machine's ability to mimic human
+behavior.
+Translate the following sentences into predicate logi
+i. All dogs are-animals.
+ii. Bruno is a dog.
+iii. Animals need food.
+
+1b
+
+ks? How does it decide which 4 5
+
+D. Turing Test
+
+¢ and casual form:
+
+3¢
+Q4 | Attempt any 2 parts of the following -
+
+Compare and contrast depth-first search and breadth-first search in terms of memory
+
+o usage and completeness. 4
+What makes AO* different from A* in terms of the type of problems it can solve?
+
+4p | Give an example where AO@* would be used instead of A*, 4
+
+' o Explain the principle of Means-Ends Analysis. How is it used to reduce the difference 4
+
+between current and goal states?
+
+Attempt any 2 parts of the following
+
+An Al system used in hiring decisions shows biased behavior toward certain
+
+demographic groups. What might have caused this bias? How can machine learning
+
+systems be made fairer in real-world applications?
+
+. In a medical diagnosis Al system, a deep learning model achieved 95% accuracy but
+5b
+
+5a
+
+failed in rare cases. Why might explainability be more important than accuracy in
+
+such domains? Give a real-world consequence.
+
+Compare the use of Al in healthcare vs finance. What are the key differences in
+
+Se model requirements, risk levels, and data challenges?
+

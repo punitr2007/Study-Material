@@ -142,39 +142,301 @@
       "code_aliases": [
         "EPMTC301",
         "EAMTC301",
-        "EAMTC04",
-        "ECMTC301",
-        "ECMTC04",
-        "CMMTC13",
-        "CMMTC303",
-        "CMMTC04",
-        "ITMTC301",
-        "ITMTC04",
-        "EIMTC301",
-        "EIMTC04",
-        "INMTC301",
-        "INMTC04",
-        "ICMTC301",
-        "ICMTC04",
-        "EEMTC301",
-        "EEMTC04",
-        "CMMTC301",
-        "MAC301",
-        "MML301",
-        "MA301",
-        "MML"
+        "EAMTC04"
       ],
       "title_keywords": [
-        "MATHEMATICS FOR MACHINE LEARNING",
-        "MATHEMATICS FOR ML",
-        "LINEAR ALGEBRA AND OPTIMIZATION",
-        "APPLIED LINEAR ALGEBRA",
-        "APPLIED MATHEMATICS FOR ML",
-        "MATHEMATICS FOR COMMUNICATION",
-        "MATHEMATICS FOR SIGNAL PROCESSING",
-        "OPTIMIZATION PRINCIPLES"
+        "MATHEMATICS FOR MACHINE LEARNING"
       ],
       "excluded_keywords": []
+    },
+    "Semester_04_ECAM/EAEPC401_Machine_Learning_and_AI": {
+      "name": "Machine Learning and AI",
+      "primary_code": "EAEPC401",
+      "code_aliases": [
+        "EAEPC401",
+        "EACPC09",
+        "ECCOC603",
+        "ECCSC11"
+      ],
+      "title_keywords": [
+        "Machine Learning",
+        "Artificial Intelligence"
+      ]
+    },
+    "Semester_04_ECAM/EAEPC402_Electronic_Design_Workshop": {
+      "name": "Electronic Design Workshop",
+      "primary_code": "EAEPC402",
+      "code_aliases": [
+        "EAEPC402",
+        "EAEPC10"
+      ],
+      "title_keywords": [
+        "Electronic Design Workshop"
+      ]
+    },
+    "Semester_04_ECAM/EAEPC403_Electromagnetic_Waves_and_Radiating_Systems": {
+      "name": "Electromagnetic Waves and Radiating Systems",
+      "primary_code": "EAEPC403",
+      "code_aliases": [
+        "EAEPC403",
+        "EAEPC13",
+        "ECECC10"
+      ],
+      "title_keywords": [
+        "Electromagnetic Field Theory",
+        "Electromagnetics",
+        "Electromagnetic Waves"
+      ]
+    },
+    "Semester_04_ECAM/EAEPC404_Microprocessor_and_Computer_Architecture": {
+      "name": "Microprocessor and Computer Architecture",
+      "primary_code": "EAEPC404",
+      "code_aliases": [
+        "EAEPC404",
+        "EACPC12"
+      ],
+      "title_keywords": [
+        "Microprocessors",
+        "Computer Architecture"
+      ]
+    },
+    "Semester_04_ECAM/EAEPC405_Communication_Engineering": {
+      "name": "Communication Engineering",
+      "primary_code": "EAEPC405",
+      "code_aliases": [
+        "EAEPC405",
+        "EAEPC11",
+        "ECECC405",
+        "ECECC13",
+        "EIECC405"
+      ],
+      "title_keywords": [
+        "Communication Engineering",
+        "Analog and Digital Communication"
+      ]
+    },
+    "Semester_05_ECAM/EAEPC501_Digital_Communication": {
+      "name": "Digital Communication",
+      "primary_code": "EAEPC501",
+      "code_aliases": [
+        "EAEPC501",
+        "EAEPC14",
+        "ECECC502",
+        "ECECC14"
+      ]
+    },
+    "Semester_05_ECAM/EAEPC502_Digital_Signal_Processing": {
+      "name": "Digital Signal Processing",
+      "primary_code": "EAEPC502",
+      "code_aliases": [
+        "EAEPC502",
+        "EAEPC15",
+        "ECECC15"
+      ],
+      "title_keywords": [
+        "Digital Signal Processing",
+        "DSP Algorithms and Architecture"
+      ]
+    },
+    "Semester_05_ECAM/EAEPC503_Soft_Computing": {
+      "name": "Soft Computing",
+      "primary_code": "EAEPC503",
+      "code_aliases": [
+        "EAEPC503",
+        "EAEPC16"
+      ]
+    },
+    "Semester_05_ECAM/EAEPC504_Embedded_System_Design": {
+      "name": "Embedded System Design",
+      "primary_code": "EAEPC504",
+      "code_aliases": [
+        "EAEPC504",
+        "EAEPC17",
+        "ECECC504"
+      ],
+      "title_keywords": [
+        "Embedded Systems"
+      ]
+    },
+    "Semester_06_ECAM/EAEPC601_RF_and_Microwave_Engineering": {
+      "name": "RF and Microwave Engineering",
+      "primary_code": "EAEPC601",
+      "code_aliases": [
+        "EAEPC601",
+        "EAEPC20",
+        "ECECC501",
+        "ECECC20"
+      ],
+      "title_keywords": [
+        "Microwave Engineering"
+      ]
+    },
+    "Semester_06_ECAM/EAEPC602_Computer_Networks": {
+      "name": "Computer Networks",
+      "primary_code": "EAEPC602",
+      "code_aliases": [
+        "EAEPC602",
+        "EAEPC19",
+        "ECECC602",
+        "ECECC19"
+      ]
+    },
+    "Semester_06_ECAM/EAEPC603_Control_Systems": {
+      "name": "Control Systems",
+      "primary_code": "EAEPC603",
+      "code_aliases": [
+        "EAEPC603",
+        "EAEPC18",
+        "ECICC18"
+      ]
+    },
+    "ECAM_Electives_and_MOOCs/Sem_05_Electives/EAEPE501_Optoelectronics_and_Optical_Fiber_Comm": {
+      "name": "Optoelectronics and Optical Fiber Comm",
+      "primary_code": "EAEPE501",
+      "code_aliases": [
+        "EAEPE501",
+        "EAEPE05",
+        "ECECE501"
+      ],
+      "title_keywords": [
+        "Optoelectronics and Optical Fiber Communication",
+        "Optical Fiber Communication"
+      ]
+    },
+    "ECAM_Electives_and_MOOCs/Sem_05_Electives/EAEPE502_Information_Theory_and_Secrecy_ML": {
+      "name": "Information Theory and Secrecy ML",
+      "primary_code": "EAEPE502",
+      "code_aliases": [
+        "EAEPE502",
+        "EAEPE02"
+      ],
+      "title_keywords": [
+        "Information Theory"
+      ]
+    },
+    "ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE22_Wireless_Comm_with_ML": {
+      "name": "Wireless Comm with ML",
+      "primary_code": "EAEPE22",
+      "code_aliases": [
+        "EAEPE22"
+      ],
+      "title_keywords": [
+        "Wireless Communication with Machine Learning",
+        "Wireless Communication"
+      ]
+    },
+    "ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE601_Digital_Image_Processing_with_ML": {
+      "name": "Digital Image Processing with ML",
+      "primary_code": "EAEPE601",
+      "code_aliases": [
+        "EAEPE601",
+        "ECECE522"
+      ],
+      "title_keywords": [
+        "Digital Image Processing"
+      ]
+    },
+    "ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE602_Deep_Learning": {
+      "name": "Deep Learning",
+      "primary_code": "EAEPE602",
+      "code_aliases": [
+        "EAEPE602",
+        "EAEPE20"
+      ]
+    },
+    "ECAM_Electives_and_MOOCs/Sem_06_Electives/EAEPE603_Optimization_Techniques_AI_ML": {
+      "name": "Optimization Techniques AI ML",
+      "primary_code": "EAEPE603",
+      "code_aliases": [
+        "EAEPE603",
+        "EAEPE21"
+      ],
+      "title_keywords": [
+        "Optimization Techniques"
+      ]
+    },
+    "ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE53_Computer_Vision": {
+      "name": "Computer Vision",
+      "primary_code": "EAEPE53",
+      "code_aliases": [
+        "EAEPE53"
+      ]
+    },
+    "ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE57_Internet_of_Things": {
+      "name": "Internet of Things",
+      "primary_code": "EAEPE57",
+      "code_aliases": [
+        "EAEPE57"
+      ]
+    },
+    "ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE61_Advanced_AI_and_ML": {
+      "name": "Advanced AI and ML",
+      "primary_code": "EAEPE61",
+      "code_aliases": [
+        "EAEPE61"
+      ],
+      "title_keywords": [
+        "Advanced Artificial Intelligence",
+        "Advanced Machine Learning"
+      ]
+    },
+    "ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE66_Biometrics": {
+      "name": "Biometrics",
+      "primary_code": "EAEPE66",
+      "code_aliases": [
+        "EAEPE66"
+      ]
+    },
+    "ECAM_Electives_and_MOOCs/Sem_07_Electives/EAEPE67_Business_Intelligence": {
+      "name": "Business Intelligence",
+      "primary_code": "EAEPE67",
+      "code_aliases": [
+        "EAEPE67"
+      ]
+    },
+    "ECAM_Electives_and_MOOCs/Sem_08_Electives/CBCPE24_Artificial_Neural_Network": {
+      "name": "Artificial Neural Network",
+      "primary_code": "CBCPE24",
+      "code_aliases": [
+        "CBCPE24"
+      ],
+      "title_keywords": [
+        "Artificial Neural Networks"
+      ]
+    },
+    "ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE51_Pattern_Recognition": {
+      "name": "Pattern Recognition",
+      "primary_code": "EAEPE51",
+      "code_aliases": [
+        "EAEPE51"
+      ]
+    },
+    "ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE60_Fuzzy_Logic_Design": {
+      "name": "Fuzzy Logic Design",
+      "primary_code": "EAEPE60",
+      "code_aliases": [
+        "EAEPE60"
+      ],
+      "title_keywords": [
+        "Fuzzy Logic"
+      ]
+    },
+    "ECAM_Electives_and_MOOCs/Sem_08_Electives/EAEPE63_Communications_Beyond_5G": {
+      "name": "Communications Beyond 5G",
+      "primary_code": "EAEPE63",
+      "code_aliases": [
+        "EAEPE63"
+      ]
+    },
+    "ECAM_Electives_and_MOOCs/Sem_08_Electives/EPDCE31_AI_in_Robotics": {
+      "name": "AI in Robotics",
+      "primary_code": "EPDCE31",
+      "code_aliases": [
+        "EPDCE31"
+      ],
+      "title_keywords": [
+        "Artificial Intelligence in Robotics"
+      ]
     }
   }
 }

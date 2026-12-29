@@ -1,0 +1,64 @@
+       Total no. of Pages 02                                                            Rolino
+
+                                   3”’ Sem.-B.Tech.
+                       END-SEMESTER EXAMINATION, NOV.-DEC.,2024 \
+       Course Code- EAMTCO4            Course Title- Mathematics for Mäc~ine Learning
+       Time- 03 Hours                                                  Max. Marks-so
+
+       Note: Attempt all five questions. Missing datal information if any, may be suitably
+               -
+
+
+       assumed & mentioned in the answer.
+
+        Q.No.       Attempt any 2 parts of the questions below
+                                                                                                  Marks
+        1(a)        Find KerT & lmT for the linear mapping 7’: R3 -÷ R2 defined by 05                     COl
+                    T(x,y,z) = (O,y). Verify that dim(KerT)+ dim(ImT) = dim R3
+        1(b)        Find rank and nullity of the linear transformation T:R3 —.R2 defined by 05            COl
+                    T(x,y,z) = (x+y,2z—x).
+
+        1(c)        Examine if the following set S is a subspace of R3
+                                                                                                 05
+                        (I)    S = (~x,y,z) S R3:x —10 = 0)
+                        (ii)   S=((x,y,z)eR3.x+2y+SZ=o)
+
+       2(a)         Use the Gram-Schmidt process to convert the basis
+                    ((1,2,2) ,.(—1,0;2), (0,0,1)) of the Euclidean space R3 with standard inner 05
+                    product into an orthonormaf basis.
+       2(b)                                                                 211
+                    Find the eigen values and eigen vectors of A =          I 3 2                05       C02
+                   _____________________                         —1 1 2
+       2(c)        Reduce the quadratic form 3x2 + 2y2 + z2 + 4xy + 4yz to the normal form
+                   and show that it is positive definite.                                  05             C02
+
+       3(a)        Find the polar decomposition of A = (1~        ~)                             05
+       3(b)
+                   Find the 2-rank approximation of the matrix A = 0321
+                                                                     2 1                         05       C03
+                                                                            001
+
+       3(c)
+                   Find Singular value decomposition of the matrix A = (/11       11N            05       C03
+—~
+                                                                             ~4   1
+
+      4(a)       Verify Green’s Lemma in the xy plane for ~(3x2 8y2)dx + (4y 6xy)dy
+                                                                        —                  —     Os
+               ~ where C is the closed curve of the region bounded by x = 0 ,y = 0,x + y =
+
+
+
+     iI5~’~        Show that the vector field P =   4 is irrotational as well as solenoidal.     05       C04
+4(c)   If P = 4xziy27 + yzk. Evaluate ffP~ where S’is the surface of the cube 05
+                     —                                                             C04
+       x = 0,x = 1;y = O,y = 1;z = O;z = 1
+5(a)   Examine if the sets = [(x, y) C R2: 3x + 2y ≤ 8) is a convex set.     05    C05
+
+5(b)   If !+±+!= 6find the values of x,y,zwhich makex+y+z maximum            05    C05
+
+5(c)   Solve:     Mm f(x) = 4 + 4 6x~ 4x2 + 13
+                                     —     —                                 05    C05
+                • Subjectto 4+4≤52
+                              x1,x2≥0
+

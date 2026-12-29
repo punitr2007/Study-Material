@@ -1,0 +1,129 @@
+o Roll No.
+IBlJD}u‘(t‘(ly Befufre " THIRD SEMESTER
+IND-SEMESTER EXAMINATION Wikl 2017 , oy,
+LCCO08 SIGNALS AND SYSTEMS
+Time: 3:00 Hrs M.M.: 50
+Question no. 1 1s compulsory (2 X 5=10 Marks). Attempl any eight questions (each
+
+of 5 Marks) from the remaining. Assume missing data if any.
+
+Q[1] (a) Consider the waveform x(t) = 4 + 2¢083t + 3sindt. Is it periodic? If yes, what is
+the fundamental time period 7.
+(b) Consider the discrete time signal z[n] = 1 — 2iZ3b6[n — 1 — k]. Determine the
+values of the integers M and ng so that z[n] may be expressed as x{n] = u[Mn — ng).
+(c) Prove that §(2t) = $6(2).
+(d) Given that z(t) is periodic with a time period T and fourier series coefficient X,
+
+compute the Fourier series coefficients of y(t) = x(t)ed2mfot 4 z*(t)e=327fot in terms
+of 4\—)(.
+
+(e) Calculate the energy of the signal y[n] = Acos(wn + ¢)(uln] — u[n — NJ).
+
+Q[2] Determine the response of the system with impulse response
+
+hin] = (%)n u(n]
+
+when the input is the complex exponential sequence
+z[n] = AeIZ", -00 <N < oo
+
+QI3] Suppose we are given the followin,
+(a) z(t) is real and odd.
+(b) z(t) is periodic with period T
+(¢) Xk =0 for |n| > 1.
+() 3 [§ l=(t)|2dt = 1.
+Specify two different signals that satisfy these conditions.
+
+g information about a signal x(t):
+
+= 2 and has Fourier coefficients Xj.
+
+Q[4] Each of the two sequences z[n] and y[n] has a period N
+
+=4, and the corresponding
+Fourier series coefficients are sp
+
+ecified as z([n) +> X\ and y[n] & Yz, where
+1., 1
+XU:XSZEAIIEXQ’—:l,and }’0‘:11:}7_5:)'3:1
+
+Using the multiplication property, determine the Fourier series coeflicients Zy for the
+signal z[n] = z(n]y[n).
+
+(2}
+qu
+
+€« vy
+
+Q[5] An aver ager is defined by an input ‘and output relationship
+
+f) 1 t+Ty d
+v = 7 - (r)dr
+
+where Ty and T are constants. Is the systom linear, time invariant, stable? Under
+what conditions is the system cousal,
+
+Q[6] The output y(t) of a causal LLT system is related to the input x(t) by the equation
+
+dy(t g
+: _l(f—) + 10y(t) = / a(r)z(t — T)dr — x(t)
+at —00
+where z'(r) = e *u(t) + 35(t). Find the frequency response H(w) of this system. Also
+determine the impulse response of the systern.
+
+Q7] (,“'i“)n that z[n] has DTFT X (e/“), express the Fourier transform of the following
+signals in terms of X (ew):
+
+(a) @y[n] = Tlolln],
+(b) @2[n] = x[2n + 1]
+(¢) 3[n] = (n - 1)%z[n].
+Q[8] Consider a continuous time LTI system for which the input (t) and the output y(t)
+are related by the differential equation
+
+d2
+LU B0 gyt = at0)
+
+(a) Determine the system function H(s).
+
+(b) Determine h(t) for each of the following cases:
+(1) The system is stable.
+
+(it) The system is causal.
+
+Q[9] State and prove the properties of the ROC of Laplace-transform.
+
+Q[10] When the input to an LTI system is
+1 n
+z[n] = (5) uln) + (2)"u(-n - 1)
+
+and the corresponding output is
+
+yln] =5 (%)" u[n] = 5 (§>nu[n]
+
+(a) Find the system function H(z) of the system. Plot the poles and zeros of H(z)
+and indicate the ROC.
+
+(b) Find the impulse response h{n] of the system.
+
+(c) Is the system stable, causal.
+
+Q[11] We are given the following facts about a discrete-time signal z{n| with z-transform
+
+X(z):
+
+(a) z[n] is real and right sided.
+
+(b) X(z) has exactly two poles.
+
+(c) X (2) has two zeroes at the origin.
+
+(d) X(z) has a pole at z = (1/2)el™/3,
+
+(e) X(1) = 8/3.
+
+Determine X (z) and specify its ROC.
+
+Q[12] Determine the pre-envelope and complex envelope of the following signal
+
+x(t) = [A, + m(t)|cos(w.t)
+
+——— &]2)

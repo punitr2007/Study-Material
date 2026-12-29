@@ -1,0 +1,106 @@
+‘Total Pages. 03 RO NO. .ovooeviinieerennerines conditions:
+4t SEMESTER B.Tech (ECE) V(0,y) = 0, V(a,y) = Vofor 0 Sy < h
+
+END-SEMESTER EXAMINATION, APRIL-MAY, 2026 Vix,0) =0, d(x,bj =0 for0sx<a
+Where V(x,y) is the potential function and Vois the constant.
+
+Q2 Attempt Any TWO
+Course Code- ECECC10 Course Title-: Electrom:
+Rgnetics | In air, E = Cos(20mx)Sin(10"t - ay)a; L . Find Hand a . 04 [coz
+G e Write Short notes on 04 coz
+e L T ()  Skin Depth
+Attempt all questions. Missing data / information (If any) may be suitably assumed & b (i} Displacement Current
+mentioned in the answer. [iii) Phase velocity
+Q {ivy Loss tangent
+No. Questions Marks | co (v)  Poynting vector
+A uniform plane wave in air with 04 €02
+
+Q1 Attempt Any TWO
+Given thet F= o2 - pe §Fd — E = Bcos (wt —32) a, V/m
+hat F=x"ya, ~yay, evaluate g F-dl around the path L as is incident on a dielectric slab (z > 0)with
+shown in Figure 1, and also confirm the result using Stokes’s . = = =
+theorem. M =10, =25a=0.
+¢ Find:
+» 4 (i} The w and angle of incidence
+a (i) The reflected E —field
+: 04 | cor (iii) The reflected H —field
+) (iv) The transmitted E —field
+P {v} The transmitted H —field
+Q3 Attempt Any TWO
+.o y F3 = A lossless transmission line with characteristic impedance Zp =502 | 04 co3
+Fig.1 and length I = 310mm is operated at a 1GHz frequency. Determine
+The cylindrical structure whose cross section is in Figure 2 has whether the input impedance is inductive or capacitive when the line
+inner and outer radii of 5 mm and 15 mm, respectively. If V(r = is terminated with:
+Smm) = 100V and V(r = 15mm) = 0V ,, calculate V, E, and D at 9 a shost elrouit
+r= 10mm. {ii) an open circuit o .
+Also, calculate the value of effective inductance or capacitance in
+both cases. ==
+b 04 oS A lossless, air-dielectric transmission line (Characteristic impedance | 04 cos3
+= Ro) is terminated to a resistive load 2Ro. Now the line is connected
+b| to a source of 20 Volt (internal resistance = Ro} at t = 0. Determine
+and plot the voltage and the current at mid-pont of line as function
+of time. Assume the length of line is 600 meter.
+A 50 (1 transmission line is connected to a load impedance Z, = 35-| 04 co3
+Fig.2 ) j47.50. Find the location ard length of a short-circuited stub
+|| Solve the following two-dimensional boundary value problem for c iﬁzah::t:;;t;csﬁlzgd‘?::; oF st line & 1001} souptied £ sasieh,
+¢ | Laplace's equation: V2V (x,y) = 0 04 | co1 )
+in the rectangular region 0 < x < a,0 < y < b with the boundary
+B
+
+i 2
+Q4 Attempt Any TWO
+
+Derive the field expressions of TM modes in air filled rectangular waveguide, | 04 co4
+a | and also write the expression of intrinsic impedance for overall dominant
+
+mode (TM/TE) in an air filled rectangular waveguide.
+
+Derive the field expressions of TE modes in air filled circular waveguide, and 04 co4
+b | also write the expression of cutoff frequency for overall dominant mode
+
+(TM/TE]) in an air filled circular waveguide. |
+
+[An airfilled rectangular waveguide (a = 5 cm, b = 3 cm) has . 04 Co4
+
+c Ex=5sin(%)sin(10“t'—ﬂz) V/mand E =0 V/m
+
+Find the average power transmitted.
+Q5 Attempt Any TWO
+With Suitable diagram- differentiate the Strip-line and microstrip| 04 cos
+a | line. What are the advantages and disadvantages of microstrip line
+in RF circuit design?
+Design a microstrip line on a 0.5 mm alumina substrate with| 04 cos
+permittivity 9.9, tan § = 0.001for a 50 ohm characteristicimpedance.
+Find the length of this line required to produce a phase delay of 200°
+at 9.5 GHz.
+A certain microstrip line has fused quartz with permittivity 3.8 as a 04
+substrate. If the ratio of line width to substrate thickness is w/h=5
+determine
+(i) The effective relative permittivity of the substrate
+(ii} The characteristic impedance of the line
+(iii) The wavelength of the line at 9.5 GHz.
+
+cOo5
+
+Given:
+
+% 2 J1F 24w
+
+& (4 7 T
+€& (W ki 44 ) or Wid <
+
+120
+e [ W fd 4 1.393 + 0.667 In (W /d + 1.444)]
+
+€e =
+
+for Wjd = 1.
+
+8/t : o T ol
+
+w 24 3 for Wjd < 2
+Z[a-1-mes-n+ Zt{ma — 039 - ——}] for Wyd > 2,
+<+ €p — 1 (0 23 + 0.1 1)
+
+€p
+

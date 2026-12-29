@@ -1,0 +1,106 @@
+- Rollno. coocvvviivininnne
+
+Total no. of Pages....
+
+SIXTH SEMESTER (B. Tech), ECE
+MID-SEMESTER EXAMINATION, September, 2026
+
+Course Code- ECECC06
+Céurse Title- Probability Theory and Random Process.
+
+Time- 1.5 Hours Max. Marks- 15
+
+Note: - Attempt all questions. Missing data/ information (if any), may be suitably assumed &
+
+mentioned in the answer.
+Marks CcO
+
+Q. No. Question
+1a | A random experiment has sample space 8= {1,2,3, 4} with probabilities 1.5 CO1
+
+pi=1/2, p=1/4, ps=1/8, pi=1/8 (a) Describe how this random experiment can
+be simulated using tosses of a fair coin. (b) Describe how this random
+experiment can be simulated using an urn experiment. (c) Describe how this
+experiment can be simulated using a deck of 52 distinct cards.
+1b | A binary communication system transmits a signal X that is either a +2 1.5 ‘CcO1
+voltage signal or a -2 voltage signal. A malicious channel reduces the
+magnitude of the received signal by the number of heads it counts in two
+tosses of a coin. Let Y be the resulting signal. (a) Find the sample space.
+(b) Find the set of outcomes cotresponding to the event “transmitted signal
+was definitely +2. '
+(c) Describe in words the event corrésponding to the outcome Y=0. )
+2a | The lifetime of a device behaves according to the probability law 1.5 CO1
+
+Pl{t,00)) = Utfort > 1.
+
+Let A be the event “lifetime is greater than 4,” and B the event “lifetime is
+
+greater than 8.”
+
+(a) Find the probability of and A} 8, and AU B. )
+(b) Find the probability of the event “lifetime is greater than 6 but less than or
+
+equal to 12.”
+2b | A dieis tossed twice and the number of dots facing up is counted and noted 1.5 | CO1,
+in the order of occurrence. Let A be the event “number of dots in first toss is CcOo2
+
+not less than number of dots in second toss,” and let B be the event “number
+of dots in first toss is 6.” Find and P[A[B] and P[B|A].
+
+3a | A nonsymmetric binary communications channel is shown in figure. 1.5 | CO1
+Assume the input is “0” with probability p and “1” with probability (1-p).
+(a) Find the probability that the output is 0. :
+(b) Find the probability that the input was 0 given that the output is 1. Find
+“thé probability that the input is 1 given that the output is 1. Which input is
+more probable?
+input 1~ Qutput
+0 0
+
+£y
+
+1—#
+| Wt
+
+1.5 | CO2
+
+3b | Let X be a binomial random variable that results from the performarice of r
+
+Bernoulli trials with probability of success p.
+(a) Suppose that X=1. Find the probability that the single event occurred in the
+
+k Bernoutli trial.
+
+(b) Suppose that X=2. Find the probability that the two events occurred in the
+j"and k™ Bernoulli trials where j < k.
+
+4a | i.Let ®x{(w) be the characteristic function of an exponential random variable. | 1.5 | CO2
+What random variable @% (w) does correspond to?
+" ii. Let X be the number of successes in n Bernoulli trials where the
+probability of success is p. Let Y=X/n be the average number of successes
+_per trial. Apply the Chebyshev inequality to the event {|Y-p[>al}.
+
+4b | A random variable X has an exponential distribution with probability | 1.5 CcO3
+distribution function is given by f(x) = 3e™3*; for x>0
+
+= 0 otherwise.
+
+Find probability that X is not iess than 2. )
+
+Sa | Let X be the difference and let Y be the sum of the number of heads obtained 1.5 | CO1,
+when Rashmi and Deepa each flip a fair coin twice. ) CcOo2
+(a) Describe the underlying space S of this random experiment and show the
+mapping from S to Sxy , the range of the pair (X, Y).
+(b) Find the probabilities for all values of (X, Y).
+
+Sb | The joint cdf X=(X,Y) for the pair of random variables is given by 1.5 | CO3
+0, x<0ory <0,
+zy
+
+5 0<2<2,0<y<3,
+E‘(A’(z!y)z E 053521 y>3!
+2, 252, 0<y<3,
+
+L1, z>2,9>3.
+Plot the joint cdf and find the marginal cdf of X.
+
+ok sk o ok o o ke ok ok sk kb ool ke ok ok sk ok ok sk sk ok ok ok ok sk sk ok ok ke ok ok sk sk sk ok sk sk ok ok sk oK ok kO o ok ok ok ok sk ok sk sk Rk skok ok kok sk kR sk ok ok ok ok

@@ -1,0 +1,85 @@
+Total No. of pages: 2 RoliNo.:
+SUMMER SEMESTER-B.TECH (2026)
+END SEMESTER EXAMINATION
+
+Course Code: CMMTC04 Course Title: Engineering Mathematics
+Time: 3 Hours - Max. Marks: 50
+
+-
+Note: Attempt all questions. Attempt any two parts from each question. Missing data (if any)
+may be suitably assumed.
+
+Q.No | Attempt all the five questions.
+
+1(a) | Solve the simultaneous equations by Laplace Transform: 5
+(D? - 3)z — 4y =0 and z + (D* + 1)y = 0 for ¢> 0, given that
+s=y=%=0and E=2att=0.
+
+1(b) | Find the Laplace transform of the function: f(f) = =¥
+
+1{c) | State Convolution theorem. Evaluate the inverse Laplace trans- 5
+form : L (;T‘T:‘—)’
+
+2(a) | Express f(z) = cos(wz) for -7 < x < = as a Fourier scries, 5
+where w is a fraction. .
+
+wz, 0<z<i
+2(b) | Let f(z) (i~ 1), %<x<;.
+
+—1)® N
+awigoo (DR (@il
+
+7 Zan=1 (2n+t1) 1
+
+Show that f(z) = 5
+
+2(c) | Determine the Fourier series up to the second harmonic for the 5
+following data:
+
+f(z) | O | 5224 | 8097 | 7850 | 5499 | 2626
+
+3(a) | Find the solution of the Laplace equation % + g—:‘é = 0 which 5
+satisfies the following boundary conditions:
+
+(i) u—0asy — oo forall z,
+
+(i) u=0at z =0 for all y,
+
+(i) u=0at z =1 for all ,
+
+(ivVu=2(l-2)ify=0fralze (0
+
+L
+r 3(b) | Solve the heat equation 2 = kLY, if u(0,t) = u(l,t) = 0 and 5
+u(z,0) = 50. .
+Q.No_| Attempt All the five questions. Marks
+
+=
+3(c) | A string is attached and fastened to two points [ distance apart.
+
+Motion is started by replacing the string in the form u = asin zz
+from which it is released at time ¢ = 0. Find the displacement
+ u(z,t) from one end.
+
+_r —
+4(a) | Using Cauchy Residue theorem, evaluate Jo (ZT})’”’(;;’—_'_”dz, where
+C:lz]=2.
+
+4(b)_l Find the analytic function f(2) = v+ iv ify—v = “;'—;;*;"2‘”—0:;:,_*— 5
+find , subject diti Z)=0. .
+RS f(2), subject to condition f(%) |
+4(c) | Using Cauchy Integral formula, evaluate the values of £(3),
+f/( =) and f"(1 —4), where f(s) = $o ¥ gy where C'
+is the circle 22 + 32 = 4. |
+
+5(a) | Evaluate ff (curl F)-7idS where F = zi+zj+yk and § is the
+part of the sphere % + 32 + 2% = 1 above the zy-plane.
+
+s = ziyi+zk : 7=
+5(b) | Show that the vector function # = ’T;’_'_Yﬁ satisfies V - ¥
+2 and V x 7=0.
+
+5(c) | Evaluate [ fsff - AdS where A = zi + zj — 3y’zk and S is the
+surface of the cylinder 22 + y? = 16 included in the first octant
+between 2 =0 and z = 5.
+

@@ -1,0 +1,157 @@
+Total no. of Pages...03 Rollno. ....evvnenanenne
+
+AR Y g GEMESTER B. Tech. ECE
+END-SEMESTER EXAMINATION, NOV-DEC- 2025
+
+Course Code :- ECECE522
+Course Title: - Digital Image Processing
+
+Time- 3 Hours Max. Marks- 50
+
+Note: - Attempt any two sections in each question. Missing data/ information if any, maybe
+suitably assumed & mentioned in the answer.
+
+1a | Consider the image shown in Figure 2 (a) below. Two plots of magnitude of Two- Co1,
+Dimensional Discrete Fourier Transform (2D DFT) are shown in Figure 1(b) and CO4,
+1(c) below. Discuss which one is the magnitude of the 2D DFT of the image of COs
+Figure 2(a). Justify your answer using mathematical formulation.
+
+I‘a‘ 1(b) 1(c)
+Figure 1 .
+
+1b | Explain the concept of the 2D Discrete Cosine Transform (DCT). How does it CO4,
+ differ from the Discrete Fourier. Transform. (DFT), and why is DCT preferred in’ C€Oos
+image compression applications?
+Compute the 2-point 1D DCT for the input vector: x=[10, 20] .
+Use the 2-point DCT formula:
+
+X() = (k) Zh-o xinlcos [FET] | k0,1
+Where a(0y=1/v/2, o(1)=1
+lc | Let xfm, n] denote an MxN 2D sequence that is zero outside the region R, where coz,
+M and N are integers and powets of 2. In implementing the standard 2D Discrete Co3,
+
+Walsh Transform (DWT) of x[m, n], we relate x[m, n} to a new MxN sequence cos
+wlm, n].
+
+1. State the advantages of using the 2D Discrete Walsh Transform (DWT).
+2. Calculate the 2D Walsh transform coefficients for M=N=4 and
+
+1 2
+
+_I5 6 7
+
+Xmal=lg 45 11 12
+
+2a | Explain the working principle of a Laplacian filter. How is it used for image co1,
+sharpening? Write its kernel mask and discuss the effect of using it with and co3
+without original image addition. Consider a simple 3x3 image and calculate the
+gradient along the horizontal direction using the described method. Given an
+image:
+
+1 2 3
+
+4 6 5
+
+7 4 1
+2b | Explain basic gray-level transformation techniques used for image enhancement. Cco1,
+Discuss log, gamma, and contrast-stretching transformations with their typical cos3
+
+applications. Also, explain image subtraction and image averaging.
+
+2¢ | Given Laplacian mask: co2,
+r co3
+-1 -1
+-1
+
+10 20 30
+Apply it on the following image (compute only center pixel): [20 40 20]
+30 20 10
+
+Then compute sharpened image: Agqa=A+L+A .
+
+3a | A blurred image is modeled as: G(u,v)=H(u,¥)F(u,v)
+Where the degradation function is:
+H(u,v)=1+0.5cos(mu)
+The observed spectrum at a certain frequency is: G(u,v)=60
+Compute the restored image spectrum F(li,v) using inverse filtering.
+Explain the significance of Singular value decomposition in terms of image
+processing. Compute the Singular Value Decontposition (SVD) of the matrix
+31
+i
+Find matrices U, X, and VT such that: A=UXVT }
+Describe the role of the degradation function H(u,v), the noise term n(x,y), and the
+restoration operator R. Also discuss how this model helps in applying techniques
+like inverse filtering and Wiener (LMS) filtering. ]
+
+Explain the principle of following region-based segmentation procedures:
+i) Region growing  ii) Region splitting - iii) Split and merge
+
+'_Ea) Perform erosion A©OB Given the following binary image A: |
+(b) Perform dilation A@B
+
+A=
+
+and structuring element B (3x3 cross): {
+
+010
+B=]11 1
+0 10
+
+b -
+
+Explain the basic morphological operations erosion, dilation, opening, and c]osing‘“.
+Discuss how each operation modifies the shape of objects in a binary image and
+describe one practical application of cach. |
+Find 8- and m- Adjacency and the 8-path and m- path from (1,3)t0 (3,2)
+
+forv={1,2}
+01 1
+[o 2 o]
+01 0
+
+5a | Describe the difference between external and internal image descriptors. Explain | | 5
+
+four types of external descriptors such as chain codes, polygonal approximation,
+skeletons, and boundary descriptors, and discuss how each one represents the ]
+shape characteristics of a region,
+
+COo2,
+COo5
+
+Cco3
+
+COo4
+
+CO4
+
+Cco4
+
+Cos
+
+|
+5b | Calculate the Normalised Chain Cods for given figure and prove that the code is ’PL 5
+invariant to a. Change in starting point b. Reflex and c. Rotation. ]
+
+'
+
+COs5
+
+= = =
+
+5S¢ | An object boundary is represented by the following 8 ordered points: —I 5
+
+@1), B, @.2), (4.3), (3:4), (24), (1,3), (1,2)
+
+1. Convert these points into a complex boundary sequerce z(k).
+
+2. Compute the first three Fourier descriptors Z(0), Z(1), and Z(2) using the
+Discrete Fourier Transform formula:
+
+7
+Z(k) = » z(k)e J2mk/8
+
+3. Interpret what the low-frequency d;scriptoxs represent in terms of object
+shape.
+
+COs
+

@@ -1,0 +1,33 @@
+Total no. of Pages.... Rollno. .....cocveniiis
+Sixth SEMESTER B. Tech.
+MID-SEMESTER EXAMINATION, MONTH- 2023
+Course Code- EAEPC 19
+Course Title- Computer Networks
+
+Time- 1.5 Hours Max. Marks- 15
+
+Note: - Attempt all questions. Missing data/ information if any, maybe suitably assumed
+& mentioned in the answer.
+
+Q. Question Marks
+No.
+la | Explain the function of each layer in TCP/IP Model 2 CO1
+Which layer responsible responsible for error detection and recovery in 148 CO1
+
+OSI Model. Explain
+
+2a | What is MAC Address and how it is different from IP Address 2 CO1
+
+2b | Explain the transmission modes in Computer network along with 1 Col1
+application of each.
+
+Explain the working of Go back N ARQ protocol. 1 Co1
+3b | Explain the components of standard Ethernet. 2 Col
+4a | A bit stream 1101011011 is transmitted using the standard CRC method. | 1.5 co2
+
+The generator polynomial is x4+x+1. What is the actual bit string
+transmitted?
+4b | Elaborate HDLC Protocol 1.5 co2
+
+Sa | Explain the working of CSMA and CSMA/CD .
+Sb | What are the different error detecting codes explain each with example.

@@ -4,7 +4,7 @@ on:
   schedule:
     # Runs at 00:00 UTC (05:30 AM IST) daily
     - cron: '0 0 * * *'
-  workflow_dispatch: # Allows manual trigger from GitHub Actions tab
+  workflow_dispatch: # Started by hand on another branch, it works on that branch and leaves main alone
 
 # Prevent concurrent overlapping runs across multiple dispatch/cron triggers
 concurrency:
@@ -13,10 +13,12 @@ concurrency:
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   sync-and-index:
     runs-on: ubuntu-latest
+    timeout-minutes: 180
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
@@ -29,23 +31,25 @@ jobs:
           python-version: '3.11'
           cache: 'pip'
 
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
       - name: Install System Dependencies (Tesseract & Poppler)
         run: |
           sudo apt-get update
-          sudo apt-get install -y tesseract-ocr tesseract-ocr-eng poppler-utils qpdf
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-eng poppler-utils
 
       - name: Install Python Dependencies
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Run Incremental Google Drive Sync
-        run: |
-          python sync_drive_pyqs.py
-
-      - name: Re-classify and Organize PYQs
-        run: |
-          python sort_pyqs_by_semester.py
+      - name: Fetch new papers from Google Drive
+        run: python sync_drive_pyqs.py --report "$RUNNER_TEMP/to_check.md"
 
       - name: Generate Markdown Readmes, Web Catalog & Sharded Drive Index
         run: |
@@ -53,12 +57,21 @@ jobs:
           python generate_catalog.py
           python build_drive_shards.py
 
-      # NOTE: analyze_exam_papers.py (topics asked in the papers) is not run here either.
-      # It reads scans with tesseract; run it locally after new papers arrive.
+      - name: Count the topics and cut new papers into questions
+        run: |
+          python analyze_exam_papers.py
+          python extract_exam_questions.py
 
       # NOTE: generate_solutions.py is intentionally omitted here.
       # AI solution generation is strictly performed on the local GPU workstation
       # with Qwen + textbook grounding to eliminate hallucinations and preserve accuracy.
+
+      - name: Test before anything is published
+        run: |
+          python -m unittest test_sync_papers test_analyze_exam_papers test_extract_exam_questions
+          cd web
+          npm ci --no-audit --no-fund
+          npm test
 
       - name: Commit and Push Changes
         run: |
@@ -69,6 +82,15 @@ jobs:
             echo "No new documents or analytics changes detected."
           else
             git commit -m "chore(sync): automated academic drive sync & analytics refresh [skip ci]"
-            git pull --rebase origin main
-            git push origin main
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
+
+      - name: Tell the owner about papers that need a look
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -s "$RUNNER_TEMP/to_check.md" ]; then
+            cat "$RUNNER_TEMP/to_check.md" >> "$GITHUB_STEP_SUMMARY"
+            gh issue create --title "Semester papers to check ($(date +%F))" --body-file "$RUNNER_TEMP/to_check.md"
           fi

@@ -1,0 +1,74 @@
+[ Total no. of Pages: 2o
+
+Roll no. : - B
+
+Degree: B.Tech. Semester: 4™
+END-SEMESTER EXAMINATION, July, 2026
+Course Title:Machine Learning and Artificial Intelligence
+Course Code:ECCSC] |
+Duration: 3:00 Hours Max. Marks: 40
+
+Instructions: Attempt any 2 questions from each section.
+
+L Q Question | Marks [ co |
+L No. | |
+la Explaﬂx the evolution of Artificial Intel]igence from rule-based systems to | 4 [2 ]
+Machine Learning and Deep Learning, highlighting the advantages of each | ‘ “
+A approach. | | ‘1
+1b | Explain why Reinforcement Learﬁing does not require labelled data, and compare |4 |3 |
+1 it with Supervised Learning. ' “
+e | Explain Vc;rossi-val?de;tiou and train-test ;pfit, and cBmpare their advantages for | 4 71717
+model evaluation. ‘
+! i
+2a | Explain how multiclass classification can be performed using SVM, and compare | 4 ‘L2 |
+[ the One-vs-One and One-vs-Rest strategies. | } |
+| 2b FDifferentiate between Information Gain and Gini Index, and explain when each j‘4 | 3 f
+w | criterion is preferred, | i
+“ 2¢ Discuss the concept of intra-cluster and inter-cluster distance, and also discuss 4 4 |
+| their importance in evaluating clustering quality,
+| | |
+3a | How Artificial Intelligence is transforming healthcare, and idéntify one challenge | 4 4 4'
+‘ | in its adoption, \ |
+,r.}b | Differentiate between 2 machine passing the Turing Test and human- “ 4 '3
+levelintelf; gence, and justify your answer, | “
+' 3¢ Compare Al ML, and DL in terms of learning approach, data requirements, and | 4 2
+‘ | computational complexity.. | |
+| 4a | Differentiate befween local search and heuristic search, and provide one “ 4 J' 3
+application of each. p | |
+[4b S(20) 4 4
+/o [
+A(15)  B(18) |
+/ \
+
+C(10)  Dpa2)
+/
+
+[ E(11)
+
+The global minimum is ano
+
+|| from E.Apply the Hill Clim
+L4 | Explain why Hill Climbin
+
+ther state with cost 5, but it is not directly reachable
+bing algorithm starting from node §. ’
+
+g may produce a suboptimal solution, and suggest an | 4 '3
+
+| alternative search aﬁgoritﬁm that can find the optimal path. B
+
+5a A meteorological department wants to predict tomorrow's temperature using | 4 | 4
+| historical weather data.Identify the Machine Learning problem, and recommend a
+| suitable algorithm with justification.
+| 5b How reinforcement learning contribute in a self-driving car on road and explain | 4 3
+| how agents train for real time environment. 1 |
+Sc A smartphone unlocks only when it recognizes the owner's face using images | 4 4
+
+captured by the front camera.Explain how
+| i this svctem
+
+Al and Machine Learning are applied |
+| s system, and identify the type of learning involved.
+
+€ a
+

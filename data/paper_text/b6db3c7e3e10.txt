@@ -1,0 +1,46 @@
+Total no. of Pages 1 | 20011 I 1 14 e
+VI Sem.-B.Tech. END-SEMESTER EXAMINATION, April, 2023
+
+Course Code- EAEPE20 Course Title- Deep Learning Time- 03 Hours
+Max. Marks- 50
+
+Note: - Attempt all the five questions. Missing data/ information if any, maybe suitably assumed & mentioned in
+the answer.
+
+Attempt any 2 parts of the questions as BELOW | Mark |
+
+| 1(a) | Explain the architecture of the Multilayer Feed-Forward Neural Network. .
+
+1(b) | Consider a perceptron with weights w1 =0.3, w2 =-0.1, and bias b=0.2, If the input col
+vector is [3,1], calculate the output of the perceptron after applying the step function
+activation.
+How regularization help in preventing overfitting in machine learning algorithms? -
+What role does the chain rule play in the backpropagation algorithm? .
+2(b) | What are common variants of gradient descent, and how do they differ from each other? .
+2(c) | Explain how the Adam optimizer works and its advantages compared to other coz
+optimization algorithms used in training neural networks.
+3(a) | Compare the VGG architecture with other CNN architectures such as LeNet, and 5 CO3
+AlexNet. What are the strengths and weaknesses of each architecture?
+3(b) | Suppose a CNN has two convolutional layers, each followed by a ReLU activation Co3
+function. The first layer has 16 filters of size 3x3, the second layer has 32 filters of size
+| 3x3. Calculate the total number of parameters for these layers, including weights and
+biases. Assume the input has 3 channels (RGB images).
+4(a) | Explain the vanishing gradient problem in RNNs. How does it affect the training of 5 jco4
+RNNs, and what are some techniques used to mitigate this problem? -
+
+What is pooling in CNNs? Explain the max pooling and average pooling operations. | cos |
+How do they help in reducing the spatial dimensions of the feature maps?
+
+4(b) | Compare GRUs with LSTM cells. What are the similarities and differences between Co4
+these two types of RNN architectures?
+
+4(c) | Describe the architecture of a Deep Belief Network (DBN). What are its key co4
+components, and how do they interact during training and inference?
+
+5(a) | Provide examples of real-world applications where automatic image captioning can be COs
+beneficial.
+
+5(b) | What recent advancements have been made in LSTM-based video-to-text conversion Cos
+research?
+
+What are the main tasks and applications of NLP in real-world scenarios?

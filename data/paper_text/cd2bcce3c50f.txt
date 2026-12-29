@@ -1,0 +1,76 @@
+Total no. of Pages: 1 ROH B0 cviiaivivnisvisivinivresses
+
+Degree: B.Tech Semester: V - Course work
+
+MID-SEMESTER EXAMINATION, September, 2025
+Course Title: Information Theoty and Secrecy Analysis with ML
+Course Code: BAEPE02
+
+Duration: 1:30 Hours Max. Marks: 20 /25
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe
+suitably assumed & mentioned in the answer.
+
+Question Marks | CO_
+
+1n A source X, has an infinitely large set of outputs with probability of
+occurrence given by P(x) = 27}, i = 1,2,3,.... What is the average
+sclf information of this source.
+
+[ 1b__| Show that 1 (X;Y) = H (X) - H(X/Y)
+Show that the differential entropy of a continuous random variable X is
+invariant to translation; that is, h(X + c) = h(X) for some constant c.
+
+2b Calculate the differential entropy of the uniformly distributed random | 2/2.4 COI |
+variable X with the PDF:
+
+3BT cor
+
+2 /2 cot |
+, 0<x=<a
+px) = { otherwise
+Plot the differential entropy versus the parameter a and comment on
+
+the result.
+
+Determine the Lempel Ziv code for the bit 2/9.5| CO2
+01001111100101000001010101100110000. Recover the original
+sequence from the encoded stream.
+
+Consider the four codes listed below: -
+
+Symbol ' Codel Code i Code Il Codae IV
+%o o o ) [
+
+s 10 ot o1 o1
+
+s 110 0ot ot 10
+
+53 10 0010 1o 1o
+
+3 11t 0011 1ni 111
+
+s un
+(i) Two of these four codes are prefix codes. Identify them and construct
+their individual decision trees.
+
+(i) Apply the Kraft inequality to codes L, 11, 111, and IV. Discuss your
+results considering those obtained in part (i).
+
+4a Derive an expression for the capacity of a band-limited AWGN channel
+4b A BSC has following channel matrix with source probabilities P(xy) =
+
+2/3, P(xz) =1/3. Determine H(X), H(g) H(\/’/X) and channel capacity.
+3/4 1/4
+PO =174 3/4
+A telephone channel has a bandwidth of 3000 Hz and the SNR = 20 dB.
+
+(i) Determine the channel capacity.
+ii) If the SNR.is increased to 25 dB, determine the increased ca
+
+inputs ot . The inputs
+are labeled 0 and 1 and the outputs are 14beled™0, e, A fractiono
+o the incoming bits s erased by the channel. Find the capacity of the
+channel.
+
+(¥ Scanned with OKEN Scanner

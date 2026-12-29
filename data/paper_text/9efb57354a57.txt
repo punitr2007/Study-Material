@@ -1,0 +1,48 @@
+Total No. of Pages: 1
+
+ROIINO. ovveieiiiiniianirenes
+
+Degree: B.Tech. (ECE) Semester: V — Course Work
+MID-SEMESTER EXAMINATION, SUMMER SEMESTER 2026
+
+Course Code- ECECE522
+
+"Duration: 1:30 Hours
+Note: Atiempt all questions in the given order only. Missing data/information (
+
+assumed & mentioned in the answer
+
+Course Title- Digital Image Processing
+
+. Max Marks: 20
+if any) maybe suitably
+
+13(; Questions Marks | CO
+: T
+1a | What is meant by resolution of the image. Quantify the impact of image 2 col
+resolution on the storage space for the image.
+1b | How do you obtain the frequency domain representation of the image? 2 CO1
+Explain using suitable mathematical expressions.
+2, | What are the advantages of DCT over DFT for-image processing | 2 CO1
+| applications?
+5 | What is meant by the Hadamard transform? Draw the 4x4 Hadamard 2 col
+matrix.
+| Compute the output of median filtering on all the three components of
+| | the RGB image.
+3a | 2 co2
+l \ 4o |4 [20]20]0 (7186 |
+! 'R:[2 10 2 G:[20[20]0 B:|4]0/[5 |
+3 What is meant by image smoothing? How can we perform image 5 co2
+| smoothing using a spatial filter?
+-
+4z | Explain high-boost filtering. What purpose does it achieve? 2 co2
+i
+:
+4b A 33 section of grey-scale image has all pixel values equal to 100. 2 co2
+| What would be the Laplacian for the center pixel of this 3x3 section?
+s, | Write the expression for a two-dimensional low-pass frequency domain 2 co2
+| filter. Explain all the variables used in the expression.
+What is meant by Homomorphic filtering? What are the applications of 2 | co2
+
+this technique?
+

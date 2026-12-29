@@ -1,0 +1,83 @@
+Total No. of Pages: 2 Roll Na. 3¢ | A GaAs laser diode operates at a wavelength of 850 nm and has a Fabry—Perot cavity length
+
+Degree: B Tech (ECE), Semester: V. ° of 350 pm, The'reﬁacﬁve ind?x of the active medium is 3.§, and both‘ cleaved facets E\;e
+END-SEMESTER EXAMINATION (Odd), NOV-DEC 2025 uncoated. The internal loss is @; =10cm™, and the gain factor is § = 20 X 10
+A A.cm® The cavity has a width of 100 pm. = 5 CO-3
+Course Code- ECECE501 Course Title- Optical Fiber Communication L. Determine the threshold gain coefficient and the corresponding threshold current
+Time: 03:00 Hrs Max Marks: 50 . density.
+Note: Attempt all five questions. Missing data/information (if any) may be suitably assumed and mentioned I I ga;‘;]::g::hre”h‘ﬂd current for this laser, and estimate the free spectral range (FSR)
+in the answer. :
+
+-4 Attem 2 parts of the followiné
+Questions Marks | CO 4a | A p-i-n photodiode made of Ino.ssGao.7As is designed for operation in the 1550 nm
+: ; ical communication band. The material has a bandgap energy of 0.75 €V, an absorption
+Q-1 Atterpt any 2 parts of the following optical 0 . 0
+1a | A system uses a single span of fibre with the following parameters: span length 75 km, coefficient of 1.4 pm™ at 1550 nm, and a depletion layer thickness of 0.30 pm.
+transmitter optical power +5.0 dBm. Fibre attenuation at 1550 om is 0.22 dB/km and at The incident optical power 1_”135 KW, and each abs"_‘::’fd photon produces oy electron-hole
+1310 nm is 0.35 dB/km. The link contains four connectors, each introducing 0.6 dB loss, pair. Take ¢ = 1.602 X 107 C, h = 6.626 X 107 Js,and ¢ = 3 X 10° m/s. .
+and ten fusion splices, each introducing 0.10 dB loss. Receiver sensitivity is —24.0 dBm. L Determine the cutoff wavelength (in nm) of this detector, and the quantum efficiency
+“ 1. For operation at 1550 nm, calculate the received optical power in dBm and the| 5 | CO-1 based on absorption in the depletion layer. ) .
+margin relative to receiver sensitivity. I Caleulate the responsivity of the photodiode at 1550 nm and the photocurrent (in pA)
+Il Ifthe system is switched to 1310 nm (all other losses remain the same), calculate the ed by the given optical power.
+difference in total link loss between the two wavelengths over the 75 km span and 4b | Asilicon APD operates at a wavelength of 900 nm with a quantum efficiency of 70%, When
+___compute the new margin at 1310 nm. ' illuminated with an optical power of 1 pW, the measured photocurrent after avalanche
+1'b | A step-index fibre has core radius a = 4.1 pm, core refractive index n, = 1.447, cladding l multiplication is 15 pA. The bandgap energy of silicon is 0.85 ev.
+refractive index n, = 1.446. Light is launched at wavelength 1.31 pm. L. Caleylate the primary photocurrent (before avalanche multiplication)
+L Compute Normalized frequency ¥ and determine whether the fibre is single-mode s |'coi I Caloulate the multiplication factor (M) of the device.
+or multimode at 1.31 pum. a HI.  Determine the responsivity of the APD at 900 nm.
+II.  Compute the theoretical cutoff wavelength A, (in nm) for this fibre and calculate the 4c¢ | A silicon Avalanche Photodiode (APD) is used in an optical receiver operating at a
+__ mode field diameter MFD (in pym) at 1.31 pm. wavelength of 900 nm. The following parameters are given;
+1¢ | A step-index multimode fibre has core radius a = 50 pm, numerical aperture NA = 0.20, Parameter g
+and is used at wavelength 850 nm, Assume the core refractive index is 1.50. Length of the Quantum efficiency
+
+fiber is 2 km. Calcnlate the normalized frequency V and the approximate number of guided ' 5 Avalanche multiplication factor
+
+{ modes supported by the fibre. Give the mode count as an integer. Excess noise factor
+2 Attempt any 2 parts of the followin, Average photocurrent before multiplication s ]
+Load resistance
+
+2a | AnLED emits Ps =2.0 mW. A graded-index fiber has core index ny = 1.48, cladding index
+ny = 1.46. The fiber core radius is a=25 um. The LED source radius is rs = 20 pm. Assume 1kQ
+Bquivalent noise bandwidth | B [10MHz |
+
+_a parabolic profile ¢=2. Calculate coupled power from LED to graded-index fiber.
+(300K |
+Electron charge | g | 1602x10°°C
+Boltzmann constant 1.38 x 1073 JK
+
+5 CO4
+
+5 COo-4
+
+5 CO-4
+
+2b | An InGaAsP optical source has a refractive index of 3.540. It is closely coupled to a step-
+index fiber with a core refractive index of 1.480. Assume the source size is smaller than the
+fiber core and the small gap between the source and the fiber is filled with an index-matching
+
+gel of refractive index 1.520. 5 co-2 - - r 5
+L. Calculate the power loss in decibel at the source - fiber interface when the gel is used. L Calctdt;ﬁe the oan-siguare ot totse euizert fuefiuling hoth photicuvest sud dark
+IL. Repeat the calculation if no gel is used, assuming there is no gap between the source L  Com put:e the mean-square thermal noise current
+and the fiber. K :
+
+I, Determine the Signal-to-Noise Ratio (SNR) of the APD receiver.
+CO-2 Q-5 Attempt any 2 parts of the following
+
+2 ¢ | Explain the working principle of Fabry-Perot resonator cavity laser, Draw neat and clean
+diagram. Explain resonance condition and its expression for lasing action.
+
+3 Aftempt any 2 parts of the followi 5a Explain.tlTe Den_se Wavelength Division Multiplexil"ng (D‘{VDM) technilque.s with proper CO-5
+3a [ An LED bas a radiative recombination time of 25 1 and a nonradiative recombination fme block diagram,its advantages, and disadvantages in optical Saiiia o 5
+of 120 ns. It is driven with a DC current of 30 mA and emits at a peak wavelength of 1550 55 | Suppose we are using Co,mmg SMF'ZS, fiber, the deP o o s
+am, The semiconductor refractive index is 3.2. : at A = 1550am, the semiconductor (diode) laser linewidth A% = 1 nm, If the dispersion 5 CO-5
+L. Determine the bulk recombination lifetime and the internal quantum efficiency. : 203 Damgter D oy =113 ps/(!un-nn}); Loy 'length 3 need:d L
+II. Calculate the internal optical power (in mW) generated by the device and the optical for dispersion bie conven'no'nal smzle-r'node .ﬁber Hok oo ?
+ower (in mW) actually emitted into air. 5 ¢ | ADWDM optical transmission systef]} is dfeslgned to have 100-GHz channel spacing. How -
+3b | Explain the working of PIN photodetector and the avalanche photodiode (APD) with a clear ] J_m any wavelength chan.nels EanPomiiized ;n #21556 om 191558 ru specita band? Whar [l 'S ’
+structure and the electric field distribution in various regions. Show that the responsivity 5 Co-3 is the wavelength spacing around 1550 nm? e
+
+Rarp of an APD is M (multiplication factor for all carriers generated in the photodiode)
+
+_times unity gain responsivity. 1
+
+Fageloiz Page 2 0f 2

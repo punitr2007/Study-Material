@@ -1,0 +1,82 @@
+Total no, of Pages |
+
+Vi SemeB.Tech, ENI
+Course Code- EPDCES)
+Course Title-
+
+Artificial Intelligence in Robot
+Note: - Attempt all the five questions, Missing
+
+Altempt any 2
+
+Roll 00 v,
+)-SEMESTER EXAMINATION, May, 2025
+
+Time- 03 Hours
+fes Max. Marks- 50
+
+data i any, maybe suitably assumed & mentioned in the answer.
+
+parts of the questions as BELOW Mark | €O
+
+1(a)
+application that uses fuzzy logic?
+
+How is fuzzy logic related to Artificial Intelligence? Give an example of an Al 5 col
+
+Define the following membership functions 5 |co
+(1) Trapezoidal (ii) Triangular (iii) Gaussian
+
+1(©) [ What is the difference between fuzzy logic and crisp logic. Explain the utility of fuzzy 5 ‘(_m
+
+logic?
+
+2(a) | Given following two fuzzy sets ’ o
+AR)={(x1,0.2), (x2,0.3), (x3,0.5), (x4,0.6)}
+B(x)={(x1,0.8), (x2,0.6), (x3,0.3)}
+Find the union, intersection and difference, disjunctive sum of the given sets. i
+|_g(b) Calculate the support, bandwidth, scalar cardinality of the following fuzzy sets. 5 |co2
+AN = = forx e {0,1,.,10= X
+x+1
+B(x) = 1- x—izforx e {0,1,...,10}= X
+_ |
+2(c) | What is defuzzificaiion? Compute the de-fuzzified value using the centroid msthod for: |5 | €02
+
+X={(1,02),(2,0.5),(3,0.7), (4, 1), (5, 0.6)}.
+
+What arc the major real-world appl
+
+Write short note on Unsupervised Machine Learning Algorithms
+
+CO3
+
+ications of AI?
+
+Cco3
+
+3(c) | What is linear regression? Describe the steps involved for finding the slope and intercept |5 | €03
+in simple linear regression
+
+4(a) | A logistic regression model has the form given as: 5 |co4
+1
+PW) = e
+
+Find the probability of y when x=1
+4(b) | Explain how KNN works with a simple example. 5
+4(c) | Explain the mathematical foundations of PCA. Describe how eigenvalues and 5 |co4
+
+eigenvectors relate to PCA and explain the significance of the principal components.
+5(a) | Explain the architecture of the Backpropagation Neural Network. 5 |cos
+5(b) | Consider a perceptron with weights wl =03, w2 =-0.1, and bias b=0.2. If input vectoris |$ | €03
+
+[3,1], calculate output of perceptron after applying the step function activation.
+
+5| cos
+
+5(c) | Explain how batch size, learning rate, and number of epochs interact to affect model
+
+performance and training time.
+
+———————————————————————
+
+(¥ Scanned with OKEN Scanner

@@ -1,0 +1,71 @@
+Total No. of Page(s): 02.. Roll No...
+
+THIRD SEMESTER B.Tech. (EC%) . !
+END SEM. EXAMINATION, Nov.-Dec. 2025 /' /
+Course Code: ECECC305/EIECC305/ICECC305/VTECC305
+Course Title: Digital Circuits and Systems
+Time: 03:00 Hrs. ' Max. Marks: 60 {04 | Attempt any 2 parts of the following _'{
+Note: Attempt all the five questions. All questions carry equal marks. Missing data/information 4(q) | Draw the gate-level implementation of'3 X 8 decoder using basic gates and write @ | cos
+if any will be suitably assumed and mentioned in the answer.
+
+the Vetilog code for its implementation using structural modeling.
+Write a Verilog module for a 3-bit asynchronous up-counter with asynchronous
+" 4(b) | reset using behavioral modelling. Do mention the possible comments explaining (5) cO4
+
+—
+
+Question Marks | CO the logic used alongside the code for better understanding of the implementation,
+
+Ste o, | 49 | Al wits the Verog code or thesuter o w | eor |
+@ (1)d(zbta|r‘1/ tl:n’i minimized expression for a combinational ‘circuit for BCD to 2421 | 4+1_[ i _Q:'EL—S Attempt any 2 parts of the followin N
+P s . 2l Explain the working of a R-2R ladder DAC with circuit diagram and derive the .
+(i) Implement it using NOR gates ofily 5(a) (5) [4e}
+2~ (i) Write the truth able for Gray-to-BCD code - ] jL st output voltage expression for the circuit.
+1(b) Y code conversion (3+2) | cot ( (i) Draw the MOSFET-based circuit implementing the Boolean expression: {
+(i ign the corresponding circuit using 4x | multiplexers and basic logic gates. B : N iy, and explain its fancti
+Design a combinational fogic circuit that detects the presence of any of the six _l- (b) | ¥ =4+B+C using the CMOS logic circuit family, and explain its functioning. o+ | cos
+
+(ii) Explain the following terms relaled to logic families: Propagation Delay, Noise
+col Margin, Power Dissipation; and Fan-out. s |
+Implement the circuit defined by following equations: Fi = ¥(0;1,3,5) and F; =
+5(c) | %.(3,5,7) using a PLA with 3 inputs and minimum product terms. Draw the PLA | (5 COs
+table and the circuit diagram. N |-
+
+19 illegal code groups in the 84(-2)(-1) code (used for the hinary representation of )
+digits 0 to 9) and provides a logic *1' output when any illegal code is detocted.
+
+Implement the ¢ircuit using a decoder.
+
+tiempt any 2 parts of the following
+
+Solve the following expression using K=map:
+F(A,B,C,D,E)=Ym(1,3,4,7,8,9,12,15,17,19,23,24,25,28);
+
+2(a) | d(A,B,C,D,E)=YTm{(0,2,6,10,13,29,30} ; | @s5+25) | coz
+i) SOP foim |
+
+i) POS form
+
+2b) Design a combinational circuit to compare the magnitudes of two 2-bit numbers. ) coz
+Implement the designed magnitude comparator using a PROM of suitable size. .
+2e) Design a BCD Adder using 4-bit parallel adders. Explain its working with necessary o con
+
+logie diagraims.
+3 | Attempt any 2 parts of the following
+Using positive edge-triggered JK flip-flops, design 2 synchronous Mod-5 counter |
+3{a) | whose counting sequence is as follows: &3] Co3
+110 - 101 001 = 1112 011 & 110 |
+Design a 4-bit register, incorporating 4 multiplexers and 4 positive edge-triggered
+p-flops, ha g the behavior specified by the table
+
+given below:
+
+3() ) | cos |
+e
+
+Using negative edge triggered S-R flip flop, design a sequential cireuit for the State ’; ) P
+3(c) | Diagram given below: {5 €03
+
+i a
+J— — T = = ?‘,,,,
+

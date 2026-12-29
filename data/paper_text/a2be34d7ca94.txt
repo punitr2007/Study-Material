@@ -1,0 +1,80 @@
+Total no. of pages 2 Roll no.
+B.Tech. V Semester (ECE)
+
+END-SEMESTER EXAMINATION (Summer) July 2026
+
+Course Code: ECECC19 Course Title: Computer Networks
+Time: 3:00 Hours Max. Marks: 40
+
+Note: - Attempt any 2 (out of 3) parts in all the 5 questions. Missing data/ information Gif
+any), may be suitably assumed & mentioned in the answer.
+
+oxe]  owtm  |wem|co
+u Differentiate between OSI and TCP/IP model.
+
+1c Suppose we want to transmit the message 11001001 and protect it from errors
+4 2
+
+Explain the different types of network devices in computer networks.
+
+using the CRC polynomial x"3+1. Determine the codeword that should be
+transmitted. If the left-most bit of the transmitted codeword is corrupted, show
+that the error is detected by the receiver using CRC.
+
+A Go-Back-N system\with a window size of 5 is transmitting packets over a
+fink. If packet 3 is lost and the sender does not receive any acknowledgement
+for it., how many total transmissions (including retransmissions) are required if
+there are 10 frames in total. Demonstrate the scenario using a timing diagram
+showing window positions at different instants.
+
+The stations A, B, C, and D are located left to right along a horizontal line. The channel
+capacity is 50 Mbps the distance between each station is 10 m and propagation speed is
+4 % 1076 m/s. A initiates a transmission at time t1=0, while C begins a transmission at
+2=2 micro second. The size of the frame is long enough to guarantee the detection of
+collision by both the stations using CSMA/CD protocol. Find the time when A hears the
+collision and the number of bits transmitted by A before aborting.
+
+A corporate computing centre has two computers of the same capacity. The
+jobs arriving at the centre are of two types, internal jobs and external jobs.
+These jobs have Poisson arrival times with rates 18 and 15 per hour,
+respectively. The service time for a job is an exponential random variable with
+mean 3 minutes. Find the average waiting time per job when one computer is
+used exclusively for internal jobs and the other for external jobs.
+
+3a If the number of inlets and outlets are equal in multistage space division
+switching. Find the optimal ratio of the number of blocks to the number of
+inlets per block. )
+Derive the minimum number of switching elements of a non-blocking 3-stage
+space switch. How does this compare with the single stage non-blocking space
+switch supporting the same number of users.
+
+A STS switch supports 64 trunks having 234 channels. Each inlet channel is
+busy for an average of 48 minutes in 1 hour. It is desired to reduce this
+occupancy to 32 minutes in the second stage. How can this be achieved ?
+Determine the blocking probability of this switch.
+
+Consider the network in a given figure. Associated with each link is the cost in
+terms of packet delay. Using the distance vector routing, find the shortest path
+from all nodes to the destination node 2.
+
+4b A service provider is required to distribute a block of addresses 40.160.0.0/18
+amongst 64 customers requiring 128 addresses each and 200 customers
+requiring 16 addresses each. Show the address allocation.
+
+An host with [P address 192.168.100.2 within an organization connects with a
+remote server, however, the server sees the host IP address as 100.168.100.2
+How is this possible ? Explain with proper reasoning. List the possible
+scenarios when such a situation can arise.
+
+Consider the effect of using a slow start on a line with a 10 msec RTT and no
+congestion. The receiver window is 24 KB, threshold is 12 KB and the
+maximum segment size is 2 KB. How long does it take before the first full
+window can be sent? Draw the congestion window versus RTT to illustrate the
+different phases.
+
+Consider an instance of TCP’s Additive Increase Multiplicative Decrease
+(AIMD) algorithm where the window size at the start of slow start phase is 2
+MSS and the threshold at the start of first transmission is 8 MSS. Assume that
+a time out occurs during the fifth transmission. Find the congestion window
+size at the end of tenth transmission.
+

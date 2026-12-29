@@ -1,0 +1,55 @@
+Total no. of Pages: 01 Rollno. coocooviiiiiiiinnn
+B.Tech. (ECE) Semester: VI
+END-SEMESTER EXAMINATION, April-May, 2025
+Course Code- ECECC19 Course Title- Computer Networks
+
+Duration: 03 Hours Max. Marks: 40
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any). maybe suitably
+assumed & mentioned in the answer.
+
+Q. No. Question Marks
+
+Q1 [Atemptany2parofthefolowmg [T
+Differentiate between various types of Ethernet based on the transmission medium, range and
+data rate.
+Explain the TCP/IP mogdel and establish its equivalence with the OSI model.
+Describe the different modes of data transmission in terms of direction of data flow, with the
+help of suitable real-life examples.
+Attempt any 2 parts of the following
+2a Considering the following character encoding, A: 11010111; B: 10101111 FLAG: 01111110z
+ESC: 10000011, show the bit sequence transmitted (in binary) by the data link layer for the
+four-character data frame: B A FLAG ESC, if (i) bit-based protocol is followed, (ii) byte-based
+protocol is followed.
+The message signal 11010011 is to be protected from errors using CRC code with generator
+nomial g(x) = x* + x? + 1. Delermine the codeword to be transmitted.
+A Go-Back-N system with a window size of 5 is transmitting packels over a link. If packet 3 is
+lost and the sender does not receive any acknowledgement for it, how many total transmissions
+(including retransmissions) are required if there are 10 frames in total. Demoastrate the scenario
+using a timing diagram showing window positions at different instants.
+Q3 Attempt any 2 parts of the following
+3a A 48x32 time-division switch is configured in sequential read/random write mode, Determine
+the size of data memory and control memory. and the contents of the control memory if the inlet
+L5 is connected to outlet 4 and inlet 7 is connected to outlet 12,
+3b Derive the minimum number of switching elements for a non-blocking 3-stage space switch,
+How does this compare with a single stage non-blocking space switch supporting the same
+number of users?
+3¢ A STS switch supports 32 trunk lines, having 24 channels with average occupancy of 20
+minutes in 1 hour. In the second stage. it is desired to reduce the resources to half in order to
+improve the efficiency. To assess the impact of this resource reduction on the blocking
+probability Ps of the switch. compute the value of Pg with and without the resource reduction.
+m Attempt any 2 parts of the following
+4a
+
+What are the different blocks of private IP addresses? Which of these blocks is used internally
+in NSUT? How does a user with a private IP address connect to a rerhote public server?
+An ISP distributes a block of addresses 90.190.128.0/17. to the following customers:
+i) 64 customers: each needing 128 addresses.
+1i) 128 customers; each needing 64 addresses.
+Design the sub-blocks and find out the addresses available with ISP after these allocations.
+m Attempt any 2 parts of the following
+Sa Explain the working of client server architecture and the role of ICMP for queue management.
+5b Discuss the TCP header structure ajong with suitable diagrams.
+S¢ In TCP protocol, the window size for rounds 1 to 12 are given as 1,2.4.8.16,17,18.9,10.11. 1.2,
+respectively, Describe the algorithm for determining these window sizes.
+

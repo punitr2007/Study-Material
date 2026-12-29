@@ -1,0 +1,132 @@
+lg\"q\m St 1.
+
+Total number of pages: 1 ) ROL D05 ivreerieiniens
+Degree: B.Tech Semester: Summer
+
+Summer Semester Examination, July 2026
+
+Course Code: TTMTC04/ TTMTC301 Course title: Optimization Principles and Techniques
+Time: 3 hours Maximum Marks. 50
+
+Note: Missing data/ information(if any), may be suitably assumed and mentioned in the answer.
+
+Q. No. | Questions | Marks [ CO |
+Q1 | Aftempt any 2 parts of the followings ' |
+1a Solve the following LPP by the two-phase simplex method and verify your answer graphically. 5 COlL
+Max Z = Axy + 3w2
+subject to
+1432 <8
+
+2z + x2 > 10; z1, 2 > 0. R
+1 A firm manufactures two products A & B on which the. profits earned per unit are Rs. 3
+and Rs. 4 respectively. Each product is processed on two machines My and Ma. Product
+A requires one minute of processing time on M, and two minutes on M,, while B.requires
+one minute on M and one minute on M,. Machine Mj is available for not more than 7 hrs
+30 min. while machine Ms is available for 10 hrs during any working day. Formulate the
+LPP and find the number of units of products A and B to be manufactured to get maximum
+profit using graphical method.
+[ Tdentify all the basic feasible solutions for the system: 5 CO1
+Ty +hxg+x3=28
+@+ 2o+ aa =4
+1, 22, 23, 24 2 0. : |
+Q2 Atternpt any 2 parts of the followings
+| 2a Write the dual of the following LPP (Primal) 5 cO2
+Max Z = = 4z + 3x2
+subject to
+
+5 CcOo1
+
+le
+
+2y + a2 £8
+91, + 22 <10
+x1, 23 2 0.
+Find the solution of the dual problem by solving the primal. 3 | B
+2b We have to assign six jobs, I, II, 101, TV, V, VI to six workers A, B, C, D, E, and F. Find the 5 co2
+
+mimimum time taken by the workers to complete all jobs.
+
+[ oIronr v v vl
+
+5 | CO2
+
+9¢ | Solve the transportation problem using Vogel’s approximation method to find the initial
+basic feasible solution. Apply UV method to check if the obtained solution is optimal or not.
+
+M1 M2 M3 Supply
+w1 2 1 4 10
+w2 6 3 2 15
+w3 4 2 3 20
+Demand 13 18 14
+
+Q3 | Attempt any 2 parts of the followings
+
+3a. | Solve the following 2 x 4 game graphically. E 5| CO3
+PlayerB
+1 3 11 7
+PlayerA
+8 5 2 6
+
+3b | Define the two person zero sum game, payoff matrix, and value of the game. For what value of A, | 5 | CO3 |
+the game with the following payoff matrix is strictly determinable?
+
+By B: By
+Ay X 6 2
+Az -1 A =7
+As -2 4 A
+
+- o
+3¢ | Define a strategy? What do you mean by pure strategy and mixed strategy? Give examples. | 5 | CO3
+Define saddle points. Also describe the Maximin-Minimax principle with example for a two person
+Z€ro sum game.
+
+Q4 | Attempt any 2 parts of the followings ‘;
+
+4a | Solve the following mixed integer programming problem: 5[ CO1 |
+Max Z = @+
+‘subject to
+
+2x1 + bag < 16
+
+6x1 + 59 < 30
+
+z1, T2 > 0, x1is an integer. | __
+
+["4b | Solve the following linear programming problem using dual simplex method. 5] CO4 !
+
+Min Z = 1 + 229 + 323 + dzy
+subject to :
+
+)+ 2z + 223 -+ 324 > 30
+
+221 + 22 + 323 + 234 > 20
+
+Z1, X2, X3, 2q4 > 0.
+
+4c | Solve the following mixed integer programming problemn: 15 Coa
+Min Z = 4z1 + 329
+subject to
+31 + 4u <12
+42y + 222 <9
+
+Z1, Tz 2> 0,and are integers.
+QEJ Attempt any 2 parts.of the followings
+5a | Solve the non lincar programming problem by forming a bordered hessian matrix:
+
+5| COs
+Optimize Z = z? + 23 4 22
+subject to Ty + 29+ 3z =2
+bry+ 209+ x3=5
+Zi, Tg, x3 > 0
+5b | Solve the following NLPP: 5] COs
+Optimize Z = 4uf + 222 + 2% — 4y
+subject to Tty +a3 =15
+2wy — x9 + 213 =20
+£y, Ta, T 20 |
+5¢ | Solve the following NLPP using KKT conditions: 5| CO5
+Optimize Z = 221 + 323 — (23 + 23 +z3)
+subject to 1+ <1 -
+
+221+ 322 <6
+Z1, T2, T3 2 0
+

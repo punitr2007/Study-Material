@@ -1,0 +1,88 @@
+Rq
+
+2
+Roll No...... ot
+THIRD SEMBSTE B.Tech. (ECE) i | !
+THIRD SEMESTER : '9.- ]
+END SEM. EXAMINATION, Nov.-Dec. 2025 J ' .
+Course Code: ECECCS805/EIECC305/1CECC305/VTECC305 | |
+Course Title: Digital Circuits and Systems | |
+!
+Time: 03:00 Hrs. Max. Marks: 50 Q4 Altempt any 2 parts of the following + —r
+Note: Attempt all the five questions. All questions carry equal marks. Missing data/information l 4(a) Draw the gate-level implementation of 3 X 8 decoder using basic gates and write sy cor
+if any will be suitably assumed and mentioned in the answer.
+
+the Verilog code for its implementation using structural modeling.
+
+[
+Write a Verilog module for a 3-bit asynchronous up-counte
+
+\
+
+r with asynchronous
+
+== “ 4(b) | reset using behavioral modelling. Do mention the possible comments explaining | (5) coa
+o Question Marks | CO the logic used alongside the code for better understanding of the implementation. \
+7 | v - . B
+50' | 4(©) Draw the state diagram and circuit of 3-bit Johnson counter. &y. | €ot
+1 Anempt any 2 parts of the following
+
+R N Also write the Verilog code for the counter.
+() Obtzin the minimized expression for a combinational circuit for BCD 10 2421
+
+I(a) code conversion.
+
+Attempt any 2 parts of the following :
+ode o gy | <ol Explain th—gwfrking of a R2R ladder DAC with circuit diagram and derive the | 5, | cos |
+() Implement it using NOR gates only . —‘— output voltage expression for the circuit. : \ + i
+1) (:» W rite the truth table foxr Gra:\f-to_-BC.D code conversion i ; G+2) | col (i) Draw the MOSFET-based circuit implementing the Boolean e*pr?ssmn. \ “
+—L) Design the comesponding circuit using 4x1 multiplexers gndbesiclo ic gates. Y= A+B+C using the CMOS logic circuit family, and explain its functioning. G+2) | cos
+Design 2 combinational jogic circuit that detects the presence of any of the six 5(b) (ii) Explain the following terms related to logic families: Propagation Delay, Noise
+1o iliegal code groups in the 84(-2)(-1) code (used for the binary representation of ) ol P
+
+digits 0 o 9) and provides a logic “1° output when any illegal code is detected.
+ent the circuit using a decoder.
+Q2 | Auempt any 2 parts of the foliowing
+‘ Solve the following expression using K-map:
+F(A_B.C.D.EFzm(\.3,4.7.8,9,12, 15,17.19,23,24,25,28);
+| 2(2) | & A.B.C.D.E}=Ym(0.2.6.10.1 3.29.30)
+i SOP form
+i POS form
+2b) Design 2 combinational circuit to compare the magnitudes of two 2-bit numbers. © oz
+“*"’ | Implement the designed ma; itude comparator using a PROM of suitable size.
+i y | Design 2 BCD Adder using 4-bit paralle] adders, Explain its working with necessary
+: 2 logic diagrams. :
+e .
+| Q3 | Attempt any 2 parts of the following
+| | Using positive edge-triggered JK flip-flops, design a synchronous Mod-5 counter
+3(a) | whose counting sequence is as follows: (5) €03
+(110 101 > 001 > 111 011 - 110
+Design a 4-bit register, incorporating 4 multiplexers and 4 positive edge
+| D flip-flops, having the bebavior specified by the table given below:
+
+" , Circular shifi right
+3(b) .
+Hold
+
+Synchronous reset
+
+Margin, Power Dissipation, and Fan-out. _ ... =
+
+_leplement the circuit defined by following equations: Fi = ¥(0,1,3,5) and F2 = . €08
+
+5(c) | X(3,5,7) using a PLA with 3 inputs and minimum product terms. Draw the PLA (3) =
+L _| table and the circuit diagram.
+
+(2.5+2.5) | co2
+
+) Cco2
+
+-triggered
+
+Co3
+
+} Complement content
+
+{ Using negative edge triggered S-R flip flop, design a sequential circuit for the State
+3(c) | Diagram given below: Co3
+

@@ -1,0 +1,76 @@
+NETAJI SUBHAS UNIVERSITY OF TECHNOLOGY,
+EAST CAMPUS, GEETA COLONY, NEW DELH I
+
+Total no. of Pages--01 Rollno. ......oeeeeeei
+EIGTH SEMESTER — B.TECH ECAM
+MID-SEMESTER EXAMINATION, Feb 2024
+
+Course Code- EAEPE60
+Course Title- Fuzzy Logic Design
+
+Time- 1 Hour Max. Marks- 15
+
+Note: - Attempt all questions. Missing data/ information if any, maybe suitably assumed & mentioned in the
+answer.
+
+Question
+
+Differentiate between probability and possibility.
+1b  [Find fuzzy Cartesian product A X B. Given that A and B| 2
+lare fuzzy sets, where
+
+A='3+'5+'6 and B= '8+'2
+
+X X Y ¥
+
+2a  Define fuzzy logic, fuzzy set and fuzzy number. What
+characteristics of fuzzy logic makes it different from 2
+classical logic.
+
+01,2
+
+2b  |Define crossover point, fuzzy singleton, alpha cut and 1
+strong alpha cut. :
+3a {What are the various properiies of fuzzy relationsis.
+
+3b
+
+CO1,2
+
+iven following fuzzy sets: 2
+
+Ax)={(x1,0.2),(x2,0.3),{x3,0.5),(x4,0.6)}
+B(x)={(x1,0.8),(x2,0.6),(x3,0.3)}
+
+Find the union, intersection and difference, disjunctive
+
+sum of the given sets.
+
+What are fuzzy relations. With an example , give its 1.5
+usage
+
+With the help of truth table test for each of the following 1.5
+propositional logic laws, whether they are tautology or
+not.
+
+Associativity 2) de-morgan’s law 3) distributivity
+Given the following fuzzy propositions 1.5 CO 1,2
+P: X is efficient, T(P)= 0.8
+
+(Q: Y is efficient, T(Q)= 0.6
+
+Find the membership values of
+
+(a) Xand Y both are efficient.
+
+(b) X is efficient also implies Y is efficient.
+
+5a
+
+5b  [For following fuzzy sets 1.5
+= {(x1, 0.4), (x2, 0.5), (x3, 0.7)}
+Y={ (y1,0.3), (2, 0.8), (v, 0.9}
+= {(z1,0.3), (z2, 0.1}, (23, 0.6)}
+'Where R= (XxY) and S=(YxZ)
+Find R o S. (R composition S)
+

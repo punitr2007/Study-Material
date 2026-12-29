@@ -1,0 +1,64 @@
+Total ne. of Pages...01. - Roll N0, ..ovoveeven,
+
+T rd Sem.-B.Tech. END-SEMESTER EXAMINATION, NOV.-DEC.,2023 Course
+Code- EAEPC 05 Course Title- Signals and Systems
+
+Time- 3 Hours Max. Marks- 50
+
+Note: Attempt all five questions. Missing data / information if any, may be suitably assumed & mentioned in
+the answer
+
+Que Attempt any two part of Questions BELOW Marks | COs
+l-a Determine the power and Energy of the following signals: 5 CO1
+i) x()=e™* u(t)
+ii) y(ny= (D™ u(n)
+iii) z(t)=cos(t) _ —
+1-b Determine if each of the following systems is invertible. If it is, construct the inverse system. If it 5
+
+is not, find two input signals to the system that have the same output.
+
+) Co1
+YOPX(ES) i) yini=cos[x{n]]
+I Explain advantages and disadvantages of discrete time systems over continuous time systems. 5
+CO1
+-
+2-a Input-output relationship for a system is given by y[n}=x[n-2]x[n-4], determine whether the 5 CcO2
+system is memoryless, invertible and linear.
+2-b A causal LTI system is characterized by the following difference Equation: 5 CO2
+
+y[n]-(3/4) y[n-1] + (1/8) y[n-2] = 2x[n]
+Find out the impulse response.
+
+2-c Explain the properties of LTI system. : cO2
+3-a Find Fourier series of the following sequence- CO3
+
+f(ty=A Sin() -
+
+[ ¢
+nm_2rm 3m 4m Sm . _
+3-b Consider the rectangular pulse signal . CcO3
+(1 ftl < T1
+
+X% s T1}
+
+¥ind out its Fourier fransform
+3-¢c Explain initial and final value theorem. CO3
+
+4-a Consider a stable LTI system characterized by the differential equation- dzgt) +ay(t) =x(t) ,
+where a>0 ; find out impulse response of the filter h(t)
+4-b Solve the differential equation given below using Laplace transform 5 CO4
+2. :
+=+ 4% +5i=5u(t) if given initial conditionsare i(0)=1and %2 = 2
+4-¢ Determine x(t) for the following conditions: CC4
+! a)x(t) is right-sided b) x(t) is left-sided
+| . 1
+)= I TE T
+5-a Find the inverse Z transform of the following signal COs5
+X(Zy=log(1+z/a)
+5-b Find the z transform as well as ROC for the following sequence 5 COs5
+
+() (1/3)™u(-n) and (ii) (1/3)"[u(-n)-u(n-8)]
+5-¢ Explain Parseval’s relation for discrete time periodic signals.
+
+cos
+

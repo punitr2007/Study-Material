@@ -1,0 +1,58 @@
+Total No. of Pages: 1 Roll No.
+
+Degree: B.Tech. (ECE) Semester: V
+MID-SEMESTER EXAMINATION, SEPTEMBER 2026
+
+Course Code- ECECE522 "
+Duration: 1:30 Hours
+
+Course Title- Digital Image Processing
+
+Max Marks: 20
+Note: Attempt all questions in the given order only. Missing data/information (if any) may be suitably
+assumed & mentioned in the answer.
+
+-
+
+Q. . [ )
+No. Questions Marks | C
+la [ -
+
+What is meant by sampling for a digital image? If the sampling frequency
+is doubled in both horizontal and vertical direction, what would be the 2 co1 |
+| impact on the storage space for the image?
+
+_ e ]
+What would be the Nyquist rate of sampling for 5cos [2n(8x+12y)], where
+1b | xandy represent horizontal and vertical distances measured in mi llimeters
+
+2 CO1
+(mm)? What is the effect of sampling at a rate of 10 per mm in both
+horizontal and vertical directions?
+! - - ] 4
+24 | What limitations of DFT are addressed by DCT for image processing 2 | cotl
+;"_applications? ) |
+2b | What is meant by the Walsh-Hadamard transform? Draw the 4x4 matrix 2 cotl |
+used for this transform.
+
+I Compute the output of median filtering for all the components of image: i
+
+3a [R: Fz‘ ng je]iﬁ% (B’J_H g H 2 Cco2
+
+3 Determine the result of applying Prewitt and Sobel operators on the ii'rlage
+
+shown in Fig.1. 2 o2
+— 4 {
+“TA 55 section of an image has all pixel values equal to 60. Compute the 5 co2
+output of Laplacian filter (mask) for the center pixel of this section.
+1 : ]
+4 | How can one achieve sharpening of an image? Explain using suitable | 5 co2
+mathematical expressions.
+5a | State the expression for a two-dimensional Gaussian low-pass filter (in 2 co2
+‘ frequency domain). What is the role of ‘variance’ in this expression?
+5b | What is meant by Homomorphic filtering? Describe the step-by-step 2 co2
+
+procedure for performing this filtering for a given image.
+
+L J
+

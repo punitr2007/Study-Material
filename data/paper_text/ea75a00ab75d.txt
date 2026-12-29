@@ -1,0 +1,56 @@
+[ d
+Total no. of Pages: ....01....... ROWLNO. cioririrviiriirirnianinne
+Degree: B.Tech Semaster: 6™
+
+END-SEMESTER EXAMINATION, APRIL-MAY 2026
+Course Code: EAEPE6O2
+Course Tlgle: Deep Learning
+Duration: 03 Hours Max. Marks: 50
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe suitably
+
+acsumed & mentioned in the answer.,
+
+Question Marks | co
+Q1 | Attemptany 2 parts of the following !
+1a [ Describe the architecture of a feedforward neural network. How does it differ from | 5 5 co1 |
+o recurrent networks? 1l -
+ib Explain the working of a single-layer ANN. What are its limitations? 5 LCOl ‘
+1c Discuss the case study of MNIST hand written digit recognition using Multilayer 5 con !
+Perceptron. -
+- (_1 2 | Attempt any 2 parts of the following |
+g What is regularization in deep learning? Explain dropout and dropconnect 5 o2
+L methods. b
+i 2b | Explain the working of Adam optimization algorithm. 5 Co?
+{ S
+
+| Consider a single neuron with mini-batch size m=3, perform batch normalization for |5
+o 2c the input vector {3, 5, 7). Assume suitable values of Scaling, Shifting and Stability | <
+| factors
+j BRI
+Q3 | Attempt any 2 parts of the following L
+
+33 | Explain the operations of convolution and pooling in CNNs with suitable examples. 5 Fea
+3b | Describe the architecture and key features of LeNet and AlexNet. 5 RREE]
+3c Liiscuss about the CNN model using 3*3 convolution filters with a suitable example _li l U“
+. Q4 | Attemptany 2 parts of the following | .
+- 42 Explain the need and architecture with working of Long Short-Term Memory s ] cos
+(LSTM) networks. -
+Consider a 4 input and 4 output Recurrent Neural Network (RNN) architecture, give |5
+the mathematical relations at each stage for
+i) Forward propagation
+| 4b . : C04
+i) Error Function
+iii) Weight updates using backpropagation through time (Chain of
+i | derivatives) - [
+i 4c Discuss the architecture and working of Gated Recurrent unit. How does it reduces | 5 oo
+
+- the complexity of traditional RNNs
+. Q5 | Attemptany 2 parts of the following
+
+. 5a | Compare deep learning frameworks: TensorFlow, Keras, and PyTorch. 5 s
+l 5b | Discuss the application of “Object detection in images” using Deep Learning 5 o L
+
+5¢ Brief about the task of “Speech Recognition” with appropriate deep learning tools
+
+(¥ Scanned with OKEN Scanner

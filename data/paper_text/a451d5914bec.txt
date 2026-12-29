@@ -1,0 +1,47 @@
+9y S -3
+
+Total no. of pages 1 Roll no.
+B.Tech. V Semester (ECE)
+
+MID-SEMESTER EXAMINATION (Summer) June 2026
+
+Course Code: ECECC19 Course Title: Computer Networks
+Time: 1:30 Hours Max. Marks: 15
+
+Note: Attempt all questions. Missing data/information (if any), may be suitably assumed and mentioned
+in the answer.
+
+(a) Design the connection of two LANSs using suitable network devices. | 2+ Co1
+Also indicate which OSI layer each device operates.
+(b) What is connection-oriented and connection less service?
+
+(a) Compare the network topologies in terms of required links and ports. CO1
+Compute the number of links for N nodes.
+(b) Draw the Ethernet frame format.
+
+(a) Stop and wait ARQ protocol is followed between station A and B. The [6/0]
+propagation delay is 10ms and frame delay is Sms. If the probability of co2
+error increases from 0.1 to 0.2. What is the percentage change in the
+link utilization ?
+
+(b) Compare sliding window techniques.
+
+Cc0o2
+
+(a) What would be the minimum frame length for CSMA/CD protocol if
+
+maximum propagation delay is 10ms for a 1 Mbps shared channel?
+Justify your answer.
+
+(b) Compare pure and slotted ALOHA.
+
+2+ co2
+
+@ Letg(®=x+1 and g,() = x +x +1. Consider the
+information bit 111011. Find the CRC code for g(x) =g g, ().
+(b) The following character encoding is used in a data link protocol:
+A: 01000111; B: 11100011; FLAG: 01111110; ESC: 11100000
+Show the bit sequence transmitted (in binary) for the four-character
+
+data frame: A B ESC FLAG, if bit-based protocol is followed at the
+transmitting station.

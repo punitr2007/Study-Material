@@ -1,0 +1,45 @@
+L
+
+Totalno. of p
+
+ages;
+BOS: s Roll no.
+Degree: B.Tech (FCAM) Semestar: IV
+END-SEMESTER EXAMINATION, APRIL-MAY 2026
+Course Code: EAEPC 401
+) Course Title: Microprocessor & Computer Architecture
+Duration: 03 Hours Max. Marks: 50
+
+Note:
+
+= Attempt all questions in the given order only. Missing data/information (if any), maybe suitably
+
+assumed & mentioned in the answer.
+
+— e _
+i_._Q',No' jQuestion
+
+L Q1 | Attenﬁ;t'anyz parts of t;m follo;m'ng
+| la B L;EA);plain hardware interrupt handling in 8086.
+| 1b Explain any 3 pseudo instructions/assembler directives with example.
+[ 1c Write 8086 Assembly Language Programs for:
+(a) Fibonacci series (b) Factorial of 07 H
+Q2 | Attempt any 2 parts of the following
+2a Draw and ;xplain block diagram of 8255 PPI
+2b Explain BSR mode control word format and find bit pattern to reset bit-3.
+2 Explain control word format for I/0 mode of 8255 and find the control word bit 5 2
+L pattern to program 8255 in mode-2.
+Q3 | Attempt any 2 parts of the following .
+3a Explain how the hardware control unit works? 5 3 |
+3b _LEprain two pass assembler with block diagram. 5 3
+_3c Explain the register organisation and their selection in CPU. 5 3
+Q4 | Attempt any 2 parts of the following
+4a Explain the importance of pipelining and how an instruction is pipelined. 5 4
+4b Explain how the primary instruction is controlled by microprogrammed control. 5 3
+4c Compare advantages and limitations of RISC & CISC architectures. 5 6_'
+Q5 | Attempt any 2 parts of the following '
+5a Give a brief account on memory hierarchy. 5 5
+S5b | Write notes on Virtual memory * 5 ﬂ
+5¢ Write a note on cache memory. 5 5 |
+
+(¥ Scanned with OKEN Scanner

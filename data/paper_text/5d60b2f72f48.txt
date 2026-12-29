@@ -1,0 +1,48 @@
+Total no. of Pages: 1 Rollno. covvvviiiiiiiiiiiiiinn
+Degree: B.Tech. (ECAM) Semester: 3rd — Course work
+MID-SEMESTER EXAMINATION, September, 2024
+
+Course Title: Probability Theory and Random Process
+Course Code: EAEPC303 / EAEPC06
+Duration: 1:30 Hours Max. Marks: 20 (EAEPC303) / 25(EAEPCO06)
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe
+suitably assumed & mentioned in the answer. All questions carry equal marks.
+
+Q. Question Marks CcO
+No.
+la l Describe random variable, the cumulative distribution function (CDF) | 2/2.5 | COl
+
+and the probability density function (pdf). Discuss the relation between
+the CDF and the pdf.
+1b | Let Y be a continuous random variable with the probability density | 2/2.5 Cco2
+function (pdf) given as f(y)=Exp(-|y|) '
+Find out (i) P(-1<Y<1) (ii) Variance(Y)
+2a | Consider two discrete random variables X and Y with the following 2/2.5 CO2
+joint probability distribution:
+P(X,Y)| Y=0 Y=1 Y=2
+X=0 0.1 0.2 0.1
+X=1 0.1 0.1 0.1
+X=2 0.1 0.1 0.1
+® Find marginal distributions of X and Y
+(i)  Find EXY
+The pdf of a random variable X is given by fy (x) = 1 for
+0 < x <1, and zero elsewhere. Calculate its variance.
+
+2b
+
+2/2.5
+
+3a | Find characteristic function of Poisson distribution 2/2.5 CcO3
+3b | Describe Gaussian distribution. Derive its mean. 2/25
+
+Let Z=X+Y, where X and Y are independent random variables, find out |2/2.5 cO2
+the PDF of Z in terms of PDFs of X and Y.
+
+Explain conditional distribution and conditional expectation. 2/25 | CO2
+Sa | Let Y =aX+b, X and Y are random variables, a and b are the constants. |2/2.5 cO2
+
+Derive the PDF of Y in terms of the PDF of X.
+
+Two random variables- X and Y are independent. Prove that they are |2/2.5 | CO3
+uncorrelated.

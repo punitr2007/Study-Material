@@ -1,0 +1,80 @@
+]
+
+Total No. of Pages: 02 ROILNO: ceiiiniiiieiieieeaaeeas
+
+NETAJI SUBHAS UNIVERSITY OF TECHNOLOGY
+SECOND SEMESTER - B.TECH.
+END-SEMESTER THEORY EXAMINATION, JULY 2026
+
+Course Code: ECECC08/ ECECC305/ ICECC305/ VTECC305/ ECECC08
+Course Title: Digital Logic Systems
+
+Time: 3:00 Hours Max. Marks: 50
+
+Note: Attempt all questions. Missing data/information (if any), may be suitably assumed & mentioned in the
+answer.
+
+Q |
+No.
+
+* Marks I-CO
+
+(i) Perform the following using 2's complement arithmetic:
+la : 101101110, — 110011011, 5 CO1
+
+(ii) Simplify using Boolean algebra: F = (4 + BYA+ YA +B+C")
+
+Quostihn
+
+Q1 | Attempt any 2 parts of the following
+
+(i) Minimize F(4, B, C, D) = Zm(0,2,5,7,8,10,13,15) + d(1,9) using K-map. I
+
+1b (ii) Implement the minimized expression in using NAND and NOR logic gates. 5 Co1
+
+(i) Represent —91 in 8-bit Sign-Magnitude, 1's Complement, and 2's Complement 1 —],
+
+1c | forms. . 5 col
+(i) Add (+53) and (-91) using 3-bit 2's complement arithmetic and determine
+
+whether overflow occurs.
+[ Q2 _]_Attempt any 2 patts of the following
+Implement F(4,B,C) = *m(1,2,5,7) using a 3-to-8 decoder and an 8:1
+2a | Multiplexer. .
+
+5 co2
+
+% Design a 4-bit Magnitude Comparator and derive expressions for A>B, A=B and T 5 1 co2
+
+A<B.
+(i) A decimal-to-BCD encoder receives D8 = 1. Find the BCD output.
+(ii) For the input sequence D2, D4, D6, D9, determine the corresponding BCD
+2c 5 co2
+outputs. l
+Q3 I Attempt any 2 parts of the foﬂowing -l | |
+3a Design a JK Flip-Flop using a D Flip-Flop by deriving the required input equation 5 CO3
+|‘ } using a Kamaugh map, and draw the corresponding logic circuit. |
+3b Explain the Master-Slave JK Flip-Flop and discuss how it eliminates race-around. 5 O3
+Design a synchronous counter that follows the sequence 0 — 1 — 3 —7— Ousing T
+3¢ D flip-flops. Derive the input equations using Kamaugh maps and implement the 5 co3
+circuit. . :
+Q4 | Attempt any 2 parts of the following ' 1 —I
+4a Write a Verilog HDL code to implement a 1-to-8 demultiplexer using 5 o4
+| behavioural modelling. Explain its functionality. |
+b Write a Verilog HDL code to implement a 4-bit magnitude. comparator and 5 J Cco4
+
+| explain its functionality.
+
+Write a Verilog HDL code to implement a 4-bit ripple carry adder using
+
+4c structural modeling. Explain its operation. 5 CO4
+Q5 | Attempt any 2 parts of the following 4
+Discuss the performance parameters of a digital logic family, including fan-in, fan- 1
+Sa out, propagation delay, noise margin, power dissipation. 5 COs
+Explain the operation and characteristics of the TTL logic family. Discuss its
+5b | advantages and limitations. 5 COs5
+| -
+5c Explain the working principle of a Successive Approximation Register (SAR) ADC 5 o5
+
+| with the help of a block diagram.
+

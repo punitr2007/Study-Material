@@ -1,0 +1,109 @@
+Total no. of Pages — 1 Roll no.
+B.TECH 4th Semester
+
+END-SEMESTER (SUMMER) EXAMINATION, JULY, 2026
+
+Course Title - COMMUNICATION ENGINEERING
+
+Course Code — EAEPC405
+
+Time-- 3:00 Hours Max. Marks- 50
+
+Note: — Attempt all questions in given order only. Missing data/ information (if any), maybe suitably assumed &
+mentioned in the answer,
+
+Q.No. Question Marks co
+QL Attempt any 2 parts of the following
+—
+@) Explain the various types of communication channels used in communication systems.
+
+{ Explain the need for modulation in long distance communication system.
+
+{ With a ncat block diagram, explain the fundamental components of a communication
+
+(b system. Explain the role of the clectromagnetic spectrum in selecting an appropriate
+{ channel.
+| -
+| .
+| 1) State and prove any three properties of the Hilbert transform. Using the Hilbert transform,
+
+derive the pre-envelope of the real signal.
+
+.|
+2, Attempt any 2 parts of the following
+2a) Explain the generation of AM waves using the square-law modulator. Derive the 5 co2
+expression for the modulated output.
+| rExplain the frequency discrimination method for SSB generation with a neat block
+diagram. A message signal band-limited to 3 kHz is transmitted using SSB-SC with
+2(b carrier frequency 1 MHz. Determine: )
+(®) (a) the transmission bandwidth required. 5 o
+
+(b) the frequency range of the USB and LSB signals.
+(c) the saving in bandwidth compared to DSB-SC.
+
+A N
+. Describe the COSTAS loop method for coherent detection of DSB-SC signals. Draw its
+2(c) . 5 CcOo2
+block diagram.
+
+Q3. Attempt any 2 parts of the following
+Derive the expression for a single-tone FM wave and show that its spectrum consists of an
+
+3(a) . . . . 5 CO3
+infinite number of sidebands using Bessel functions.
+
+o
+1 Explain the indirect method (Armstrong method) of generating a Wide Band FM signal
+from a Narrow Band FM signal with a neat block diagram. An FM signal has a frequency
+3(b) deviation of 50 kHz and a modulating frequency of 10 kHz. Calculate: 5 Co3
+(a) the modulation index.
+(b) the transmission bandwidth using Carson’s rule.
+
+(c) whether the signal is NBFM or WBFM. Justify.
+3(¢) Explain the working of a slope detector for FM demodulation and discuss its limitations
+
+l compared to a PLL-based demodulator. 5
+
+[
+
+Q4. J Attempt any 2 parts of the following
+
+| S—
+
+4(a) Define the noise figure of a communication system and explain how the noise figure of a
+cascaded communication system is determined.
+
+4(b) Derive the expression for the output Signal-to-Noise Ratio (SNR) of an envelope detector
+operating under high carrier-to-noise ratio conditions.
+
+G Scanned with OKEN Scanner
+Q.No.
+
+i ——
+
+Question | Marks | €O
+Explain the need for pre-emphasis and de-emphasis in FM broadeasting systems. Draw the |
+a(¢) frequency response of practical pre-emphasis and de-emphasis networks and derive the | 5 €O
+improvement in SNR achieved.
+Attempt any 2 parts of the following vL
+State and prove the sampling theorem for low-pass signals. A signal x(t) has a bandwidth |
+S(a) of 5 kHz. Determine the Nyquist rate. If the signal is sampled at 8 kHz, explain the | 5 | €O
+aliasing effect that occurs and how it can be avoided.
+N —
+
+———— - - S s e -
+
+—— y . 4
+
+S(b) With a neat block diagram, explain the process of generating a Pulse Code Modulated < COS
+) (PCM) signal. . | COS
+
+Compare Unipolar, Polar, and Bipolar line encoding formats with respect to their
+5(0) waveforms, power spectral density, and DC component. Which format is most suitable for 5 { COs
+long-distancc digital transmission and why?
+
+o SR
+
+LY
+
+G Scanned with OKEN Scanner

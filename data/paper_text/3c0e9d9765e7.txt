@@ -1,0 +1,50 @@
+                                                                                                Page lot 2
+
+Total no. of Pages: 0t
+                                                                           Roll no
+                               Degree: B-Tech, Semester: 2~ (Backlog)
+                         END-SEMESTER EXAMINATION, APRIL-MAY, 2024
+
+                                   Course Title: Digital Circuits & Systems
+                                          Course Code: INECCOI
+Duration: 03 Hours
+                                                                            Max. Marks: 40
+Note: Attempt all questions in the given order only. Missing data/information (if any), maybe
+           -
+
+
+suitably assumed & mentioned in the answer.
+
+
+ Q. No. Question                                                                       Marks       CO
+  QI    Attempt any 2 parts of the following
+      Ia         Express F = xy + xz in a product of maxterms form                          4     COl
+      lb         Minimize the following expression using K-Map and realize with             4     COl
+                 NOR gates only.
+                        F(A,B,C,D) =Z(l,2,3,lo,1 1,13,14,15) + d(0,l2)
+   Ic           Represent -15 in signed binary form, l’s complement and 2’s                4      COl
+                complement form. Use 8-bit representation
+
+  Q2             Attempt any 2 parts of the following
+  2a             Derive the logic expression for a 2-bit magnitude comparator              4     C02
+  2b             With a neat design procedure, explain the implementation of 4x1           4     CO2
+                 multiplexer with gate level diagram
+ 2c              Write a VHDL code for ftill adder in behavioural style modelling          4     CO2
+ Q3             Attempt any 2 parts of the following
+ 3a             Explain the following parameters                                        4        C03
+                (i) Fan out (ii) Propagation delay (iii) Noise margin (iv) Figure of
+                Merit.
+  3b            Draw the circuit diagram for a 2-input NAND gate in (i) HL logic        4       C03
+                family (ii) CMOS logic family
+ 3e             Implement F=AB + CD using CMOS logic family                            4        CO3
+ Q4            Attempt any 2 parts of the following
+ 4a            Derive the charateristic equation for a JK flip-flop                    4        C04
+ 4b            Differentiate between synchronous and asynchronous counters             4        C04
+ 4c            Draw logic diagram and Explain the operation of various shift           4        CO4
+               registers viz, 5150, SIPO, PIPO
+Q5             Attempt any 2 parts of the following
+ 5a            Design a 110 Mealy sequence detector using D flip-flops                 4        CO5
+ 5b            Differenliate between f’PGAs and CPLDs                                  4        CO5
+
+ Sc            Write shote note on testing and testability ofdigital logic circuits    4        CO5
+

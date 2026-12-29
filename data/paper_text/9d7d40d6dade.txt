@@ -1,0 +1,137 @@
+Total number of pages: 2 Roll no.:...cceevvveriernnnnns
+
+Fourth Semester, B.Tech Course work’
+END SEMESTER EXAMINATION, April, 2026
+
+Course code: CAMTC13/COMTC13
+Course title: Probability and Stochastic Processes
+
+Time: 3 hours . Maximum Marks. 50
+
+Note: Attempt all questions in given order only. Missing data/information (if any), may-be suitably
+assumed and mentioned in the answer.
+
+Q. No. | Questions L Marks CO_|
+1 |-Attempt any 2 parts of the followings: ‘l'_
+A discret_:e random variable X has the following probability distribution: . i 5 COLl |
+K o X Jo[i[z]3
+P(X) | k| 2k 2% [ &
+1. Determine k.
+2. Compute E[X], Var(X) and standard deviation. I_ - |
+1b A continuous random variable X has the probability density function: 5 COTI
+k(l-2?), -1<z<1
+flay = { H2 =) .
+0, otherwise
+1. Determine the value of k.
+2. Calculate the first four central moments.
+3. Find the coe&]cient ‘of kurtosis. )
+4. Comment on the nature of the distribution. . -
+r 1lc The first four raw moments of a distribution about the origin are given as: 5 COI_|
+
+mMm=2 pp=10, ph=40, uj=200
+
+1. Obtain the central moments us, j13, and py.
+2. Verify that pys = — (1h)2.
+
+Q2 Attempt any 2 parts of the followings: )
+2a The following data shows the number of defective items obsesved in samples of size 4 drawn. 4’ CO2
+
+from a production process:
+
+Number of defectives (z) [ 4]
+Frequency (f) 32|48 | 24
+Fit a binomial distribution to the data and find the expected frequencies.
+_,I—
+
+2b A continuous random variable X follows a Beta distribution with parameters o > 0 and 5 CO2
+B > 0, having probability density function: ’
+
+>l fa) - { TR =2, 0<acd
+1o, " otherwise
+
+where B(a, ﬁ) is the Beta function.
+1. Derive the mean and variance of the Beta distribution.
+[ | 2. Find the mean and variance when o = 3 and 8 = 2. . [
+2c A random variable X has mean p = 50 and variance o = 25. ‘Using Markov’s and Tcheby- 5 CO2
+
+chefl’s inequalities, find (i) an upper bound for P(X > 80) and (ii) a lower bound for
+[ | PA0<X<60).
+
+e e
+
+Question
+
+Q3 | Attempt any 2 parts of the followings:
+3a Find the moment generating function of the-Gamma distribution. Hence, obtain the first
+three cumulants.
+
+3b State the Central Limit Theorem.
+Let {X;} be a sequence of independent and identically distributed random variables with
+mean 3 and variance 3. Let
+
+Sn=X1+Xo+ --+X,, wheren=120.
+
+Estimate P(340 < S, < 370) using the Central Limit Theorem.
+| Given that P(Z < 1.29) = 0.9015, P(Z < 2)'= 09772, and P(Z > 2.58) = 0.0049.
+3c | Fit an exponential curve of the form Y =. ab® to the following data:
+
+8
+[£]10] 12| 1825|3647 ]66]9.1]
+Q4 | Attempt any 2 parts of the followings:
+45 | Let p denoté the probability that a coin'Shows a head on a singie toss. We.wish to.test the
+hypothesis :
+
+004
+
+. - 3
+-~ Ho:p'=% against Hl:p=z.
+
+| The coin is tossed 5 times, and Hp is rejected if more than 3 heads are obtained. Find the
+| ‘probability of a Type I error and the power of the test. .
+
+4b Two researchers adopted different sampling techniques while investigating the same group
+of students to determine the number of students falling into different intelligence levels. The
+results are as follows:
+
+[ Researcher | Below Average | Average | Above Average | Genius | Total
+44 10 200
+
+Y 40 25
+* Total ’ 126 | 93 69
+
+Test whether the sampling techniques adopted by the two researchers differ significantly.
+Given that x3 g5 9 = 5.991, X5 05,3 = 7-815.
+An insurance agent has claimed that the average age of policyholders who insure through
+him is less than the average for all agents, which is 30,5 years.
+
+A random sample of 100 policybolders who have insurég through him gave the following age
+distribution:
+
+5 | CO4
+
+Ao cot
+
+| Age (last birthday) | Number of persons |
+16-20
+21-25
+26-30
+
+31-35
+36-40
+
+Calculate the arithmetic mean and standard deviation of the above distribution, and use
+these values to test the agent’s claim at the 5% level of significance. You are given that
+
+Z(1.645) = 0.95
+Q5 | Attempt any 2 parts of the followings:
+
+5a Define point and interval estimation. Let #1, @2, . . ., » be a random sample. Assume that the CO5
+#;’s are independent Bernoulli random variables of the students picking a course of Statistics
+with unknown parameter p. Find the maximum likelihood estimator of p, the proportion of
+students who select the Statistics subject.
+5b | The average number of articles produced per day by two machines are 200 and 250, with CO5
+standard deviations 20 and 25, respectively, based on records of 25 days of production.
+Can the two machines be regarded as equally efficient at the 1% level of significance? The
+tabulated value of the t-statistics are ggg5 48 = 2.68,%0.01,48 = 2.58. i
+5¢c Derive the relationship between the t-distribution and the F-distribution. CO5
+

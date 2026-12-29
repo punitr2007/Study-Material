@@ -1,0 +1,65 @@
+Total No. of Page(s): 01.. Roll No..oo.ovvnennnnn.
+3" SEMESTER B.Tech. (ECE/ICE)
+
+MID SEM. EXAMINATION, Sep.-2025
+
+Course Code: ECECCOS\EIECCO08\ICECC08 (Backlog/Old Scheme)
+Course Title: Digital Circuits and Systems
+
+Time: 01:30 Hrs. Max. Marks: 15
+
+All questions carry equal marks. Missing
+
+Note: Attempt all questions.
+bly assumed and mentioned 1n the
+
+data/information if any must be suita
+answer.
+
+Q. .
+No. Question Marks | CO
+
+() If (10W1Z)2X(15)10= (YO1011001)2 then find the value of
+W,Y and Z.
+I | (b) Solve the following function using K-map and provide | 1.5+1.5
+the answer in POS form.
+F=%m (0,134,689 10 +d (57 12 13, 14, 15).
+(a) Write the complete table to simplify the function
+F(w.x,y,2) = (0,1,2,8,10,11,14,15) using the tabulation
+2 method/Quine-Mc-Cluskey Method. 1.5+1.5
+(b) Draw its prime implicant chart and give the simplified
+expression of F.
+—r(a) Write the truth table for -all the outputs of a| B |
+combinational circuit that generates 1's complement of
+BCD code.
+(b) In the circuit given below, find the expression for X
+
+CO1
+
+COl
+
+1.5+1.5 | CO2
+
+A i
+|_(a) Give the simplified expressions for all the possible
+
+outputs related to a circuit that performs the addition
+cum subtraction function given by the following
+expression:
+
+: Ll 15415 | co2
+Where x, y, and z are three single bit inputs. T
+(b) Design the following function using a complemented
+3X8 decoder and basic gates. Realize it using minimum
+hardware. ‘
+= ¥(0,1,45,6)
+Convert a negative edge triggered D flip-flop into negative
+edge triggered JK flip-flop. #
+5 |(a) Write the required table for the conversion.
+() Find the required expressions and draw the
+
+complete circuit.
+-------------------- D G g
+
+1.5+t.5 | CO3
+

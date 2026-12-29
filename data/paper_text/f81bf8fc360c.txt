@@ -1,0 +1,63 @@
+Total no. of Pages 02 Rollno. ...
+11" SEMESTER B. Tech. (EE)
+MID-SEMESTER EXAMINATION, FEBRUARY- 2026
+
+Course Code: EEEEC03 Course Title: Signal and
+System A
+
+Time: 1.5 Hours Max.
+Marks: 25
+
+Note: - Attempt all questions. Missing data/ information if any, maybe suitably assumed & mentioned in
+the answer.
+
+Q No Question Marks | CO
+A . .|
+la. | Determine the values of power and energy for the following 2 Col1
+signal:
+x(t)=cos(2t)
+Lb. | A discrete-time signal x[n] is shown as follows. 3 Co1
+2 3 4 5 n
+_ 1k
+Sketch and label carefully each of the following signals:
+(i) x[n~4] (ii) x[3n+1] (iii) x[n-2]5[n~2]
+2.a. | Find the fundamental time period of the signal 2 Co1
+
+y(t) = 10 cos (12t +§) —~ 3sin (St - g)
+
+2b. | Check whether the following system is LTI or not. 3 COl1
+
+yU)={O’ (<0
+
+x(¢)+x(r=2), 120
+
+3.a. | An LTI system has impulse response h(t)=e™. What should be | 2 Co1
+
+the output of the system if it is subjected to an input of a delayed
+unit step signal u(r-3)?
+
+3.b. | Evaluate the convolution integral for a system with input x(#) and 3 —'_COE—i
+impulse response h(), respectively, as shown below.
+
+() 4]
+
+'ll;l J:Z]_
+13 ¢
+
+o 1 2 3 ¢ 1 2
+
+Page 1 0of 2
+
+—r
+
+4.a. | Determine the Laplace Transform of the following signal Cco2
+x(t)=6(z) —%e“u(t)+%ez'u (r)- Show the ROC
+4.b. | Evaluate the Laplace Transform of the following signal CO2
+70~ Jut)
+5.a. | Find even and odd component of x(t) = e 1 C01
+5.b. | Evaluate the bilateral Laplace Transform of the following signal
+CO2
+
+f(t)=e"sinwt
+
+Page20f2

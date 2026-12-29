@@ -1,0 +1,92 @@
+2
+
+Total no. of Pages : 02 Date: 21.09.2023 Rolt No.
+
+V SEMESTER B.Tech (ECE)
+MID-SEMESTER EXAMINATION September 2022
+
+Course Code : ECECC14 Course Title : Digital Communication
+Time: 1:30 Hrs Max Marks: 30
+Note: - Attempt all questions in the given order only. Missing data/information (if’
+any).maybe suitably assumed & mentioned in the answer. Marks obtained out of 30
+shall be divided by 2 to obtain marks out of 15.
+
+. Question Marks | CO
+No.
+la | Following figure displays the waveforms of four signals 5 |col
+51(), ,(t), s3(t) and s.(1). Using Gram-Schmidt
+
+orthogonalizatior: procedure find an orthonormal basis for
+this set of signals.
+
+nl) 5200 330 $a(0 |
+or ' o zr ¢ or 7' 0 T’
+3 3 E]
+
+1b | Consider the signal s(t) shown in figure, is applied to a 1 Co1
+matched filter. Calculate the peak value of the output.
+
+s{t)
+2
+
+2a | Following figure shows a pair of signals s;(t) and s,(t) that i 5 |co1
+are orthogonal to each other over the observation interval
+, 0<t<3T.
+
+PR
+
+1}
+
+|
+
+|
+
+OL_\T 2 ar !
+-1
+
+The received signal is defined by
+
+Page 1 0f2
+x(t) =s5,(t)+ n(t), 0<t<3T, i=12
+
+Where n(t) is AWGN cf zero mean and power spectral
+density Ny/2. Calculate the average probability of symbol
+error incurred by an optimum receiver for E/N, =4, where,
+E is the signal energy. Both signals are equiprobable.
+
+2b | Compare coherent binary ASK, FSK and PSK w.r.t the col
+probability of error and bandwidth. Also draw the
+constellation diagram for the schemes.
+
+3a | BExplain QPSK is details with constellation diagram. Drive co2
+the expression for calculation of probability of error
+3b | With proper block diagram explain a method to
+demodulate a Binary frequency modulated wave.
+
+[coz|
+
+4a | Apply Shannon-fano procedure to calculate the code word | 5 |CO3
+and efficiency of the following message ensembles
+m1=0.4, m2=0.2, m3=0.12, m4=0.08, m5=0.08, m6=0.08,
+m7=0.04
+
+4b | An event has six possible outcomes with the probabilities | 1 co3
+
+pl=1/2, p2=1/4, p3=1/8, p4=1/16, p5=1/32 and
+p6=1/32. Find the Entropy of the system
+
+) L -
+Sa | Two Binary Symmetric Channels are connected in cascade: 5 |cos3
+
+) 08 » 07
+A b
+X2 S g— 22
+
+08 Y2 6.7
+
+Find P(z,) and P(z,) ifP(x,)=0.6 and P(x,)=0.4
+
+1 co3
+’ 5b | What is Differential encoding?
+
+Page 2 of 2

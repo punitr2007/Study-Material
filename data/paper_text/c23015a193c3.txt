@@ -1,0 +1,93 @@
+) . 4 Boll Now.. ...... e [The number of packets transmitied successfully in a communica- | 5 | CO1
+lotal No. of pages: tion network during a fixed interval is represented by a random
+Summer Semester, B.Tech. Course work varigble X. The first four moments about the origin are given as
+End-Semester Examination, June 2026 ’
+Course Title: Probability and Stochastic Processes m=4 =20, =112 Hy = 676,
+Course Code: CAMTC13/COMTC13 Determine the variance of X s the third and fourth moments
+) M&x. Matks: 50 about the mean, and the coefficient, of knurtosis. Comment on
+Time: 3 Hours o P 3 istribiti
+Note: - Missing data/ information (it any), maybe suitably assumed & mentioned 1u the T the nature of the distribution. l |
+ANSWer. e o5 2¢ | A network administrator recorded the nunber of packet Josses | 5 | CO2 |
+Q WMo [ Atiempt any two parts from each question Marks | CO | occurring per minute in a communication channel during 200
+Q1 : ] observation periods. The data obtained are as follows:
+- & " P i . e abemsa A 01
+la | A cybersecurity firm employs bhiree intrusion detection gysl omm T e e e
+81, Sy, and S3 to monitor network traffic. System S; analyzes Number of packet losses (=) { 0 ]‘J 2 % 3 4J 5
+30% of the incoming packets, S, analyzes 45%, and Sy analyzes " Frequency (f) 30 5260 |34 , 186
+the remaining packets. The Pmb“bm:']iﬁs_th“ thegeogy :’8]:5 m(; Fit a Poisson distribution to the above data and obtain the ex-
+correctly Hag a legitimate packet as malicious are 0.02, 0.03, an | pected frequencies. o |
+| 0.05, respectively. A packet selected &l ram‘ior.u is found fo havo 2 | The arrival time X, (in minutes) of & mairdenance engineer at 5 | & CO2
+been incorrectly flagged as malicious. Determine: communication hub is assumed to be uniformly distributed over .
+(i} The probability that the packet was analyzed by system Sy, the interval {10, 30]. Determine: )
+(i1} The probability that the packet was analyzed either by sys- () The probability density function of X
+[ |[fem Sior S, : T T g T (i1) The probability that, the engineer arrives between 15 and 25
+18 A smart grid controller records the mumber of powe nat ! minmtes,
+aceurting in a transmission lioa dveing a ona-hour interval. The | i : (ii1) The mean arrival time,
+random variable X denoting the number of fhictuations has the L (iv) The variance of the arrival fime.
+following probability distribution: i 2| A cloud computing service provider observes that the response | 5 | CO2
+T T T TR T 8T 1 time X (in milliseconds) of a server is a non-negative random
+[ _ X ] 0 [ 1,- l s 1’)"";}:0 o !G = | | variable with mean regponse time equal to 120 ms.
+| P& =3j 010 2.15,6.20 |2.35 |C.2C S ) | | Using Markov's inequality, obtain an npper bound for the proba-
+The cost incurred (in dollacs} due to 2 fluctuations 1s given by bility that the responge time exceeds 300 ma. Further, determine
+. an upper hound for the probability that the response time ex-
+C(X) = X" 42X +5. [ | coeds 480 ms. g
+Determine the expected uymber of fuctuations, the vatiance of : D - .
+the nmmber of Aluctnations, and the expected cost incurred during S | The random variable X has p.m.f. . 5 [Co3 |
+a one-hour interval, - R J e
+- e - = K 0 T=0,1,2,...,
+f@)=4 =
+0, elsewhere,
+(f) Pind its m.g., (i) Using part (i), find the m.gf of ¥ =
+. l2x -1 o
+
+Page 2
+= ; ety . 4 A call center recei & : =7 -
+{8 [ (i) State Central Limit Theorem. (i) A die i thron 600 times. [~ 5 CO3 4 Duﬁ'n;1"*€;I}tf§$;'resv‘fuiﬂmer ﬁomv'&m's throughout the week. | 6 [ CO4
+Using the Central Limit Theorem, find the approximate proba- i . ::)otr;plajntq el’a]"h : iﬁm{:?te; mc““’iefi :l tohal. of 134
+bility that the number of sixes obtained lies between 80 and 120, Sunday, Monday, Tuesd a.y‘ Wednes d:y C,?,:‘;ﬁ: S ;sggmd 03
+3 Ly, f LYy y, rriday, an
+Given P(0 £ Z < 2.19) = 0.4857. oy Saturday were 18, 24, 15, 21, 17, 20, and 19, respectively.
+3¢ | Fit the regression line of ¥ on X for the following data using the 5 co3 i ; ' Lo n R TELT
+g o e oo Wy 4 Examine whether the complaints are uniformly distributed across
+met; o east squares and estimate the blood pressure when the days of the week using the Chi-square goodness-of-fit test at
+| the age is 45 years: i : the 5% Tevel of significance. Givenidgos = 12.5% and X200 =
+Age (X) 56 | 42 72} 3@] 63 I» | Fas 14.067. I |
+"Blood Pressure (Y) ' 147 | 126 | 160 | 118 | 7497128 — == —
+| ) - 3| 58| Two brauds of LED bulbs, Brand A and Brand B, were tested | 5 | GOb |
+— 1 - | for their service life. Independent random samples yielded the
+Qd ] . . . o following results:
+4a | A bank manager claims that the average age of customers who 5 | CO4 _,
+open savings accounts through his branch is less than the average . u Pﬂfﬁlﬂﬂﬂfs Brand A l Brand B ]
+| age of customets of all branches, which is known to be 35 years. Sample Size m =12 ny = 10
+To verify this claim, a random sample of 100 customers who Sample Mea.n Life | £ = 15620 hours = 1450 hours
+i opened accounts through his branch was sclected. Their age } Samgle_ Variance | 5% = 900 2 = 400
+
+distribution is given below: 'Assuming that. the lifatimes are normally distributed:
+(1) Test at the 5% level of significance whether the population
+
+[Age (years) | Number of Customers |
+1 [ 20-24 14 variances of the two brands are equal.
+i 95-29 04 (ii) Jf the variances may be regarded as equal, test whether
+! | ’ 30-34 28 | ! ! Brand A has = significantly greater mean lifetime than Braid
+[ 35-39 20 ' B, (#11,6{0.08) = 3.10 and #ap05 = 1.725).
+\ I 40-44 14 N _gf%b gxgla.in }elmd discuss the properties of a good estimator. 5 [el8]
+| - e : aoC erive the relati j n > __ i i H o aletl
+; Test the manager’s claim a6 the 5% level of significance.(P(Z < | - 8 R ) _ |5 o8]
+[ 1.645) = 0.95.) B |
+45 | The average lifetime of u Certein type of battery is claimed to |~ | coa
+
+be 1200 hours. The population standard deviation is known to |
+| he 120 hours. A sample of 144 batteries has an average lifetime |
+‘ of X = 1170 hours. The null hypothesis is tejected if the sample |
+
+mean is less than 1183.5% hours. Assume Hy = 1200 and |
+
+Hy : 1o < 1200. Find the 95% confidence limits for the true mean
+
+battery life, Type 1 Errcr, and Type TT Error when the true
+. wean lifetima i ¢+ = 1160 houre Chiven P(7 < 1645 = NOR !
+I and P(Z < 2.355) ~ 0.9907. 1 }
+
+Page 4
+
+Page 3

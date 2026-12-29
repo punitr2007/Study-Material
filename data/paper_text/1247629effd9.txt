@@ -1,0 +1,86 @@
+Total N )
+tal No, of Pages: 01
+
+Roll No,
+
+ll.rl(‘\‘ll((“il)/\) SIX [
+
+: ’. Toch (L CSIXTH SEMESTER
+
+I,Nl)fl:f\jﬂ-,s TER EXAMINATION, MAY-2025
+CBCPE24: Artificial Neural Network
+
+Total: 3 Hrs.
+Max Marks: 40
+
+Note: Attempt al
+
+tAttempt all question i ot
+
+| A ! s. Each quest carries S " " —
+data, if any. 1 ion carries equal marks. Assume suitable missing |
+| |
+
+! S Question )
+No. | Marks | CO |
+:‘ /}ttem‘lgt_any two parts of the following: ] | L_ Jl\
+| (a) | Explain the working of Rectified Linear Unit (ReLU) activation | 4 col |
+
+(uncl.lon. Ho.w do you deal with the function at the point where it is
+not differentiable?
+
+I(b) | What is the drawback with ReLU function and how does Leaky | 4 [}
+ — ReLU. overcome it? !
+I(c) De_scrll.)e the working of logistic sigmoid and hyperbolic tangent | 4 Col N
+
+! activation functions and discuss the difficulties in using these.
+
+2 Attempt any two parts of the following:
+
+i 2{a) | Describe the structure and working of radial-basis function (RBF) | 4 CcOo2
+
+I networks.
+
+. 2{b) |How can you convert a lincarly non-separable function into al4 coz |
+
+linearly separable function by transforming it into a different space.
+Explain with an example.
+
+L 2(c) | Discuss Cover’s theorem on separability of patterns. 4 CcO2 j
+3. Attempt any two parts of the following: B
+3(a) | Differentiate between supervised and unsupervised learning. Give | 4 CO3 |
+
+L examples of each of these.
+
+3(b) | What do you understand by reinforcement learning? Explain it with | 4 CO3
+| an example.
+i 4 co2
+
+3¢ | Discuss the working of support vector machines.
+4. Attempt any two parts of the following:
+
+4(a) | Explain how convolution can be used to detect edges in various | 4 COs5
+: parts of an image. |
+[ 4(b) | Discuss how convolutional neural networks use sparse interactions | 4 CO3
+
+to reduce computational complexity. Explain with an example.
+
+4(c) | How can pooling function be used to develop an applic?tion which | 4 ‘ CO5
+| can recognize handwritten letters irrespective of the rotations? -
+
+5. Attempt any two parts of the following: __
+] recurrent neural networks | 4 CO5
+
+[5(a) ["'What types of data are processed. by ;
+(RNN)? How does it help in processing natural language sentences? | L
+(1 an RNN which produces an outpuﬂ 4 Cco2
+
+'5(b) | Provide computational graph for .
+at each time step and has recurrent connections from output at any
+
+Jatime step to the hidden units at the next time step. . ;
+{-5(c) | How do you compute gradients in recurrent neural networks?
+
+Cc02
+
+(¥ Scanned with OKEN Scanner

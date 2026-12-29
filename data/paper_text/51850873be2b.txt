@@ -1,0 +1,50 @@
+Total no. of Pages: ....2............. Rollno. .cccovviiviiniiiiiiinnia
+
+Degree: ......... B.Tech.......... Semester: ...6.......... .. — Course work
+MID-SEMESTER EXAMINATION
+
+.Course Title: Control System
+Course Code: ECICC18
+Duration: 1:30 Hours Max. Marks: 15
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe
+suitably assumed & mentioned in the answer.
+
+. No. Question Marks | CO
+la How do we analyse the LTI multi-input multi-output systems using | 1.5 1
+
+transfer function approach?
+
+1b ‘( Explain the working of AC servomotor. Derive its Transfer function. 1.5_+ 1
+
+2a What is Final value theoram? How is it useful in control systems? 1» 1.5 1
+
+2b Explain how negative feedback system controls the system dynamic | 1.5 1
+and reduces effect of noise.
+
+3a What is transfer function of a system? Derive expression for a| 1.5 1
+
+vertical mass sparing dashpot system.
+3b Draw the analogous electrical circuit of the system shown in figure | 1.5 2
+
+below using Force-voltage analogy.
+
+H‘T‘! B >z,
+
+niees = ~
+
+4a Using block diagram reduction technique, find the transfer function | 1.5 2
+of the system whose block diagram is shown below.
+
+4b ]_Deﬁne signal flow graph. What is Mason’s Gain Formula? " 1.5 2
+
+" -
+
+Find the transfer function of the following signal flow graph. 1.5
+
+5b Given the system of figure, calculate the sensitivity of the closed-
+loop transfer function to changes in the parameter “a”. How would
+you reduce the sensitivity?
+
+Cts)
+

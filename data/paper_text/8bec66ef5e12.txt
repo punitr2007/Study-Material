@@ -1,0 +1,52 @@
+Total no. of Pages 01 Roll no.
+
+FIFTH SEMESTER B. Tech.
+MID-SEMESTER EXAMINATION, SEPTEMBER 2023
+
+Course Code- EAEPC 05
+Course Title- Signals and Systems
+Time- 1.5 Hours Max. Marks- 25
+
+Note: - Attempt all questions. Missing data/ information if any, maybe suitably assumed &
+mentioned in the answer.
+
+_[Marks Co |
+Questions
+Define a (i)Signal 2 [co
+(ii)systems 1
+and classify them
+Draw the function n(2t+3) when () = 1 ; fort < 12, 3
+
+0 ; otherwise
+Define following sighals—(a) continuous time unit step and unit 2 Col
+impulse
+(b) Energy and power signal?
+
+12b Determine whether the following signal is energy or power signal. 3
+And
+calculate its Energy or Power. x(t)= e ~2tu(t). |
+3a What is meant by linear time invariant system? 2 CO2
+[3b Draw the following signals. (i) u(t) — u(-10) 3 |cor|
+@(i)(1/2)™u(n-1)
+4a Define a causal system. 2 CO2
+4b | Determine true or false in following conditions 7 3 CO2
+i (Dif an LTI system is causal, it is stable.
+
+(ii) The inverse of a causal LTI system is always causal.
+
+(iii) If h(t) is the impulse response of an LTI system and h(t) is
+periodic and nonzero, the system is unstable.
+
+Sa Explain memory and memoryless system with example.
+
+5b Consider the following pair of signals and determine whether
+there is a discrete time I TT system for which y[n] is output when
+corresponding input is x[n]
+
+(@) x[n]=(1/2)" , y[n]= (1/4)"
+
+©) x[n}=(1/2)", y[n]= (1/2)"u[-n]
+
+CO2
+3 COo2
+

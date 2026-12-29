@@ -631,8 +631,8 @@ dialog.qz-sheet, dialog.menu-sheet { width: 100%; max-width: none; max-height: 8
   .panel.is-subject > h2 { margin: 0 -16px 6px; padding: 12px 16px; }
   .marks-cell { display: none; }
   .data-table tbody th { white-space: normal; }
-  .panel.is-subject .rows > li:has(> .row-actions) { flex-wrap: wrap; }
-  .panel.is-subject .rows > li:has(> .row-actions) > :first-child { flex-basis: 100%; }
+  .panel.is-subject .rows > li:has(> .row-actions), .rows > li:has(> .row-actions > :nth-child(4)) { flex-wrap: wrap; }
+  .panel.is-subject .rows > li:has(> .row-actions) > :first-child, .rows > li:has(> .row-actions > :nth-child(4)) > :first-child { flex-basis: 100%; }
 }
 
 .subject-tabs, .year-pills-scroll, .subcategory-pills-scroll { scrollbar-width: none; }

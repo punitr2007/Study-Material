@@ -1,0 +1,46 @@
+Potal no.of Pages: .00 Raoll no.
+
+Depree: . NTECH ECAM. Semester: .. V..o Conirse work
+MID-SEMESTER EXAMINATION, September, 2025
+
+Coutse Title: ... DSP Algorithins and Architecture...(reappear/backlog)....
+Coutse Code: . . EAEPC15..,
+
+Duration: 1:30 Hours Max. Marks: 15
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe
+
+suitably assumed & mentioned in the answer.
+
+aNe | el Marks [ €O |
+1a Give equations of DFT and DTFT. Explain difference between 1.5 | CO1
+o them?
+b ] Find DTFT of a sequence x[n]=(1/2)"u[-n]. 1.5
+1.5 i—COI
+
+" 2a | Find DFT of a sequence x[n] = {1,1,0,0} for N=4
+
+| (a)What is meant by radix 2 FFT? 1.5 | CO1
+(b) How many multiplications and additions are required to
+compute N point DFT using radix 2 DIT FFT?
+Co1
+
+| Using matrix method find circular convolution of x[n]={1,-1,-2,3,- 1.5
+
+_I_l_} and y[n]={1,2,3}
+3b Compute 4 point DFT of a sequence x[n]= {0,1,2,3} using DIT 15 |co1|
+| algorithm.
+
+4a Obtain the cascade realization of system function 1.5 | CO2
+
+| H@Z)=1+2 z 4227292273
+=2 .
+4b Explain linear phase FIR Filters. 1.5 | CO2
+1.5 [ CO2
+
+5a__ | Distinguish between FIR and IIR filters.
+
+5b What are windowing techniques used in FIR filters. Draw the 1.5 |CO2
+frequency response of N point rectangular window.
+
+(¥ Scanned with OKEN Scanner

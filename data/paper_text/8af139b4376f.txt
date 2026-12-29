@@ -1,0 +1,92 @@
+   Total no. of pages 3                                                Roll no.
+B.Tech. V Semester (ECE)
+
+                       END-SEMESTER EXAMINATION, NOVEMBER 2024
+
+Course Code: ECECCI4
+Course Title: DIGITAL COMMUNICATION
+
+            Time: 3:00 Hours                                                  Max. Marks: 40
+Note: Attempt all questions. Missing data/information (if any), may be suitably assumed and mentioned
+in the answer.
+ Q.No.    Question                                                                         Marks   CO
+
+ 1        Attempt any TWO parts
+          (a) Consider the signal s(t) shown in Figure
+                                                                                           4       COl
+
+
+
+
+         (i) Starting with sl(t), use Gram-ScIm~idt orthogonalization to obtain an
+         orthononnal basis for the signal set {sl(t), s2(t), s3(t), s4(t)}.
+         (ii) Find the vectors Si, i = 1, 2, 3,4 corresponding to the orthononnal basis.
+
+
+         (b) Derive the expression of the probability of error for Coherent BFSK           ~       CO2
+         under AWGN noise.
+
+         (c) Explain in detail Maximum Likelihood detection of signals in noise.                   CO1
+     •   Also explain the conditions under which matched filter receiver and
+         correlation receiver have the same output.
+
+
+2        AttemDt any TWO Darts
+              he bina     e uen cel 100100010 isa led to the...DP KIT gs i                 4       COI
+         (i) Sketch the resulting waveform at the transmitter output.
+         (ii) Applying this waveform to the DPSK receiver, show that, in the absence
+         of noise, the original binary sequence is reconstructed at the receiver output.
+                                                                                                         (b) Consider a random binary sequence where bits are statistically           4   COt
+                                                                                                         independent and equally likely. Determine the power spectral density for
+                                                                                                         NRZ Unipolar format used for the representation of the sequence.
+
+     (b) A four-phase and an eight-phase signal constellation are show~, in the        4   CO2       •   (c) A binary data 001101001 is applied to the input of a duobinary system.
+     figure below,                                                                                       Construct the doobinary coder output and the corresponding receiver          4   CO I
+                                                                Q                                        output, without a precnden
+
+                                                                                                 S       Attempt any TWO narts
+                                                                      F-’                                (a) A pseudo-noise (PN) sequence is generated using a feedback shift             CO3
+                                                                                                         register of length m = 4. The chip rate is 10’chips per second. Find the
+                                                                              I
+                                                                          0                              following parameters
+                                                                                                         (i) PN sequence length
+                                                                                                         (ii) Chip duration of the PN sequence.
+                                                                                                         (iii) PN sequence pedod.
+     Assuming high SNR and that all sig ds are equally probable, calculate the
+     additional average transmitted signal energy required by the 8-PSK signal
+                                                                                                         (b) Explain in detail the Near Far problem in CDMA end how it can be             C03
+     to achieve the same error probability the 4-PSK signal.
+                                                                                                         minimized.
+     (c) Write short notes on M-QMvI.                                                  4   Col
+                                                                                                         (c) Write short notes nn OFDM.                                               4   CO3
+3    Attemot any TWO pait
+     (a) A discrete memoryless source wit output alphabet(a1}, where i=t,..,7,         4   C04
+
+
+
+                                                                                                                                                                                          4-
+     and the corresponding probabilities (I II, 0.13, 0.1, 0.2, 0.25, 0.05, 0.1!) is
+     to be transmitted with no ertors to a d stination.
+     (i) What is the minimum rate requirci for transmission of this source?
+     (ii)Design Hoffman code for this soui e. What is the average codeword
+     length of the code? Find efficiency.
+
+     (b) A (7,4) linear block code is genet ted according to the following parity          C04
+     check matrix H.
+
+                       1 1 1 0 1 0 0~
+            H=         1101010
+                       1 01 1 00 1
+     The received codeword Y is 1000011 ‘or a transmitted codeword X. Find
+     the corresponding data transmitted.
+
+     (c) Explain in detail the concept of pr fix coding. Also state the Shannon’s
+                                                                                       4   C04
+     theorem for source coding.
+
+ft   Attemot any TWO ni’4—c
+     (a) A binaty PAM wave is to be trans ,itted over a low-pass channel with an 4         C02
+     absolute maximum bandwidth of 75 Hz. The bit duration is 10
+     microseconds. Find a raised cosine s~ ctrum that satisfies these
+     requirements.
+

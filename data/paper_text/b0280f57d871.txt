@@ -1,0 +1,71 @@
+Total no. of Pages: 1 Roll no,
+
+Degree: B.Tech Semester: V Course work
+MID-SEMESTER EXAMINATION, September, 2025
+Course Title: Information Theory and Secrecy Analysis with ML,
+Course Code: EAEPE502
+Duration: 1:30 Hours
+Note: - Attempt all questions in the given order only. Missing d
+suitably assumed & mentioned in the answer,
+
+Max. Marks: 20
+ata/information (if any), maybe
+
+_Q. No. Question Marks | CO
+la A source X, has an infinitely large sct of outputs with probability of 2 Ccol
+occurrence given by P(x;) = 27!, i = 1,2,3,.... What is the average
+self information of this source.
+1b | Show that 1 (X;Y) = H (X) - H(X/Y) 2 j_cm
+2a Show that the differential entropy of a continuous random variable X is 2 Col
+invariant to translation; that is, h(X + ¢) = h(X) for some constant ¢,
+2b Calculate the differential entropy of the uniformly distributed random 2 Co1
+
+variable X with the PDF:
+_fa™l, 0<x<a
+plx) = {0, otherwise
+Plot the differential entropy versus the parameter a and comment on
+the result.
+
+]
+3a Determine the Lempel Ziv code for the bit stream 2 C0o2
+01001111100101000001010101100110000. Recover the original
+sequence from the encoded stream.
+
+3b | Consider the four codes listed below: 2 CO2
+Symbot Code 1 Code ll Code 1l Code IV
+S0 o o [+] 00
+5y 10 o1 o1 o1
+S2 110 001 ot 10
+s3 1110 0010 110 110
+S5 1111 ool1 11 111
+
+(i) Two of these four codes are prefix codes. Identify them and construct
+
+their individual decision trees.
+
+(ii) Apply the Kraft inequality to codes I, II, TII, and IV. Discuss your
+
+results considering those obtained in part (i). __l
+4a Derive an expression for the capacity of a band-limited AWGN channel | 2 )
+4b A BSC has following channel matrix with source probabilities P(xy) = 2 CO3
+
+2/3, P(xz) =1/3. Determine H(X), H(Y), H(Y/X) and channel capacity.
+
+_[3/4 1/4
+R
+[ 5a A telephone channel has a bandwidth of 3000 Hz and the SNR = 20 dB. Co3
+
+(i) Determine the channel capacity.
+
+(ii) If the SNR is increased to 25 dB, determine the increased capacity.
+5b The binary erasure channel has two inputs and three outputs. The inputs CO3
+
+are labeled 0 and 1 and the outputs are labeled 0, 1, and e. A fraction o
+
+of the incoming bits is erased by the channel. Find the capacity of the
+
+channel.
+
+—
+
+(¥ Scanned with OKEN Scanner

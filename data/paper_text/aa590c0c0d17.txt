@@ -1,0 +1,99 @@
+Total no. of Pages: .2.. Rolino. .......cooeve il
+
+Degree: B.Tech. (ECAM) Semester: 3 Course work
+END-SEMESTER THEORY EXAMINATION, NOV-DEC,2024
+
+Course Code: EAEPC303 / EAEPC06 Course Title: Probability ’I'Heory and Random Process
+‘Time: 03 Hours Max. Marks: 50
+
+Note: - Attempt all the five questions. Missing dats/ infermation (if any), maybe suitably assumed &
+mentioned in fhe answer.
+
+[ QN © Question R Marks | CO
+
+Q T Attempt any 2 parts of the following
+
+l, la The number of customers arriving at a store follows a Poisson 5 CQO3
+! distribution with a mean of 4 customers per hour.
+
+Find: 1) P(X=3) where X is the number of customers arriving
+
+in one hour and ii) P(X>3)
+
+1b Derive the expression of characteristic function for Gaussian CO4
+distribution
+
+1c i) A random variable X follows a Poisson distributicn with CO3
+parameter A=3. Find the probability P(X=2).
+
+it) Let X be a Binomial random variable with n=5 trials and
+p=0.4 success probability. Find the probability P(X=3).
+
+T Q2 Attempt any 2 parts of the following - i
+
+2a Explain joint distribution function and joint density functions. 5 C02,5
+If X and Y are independent random variables, then prove that,
+E[Y/ X]=E ().
+2b Write down the expression of covariance of X and Y and 5 €01,2,5 §
+explain its significance. If X and Y are uncorrelated random
+1 variables, then prove that G§+Y = O}% + O'}g
+2¢c Cousider two random variables X and Y with the following 5 C02,5 ) |
+
+properties: The covariance between X and Y is 0; and the
+correlation coefficient p(X,Y)=0.8. Are X and Y independent
+
+: “why not. i
+Q3 Atternipt any 2 parts of the following |
+
+3a Let X be a random variable with X~N(2,1). Find the 5 CO4 |
+distribution of Y = X? ‘
+
+3b Explain and prove Chebyshev’s Inequality. 1 5
+
+3c Consider a random variable X, with the PDF fy (x). Derive 5 Co4 !
+the PDF of Y where ¥ = g (X) . . {
+
+Q4 Attempt any 2 parts of the Tollowing i
+
+4a Write down and explain the propérties of time autocorrelation 5 conz |
+function.
+
+4 Let )?t) = a cos (w t+¢) is a Random process, w is a constant 5 CO03, 4
+
+and a and o are independent RVs uniformly distributed in the
+E ranges (- 1, 1) and (0, 27), respectively.
+; (i) Sketch the ensemble of this process.
+i (i) Determine time average of x(t).
+(ii1) Determine Rxx (t1 , 12).
+! (iv) Is the process wide-sense stationary?
+( v) Is the process ergodic? l
+
+4c The autocorrelation function of a stationary process is given by, 5 CO3 1
+
+4 :
+
+R, (1) = 25 + ~—— . Find mean value and variance of the i
+
+1+ 6 72 . {
+
+process. ]
+
+j Qs Attempt any 2 parts of the following :
+5a Consider a linear time-invariant system with an input random 5 CO2,4
+
+process X(t) and output Y(t) !
+i) Derive the autocorrelation function of the output Y(t) |
+in terms of the input X(t) and the system's impulse |
+Tesponse.
+i) Explain how the power spectral density of the output
+is related to the input power spectral density for an
+LTI system. l
+
+5b Derive the relationship between the power density spectrum 5 CO2,4 1
+and the autocorrelation function of random process.
+
+Aot
+Sc What is “white noise™ Derive the autocorrelation function of co2,4 i
+
+white noise. Why is white noise unrealizable?
+

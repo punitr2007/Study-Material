@@ -1,0 +1,82 @@
+B
+
+| _.”7__4_—_1
+3e How does the Graph-Cut algorithm formulate image
+
+Fotal nosof Pages: 2 Roll no
+
+Degree: B.Tech, (ECAM). Semester: VI —Course work
+END-SEMESTER EXAMINATION, July. 2026
+
+Course Title: Computer Vision
+Course Code: FAEPESS
+Duration: 2:00 Hours Max. Marks: 50.
+
+Note: - Attempt all questions in the given order only. Missing data/information (if anyj. maybe
+suitably assumed & mentioned in the answer.
+
+Q. No. | - '  Question R ;;M{lfk} | co
+Q1 Attempt any 2 parts of the following ] R R
+fa | Explain the fundamental difference between Image Processing | 5| Co1
+
+and Computer Vision. How does one transition into the other?
+e L - O e 7 —— T Ty |
+1h | What is Histogram Equalization? Describe how it enhances image | 9 | CO1 |
+| . . | |
+contrast and mathematically explain how the transformation | |
+| function is derived.
+lc A“ Define the Object recognition and its representation. 5 CO1 |
+
+Q?'. h TAttcnvlpt any 2 parts of the following
+
+2a | Write short notes on the following 5°
+(i) - Continuous Image representation.
+N (1)) Discrete Image representation.
+b Discuss the GLOH. How does it achieve invariance to scale and
+rotation changes?
+
+2¢ What is an image pyramid, and why is scale-space analysis
+essential for feature extraction?
+
+Q3 Attempt any 2 parts of the following
+
+3a What are the internal and external energy terms in the context of
+"Snakes" (Active Contours)?
+
+3b | Explain the differentiate between contour- based representation
+and region-based representation of shapes.
+
+segmentation as an energy minimization problem?
+
+04 A;tcmpt‘any 2 parts of the following
+-l
+
+Y - . N -
+4a How does the Hough Transform utilize a voting scheme in a 3
+parameter space Lo detect straight lines?
+
+ab | Outline the two main steps of the [M;lz,'_oTllﬁlun—mul explain how
+it helps in estimating GMM parameters. |
+
+G Scanned with OKEN Scanner
+“Compare Hidden Markoy Models (HMM) and Gaussian Mixture | 5 | CO4
+Models (GMM) in the context of pattern recognition. When
+would you prefer one over the other?
+
+de
+
+D ———— _— |
+
+Sa Define computational photography. Discuss how techniques like 3 05
+image stitching handle artifacts like "ghosting" or exposure
+mismatches.
+
+5b ﬂ Identify two major computer vision challenges unique to video- | 3 CO5
+based Activity Recognition that are not present in static image :‘
+classification. ";
+
+Sc¢ Discuss the role of computer vision in Augmented Reality (AR).
+What are the key algorithmic components required to align a
+virtual 3D object realistically onto a live physical camera feed? | A
+
+G Scanned with OKEN Scanner

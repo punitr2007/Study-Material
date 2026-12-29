@@ -1,0 +1,63 @@
+Ol *Paneg:
+Total no. of Pages:. ..., Roll no. ...
+
+i ) Degree: BTech  Semester: §
+SUMMER SEMESTER (END-SEMESTER) EXAMINATION, July 2026
+
+Course Title: Digital Signal Processing
+Course Code: EAEPCS502
+
+Duration: 2:00 Hours Max.iviarks:50
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe
+suitably assumed & mentioned in the answer.
+
+Q. No. T Questions Marks CcO
+Q1 Attempt any two parts of the following |
+Ia List any five advantages of DSP over analog signal processing. 5 | co1
+1b Explain the Radix-2 DIT FFT algorithm with an 8-point example. 5 co1 |
+1lc Differentiate between linear convolution and circular convolution. Find 5 CO1 |
+
+the circular convolution of xy(n) = {1,2,1} and xa(n) = {1,0,1}. !
+Q2 Attempt any two parts of the following
+
+|
+
+2a Explain the Gibbs phenomenon with a neat diagram. How can its effect be 5 CO2
+| minimised? ] o ;
+2b | Explain the steps involved in FIR filter design. 5 COo2
+
+2¢ Explain the design of FIR Digital Filters using the window method. 5 cOo2
+= —
+
+Q3 Attempt any two parts of the following
+
+3a Convert the analog transfer function: H(s) = 1/ s+2 into a digital filter 5 1 cos
+using the Impulse Invariant Method. |
+
+3b Design a digital filter using the Bilinear Transformation Method for H(s) 5 CcOo3
+=1/s+l.
+
+3c Design a first-order Butterworth low-pass filter having a cutoff frequency 5 CO3 |
+
+of w=1000 rad/s. Find the transfer function.
+Q4 Attempt any two parts of the following L
+4a A signal sampled at 48 kHz is to be converted to 16 kHz. Determine: i) 5 CcO4
+Decimation ii) Block Diagram iii) Filter Required s B
+4b Compare the Harvard and von Neumann Architectures. 5 CO4
+
+1
+
+4c Explain multistage sampling rate conversion and its advantages. 5 ‘L_CO.t 1:
+
+Q5 Attempt any two parts of the foliowing ! S
+Sa Explain the applications of DSP in speech processing with suitable 5 COs
+
+examples. _
+
+State the role of DSP in Wireless Communication Systems. ? 2 COéj
+Sc Explain how DSP improves the quality of mobile phone communication. 5 CO5
+
+—
+
+G Scanned with OKEN Scanner

@@ -1,0 +1,48 @@
+Total no. of Pages: 01 ) Rolino...................
+Degree: B. Tech. (ECE) Semester: 6
+MID-SEMESTER EXAMINATION, February, 2026
+Course Title: Control Systems
+Course Code: ECICC18
+Time- 1% Hours , Max. Marks- 15
+Note: - Aftempt all questions in the given order only. Missing data/information (if any), maybe suitably
+assumed & mentioned in the answer. '
+
+Question Marks Ci’
+Discuss the advantages and disadvantages of open-loop and closed-loop control systems. | [1%4] | CO1
+Why is positive feedback not used in a closed-loop system? Also, define when it is used| [1%] | CO1
+in a feedback system.
+Derive the differential equations that describe the behaviour of an armature-controlled DC| [1%] |CO1
+servomotor.
+Derive the transfer function of an armature-controlled DC servomotor and illustrate its| [1%] | COl
+block diagram.
+
+Fig. 1
+3a |Find the mathematical model and obtain the transfer function X;(5)/F(s) of the
+mechanical system shown in Fig: 1.
+
+3b | Obtain the force-voltage analogy for the mechanical system shown in Fig. 1.
+4a G
+
+(%] | coz |
+
+Gy
+
+—Hy
+Fig. 2 Signal flow graph
+Find the transfer function of the system whose SFG is drawn in Fig. 1.
+
+4b  |Explain the effect of disturbance in a closed-loop control system when a disturbance is
+' introduced in:
+e Feedforward path of the system
+e Feedback path of the system
+' 5a |Performed the sensitivity analysis on the closed-loop and open-loop control|[1%] |CO3
+stems.
+5b  |Derive the expression for a step response of magnitude A applied to a first-order|[1%5] |CO3
+
+I— system defined by G(s) = &
+
+zs+1"
+
+Fekkd ek ik
+
+1

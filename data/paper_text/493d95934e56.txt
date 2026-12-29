@@ -1,0 +1,57 @@
+Total no. of Pages: ..ooovvvinn Rollno. oo
+o™ Semester
+MID-SEMESTER EXAMINATION, FEBRUARY-MARCH, 2026
+
+(“onrsc Title:  Optimization Techniques in Al & ML Course Code:  EAEPE603
+Time: 1.5 Hours : Max. Marks: 20
+
+T\()l_(. - Attempt all questions in the given order only. Missing data/information (if any), maybe
+suitably assumed & mentioned in the answer.
+
+What is optimization? Why is it essential in engineering and decision-making
+problems?
+
+What is a Metaheuristic Algorithm? Compare Heuristic and Metaheuristic
+Algorithms.
+Explain simulated annealing algorithm while mentioning its way for exploration
+and exploitation.
+How do GA, PSO, and SA differ in their approach to Exploration and
+Exploitation?
+
+What are the hyperparameters involved in Particle Swarm Optimization (PSO)?
+Outline the steps of the algorithm. )
+
+Define the Crossover and Mutation operators in Genetic Algorithms with
+examples, and explain the role of crossover and mutation rates in generating
+
+the next generation.
+
+Or
+Define Learning Rate and Saddle Point in the context of Gradient Descent, and
+
+what happens if the learning rate is too small or too large?
+What are common variants of gradient descent, and how do they differ from
+each other? ) B
+
+A dataset contains 100 training samples. The model is trained using a batch size
+of 20 for 5 epochs. (i) Calculate the number of iterations per epoch.
+
+(ii) Determine the total number of iterations during training.
+Consider the cost function J(w)=(w-3)22
+
+Let the initial weight be w_0=0a nd the learning rate be n=0.2.
+Find the updated weight using one iteration of Gradient Descent.
+
+Or
+Find the minimum value of the function using Simulated Annealing
+
+Minimize f(x) = x2 + x — 5x; %, — 20x; = 15%; + 400
+
+<10 and —1 < x, < 10; Assume temperature reduction factor
+
+For =3 < x;
+n=2.
+
+¢=0.7, Maximum permissible number of iterations as,
+
+(¥ Scanned with OKEN Scanner

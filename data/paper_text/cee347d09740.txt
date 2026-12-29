@@ -1,0 +1,66 @@
+Total number of pages: 1 Roll nococovciinnnn,
+Degree: B.Téch : ’ Semester: 3
+
+Mid Semester Examination, September 2024
+
+Course Code: EIMTC04/ITMTC04/INMTC04
+Course title: Optimization principles and techniques
+
+Time: 1.5 hours Maximum Marks. 25
+
+Note: Missing data/information(if any), may be suitably assumed and mentioned in the answer.
+
+25 | CO1
+
+Questions
+la An electronic company is engaged in the production of two components C; and O used in
+the TV sets. Each unit of C; costs the company Rs 25 in wages and Rs 25 in material, while
+each unit of C; costs Rs 125 in wages and Rs 75 in material. The selling price of C} is Rs
+150 per unit and of Cs is Rs 350 per unit. The company’s production capacity is limited by
+two considerations. The company has initial balance as Rs 20,000. The company has 4000
+hours of machine time and 2,800 hours of assembly time. The production of C; requires 6
+hours of machine time and 4 hours of assembly time, whereas the production of Cs requires
+4 hours of machine time and G houis of assetbly Liine. Fortnulate this problem as LPP so
+as to maximize total profit to the company.
+
+1b Use graphical method to solve the LPP. 25 | CO1
+Max Z = 2z + 44
+subject to
+z1+223 <5
+T+ 22 < 4a
+Zy, Tn 2 0.
+2a Use two-phase simplex method to maximize 2.5 CO1
+Max 7 = 5z; — 4z + 323
+subject to
+2zy + x9 — 6zg = 20
+61 + Sz + 10z3 < 76
+8z1 — 8z5 + 6z3 < 50
+, Z); %2, T3 = 0.
+2b Find degenerate basic feasible solutions to the system 2.5 | CO1
+
+z)+ 29+ 23 =3
+T3 — 2o+ x4 =0
+
+Z1, T2, 23, T4 2 0.
+
+3a State Complimentary Slackness Theorem. Consider the following LPP: 2.5 CO2
+Max Z = 3z1 + 4zs
+subject to
+1+ 32 <12
+221 + 39 < 30
+71 + 42y < 36, 21, g > 0.
+
+The solution to the above LPP is z; = 6,25 = 6, and Z = 42. Write the dual of the above
+LPP. Also find the sclution of the dual problem using complimentary slackness theorem.
+3b Solve the following linear programming problem using dual simplex method.
+
+2.5 CO2
+Min Z = 4y + To
+
+subject to
+
+227+ 320 —23=5
+21+ 72y — 24 =9
+
+Z1, T2, 3, 74 > 0.
+

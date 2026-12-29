@@ -1,0 +1,88 @@
+|8|oq[2»ul ( Swift ”ﬂ)
+
+\
+Tolal 50, of Pages: swuesvensienesss _ Rollno. ...c.ovvveeniiiinenn.
+
+Degree: B. TECH. Semester: 3™ — Course work
+MID-SEMESTER EXAMINATION, September, 2024
+
+Course Title: Microelectronics Circuits and Applications
+Course Code: EIECC304
+Duration: 1:30 Hours Max. Marks: 20
+
+Nete: - Attempt all questions in the given order only. Missing data/information (if any), maybe
+suitably assumed & mentioned in the answer
+
+Q. No. Question Marks
+la Explain small signal model of a BJT and define the parameters rz, re, gm and 1, of
+the BJT.
+
+1b Explain the high frequency model of a MOSFET including relevant parasitic 2
+
+capacitances.
+2a 2
+
+Consider the bipolar differential amplifier circuits given in Fig.1. Determine 1
+differential gain (A4), common mode gain (Ac) and CMRR.
+L‘l'vcc = 415V
+3
+=100
+58 F Ree f
+e SE\,‘M:\mP‘
+—NgE = -5V
+Fig. 1
+2b By appropriate analysis, determine the linear range of operation for the MOS- 2 1
+differential amplifier shown in Fig.2.
++Vop
+| Fig. 2
+3a Derive an expression for the equivalent small signal resistance of a diode 2 2
+
+connected MOSFET, also draw its V-I characteristics and explain its role as an
+active load by giving an example.
+
+3b
+
+Consider the MOSFET amplifier shown in Fig.3. Assume both the MOSFETs to
+be operating in saturation. Derive an expression for output voltage (Vo) as a
+function of Vin, Vi, Vpp and Vy and hence, determine the DC offset voltage
+
+present at output.
+. o
+ﬂ Y
+
+e Y0
+
+;. M2
+
+2
+
+4a Explain Millers theorem and its dual.
+4b Apply Millers theorem to determine the value of equivalent input capacitance (Ceq)
+of the circuit given in Fig.4.
+C3
+Cqy —
+Fig. 4
+5a Analyse the differential to single ended converter shown in Fig.5 using square law
+and hence, determine expression for the AC and DC signal components present in
+the output of the circuit.
+4\’”&
+5b For the common source amplifier shown in Fig.6, determine an expression for the
+
+3-dB bandwidth of the circuit taking into account the various parasitic capacitances
+
+and the parameters of MOSFET.
++Vyp
+
+mi/_‘
+Rs 4
+
++ e
+VA \ -
+
+Fig.6
+
+2
+
+1
+
+2

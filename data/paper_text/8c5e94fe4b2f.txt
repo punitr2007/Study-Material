@@ -1,0 +1,128 @@
+Total no. of pages: 2 Roll No............
+
+VI SEMESTER B.Tech (ECE)
+END-SEMESTER EXAMINATION, April, 2024
+Course Code- ECECC20/EIECC20
+
+Course Title- RF and Microwave Engineering
+Time: 3Hr
+
+Max Marks: 40
+
+Attempt all questions. Missing data / information (If any) may be suitably assumed &
+mentioned in the answer.
+
+Questions
+
+Attempt Any TWO
+Derive the relation for optimum distance between the two cavities of
+klystron amplifier. :
+Explain in detail with neat diagrams the working of cylindrical
+magnetron. How does it differ from Klystron?
+Explain in detail the two valley model for GUNN Effect withneat
+diagrams and find out the required conditions for TEDs to operate in
+negative resistance region. ;
+o2 ] Attempt Any TWO .
+" T4 certain three-port network is lossless and reciprocal, and has Sz = 04
+" . | Szzand Si; = Sps. Show that if port 2 is lerminated with a matched
+
+h ! load, then port 1 can be matched by placirig an appropriate reactance ’
+| &t port 3.
+| What is Scattering materix for N-port micorwave device.
+
+: properties in details.
+| i Write Short notes on
+i.  Directional coupler
+
+- .  Magic Tee
+
+Explain its
+
+Attempt Any TWO
+Design a single-section quarter-wave matching transformer to match
+& 15Q.load to a 50Q line, at fo = 3 GHz. Determine the percent
+bandwidth for which the SWR < 2. Sketch the layout of a microstrip
+circuit, including dimensions, to implement this matching
+
+transformer. Assume the substrate is 0.159¢cm thick, with a dielectric
+constant of 2.2
+
+A four-
+
+|
+
+section binomial matching transformer is to be used to match
+a 12.5 O load to a 50 Q line at a centre frequency of 1 GHz. Design
+the matching transformer, and compute the bandwidth for Tm = 0.05.
+
+Design a three-section Chebyshev transformer to match a 100 ohm
+load to a 50 ohm line with I m= 0.02.
+
+Attempt Any TWO !
+] a [Design a low-pass composite filter with a cutoff frequency of 2 MHz ’ 04 [ Co4 !
+
+. and impedance of 75 ohms. Place the infinite attenuation pole at 2.05
+
+MHz.
+Verify the Kuroda’s Identity by calculating the ABCD matrix of both |© 04 |CO4
+circuits as shown in Fig.1. '
+
+a2 4
+b e} 0 0 2
+= 1/n“&
+:iE:o o—tf 1 9 2
+
+Fig.1
+
+Wheren2=1+71/Z3
+Write Short note on
+
+i. Second-order Maximally Flat Low-Pass Filter Prototype using
+
+insertion loss method
+ii. Step impedance low pass filter design
+Attempt Any TWO
+Explain the Measurement of wavelength using Microwave work bench coE
+H setup with neat diagram and suitable example of data.
+
+04 |co4
+
+()How the frequency measurement is done by direct frequency Cor: ! ;
+| b | meter(DFM).
+i {if) Explain the working of Isolator and its applications. P
+I Explain the procedure with suitable diagram for the measurement of 04 I e
+| ” | an unkown impedance. | )
+e . — & + 1 . € — 1 1
+<2 2 1+ 12d/ W
+60 8d w ‘
+—In{ —=+-— for W/d <1
+. €e ( w + 4d ) /
+L= . '
+20
+—-————,————*{L———————M— for W/d = 1.
+Ve [W/d + 1.393 + 0.667 ln(W/d + 1.444)]
+ge .
+for W/d < &
+
+W g2d 2
+d 12
+
+T
+
+0.61
+{111(]5’—— 1) +039 - —6——” for Wid > 2,
+
+¥
+
+[B-1—1n(2B—-1)+
+
+&Cp
+
+Z0o - + 1 € — 1 0.11
+b= =2 I T - 23 -
+
+o) s— t o1 \02P o,
+= 377
+
+- ZZO,\/ér )
+

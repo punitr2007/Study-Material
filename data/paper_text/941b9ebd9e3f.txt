@@ -1,0 +1,46 @@
+| S—
+
+Total no. of Pages: 1 Rollno. «.vveviciaiiie
+
+Degree: B-Tech. Semester 3™
+MID-SEMESTER EXAMINATION, June, 2026
+
+Course Title: Signals and Systems
+Course Code: Sem: ECECCO05
+Duration: 1:30 Hours Max. Marks: 15
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any), may be
+suitably assumed & mentioned in the answer.
+
+| Q.Ne. | Question Marks | CO
+1a Define a continuous-time signal and a discrete-time signal with one | 1.5 | cot
+example each.
+| 1b Define the unit impulse signal and state any two properties of the | 1.5 | co1
+impulse function.
+2a Determine whether or not each of the following systems are time | 1.5 | CO01
+variant with input x(t) or x[n] and output y(t) or y[n].
+() yinl =xn]—x[n—1] G ypl=x[t—-1] —x{1-1) |
+2b | Draw the even and odd components of the waveform of a signal x() | 1.5 Co1
+
+shown in figure. ,‘
+|
+|
+|
+i |
+’ i j ‘ |
+| 3a | Determine the output of an LTI system if x(t) =6(t) and | 15 | Co4
+h(t) =& tu(®) |
+3b | Definc a Linear System. State the principle of superposition. . 1.5 | Co1 |
+| 4a tate and prove distributive property of continuous time convolution | 1.5 | Co2
+
+| 4b The unit impulse response of a system is given as c(t) = —4et + l 1.5 C04
+
+l 6e~2t, Find the step response of the system for £ > 0.
+
+| 5a | What is meant by orthogonality of signals? Give one example. | 15 1 CO2
+
+[ Sb | For the input x(£) = 8(t~1) + 6(t + 1) and impulse response ' 1.5 | C62
+{R(E) = u(t + 1) — u(t — 2), draw the waveform corresponding to ‘\
+
+! | output y(t). 1
+

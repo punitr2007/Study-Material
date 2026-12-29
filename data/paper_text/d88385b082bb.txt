@@ -1,0 +1,134 @@
+‘o
+
+Total number of pages: 2
+
+Roll no.:
+
+Third Semester- B.Tech. Course work
+
+v
+
+END SEMESTER EXAMINATION, November, 2024
+
+v v Ve A
+ITMTCO04/EIMTCO4/ITMTC301 /EIMTC301 | mimrepy | iINmTC 301
+
+Course title: Optimization principles and techni
+
+Time: 3 hours
+
+Note: Missing data/ information (if any),
+
+Attempt any two parts from each question
+Formulate the following LPP and solve it
+
+la
+
+ques
+
+Maximum Marks. 59
+
+may be suitably assumed and mentioned in the answer.,
+
+graphically. A local cafe makes two specialty
+
+Pliease turn over...
+
+5 CC
+smoothies: Tropical Paradise and Berry Blast. The Tropical Paradise requires 2 mangoes
+and 1 pineapple, while Berry Blast involves a mix of 3 different berries (strawberry, blueberry,
+raspberry) and half a mango. The cafe has a daily supply of 30 mangoes and 18 pineapples.
+Due to blender capacity and staff constraints, they can only make 25 smoothies in total per
+day. Each Tropical Paradise sells for Rs.8 profit, while Berry Blast sells for Rs.7 profit. How
+many of each smoothie should they make to maximize profit? )
+1b Consider the problem: 5 CO
+Max 2z + 29 + S5z3 — 3xzy
+subject to
+T1+ 22 +4da3 24 < 6
+2117] + 3.'132 - 3273 +z4 <12
+T1,%2,%3,74 2> 0
+Find a basic feasible solution with the basic variables as z1 and 3. Also find the optimal
+basic feasible solution.
+lc Solve the following LPD. 5 CO?
+Max 3z + 229 + dxg
+! subject to  z; — zp + 23 > 4, 2z + 20 — 3 > 12, z1, 22,73 > 0
+2a State Weak duality theorem. Use duality in solving the L.P.P. : 5 CO:
+Min z = 2z, — Z2 + 3 + Sz4 — 35
+subject to 4z + 2zy + x5 - T4 =3,
+2z + 2y + 23+ x5 =2
+z;>0 (j=1,2,3,4,5)
+2b The following table provides all the necessary information on the availability of supply to 5 oc
+each warehouse, the requirement of each market, and the unit transportation cost (in Rs) ’
+from each warehouse to each market. |
+!
+RIS . S —
+| B 5[0 [2[7] 15 |
+| C_[S[7[8716] 8 |
+(Demend [ 711217 9] 45 |
+The shipping clerk of the shipping agency has worked out the following schedule, based on
+his own experience: 12 units from A to Q, 1 unit from A to R, 9 units from A to S, 15 units
+: from B to R, 7 units from C to P and 1 unit from C to R . (i) Check and see if the clerk has
+P the optimal schedule. (i) Find the optima]
+
+schedule and minimum total transport cost,.
+
+2¢ | Solve the assignment problem given by the following matrix: 5 | CO2
+
+Find the optimal assignment of jobs to machines to minimize the total cost. If Machine M3
+
+is not available, find an alternative optimal assignment and calculate the new minimum cost.
+
+3a | Write short notes on the following: (i) Saddle point of the game (ii) Mixed strategy vs pure | 5 | CO3
+strategy (iil) Two-person zero-sum game (iv) Minimax principle (v) Value of the game
+
+What are the basic assumptions behind game theory? When is the game said to be strictly | & | CO3
+determinable? Solve the following game using the graphical method.
+
+3b
+
+1 -3
+3 5
+-1 6
+4 1
+2 2
+-5 0
+
+State the relationship between game theory and linear programming. Hence, using the same | 5 | CO3
+or by an alternative method, solve the below payoff matrix:
+
+3 -1 =3
+-3 3 -1
+-4 -3 3
+
+Lo
+i da LSolve using Gomory’s method: Max Z = z; — x5 subject to 21 + 222 < 4, 6z1 + 2z < 5 | CO4
+
+i
+
+L 9,21 >0, 23 >0, 21 and x5 are integers
+[ds
+
+Use Branch and Bound method to solve the ILP: 5 CO4
+
+I Max Z =7xz1 + 9x2, subject to
+| — @ +322 <6, Tz +22 <35, ;<7
+! 1 29 <7, 21 >0,22>0, 2 and 3 are integers
+
+f‘}_ﬂ_vo using Gomory's method: Max Z= 2z + z3, subject to z1 + 22 < 5,6z + 222 < CO4
+© 21, z1 >0, 32 >0, z; is integer.The optimal simplex tableu is given below.
+
+| R AETARIN 7t
+| 0 T [ 3/5 /4] 9/4]
+
+i da | (i) Define convex and concave functions mathematically along with examples. Give geo- CO5
+metrical description of both. (i) For what values of a,b,c and d, the function f(z,y) =
+
+concave.
+
+5b { Solve the optimization problem: 5 | CO5
+
+Max Z = 7z3 + 6z + 572 subject to
+1+ 223 <10, 33 —322<9, 2120,222>0.
+
+5c | Solve: Min Z = 627 + 572 subject to 3 + 523 = 3, 1 > 0, z3 > 0.
+

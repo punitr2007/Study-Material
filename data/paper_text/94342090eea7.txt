@@ -1,0 +1,101 @@
+     fiT            f Pages:                                                 Roll no
+
+                                       Degree: B.Tech Semester: 4
+                                END-SEMESTER EXAMINATION, April, 2024
+
+                                                 Course Title: ML&AI
+                                                Course Code: ECCSCI 1
+     Duration: 3:00 Hours                                                                    Max. Marks: 40
+     Instructions:
+         1. ANSWER ANY 2 OF 3 PARTS a,b,c OF EACH QUESTION
+        2. ASSUME ANY MISSING DATA
+
+
+
+     Q.      Question
+     No.
+     la     Explain Hill Climbing and steepest Hill climbing heuristics with the help of a
+             ra hical re resentation of the search s ace for an illustrative exam le.
+     lb     Evaluate the given adversial game, using alpha-beta pruning.                                 4       2   /
+
+
+
+I~(~piain the analogy between a biological neuron and a perceptron                                   4           3
+ 2a Consider the following graph- The numbers wriffen on edges represent the distance                4
+           between the nodes. The numbers written on nodes represent the heuristic value. Find
+           the most cost-effective path to reach &om start state A to final state S using A*
+           Algorithm.
+
+
+                                         6                  99
+
+                                2
+
+
+                    ii                                                         C
+
+
+
+
+                                                  6
+
+
+
+
+2b    What is the purpose of padding in CNN? Illustrate how same padding can be                  4           2
+      achieved for a scieen of resolution I 6x 16 and a kei nel of 4x4 and stride of 29
+2c        Illustrate the principles of resolution with refutation forthe following example   4   3                                           Predicted     Predicted
+          and prove that yoti do not lose money: not(lLosoMoney):                                                                            Positive      Negative
+                                                                                                                               Actual           52            300
+          BosinessFails -* IGetinsuranee                                                                                       Negative
+          Businesssucceeds 5 lGetProfit                                                                                        Actual          215              75
+          IGetlnsurance S not(lLoseMoney)                                                                                      Positive
+          lGetProfit S not(lLoseMoney)
+          BusinessSuceeeds
+                                                                                                     Sa   Explain the fqllowing concepts in few lines:                                           4
+3a        Given below is an input matrix named I, kernel matrix, calculate the Convoluted    4               i.’      Backward Chaining in logic
+          matrix C using stride 1 also apply max pooling on C.                                               H.       Unification
+                                                                                                             iii.     Clausal fonu of propositions
+                                                                                                             iv.      Relationship between Forall and Exists quantifiers.
+                              Input Matrix
+               ~
+               r- ~ ThT._4t o                                        Kernel MatrIx
+                                                                                                     Sb    Explain the l3ackpropagation process in a MLFPNN with a suitable diagram              4    2
+                                                                                                     Se   The probability of a politician being below the age ofJO, given that he/she won tha    4   27
+
+
+
+               ~ ~~hH
+                                                                                                          previous election is 60%.
+                                                                                                          The probability of a politician being below the age of3O, given that he/she lost the
+                                                                                                          previous election is 35%.
+                                                                                                          ‘fhe probability ofa pqlitician, having more than 10 years ofexperience given that
+                                                                                                          he/she has lost the previous election is 30%.
+                                                                                                          The probability of a politician, having more than 0 years of experience given that
+3b        Explain two methods to reduce overfitting in Decision Trees.                       4   2        he/she has won the previous election is 75%.
+3c         Differentiate between stochastic gradient descent and mini-batch gradient         4   3         Tlae prior probability of a politician winning or losing an election is the same.
+          descent. What is the vanishing gradient problem in CNN?                                         Given that a new candidate for this election is greater than 30 years and has less
+4a        How will you represent these statements in FOL?                                    4            than 10 years of experience, tise Naïve bias for predicting will this candidate win
+              a)   You can drive a bicycle only ifyou wear a helmet                                       or lose the election?
+              b)   Every person who owns any vehicle, takes care ofhis/her vehicle.
+      ~       c)   Children like all genres of,aovies
+              d)   All graduates either do higher studies or work
+              e)   lfyou pass an exam you don’t fail it and vice versa
+              1)   No parson always tells the Ineth
+
+41,     Apply KNN for following dataset and predict class of test example                    4   2
+      ~ (Afr3, A2~7). Assume K3
+      ~                  Al            A2                    Class
+                         7             7                     True
+                         7             4                     True
+                         3             4                     False        —
+
+                         1             4                     True
+                         5             3                     False
+                         6             3                     True
+
+4c        Explain Precision, Recall, Fl measure, and Accuracy for predicting the eases of    4   3
+          COVID-19 among a group of tourists as per the following confusion matrix.
+          Which is the most important measure for taking an appropriate decision for
+          isolating positive cases? .Justi&.
+

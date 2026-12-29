@@ -1,0 +1,66 @@
+"Roll no.
+
+Total no. of pages |
+B.Tech. V Semester (ECE)
+
+MID-SEMESTER EXAMINATION, SEPTEMBER 2024
+
+Course Code: ECECC14
+Course Title: DIGITAL COMMUNICATION
+
+Time: 1:30 Hours ‘ Max. Marks: 15
+Note: Attempt all questions. Missing data/information (if any), may be suitably assumed and mentioned
+
+in the answer.
+
+No. | Marks | CO |
+‘| Consider the signal s(t) shown in Figure ‘ 1.5+1.5 | COl
+Ly
+(a) Determine the impulse response of a filter matched to this signal and
+sketch it as a function of time.
+(b) Plot the matched filter output as a function of time.
+1.5+1.5 1 CO2
+
+An FSK system transmits binary data at the rate of 2.5 X 1.06 bits per
+second. Channel corrupts the transmitted signal with AWGN having zero
+
+mean and power spectral density 107 W/Hz. In the absence of noise, the
+amplitude of the received sinusoidal wave for digit 1 or 0 is 1X107°V.
+Compare the average probability of symbol error for the following system
+configurations:
+
+(a) Coherent binary FSK
+
+(b) Non coherent binary FSK
+
+Use: erfc(u) = ﬁ-}a- for computing erfc(.) values
+
+(a) Explain the concept of signal constellation in M-ary modulation.
+(b) Also discuss the trade-offs between symbol rate, bandwidth efficiency,
+and error performance in M-ary modulation schemes.
+
+1.5+1.5
+
+1.5+1.5 | CO1
+
+Consider a channel over which either symbol s, or symbol s, is
+
+transmitted. Let the output of the channel, X, be the input to a maximum
+likelihood (ML) detector at the receiver. The conditional probability density
+functions for "X’ given s, and s, are :
+
+fls) =
+fXis) = 571 - v - 1)
+
+Where U(.) is the standard unit step function.
+(a) Find the ML rule for this receiver along with the decision regions in
+favor of s, and 5.
+
+Ulx + 1)
+
+(b) Find the probability of error for this ML detector.
+
+Draw Block diagrams for 1.5+1.5 | COl
+(2) Binary PSK transmitter
+(b) Coherent binary PSK receiver.
+

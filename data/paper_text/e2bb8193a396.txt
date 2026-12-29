@@ -1,0 +1,55 @@
+Total no. of Pages: 1 Roll no. covovviineiiiiiii
+
+Degree: B. Tech Semester: 5 (Fifth)
+MID-SEMESTER EXAMINATION, September 2024
+
+Max. Marks: 25 Course Title: Information Theory and Secrecy Analysis with ML
+Duration: 1:30 Hours Course Code: EAEPEQO2
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe
+suitably assumed & mentioned in the answer.
+
+Q. No. Question
+la How do you measure the amount of information gain” What 2 Col
+are the lower and upper bound values of Information gain, | Marks
+give proper justification for these values.
+1b An analog signal is band limited to 4 KHz, sampled at twice 3 Col
+the Nyquist rate and these samples are quantized into 5 | Marks
+discrete levels. The resulting discrete source exhibiting these
+quantization levels Qi, Qi Qs Qs and Qs with equal
+probability. Find the minimum information rate of the source.
+Compute the number of bits saved per second as compared to
+conventional Pulse Code Modulation (PCM)
+2a Construct the encoded stream using Lempel Ziv algorithm for 2 Cot
+‘ the following data generated a binary memoryless source Marks
+100110101011011010011100
+. Assume 0 and 1 are already existing in the dictionary.
+2b Consider a DMS with symbols { x1, x2, X3, X4, X5, X6, X7} and 3 Col
+their corresponding probabilities as {0.4, 0.15, 0.25, 0.1, 0.03, | Marks
+0.05, 0.02}. Encode this source with ternary Huffman code.
+Compute the average codeword length.
+Note: Consider the ternary code symbols as 0, 1, 2
+Write down the relations in terms of probabilities of two
+random variables Marks
+i) Conditional Entropy
+if) Joint Entropy
+How these entropies are related to each other ]
+3b How do you measure Mutual Information? Discuss about two 3 Col
+important pronerties of Mutual Information with proper | Marks .
+justification. g
+4a State and Explain Channel Coding theorem. How Channel
+coding is different from Source coding? Marks
+4b Discuss about Binary Symmetric Channel (BSC) with 3 Co2
+transition probability diagram. What is the practical | Marks
+importance of BSC.
+Sa Explain the fundamental limits in information theory with the 2 Co2
+help of a typical block diagram for digital communication | Marks
+
+system.
+
+5b Discuss about key points of a Discrete Memoryless Channel 3
+(DMC) using the generalised Channel matrix. . Marks
+
+3a Col
+
+F"age 1o0f1

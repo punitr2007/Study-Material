@@ -1,0 +1,47 @@
+C
+
+Rollno. ...coeevvivennine
+
+FIFTH SEMESTER B. Tech.
+MID-SEMESTER EXAMINATION, SEPTEMBER 2023
+
+Course Code- EAEPCI15
+Course Title- DSP Algorithm and Architecture
+
+Time- 1.5 Hours Max. Marks- 15
+
+Note: - Attempt all questions. Missing data/ information if any, maybe suitably assumed &
+mentioned in the answer.
+
+Q. Questions Marks | CO
+No.
+la What are the advantages of Digital Signal Processing over Analog
+Signal Processing? \
+1b Prove the Parseval’s theorem of DFT.
+2a Compute the N point DFT of the following signal. CO1
+x(n) = a"u(n) for 0 <n=N-I
+2b Determine the 4 points DFT of x(1)={0, /, 2,3} using Matrix method.
+
+3a Prove the periodicity and symmetry properties of twiddle factor. CO1
+
+3b Compute 8 point DFT of the following sequence using DIT FFT 2.5
+algorithm x(n) = {1,2,3,5,5,3,2,1}
+
+4a Calculate the number of computations required for finding 16 point 1 CO1
+DFT using direct method and FFT algorithm.
+
+4b Write the differences between IIR and FIR filter. 1 CcO2
+
+5b What do you understand by linear phase response? 1 Co2
+25 |CO2
+
+5a Design an linear phase FIR LPF with the following desired
+frequency response using a Hanning window with N=5
+
+e"2v o<iwl < E
+
+Hy(w) =§
+
+0 T<wlsn
+4
+

@@ -1,0 +1,75 @@
+ET
+
+Findlthe PDF of a bivariate random variable (X,Y), where X and Y
+are. independently and identically distributed Gaussian random
+variables.
+
+The joint PDF of a bivariate random variable (X,Y) is given by
+
+Total no. of Pages: ...uceveviveeens ROI N0, .ccvvieeanrsnanaiennersnine ‘
+
+Degree: B.Tech. Semester: 1l |
+MID-SEMESTER EXAMINATION, September 2025
+
+Course Title: Probability Theory and Random Process
+Course Code: ECECC303/ EIECC303/ECECCO6/EIECC06
+
+Duration; 1:30 Hours
+
+1 =%
+-— =y x>0y>0
+fx'y(x,y) = {ye ye™?
+
+Max. Marks: 20
+0 otherwise
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe
+suitably assumed & mentioned in the answer.
+
+i) Show that fxy(x, y) is a valid joint PDF?
+ii) Find P(X>1]Y=y).
+A university records the number of hours studied (X) and marks 1 2
+
+e T
+Q'TIZO'—{ T Question Ma;-ks clo obtained (Y) by the students:
+
+i _ X (hours) 2 4 6 _
+) AT+ (marks) i 1 |25 (30 40 |
+Prove that X and Y share a very strong positive linear relationship.
+
+1b |
+
+Show that if ¥ = aX+b, then prove that the cortelation coefficient
+
+pxy = sen(a), when a#0.
+
+A ternary communication system is shown above. Suppose that input
+symbols 0, 1, and 2 occur with probability 1/3 respectively.
+
+(i) Find the probabilities of the output symbols,
+
+(ii) Suppose that a | is observed at the output. What is the
+
+_probability that the input was 0?
+
+2a A dic is tassed and the random variable X is defined as the number 1 1
+of full pairs of dots in the face showing up.
+i) Explain the range of X. l
+
+| ii) Find the PMF and CDF of X.
+2b A discrete random variable X is uniformly distributed in the set 3 2
+{3,..., 3,4}
+i) Find the mean and variance of X. '
+ii) Find the mean and variance of ¥ = 2X2+3.
+iii) Find the mean and variance of W = cos(nX/8).
+da Find the moment generating function of a Poisson random variable
+X, Further using the MGF, find the mean of X.
+3 A binary transmission system sends a “0” bit by transmitting a -V
+signal, and a “1” bit by transmitting a +V, The received signal is
+corrupted by noise and given by: Y=X+N, where X is the transmitted :
+
+signal, and N is a Gaussian noise with mean 0 and variance No/2.
+Assuming the probability of transmission of 1 is “p,” find the PDF
+
+of Y,
+

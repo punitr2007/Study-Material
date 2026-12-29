@@ -1,0 +1,54 @@
+Total no. of Pages 1 ROl BO e,
+
+V™ Sem.-B.Tech. END-SEMESTER EXAMINATION, NOV.-DEC.,2023
+
+Course Code- EAEPCI5 Course Title- DSP Algorithm and Architecture
+Time- 03 Hours Max. Marks- 40
+
+Note: - Attempt all the five questions. Missing data/ information if any, maybe suitably assumed & mentioned in the answer.
+
+Attempt any 2 parts of the questions as BELOW
+Compute the 4-point DFT of the following signal
+
+1(a)
+xm)={1,1,1,1}
+
+1(b) | Prove the Parseval’s theorem of DFT.
+
+Determine the 4-point DFT of the sequence x(n) ={0,1,2,3} using DIF FFT algorithm.
+
+2(a) | Derive conditions to achieve linear phase in FIR filter.
+
+2(b) | What is need of window function. Write various types of window functions.
+
+2(c) | Write short note on various types of structures of Digital filters
+
+3(a) | How is the mapping done from s-plane to Z plane?
+
+3(b) | Derive the expression for order of the filter N and cut off frequency for the Butterworth low pass
+filter. Also write down the steps to design a digital Butterworth filter using BLT method.
+
+3(c) | Implement the filter using Direct form ) and II, represented by following difference equation
+2
+NOE g x(n)—x(n—-1)+ —3'“- x(n—2)+ %y(n -1) —% y(n-2)
+
+How many memory locations are reduced in direct form I1.
+
+How is an 8-length filter decomposed using the Three-Branch Polyphase Decomposition
+technique?
+
+4(b) | Question: Show that the following two systems are identical if L and M are relatively prime.
+
+o i) . .
+@ S EG) IR ) [ [vein ye(n)
+
+Ifx(n)=1{2,5,1,9,-2,4,3} Show that 3, (n) = y,(n) for L=2 and M=3.
+And y; (n) # y,(n) for L=2 and M=4
+
+Write short note on uniform Digital Filter Bank. -
+
+Draw block diagram of TMS320C6713 DSK and explain the function of each block.
+
+5(b) | Explain the concept of pipelining in DSP processors and how it enhances processing speed?
+What is difference between fixed-point and floating-point processor?
+

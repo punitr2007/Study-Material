@@ -1,0 +1,39 @@
+Total no. of Pages....... ROILNO. coveeiiniriieiiine
+
+B. Tech. Six Semester, ECAM
+
+MID-SEMESTER EXAMINATION, February 2024
+
+Course Title- DEEP LEARNING
+Course Code- EAEPE20
+
+Duration:1.30 Hours Max. Marks: 25
+
+Note: - Attempt all questions. Missing data/ information if any, maybe suitably assumed &
+mentioned in the answer.
+
+Q. Questions Marks | CO
+No.
+la Describe how different parts of an Artificial Intelligence system relate | 2 CO1
+
+to each other.
+
+b Explain with diagram how does Back Propagation work? ) 3
+
+2a Consider a perceptron with two inputs and a bias. The current weights | 3 COl
+are W1 = 0.5, W2 = -0.5, and Bias =-0.3.
+
+For the XOR gate, if the target outputs are (0, 1, 1, 0) for inputs (0, 0),
+(0, 1), (1, 0), (1, 1), respectively, adjust the weights for one iteration
+using the perceptron learning rule for a learning rate 0.1.
+
+2b Discuss the anatomy of a deep neural network with its frameworks. 2
+Tmeer parameters in neural networks? 2 COl1
+3b Explain the term normalization and standardization in neural network. | 3
+| 4a Explain Gradient Decent algorithm used in backpropagation. 3 CcO2
+4b Describe the role of the moving average in Adadelta. 2
+Sa How Adam is better than other techniques in Deep neural optimizers. | 3 co2
+) Provide a comparison of Adagrad and Adadelta in terms of memory 2
+
+requirements and computational efficiency.
+

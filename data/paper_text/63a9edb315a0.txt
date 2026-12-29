@@ -1,0 +1,80 @@
+Total no. of Pages: 02 ROIL NO:oueeeeiiienniercaiieianenn
+B.TECH....... SEMESTER........
+END-SEMESTER EXAMINATION, July, 2026
+Course Code: ECECC405
+
+Determine (a) Carrier amplitude (b) Modulation
+index (c) Carrier frequency.
+
+Course Title: Commumication Engineering 2() | Derive the supetheterodyne receiver and explain
+
+Time: 3:00 Hours " Max. Marks: 50 working of each unit.
+
+Note: - Attempt any 2 (out of 3) parts in all the 5 questions. Missing
+
+datafinformation (if any), maybe suitably assumed & mentioned in the 3() | Discuss the various FM demodulation techniques. Cco3
+answer. Explain which method is most suitable for high-
+
+fidelity FM broadcasting and justify your answer.
+
+T e [eafo
+| 1(a) | Determine the Hilbert transform of the signal CO1
+X (1) =5 Sinc(4t).
+
+1(b) | Explain the necessary condition for distortion less | 5 Co1
+transmission  Line. Discuss the physical
+significance meaning. :
+
+1(c) | Differentiate between the pre-envelope and the | 5 CO1
+complex envelope of a signal. Discuss their
+significance in the analysis of bandpass
+communication systems.
+
+3(®) | Explain the phase-locked loop (PLL) FM C0O3
+demodulator with a neat block diagram.
+
+3(c) | An FM modulator has a frequency sensitivity of .| CO3
+15 kHz/V. The input message signal is
+m(t)=4cos(2nx2x10°)V -
+
+Calculate (a) Peak frequency deviation (b)
+Modulation index.
+
+4@ | Define thermal noise. Derive the expression for COo4
+thermal noise power and explain the concept of '
+noise equivalent temperature.
+
+4(b) | A receiver operates at a temperature of 290 K with CO4
+a bandwidth of 500 kHz.
+
+Calculate:
+
+2() | An AM signal is obtained by modulating a carrier | 5 Cco2
+A cos(oct) with the message signal m(t). Derive
+the expression for the AM signal. Define the
+modulation index. Sketch the time-domain
+waveform and frequency spectrum.
+
+2(b) | An AM signal 1s represented as 5 CcO2
+X(£)=80(1+0.5cos400mt) cos(2mx10t)
+
+1. Thermal noise power (W)
+2. Thermal noise power (dBm)
+3. Noise voltage across a 50 Q resistor.
+
+4(c) | State and prove the Nyquist sampling theorem for | 5 CO4
+low pass signal.
+5(a) | Explain the Pulse Code Modulation {PCM) system | 5 COs
+with a neat block diagram. Discuss the processes
+of sampling, quantization, encoding, and
+reconstruction,
+
+5() | Explain Time Division Multiplexing (TDM) with | 5 CO5
+a neat block diagram Discuss its working
+
+) principle, advantages, disadvantages, and
+applications.
+
+5(c) | Explain, with the help of a block diagram a method | 5 CO5
+to generate a DPCM.
+

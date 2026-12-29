@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Reads the semester question papers and writes web/public/analytics.json: how many papers asked each topic.
 
-Run it on a computer that has the papers, after new ones arrive:  python3 analyze_exam_papers.py
-Needs pdftotext, pdftoppm (poppler), magick (ImageMagick) and tesseract. The text of a paper is kept in
-.paper_text/, so only new papers are read again. Topics and their wordings are in data/exam_topics.txt.
+The nightly workflow runs it after new papers arrived:  python3 analyze_exam_papers.py
+Needs pdftotext, pdftoppm (poppler), tesseract and pip install pillow. The text of a paper is kept in data/paper_text/,
+so only new papers are read. Delete a text there to have its paper read again. Topics and their wordings are in data/exam_topics.txt.
 """
 import hashlib
 import json
@@ -16,8 +16,10 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
 
+from PIL import Image
+
 BASE = Path(__file__).resolve().parent
-CACHE = BASE / '.paper_text'
+CACHE = BASE / 'data/paper_text'
 CATALOG = BASE / 'web/public/catalog.json'
 OUTPUT = BASE / 'web/public/analytics.json'
 
@@ -50,44 +52,62 @@ def quality(text):
     return sum(w in COMMON for w in found) * 3 + len(found)
 
 
+def is_upright(text):
+    """A page read upside down gives many words too, but not the usual ones of an exam."""
+    found = words(text)
+    return quality(text) > 150 and sum(w in COMMON for w in found) > len(found) / 12
+
+
 def run(*command):
     return subprocess.run(command, capture_output=True).stdout.decode(errors='ignore')
 
 
-def read_image(path, folder):
+def read_image(path):
     """Text of one page image. Scans that lie on their side are turned."""
     best = ''
     for turn in ('0', '90', '270', '180'):
         page = str(path)
         if turn != '0':
-            page = f'{folder}/turned.png'
-            run('magick', str(path), '-rotate', turn, page)
+            page = f'{path}.turned.png'
+            Image.open(path).rotate(-int(turn), expand=True).save(page)
         text = run('nice', 'tesseract', page, '-', '--psm', '4')
         if quality(text) > quality(best):
             best = text
-        if quality(best) > 150:
+        if is_upright(best):
             break
     return best
 
 
-def paper_text(relative_path):
-    source = BASE / relative_path
-    kept = CACHE / (hashlib.md5(relative_path.encode()).hexdigest()[:12] + '.txt')
-    if kept.exists():
-        return kept.read_text()
-    if not source.exists():
-        return ''
+def read_paper(source, pages=8):
     with tempfile.TemporaryDirectory() as folder:
         text = ''
         if source.suffix.lower() == '.pdf':
             text = run('pdftotext', '-layout', str(source), '-')
-            run('pdftoppm', '-r', '250', '-gray', '-l', '8', str(source), f'{folder}/page')
+            run('pdftoppm', '-r', '250', '-gray', '-l', str(pages), str(source), f'{folder}/page')
         elif source.suffix.lower() in ('.jpg', '.jpeg', '.png', '.webp'):
-            run('magick', str(source), '-colorspace', 'Gray', f'{folder}/page.jpg')
-        scanned = '\f'.join(read_image(page, folder) for page in sorted(Path(folder).glob('page*')))
+            Image.open(source).convert('L').save(f'{folder}/page.jpg')
+        scanned = '\f'.join(read_image(page) for page in sorted(Path(folder).glob('page*')))
         # Many scans carry a hidden text layer of poor quality.
-        text = max(text, scanned, key=quality)
-    kept.write_text(text)
+        return max(text, scanned, key=quality)
+
+
+def kept_text(relative_path):
+    return CACHE / (hashlib.md5(relative_path.encode()).hexdigest()[:12] + '.txt')
+
+
+def keep_text(relative_path, text):
+    CACHE.mkdir(exist_ok=True)
+    kept_text(relative_path).write_text(text)
+
+
+def paper_text(relative_path):
+    kept = kept_text(relative_path)
+    if kept.exists():
+        return kept.read_text()
+    if not (BASE / relative_path).exists():
+        return ''
+    text = read_paper(BASE / relative_path)
+    keep_text(relative_path, text)
     return text
 
 
@@ -187,7 +207,6 @@ def analyse(subject, docs, texts, topics, only):
 
 
 def main():
-    CACHE.mkdir(exist_ok=True)
     os.environ['OMP_THREAD_LIMIT'] = '1'
     catalog = json.loads(CATALOG.read_text())
     topics, only = load_topics()

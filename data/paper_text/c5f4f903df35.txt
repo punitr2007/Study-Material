@@ -1,0 +1,84 @@
+Ead
+
+Total no. of Pages: 2 Rollno. ....cocovveninnnnn,
+
+Degree: B. Tech Semester: 5 (Fifth)-Course Work
+END-SEMESTER THEORY EXAMINATION, NOV-DEC 2024
+Course Title: Information Theory and Secrecy Analysis with ML
+Course Code: EAEPE02
+Time: 03 Hours Max. Marks: 50
+
+Note: - Attempt all the five questions. Missing data/ information (if any), maybe suitably assumed &
+mentioned in the answer,
+
+Question
+
+Attempt any 2 parts of the following
+Obtain the generalised cquation for entropy of the discrete memoryless source
+and formulate the relations for lower and upper bounds. Draw the curve for
+entropy of the Binary memoryless source with respect all possible symbol
+probabilities and compute the specific values for lower and upper bounds.
+1b | Encode the following bit stream using Lempel-Ziv algorithm
+000110101011010101011111
+Assume bit ‘0" and bit’]1” already stored in the code book, also discuss about
+decoding of the original bit stream.
+lc | Assume that a discrete memoryless source emitting 6 distinctive symbols with CO1
+certain probabilities. Construct a uniquely decodable prefix code for these source
+symbols. Verify that, whether this constructed code satisfies Kraft--McMillan
+inequality?
+Attempt any 2 parts of the following
+Deduce the relation for channel capacity of a co2
+i) Noiseless Binary channel
+ii) Binary Symmetric Channel
+A free space digital communication system corrupted by channel noise which is co2
+of white and Gaussian in pature. The channel bandwidth is | 0MHz and the signal
+to noise ratio obtained at the receiver is 20dB. Calculate the Channel Capacity
+and also compute,
+
+1) If the signal to noise ratio is dropped to one tenth of its ratio, how
+
+much bandwidth is required to achieve the same channel capacity
+i1) If the bandwidth is reduced to one tenth of its value, what value of
+signal to noise ratio in dBs is required to maintain the same channel
+
+capacity.
+
+Attempt any 2 parts of the following
+There are n_observations X; (i = 1,2 ....n) of radar signals and X; are normal
+random variables (independent and identically distributed), under each
+hypothesis. Under Hy, X; have mean o and variance a2, while under Hy, X;
+have mean p; and variance o2 and iy >U, . Determine the maximum likelihood
+test.
+3b | Let X = (x1%y, ..... X, ) be the observed vector. Deduce the relation from first
+principles for the likelihood ratio A(X) to conduct the Maximum a Posteriori
+(MAP) test for two decision regions. Assume suitable data and the notations as
+requived.
+Let “X’ constitutes ‘n’ number of random samples of a Poisson distributed
+random variable with unknown parameter A. Determine Maximum likelihood
+estimator for unknown parameter 1. |
+Attempt any 2 parts of the following
+Discuss the algorithm to determine the best fit line for a linear regression model.
+Differentiate between simple linear regression and multiple linear regression
+models, give an example for each case.
+How do you evaluate the performance of a neural network for classification and
+regression problems? Discuss briefly about these evaluation parameters.
+Explain pictorially hard margin and soft margin with respect to Support vector
+Machine (SVM) algorithm. What are the challenges associated with
+SVM algorithm using soft margin?
+Attempt any 2 parts of the following
+i) Formulate encryption and decryption equations for Multiplicative
+cipher.
+i1) Encrypt and Decrypt the word “ADDENDUM” with the Key as
+“XYZ” using Vigenere cipher. Is this cipher algorithm obey
+monoalphabetic or polyalphabetic substitution? Justify your answer.
+Explain the algorithm to generate 16 subkeys each of size 48 bits from a 16 bit
+hexadecimal input key used in the Data Encryption Standard (DES) algorithm.
+What are the advantages associated with Public Key algorithms in the domain of
+Cryptography. Explain one such algorithm with an example.
+
+4c
+
+S5a
+
+243 CO5
+

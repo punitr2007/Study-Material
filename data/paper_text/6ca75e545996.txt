@@ -1,0 +1,56 @@
+Total no. of Pages: 1 ROILDO. v
+Degree: B-Tech. Semester 5"
+MID-SEMESTER EXAMINATION, September 2026
+Course Title: Digital Communication Course Code: ECECC502
+
+Duration: 1:30 Hours Max. Marks: 20
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe suitably assumed
+& mentioned in the answer.
+
+Question Marks co
+
+Consider the optimum detection of the sinusoidal signal in AWGN
+
+s(t) = sin(8mt/T)for the duration O<t<T.
+
+(a) Determine the correlator output assuming a noiseless input.
+
+| (b) Determine the corresponding matehed filter output, assuming that the 2+2 Co1
+filter includes a delay T to make it causal.
+
+| 2 Determine the decoding decision for the below binary symmetric channel: 2+2 Co1
+
+[ 7(1 No.
+1
+
+Pao)=07 g o2 4y,
+
+P(x;)=03 x;
+
+Y1
+0.6
+
+(2) When symbol yo is received what will be decision using MAP rule and
+ML rule.
+(b) Caleulate their probability of error for both cases. —
+
+3 If ¢y (t) and ¢,(t) are orthogonal to each other 2+2 Co1
+@4 Y2 %)
+
+(a) Find A
+(b) Find B
+
+4 Consider the input bit stream as 101101. For DPSK modulation scheme: 2+2 C02
+(a) Find the corresponding differential encoded bit stream and the
+transmitted phase of the modulated signal.
+(b) Draw the DPSK receiver and explain the logic behind the detection
+process. = I
+5 A binary transmission system with a transmitted power of 200 mW uses a 2+2 €02
+channel with zero-mean AWGN of two-sided PSD equal to 10™'° W/Hz and
+a total transmission loss of 90 dB. If the probability of error, P. is not to
+exceed 107, what is the maximum allowable bit error rate for
+(a) Coherent BIFSK
+(b) Non-coherent BFSK
+
+=

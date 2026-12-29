@@ -1,0 +1,64 @@
+Total number of pages: 1 Roll n0.teivvceniiiiis
+
+Fourth Semester, B.Tech Course work
+Mid Semester Theory Examination, February, 2026
+
+Course code: CAMTC13/COMTC13
+Course title: Probability and Stochastic Processes
+
+Time: 1 hour 30 minutes Maximum Marks. 25
+
+Note: Attempt all questions in given order only. Missing data/information (if any), may be suitably
+assumeéd and mentioned in the answer.
+
+Q. No. | Questions Marks | CO
+
+[T1a In a group of engineering students, 60% know MATLAB, 50% know Python, and 72% know 2.5 cO1
+at least one of these two software tools. What percentage of students know Python among
+those who also know MATLAB?
+
+1b Show that the function . 2.5 cOo1
+k1-2%), -1<z<1,
+fx(@)=
+
+s otherwise,
+
+is a probability density function. Find the value of k¥ and obtain the distribution function of
+X.
+
+2a | A discrete random variable X takes values {—2,0,2} such that P(X = =2)=P(X =2)=| 25 | COl
+2P(X = 0). Find the mean of the random variable ¥ = 3X + 4.
+2b The probability density function of a random variable X is given by 25 | CO1
+
+17 0<z<a,
+fX(a;) ={a
+0)
+
+otherwise.
+
+Find the variance of X.
+
+3a The lifetime (in hours) of a machine component is a continuous random variable X with | 2.5 | CO1
+
+p.d.f. 200
+
+0, otherwise.
+Find the probability that the component lasts less than 400 hours, given that it has already
+lasted 300 hours.
+
+3b A sample of 10 items is drawn at random from a box containing 60 items, of which 4 are | 2.5 CO2
+defective. Find the probability that the sample contains at most one defective item.
+
+4a Derive the mean of a Poisson distribution with parameter \. 2.5 | CO2
+
+4b A random variable X is normally distributed with mean 50 and standard deviation 10. Find | 2.5 | CO2
+P40 < X < 70).
+
+5a State and apply Chebyshev’s inequality to find an upper bound for P(|X —5| > 3), given | 2.5 | CO2
+that E(X) =5 and Var(X) =
+
+5b Fit a Poisson distribution to the following data and obtain the expected frequencies. | 2.5 | CO2
+x| 0|1]2]3
+
+| £]90]65[30]15]
+

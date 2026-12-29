@@ -1,0 +1,66 @@
+. - Total nunber of pages: 1 Roll no.ieciieeicieinnaannnnn.
+
+Mid Semester Theory Examination,
+Third Semester- B.Tech, September, 2025
+
+Course code: COMTC13/CAMTC13/CMMTC13/CDMTC13
+Course title: Probability and Stochastic Process
+
+Time: 1 hour 30 minutes Maximum Marks. 25
+
+Note: Missing data/information (if any), may be suitably assumed and mentioned in the answer,
+
+Attempt all questions | Mar
+A random variable X has the probability density function (pdf) 2.5 | CO1
+
+letel, .
+f()—{ o= T oo
+
+otherwise.
+
+Find the mean and variance of the random variable X.
+1b The cumulative distribution function (CDF) of a continuous random variable X is defined | 2.5 | CO1
+0, <l
+by F(X)=¢ A(z-1), 1<z<4;
+
+1, >4
+Find (a) the value of A and (b) P(1 < X < 3).
+A random variable X has the following distribution: COo1
+
+= Jo[i[2[3]4a[5] 6] 7 |
+(PG [0k | 2k [ 2% [ 3k | ] 2] EY;
+(i) Find k.
+
+(ii) Evaluate P(X < 6), P(X >'6), and P(0 < X <5).
+2h The first four moments of a distribution about the valuc 5 arc 2, 20, 40, 50. Find the kurtosis | 2.5 | CO1
+and the naturc of the distribution curve.
+3a | A probability curve y = /(x) has a range from 0 to co. If /(z) = ¢ *, find the mean and [ 2.5 | COI |
+
+the third moment about the mecan.
+25 | CO2|
+25 | CO2
+
+3b A die is thrown 320 times and the following distribution of sixcs is observed:
+
+4b In the manufacture of car tyres, a particular production process is know to yield 10 tyres | 2.5 CO2
+with defective walls in every batch of 100 tyres produced. From a production batch of 100
+tyres, a sample of 4 is selected for testing to destruction.
+
+No. of sixes [ 0 1 2 3 4
+Frequency |[220 90 10 0 O
+
+Fit a binomial distribution and find the expected frequencics.
+4a Let X be a random variable following a. Poisson distribution with mean 1. Show that
+
+(a) Find the probability that the sample contains 1 defective tyre.
+
+(b) Find the expectation of the number of defectives in samples of size 4.
+Define probability density function(pdf) of Beta distribution of first kind, and find its mean 25 [ CO2|
+and variance.
+
+Tf the random variable X is uniformly distributed over the interval [—v/2, V2], find the exact 25 | CO2|
+probabilitics for P(|X — u| > \/ga) Further, use Chebyshev’s inequality to find the lower
+
+bound of P(|X — | <
+
+%a’) and comparc it with the exact probability.

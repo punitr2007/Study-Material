@@ -1,0 +1,51 @@
+Total No. of Pages: 1 . ROIINO. oo,
+
+Degree: B.Tech. (ECE) Semester: V — Course Work
+END-SEMESTER EXAMINATION, SUMMER SEMESTER 2026
+Course Code- ECECE522 Course Title- Digital Image Processing
+Duration: 3:00 Hours Max Marks: 50
+Note: Attempt all questions in the given order only. Missing data/information (if any) maybe suitably
+assumed & mentioned in the answer.
+
+Q. No. Question ]’Marks co
+Q1 Txttempt any 2 parts of the following
+la How would you compute 2-dimensional discrete cosine transform for a 8x8 image? Explain 5 1
+using suitable mathematical expressions.
+Ib An image I of size 5x5 comprises alternate black and white pixels. It is multiplied by a scalar 5 1
+
+b and added to image H of same size, such that G = H + bl. Image G is an inverted version of
+I, i.e., black and white pixels get interchanged. Determine the image H and the scalar b.
+le Consider an image A of size 6x6 having 8-bit pixel values, wherein the left half of the image 5 1
+is white and the right half is black. Determine the storage space. If the sampling frequency of
+image is doubled in both horizontal and vertical directions, what happens to storage space?
+Q2 | Attempt any 2 parts of the following
+
+2a | Draw 2 different 3x3 masks for detecting edges. Apply these masks on the image in Fig. 1. 5 2
+2b _J Explain the step-by-step process for histogram equalization. 5 2
+2c How is smoothing and sharpening achieved using frequency-domain filters? Give one 5 2
+
+example each for both the types of filters. Justify your answer.
+Q3 | Attempt any 2 parts of the following
+
+3a What is meant by Singular Value Decomposition (SVD)? State matrix equations for SVD and 5 3
+explain all variables used in the equations. Discuss the applications of SVD.
+3b Explain different types of noises occurring in an image. Explain suitable denoising strategies 5 3
+
+for each of these noise types.
+
+3c Differentiate between inverse filtering and least mean squares filtering. State the advantages 5 3
+and disadvantages for both the filtering methods. |
+Q4 | Attempt any 2 parts of the following
+4a Draw the histogram of the image shown in Fig.1. Apply thresholding technique to perform 5 4
+segmentation of this image.
+4b Consider the image shown in Fig.2. Perform dilation and crosion operation on-this image 5 4
+considering a 3x3 structuring element with all pixel values as 1.
+4c What is meant by polygonal approximation? How is it achieved for a given image? 5 4
+— N
+Q5 | Attempt any 2 parts of the following
+Sa Differentiate between boundary descriptors and Fourier descriptors of an image. 5 | 5 |
+5b What is meant by simple descriptors for texture recognition and interpretation. Explain using 5 5
+suitable examples.
+Sc Compute Fourier descriptors for the image shown in Fig.2. 5 5
+
+Pl

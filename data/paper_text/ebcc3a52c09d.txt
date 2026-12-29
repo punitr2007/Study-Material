@@ -1,0 +1,44 @@
+Total no. of pages: 01 ROIINO. oo
+; V*" SEMESTER B.Tech. (ECE)
+| MID-SEMESTER EXAMINATION, SEPTEMBER 2024
+
+Course Code- ECECC15
+% Course Title- Digital Signal Processing
+
+Time- 1.5 Hours Max. Marks- 15
+Note: - Attempt all the five questions. Missing data/ information (if any), may be suitably
+assumed & mentioned in the answer.
+
+No. ks
+
+1a | Consider the system described by the difference equation 2 | CO1
+v =2y -1 —2x() + x(n - 1)
+Determine its impulse response and frequency response H(w),
+and also the response to the input x(n) = 2sin=n.
+Let x(n)= {2, -1, 0, 4} is the input to an LTI system having| 1 | COl1 |
+impulse response h(n)= {4, 0, 3}. Find the output y(n) using
+| circular convolution.
+Calculate the DFT of x(n)= {2, -1, 0, 4} using radix-2 DIF | 2 | CO2
+algorithm. Show all steps clearly.
+Why the DFT length (IN) should not be less than the length of | 1 | CO2
+signal sequence (L)? Explain with suitable examples.
+Explain the steps to find 4-point inverse DFT using DIT-FFT | 2 | CO2
+algorithm with a suitable example.
+Derive the relation of DFT in terms of Z-transform of a finite|] 1 | CO2
+duration signal.
+Use overlap-add method to compute the output for an LTI system | 2 | CO3
+with inputx(n)= {1, 2, 1, -1, 1, 2, -1} and impulse
+response h(n) = {1, -1}. The input sequence would be divided
+into 2 segments of length 4.
+i _4b | Differentiate overlap-save and overlap-add methods. 1 _LCOZ
+5a | A sequence wln] = 2x[n] - x[n—1] + 05x[n—2], and| 2 | CO3
+another  sequence  y[n] = w[n]— 0.5y[n— 1]+ y[n —2].
+Determine the transfer function of an LTI system with x[n] as
+input and y[n] as output. Draw the direct-form I and II form
+structures to realize this system, and also compare both the
+realizations.
+5b |Realize H(z)=00-z"1)1-05z")(1-0252z"1) wusing| 1 | CO3
+direct form structure.
+
+1b
+

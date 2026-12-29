@@ -1,0 +1,79 @@
+" .NIC'I'AJI SUBHAS UNIVERSITY OF
+FECUNOLOGY, EAST CAMPUS, GEETA
+COLONY NEW DELIT T
+
+Total no. of Pages--01 RO N0, v
+SIXTH SEMESTER - BTECH
+MID-SEMESTER EXAMINATION, FEBRARY 2025
+
+Course Code-EARPES- C AP o272
+
+Course Title- Wir icati i i i
+sc Title- Wireless Communication with Machine Learning
+
+Time- 1 Hour Max. Marks- |5
+
+Note: - Attempt all questions. Missing data/ information if any, maybe suitably assumed &
+mentioned in the answer.
+
+Q. ~Quesfion
+No.
+
+| La [ What does 5G technology promise over 4G?
+Lb hat is the key characteristic of beyond 5G (B5G) networks?
+2.2 [Explain--Mean Access Delay
+i~ RMS Delay Spread
+
+- Excess Delay Spread .
+2.b |l a wireless communication system, the received signal hasa| 1.5 CO 2
+
+lpowc:r delay profile with the following values:
+
+Delay (ns) Power (dB)
+0 -10
+1 -20
+2 -15
+3 -25
+4 -30
+
+alculate the RMS delay spread of the signal.
+
+3.a |What is the difference between flat fading and frequency-
+selective fading? B _
+iven a signal with a bandwidth of 5 MHz, and assuming the 1 |CO3
+
+delay spread is 2 microseconds, calculate the coherence
+
+bandwidth of the channel.
+
+3b
+
+Develop a physical channel model for fixed transmit and
+receive antennas and free space is the channel between them.
+
+Decision Tree
+
+5.b. [Consider a communication system that uses BPSK modulation
+to transmit binary data over an AWGN channel. A Decision
+ree detector is used to detect the transmitted bits based on
+
+(¥ Scanned with OKEN Scanner
+the received signal's real part.
+
+Build n decision tree based detector by using the given data
+afler passing throgh the AWGN channel):
+
+Rx, Sym. (Real Part) Tx. Bit
+1.5 1
+-0.8 0
+2.0 1
+-1.2 0
+0.5 1
+-04 0
+_—
+
+[
+
+]
+
+(¥ Scanned with OKEN Scanner

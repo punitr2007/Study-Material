@@ -1,0 +1,68 @@
+Date: 17.09.2024 Roll No.
+I'T SEMESTER B.Tech (ECE, EIOT) MID-SEMESTER EXAMINATION 2024
+
+Course Code : ECECC302 /EIECC302 Course Title : Signals & Systems
+Time: 1:30 Hrs ‘ . Max Marks: 20
+
+Note: -For Re-registration ie ECECCO5 / EIECCOS, marks shall be scaled upto 25 marks.Attempt all
+questions in the given order only. Missing data/information (if any), maybe suitably assumed &
+mentioned in the answer.
+
+m -—“"—_—-—Q-;m—— | arks} CO
+Q | | Let h{t) be a triangular pulse defined as
+
+21,0 <t<2 __ v
+L a| MO = {0, eisewhere T0d x(t) = X% 8(t — kT . 03 !co1
+
+Determine y(t) = h(t) * x(t) for T=1 and T=2. Plot y{t). Is y(t) periodic
+for both values of “I’? If yes what is the time peviod in both cases.
+Show that if x(t) is reriodic with time period T, then '
+
+01 {cor
+[ x®adt =[x dt and f)x(@)de = [ x(e) de .
+
+i o | Determine whether the system described by y[n] = Y2zt kx[k + 1] 03
+) is linear, time invariant and causal.
+
+b | Find f_mw &(at — b)sin®(t — 4)dt, where ‘@’ is a positive constant. 01 |co1
+
+CO1
+
+Q For each of the following statements determine whether it is true or
+3 false. Justify your answer. .
+i. If x[n]=0 for n<N1, and h]n] =0 for n<N2, then x[n|*h[n] =0 for
+ia n<N1+N2. . |03 |co2
+H. Ify(t) =x(t)*h(t), then y(-t)=x(-t}*h(-t)
+! ifi. If x(t)=0 for t>T1, and h(t) =0 for t>T2, then
+x(t-1)*h(t+1)=0 for t>T1+T2.
+b | Compute uln]*u[ni* * *u[n}, the convolution of K unit step | g1
+functions.
+[Q ! An LTI system has impulse response h(t) = e‘u(—t).
+
+CO1
+
+4 1. Is the system stable?
+
+! ii. Is the system with impulse response h(2-t) causal? 03 | co2
+iii. Compute the unit step response of the system with impulse
+
+! response h(2-t).
+We define a new signal, z(t), a function of two signals x(t} and h{t),
+
+[ {as
+
+b c 01 |cos
+z(t) = J x(—t+ a)h(t + 1)dr
+
+-0
+! Express z(t} in terms of y{(£) = x(¢t) = h(t).
+o) | Given the periodic signal
+5 | a x(t) = Z?::—oo,neuen [ut—3n) —ut-3n- D]
+i.  Find its fundamental frequency
+ii. Find the Fourier coefficients of the exponential form
+A periodic function x(t) with time period T has Fourier series
+b | coefficient sequence X,. If x(t) = —x(t) for all t, comment on the |01 |co2
+nature of X,
+
+03 |co3s
+

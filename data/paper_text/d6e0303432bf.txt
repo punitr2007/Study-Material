@@ -1,0 +1,103 @@
+N!’TI’AJI SUBIIAS UNIVERSITY OF TECHNOLOGY,
+BAST CAMPUS, GEETA COLONY, NEW DELH T
+
+Total no. of Pages--02
+SIXTH SEMESTER - B.TECH
+END-SEMESTER EXAMINATION, May 2025
+
+Course Code- EAEPE22
+Course Title- Wireless Communication with Machine Learning
+
+Time- 3 Hour
+
+Nolc:- - Attempt any two parts from each quest
+mentioned in the answer.
+
+Q. uestion
+
+No. R .
+
+La ompare and contrast 2G, 3G, 4G, and 5G cellular|
+[ystems in terms of technology used, data rates,
+and key services supported. :
+
+16 [What is the key characteristic of beyond 5G (B5G)
+Inetworks? : L
+Le. lassify fading channels based on delay spread
+
+land Doppler shift. Differentiate between:
+i) Flat vs. frequency-selective fading
+ii) Fast vs. slow fading .
+J.a. [Differentiate between Rayleigh and Rician fading
+lwith the help of probability density functions
+PDFs) and relevant wireless scenarios where each
+applies.
+2.b [Describe the structure of a basic feedforward
+neural network. Explain the function of the input
+ayer, hidden layer, and output layer.
+3¢ |Define and differentiate between time coherence
+land frequency coherence in wireless channels.
+
+3 ow machine learning can be used in 2 SISO
+
+ommunication system? .
+3b |Derive BER expression of 3 SISO wireless
+lcommunication system OVer
+<oh/Nakagami-m fading channels
+2 machine learning based end-to-end
+of Communications Systems.
+4a P ifferentiate between SIMO, MISO, an
+unication systems.
+
+d check th
+
+d MIMO
+
+ion. Missing data/ information if any,
+
+RON MO oviieiraenianins
+
+Max. Marks- 40
+
+maybe suitably assumed &
+
+arks cO
+4 01,2
+4
+4 02,2
+4 co1,2
+4 . [c01,2,3
+4 co1,2
+
+-  —
+(¥ Scanned with OKEN Scanner
+of the STBC, as
+
+“THow is the decoding )
+4.b, carried out with
+
+iscussed in Question
+ne receive antenna? -
+A 2X1 MIMO system is considered.
+T'wo complex symbols s1=1+4j and s2=2—j areto
+o transmitted using the Alamouti scheme.
+Form the Alamouti transmit matrix and write the
+cceived equations at the receiver. Assume hl=1+j
+land h2=1-j. }
+5.b [Explain how the Alamouti decoder processes the
+ceived signals to recover the transmitted
+lsymbols. Include the role of channel state
+information/channel knowledge in the decoding
+
+[process.
+
+CO 2,4
+
+01, 2,3 1
+
+5.c [Explain Non-orthogonal multiple aceess technique 01, 2,5
+
+ith the help of a block diagram and what are the
+ladvantages of this scheme?
+
+(¥ Scanned with OKEN Scanner

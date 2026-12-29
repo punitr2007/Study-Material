@@ -1,0 +1,77 @@
+Roll No........
+
+si i
+Tosal No. of Page(s): 02. Design the circuit so that whenever it goes to an invalid state it
+
+THIRD SEMESTER B.E. (IT) comes back to state 111.
+B.E. END SEM. EXAMINATION, Nov.-2018 B .
+3y ITCO07: Digital Circuits and Systems Table -1 characteristic table of AB flip-flop
+Time: 03:00 Hrs. Max. Marks: 40
+
+Note:  Attempt ANY EIGHT questions. All questions carry equal marks.
+issi a,if
+
+Assume 3
+
+1. Identify the prime and essential prime implicants for the
+
+following function and simplify it using Quine-McClusky
+(Tabulation method). [5]
+
+= f(A,B,C,D) = m M(5,7.8,21,23,26,30) + n D(10, 14,24,28)
+
+2. Design a combinational circuit to find the 9°s complement of a
+BCD number and implement the circuit using 8X 1 Mux. [5] 6. Design a register, incorporating 4 multiplexers and 4 positive
+edge triggered D flip-flop, having the behavior specified by
+3. (a) An 8X1 mux has inputs A, B, and C connected to the table 2. 5]
+selection inputs S2, S1 and SO respectively. The data inputs 10
+to 17 are as follows: 31 Table -2 Table for shift register
+
+i, 10=14= D:;l1=R2=16=0;13=15=1and 17=D
+i 10=16=1;3=17=1311=2= ;14=15=D
+
+Determine the Boolean function that the multiplexer
+
+Select Line Sele;tlee Register Operation
+
+implements.
+(b) Implement 8X1 Mux with two 4X1 multiplexers. Use “-
+external gates if necessary. 2]
+
+4. (a) Draw the circuit of a positive edge triggered J-K flip-flop
+
+and explain its operation with the help of truth table. How is Compliment Content
+
+the race around condition eliminated? 3]
+(b) Convert J-K flip-flop to S-R flip-flop. {21 7. (a) With the help of suitable neat diagram explain the
+. functioning of a TTL gate with totem pole output
+5. Using a positive edge triggered AB flip-flop (characteristic configuration. How is propagation delay reduced by this
+table given below) design a synchronous mod-5 counter configuration? 3]
+whose counting sequence is: [5] (b) Explain the following parameters: 2]
+i.  Propagation Delay
+110 —» 101 —» 001 — 111 - 011 — 110 ii.  Noise Margin
+iii.
+
+) Fan-oyt
+v,
+
+Power dissipation
+
+8. E : .
+cxplam With the help of diagram the dual slope A/D
+onverter. AI-SO convert 6.2 V into 4-bit binary data and
+mention the time taken to convert ityif time period of a clock
+pulse is Sns. [3+2)
+9.
+
+Draw an ASM chart, state diagram and state table for the
+
+circuit shown in Fig. 1. Also show its implementation using T-
+FF and Mux. [3+2]
+
+10.  (a) Describe the principle of Astable multivibrat;]r
+implemented using gates. [
+
+(b) Explain the basic static RAM cell and dynamic RAM c?!’l].
+
+L U T \_J(JL

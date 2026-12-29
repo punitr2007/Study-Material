@@ -1,0 +1,33 @@
+Total no. of Pages: ...oooovviinin, Roll no
+
+Degree: B.Tech. ECAM Semester: Third
+MID-SEMESTER EXAMINATION, June, 2026
+
+Course Title: Digital Circuits and Systems
+Course Code: EAEPC305
+Duration: 1:30 Hours Max. Marks: 20
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe
+suitably assumed & mentioned in the answer.
+
+Q.No. | Question Marks | CO
+la | Explain in detail the theory and operation of TTL NAND Gate. 2 Co1
+1b | Express the Boolean function F = A + B’C as a (i) sum of 2 Co1
+
+| Minterms (ii) product of Maxterms. i )
+2a Implement Boolean function using 4:1 MUX: 2 Cco2
+
+F(A,B,C) = m(1,2,6,7)
+
+[ 2b Implement: F = AB + AC + BC using decoder. 2 | COo2
+3a Add 523 and 679 using BCD addition. 1 2 Cco1
+. 3b Design and draw the logic diagram of Full adder and full 2 Cc0o2
+subtractor.
+4a Differentiate between PROM, PLA and PAL. ] Cc0o2
+4b Implement a 8:1 multiplexer using 4:1 multiplexer. Cc0o2
+5a | Design a combinational circuit whose input is a four-bit number C02
+and whose output is the 2’s complement of the input number.
+
+5b Convert (743),¢ginto binary and octal. T 2 Co1
+
+(¥ Scanned with OKEN Scanner

@@ -5,5 +5,6 @@ pypdf>=4.0.0
 tqdm>=4.65.0
 beautifulsoup4>=4.12.0
 
-# Optional Image & OCR Helpers
-Pillow>=9.0.0
+# Reading and cutting papers
+Pillow>=9.1.0
+pymupdf>=1.24.0

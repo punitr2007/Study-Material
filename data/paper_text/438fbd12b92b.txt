@@ -1,0 +1,155 @@
+Total no. of pages: 02
+
+RolINO. oeviiiiiiiiiiieci,
+V" Sem.-B.Tech. (ECE)
+END-SEMESTER EXAMINATION, NOV.- DEC. 2024
+
+Course Code- ECECC15
+Course Title- Digital Signal Processing
+
+Time- 3 Hours Max. Marks- 40
+
+Note: - Attempt all the five questions. Missing data/ information (if any), may be suitably
+assumed & mentioned in the answer.
+
+Consider the system described by the difference equation
+y(n) =y(n—1)+2x(n)
+
+Determine its impulse response h(n), and the response to the
+
+input x(n) = sin (;n—2). Also plot the frequency response of
+
+above system.
+
+1b | (i) Find the 4-point inverse DFT of X(k) = {6, -2+2j,
+
+using decimation in time algorithm.
+
+(ii) Find the 4-point DFT of the sequence x(n) = {1, 0, 1, 1}
+
+using decimation in frequency algorithm.
+
+lc | If the impulse response of an LTI system is A(n)= {1, -1, 1}. Find
+
+its output for the input sequence x(n) = {3,-1,0, 1,2, 1,0, 1, 0,
+
+1}, by using overlap save method using 6-point circular
+
+convolution. Also write the merit of this process over linear
+
+convolution.
+
+| Q2 | Attempt any 2 parts of the following,
+2a |(() A sequence wiln] = 3x[n]- 2x[n— 1] + 0.5x[n —
+
+2]- 02x[n~3], and another sequence y[n] = w[n] —
+
+0.5y[n —1] + 0.75y[n — 2] ~ 0.3y[n —3]. Draw the direct-
+
+form-II structure to realize the system with x[n] as input and y[n]
+
+as output.
+
+(ii) Discuss about transposed form structure, and also obtained the
+
+"29 '2—2j }
+
+0.4271)(1 — 0.52~1)]~* with minimum delay clements, using the
+structure that would minimize the errors due to finite word length
+effects.
+
+(i) Draw the computationally efficient realization of a perfectly
+linear phase FIR filter for 8" order system with suitable example.
+Analog causal filter H(s) = e S[s + 1]7! is converted into a
+digital filter H(z) using impulse invariant method with T = 1
+
+3a
+
+3b
+
+3¢
+
+Q4
+4a
+
+|| second. Realize H(z) using computationally efficient structure, | |
+
+m Attempt any 2 parts of the following.
+
+Discuss the Type-1 and Type-3 linear-phase FIR filters, Which | 4 |
+filters can be designed using these two types of FIR filters?
+Justify your answer.
+
+The first few values of the impulse response of a linear phase
+filter are h(n) ={-2,-1,2,0,. ..}. Determine the complete
+sequence [assuming the smallest length for h(n)], if the sequence
+
+CO3
+
+CO3
+
+is to be Type-2 and Type-4, and also draw the phase responses of
+
+both the filters.
+
+Derive the expressions for impulse response of an ideal band pass
+and band elimination digital filters.
+
+Attempt any 2 parts of the following.
+
+Design a linear-phase digital band elimination filter with cutoff
+frequencies of 0.25m and 0.75m, using frequency sampling
+
+technique (M = 5). Also find the magnitude response of designed
+filter.
+
+4b
+
+()Design a linear-phase digital differentiator of length 5 using
+rectangular window, and also find the magnitude response of
+designed differentiator.
+
+(ii) Design a causal linear-phase digital low pass filter with cutoff
+frequency of /4, using hanning window of length 5.
+
+Design a digital Butterworth low pass filter meets the following
+criteria:
+
+(i) 3 dB attenuation at pass edge frequency of 1 KHz.
+
+(i) 15 dB attenuation at stop edge frequency of 4 KHz.
+
+Take T = 0.1 millisecond.
+
+(i) Find out the range of errors for fixed point negative numbers
+(one’s and two’s compliment formats) in case of quantization by
+using truncation.
+
+(ii) Discuss about the different types of quantization errors in the
+implementation of digital filters due to finite word length of
+registers.
+
+Difference equation of a digital filter is given by y[n] = -0.5y[n-1]
++ 0.8x[n]. What would be the impulse response of this filter for n
+= 0,1,2,3,4,5,6,7,8,9,...., if fixed point arithmetic is used with
+
+(4+1) bits, where 1 bit is reserved for sign. Consider that the
+quantization is performed using (i) Truncation, (ii) Rounding.
+
+digital filters. Take input x(»)=~5(x) and the impulse response
+
+h(n)=(-0.5)"u(n). Assume finite precision signed magnitude
+fixed-point arithmetic with 5 bits (sign bit plus four fractional
+bits) and quantization is round off. Find dead band also.
+
+.
+
+=
+
+4 | CO4
+
+4 | CO4
+
+!
+I
+

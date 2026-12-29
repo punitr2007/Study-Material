@@ -1,0 +1,60 @@
+No. of pages: 03 [ [ [f@=g0= = ¢(t), then express
+
+| i flat)* I/(tll)) 05
+i —t)* g(—t
+Date: Roll No. 2eq V& > sggy B, ::1 ;El —)t )lf gt +t5)
+Il SEMESTER B.Tech (ECE, EVDT, EIOT) 1 torium of il " —
+END-SEMESTER EXAMINATION NOVEMBER 2025 - I;:)llowmg information are given about a periodic signal x[n] | |
+
+- 8 and Fourier series |
+
+Course Code- ECECC302 / VTECC302/EIECC302/ ECECCOS / EIECCOS with fundamental period N =
+
+Course Title- Signals & Syst: : / .
+
+Time: 3:00 Hrs & i Max Marks: 50 coefficient Xy: ‘I 05 | {
+Note: - Attempt all questions in the given order only. Missing data/information (if any), Cli Xp=—Xi-1 |
+maybe suitably assumed & mentioned in the answer. P 1 = ((1)"+(-1)") n—1] | |
+
+I o Find the Fourier series Coefficients of y(@). |
+
+\ Q.N. Questions : Marks | CO oE Attempt any 2 out of 3 parts ]
+
+| Q1 Attempt any 2 out of 3 parts Find the following numerical values. T |
+
+: | Let two functions be defined by | 4 i X(f)lf 1, when x(t) = rect(t) » rect(2t) 05
+
+| w
+! T8 sin (207t) > 0 i x(0), when X(jw)= Zsmc(“’/zﬂ) * 3sinc(“/) w i
+\ | st -1 sin (20mt) < 0 ! Find an expression for y(t) using Fourier Transform. Do not
+{a : 05 use convolution. 05
+0 t sin (207t) > 0 Bl p) = @ulGrcontEr)
+\ [ 100 =t sin (207t) < 0 ‘ i y(6) = sinc(t) * sinc*(%/5)
+| Plot these two functions. { Suppose we want to design a discrete-time LTI system | co3
+| Are they periodic? If yes, what are the time periods? which has the property :hat if the L"’X‘P}lt is .
+f ‘ P.'Tva]u:rc the ;’ollowmg expressions: e (%) il %(%) ]
+/ | @ I [cosZ(e—9)].82t - 3)at _ o
+/ | e 50 cot ; ¢ | then the output is y[n] = ( ) uln] 05
+/ / iy € e%ees (Tt) gy 05 () Find the impulse response and frequency response of a
+[ { mpute the Energy/Power of discrete time LTI system that has the foregoing
+Lzl property
+{ | ; x[n] = cas[ ]+ sm[ ] Zcos [?} i (ii) Is the system stable, causal.
+Consider a discrete-time system with i t —_—
+I I frelated b [n] = Zn+no X)ik] Pat linpist 5], 2o v Q4 Attempt any 4 out of 6 parts
+| Y Y k=n~ng i For the below given pole zero plotof X(s),
+Where n, is a finite positive integer. ] i. Determine x(t) if x(t)e™3¢ is absolutely integrable.
+i Is this system linear? 05 | ii. Determine x(t) if x(t) * (e"*u(t)) is absolutely integrable
+| ii Is this system time-invariant? } (Here * means convolution).
+iii Is this system causal? Im
+_ | iv Is this system stable? -
+Q2 1 Attempt any 2 out of 3 parts 2.5+ | o4
+‘X Whi continuous time signal with fundamental time i
+period ‘T, will have the following Fourier series coefficients
+: sin(k17,)
+a Y= - 05 |co2
+4(kn/,)
+i Xk =2
+
+1 Plot the signal
+
+

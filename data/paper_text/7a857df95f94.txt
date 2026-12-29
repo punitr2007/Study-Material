@@ -1,0 +1,75 @@
+Roll no.
+
+Total no. of pages 2
+B.Tech. 111 Semester (EE/ICE)
+END-SEMESTER EXAMINATION, NOV.-DEC. 2024
+Course Code: ICECC08/ EEECCO08
+
+Course Title: DIGITAL CIRCUITS AND SYSTEMS
+
+Time: 3:00 Hours Max. Marks: 50
+
+Note: Missing data/information (if any), may be suitably assumed and mentioned in the answer.
+
+5 CO1
+
+Attempt any TWO parts
+
+(a) Design a combinational logic circuit that detects the presence of any of the
+six illegal code groups in the Excess-3 code by providing a logic-1 output.
+Implement it by using NOR gates only.
+
+CO1
+(b) Design a circuit that multiplies two numbers of two bits each and
+implement using NAND gates only.
+
+(c) Design a circuit that generates the 2’s complement of the 4 bit number and Col
+
+implement using gates.
+
+Attempt any TWO parts
+(a) Using the Quine-McClusky (Tabulation) method minimize the function
+
+given below having don't care terms
+
+flu,r oy 2)= H(‘l.:}, 0.11.12. 12) + don't care{2.10. 14, 15}
+A
+
+co2
+
+(b) Design a circuit that converts BCD code to 2421 code and implement it
+
+by using a suitable size Decoder and OR/NOR gates. CO2
+
+(¢) Tmplement the following functions using a cost efficient PLA assuming co?
+both true and complementary form are available at the output. Draw PLA -
+
+table.
+
+F2A.B,C.D) =S m(0.1.2,3.8,
+F3(A,B.C,D) =5,,(0,1.6.7,14.15)
+
+Attempt any TWO parts .
+(a) Using a positive edge triggered JK Flip-Flop design a synchronous mod-5 COo3
+counter whosc counting sequence is
+
+10— 10l — 111 — 008 — 011 — 110
+
+(b) Convert the positive edge triggered T flip flop into positive edge triggered CO3
+S-R flip flop.
+(c) Differentiate between Ring counter and Johnson counter. Give their
+applications, Cos3
+4 Attempt any TWO parts
+(a) Write VHDL code for the circuit that adds two numbers of 4 bit each. 5 Co4
+(b) Write a VHDL code for a 4 bit UP counter, having clear and preset inputs, s Co4
+and implemented using positive edge triggered J-K flip flop..
+(c) Write a VHDL code to implement 3X8 Decoder. 5 CO4
+5 Attempt any TWO parts .
+(2) Draw and explain in detail the NAND and NOR gates fabricated using | 5 CO1l
+CMOS logic family.
+5 COs
+(b) Explain in detail ROM and PLA.
+(c) What is meant by PLD? Draw and explain the basic architecture of CPLD | 5 CO5
+and FPGA.
+o~ ) N
+

@@ -1,0 +1,88 @@
+Total no. of Pages: ................. ‘ " Roll no
+
+Degree: B.Tech ECAM Semester: Fifth Sem
+END-SEMESTER EXAMINATION, September, 2025
+Course Title: Digital Communication
+" Course Code: EAEPC501
+
+Duration: 3:00 Hours . ) Max. Marks: 50
+
+Note: - Attempt all questions. in the given order only. Missing data/information (if any), maybe
+suitably assumed & mentioned in the answer.
+
+S. No. Question Marks | CO—‘]
+la | What is importance of Digital modulation techniques and explain 5 CO1
+| . | why? Discuss the performance limits of Communication systems, |
+J List  out -the advantages and dis-advantages of " Digital
+__ i Communication systems? ) o ] M
+| 1b A discrete memory less source has the letters A,B,C,D,E,F and G 5 COo1
+with corresponding probabilities {0.08, 0.2, 0.12, 0.15, 0.03, 0.02,
+| 0.04} design the Huffman code for the above source and determine
+the average length of the code word. | e
+Ic | State the Shannon Hartley™s theorem for channel capacity. Explain 5 Col1
+the effect of S/N ratio and bandwidth on channel capacity.
+
+2a | Describe the working of (|5?7_1:.mu/u and (ii) Encoder, blocks of 5 Cc0O2
+A | PCM generator. Also draw the block diagram of PCM transmitter. 1
+2bh | Draw data format for the bit stream (11000110) : co2
+
+(i) Manchester (i) Polar Quaternary (iii) Bipolar RZ (iv) Unipolar
+NR (v) AMI (vi) Unipolar NRZ
+
+F—
+
+2¢ | Describe the delta modulation system in detail with a neat block CO2
+diagram. Also, illustrate the two forms of quantization error in delta
+i modulation. L _____~,L__
+" 32 TWhat is meant by ISI in communication system? How can it be CO3
+i_ | minimized? What are the causes of 1S1? ’
+3b What is an Eye Pattern? Explain how an cye diagram is used to Cco3 !
+! | evaluate signal distortion and sysiem performance in digital i
+%______ communication. N __’
+3c Derive the expression for the Matched Filter. Show that the! 5 cO3
+| matched filter maximizes the signal-to-noise ratio (SNR) at the | |
+" da | Describe amplitude shifi keying (ASK) modulation with sunablu‘— S CO4
+{L | circuit diagram.
+
+CO4 1
+i 4b I'Explain in detail the detection and generation of PSK system. Derive ‘ CO4
+
+| the expression for its bit error probability of PSK. : ‘
+i dc TExplain the principle of DPSK encoding, how it is better than PSK..| 5 Fcod |
+
+! | State limitations of DPSK in comparison to PSK. |
+
+P.T.0.
+Pg:1
+l | encoder?
+
+Sb “"For a (7,4) code, determine all possible error- patterns. Assume |
+
+i I | g(x)=1+x+x"2. Determine the transmitted code for a Received |
+
+| | code=0110010. )
+
+i | 5c | The generator matrix of a (6.3) linear block code is given by CO5 | i
+
+i | | [l 0 00 1 1 ! “
+
+! | G=10 1 01 1 1}
+
+| 0 0 11 1 0
+
+| a) Determine if the code is Hamming Code. Find the parity check ‘
+
+t ‘ I Matrix H of the code in symmetric form. i
+
+! | b) What is the minimum distance dmn of the code? How many \
+
+l ' ! errors can the code detect? How many errors can the correct? | l ,
+[N R N
+
+’ Sa | What is a convolutional encoder? Explain its advantages over block | CO
+i | codes. What is meant by constraint length of a convolutional |
+COs |
+
+| R
+
+pg. 2

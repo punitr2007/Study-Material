@@ -1,0 +1,79 @@
+Total No. of pages: 2. Rollno. ....ooceeenvinninnnnn...,
+
+SECOND SEMESTER -- B.TECH
+
+MID-SEMESTER EXAMINATION, MAY-2023
+COURSE CODE: EEEEC03
+
+COURSE TITLE: SIGNALS AND SYSTEMS
+
+Time: 1.5 Hours Max. Marks: 25
+
+Note: Attempt All the five questions. Missing data information (if any), maybe suitably assumed.
+
+Q.No. Question
+Ques.1 | Attempt all parts:
+la, Define and give the classification of continuous-time signals and discrete-time
+
+signals.
+1b. Prove that the power of the energy signal is zero over infinite time.
+
+Ques.2 | Attempt all parts:
+
+2a. ’ Check for linearity and time-invariance of the following system: y(O)=t. x(H)
+2b. i.  Determine if the following continuous-time systems are time invariant or
+
+time variant: y(r) = x()
+ii.  Differentiate between Static, Dynamic, Causal and Non-causal systems.
+Ques.3 | Attempt all parts:
+
+3a. Explain the following in detail- I
+i.  Periodic and Non-periodic signal 2 1
+ii.  Energy and Power signal
+3b. Explain time shifting, time scaling and time-reversal. A triangular pulse signal is |
+shown in fig. 1. Sketch each of the following signals derived from x(2).
+i x3)
+i x(3t+2)
+i,  x(~2t-1)
+= 3 2
+1
+-1 0 1 3
+Fig. 1.
+
+Ques.4 | Attempt all parts:
+
+4a. Draw the following waveforms: —'—l_|
+Lox () =ult+2)
+
+%) = 2u(t - 2)
+
+o xp(t) = u(t) = 2ult — 1) +u(t — 2) 25 11
+
+v, x(t) = %xg(t) !
+
+Voo x5(8) = x() — x,(8) 3
+
+4b. Draw the following waveforms:
+Loox()=r) ~r(t—1) —u(t~1) i s ! S|
+w0 = u@) + () = 2r(6 = 1) + r(t = 2) = u(t - 2) = i
+
+. xg(®) = ~u(t+ 1)~ r(i,: + 1) ~rt—-1)—ut—-1)
+
+iv. X)) =r{t+2)—-2r@t+ D +2r@)—rt-1D—ut-3)
+v x®) =7t +2)=r)+rt—2)
+
+Ques.5 | Attempt all parts:
+Sa. What is LTI system? Check the linearity of the system y(?),
+
+dy(t) _
+P +y({t) = 5.x()
+
+What are causal systems? Check the causality of the following systems:
+i y) =x(—n)
+i (@) =x().cos(t + 1)
+
+2.5 2
+
+5b.
+2.5 2
+

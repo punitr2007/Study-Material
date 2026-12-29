@@ -1,0 +1,111 @@
+Total no. of pages 2 _ , Roll no,
+B.Tech. ITI Semester (ECE/EIoT) .
+
+END-SEMESTER EXAMINATION, NOVEMBER 2023
+
+Course Code: ECECCO08/EIECC0S
+Course Title: DIGITAL CIRCUITS AND SYSTEMS
+
+'ime: 3:00 Hours - Max. Marks: 40
+
+Q.No. Question
+
+Attempt any TWO parts .
+(a) Design a combinational logic circuit that detects the presence of any of the
+six “illegal code groups in the 2421 code by providing a logic-1 output.
+
+Implement it by using NOR gates only.
+
+(b} Explain the following parameters:
+(i) Figure of merit
+(if) Fan-in B 4
+(iii) Power supply requirements
+¢ (iv) Noise Margin
+
+(c) Draw the circuit diagram for a CMOS circuit that realizes the Boolean
+expression
+
+- S(w, z, gy, ) = - [(w + 2T + gZ]
+S S
+2 _ Attempt any TWO parts ’
+
+(a) Using the Quine-McClusky (Tabulation) method minimize the function
+given below having don't care terms
+
+fw,z,y,2) = 3(1,5,6,12,13,14) + d(0,2,4)
+
+(b) Design an multiplier circuit which multiplics two numbers of 2 bit each. 4
+Implement it by using a suitable size decoder and OR/NOR gates.
+
+(¢} Implement the function using MUX ofsize 4 X 1, and external gates.
+
+Note: Missing data/informalion (if any), may be suitably assumed and mentioned in the answer,
+
+CO1
+
+CO2
+
+CO2
+
+Co1
+
+CO3
+
+CO3
+F(a,b,c,d) =
+
+Attempt any TWQ parts ]
+(a) Design a register, incorporating four multiplexers and four positive edge 4
+
+triggered D flip-flop, having the behavior specified by table 1.
+
+Register operation
+
+Hold
+Synchronous preset
+Complement contents
+. Parallel input
+
+Table 1: Table for shift register
+
+(b) Using a positive edge triggered J-K flip flop design a synchronous mod-5
+counter whose counting sequence is
+
+001 — 000 — 011 — 111 — 100 — 001 .
+
+(¢) Write short notes on Mealy and Moore sequential models,
+
+Attemipt auy TWO parts
+(2) Write VEIDL code for the circuit that compares two numbers of 4 bit each.
+
+(b) Write a VHDL. code for a 4 bit UP/DOWN counter having clear and preset
+inputs.
+
+(¢) Write a VHDL code to implement 4X1 MUX using (i) behavioral and (i)
+data flow modeling, : .
+
+Att t any TWO parts :
+
+(2) Design an adder that adds two numbers of two bit each and implement it by
+using PLA having both true and complemented outputs. Use the PLA of
+minimal numiber of product terms and draw the PLA table.
+
+(b) Explain in brief ALU.
+
+(c) Write a VHDL code for PWM Generator with Variable Duty Cycle.
+
+CO3
+
+co3 | -
+
+Co4
+
+Co4
+
+CO4
+COs
+
+COs
+
+COs
+

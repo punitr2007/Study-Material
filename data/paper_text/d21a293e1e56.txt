@@ -1,0 +1,135 @@
+o
+
+T
+
+Time: 03:00 Hrs.
+
+Q.
+
+No - Question
+| QI | Attempt any 2 parts of the following
+
+1(a)
+
+1(b)
+
+.. ] Ny of Page(s): 03.. Roll No.......... '
+
+END SEM. EXAMINATION, Nov.-Dec. 2024
+
+Course Code: ECECC-304
+Course Title: Microelectronics Circuits and Applications
+
+data/information if any will be suitably assumed and mentioned in the answer.
+
+) SEMESTER | B.Tech. (ECE)
+
+Missing
+
+Max. Marks: 50
+Note: Attempt all the five questions. All questions carry equal marks.
+
+1) For the Differential Amplifier shown in F i/g 1(a), find Ap and Acm.
+) 8 )
+
+_ Fig. 1(a) ‘
+ii) Define CMRR for differential amplifier and calculate the same for the circuit shown in
+Fig. 1(a). e .
+
+©
+
+Marks
+
+(3+2)
+
+Co
+
+CO1
+
+corresponding values of A and B. Include the unit in each answer.
+
+e et e S Flg-“ICEJ e e m e = e e = et s s w o
+
+ii) Find Ryr in terms of R, A and B for series-series to pology.
+
+For the circuit shown in Fig. 1(b): i) Draw small signal equivalent circuit. ii) Find overall -
+gain.
+Nee
+Re > Vo
+Q, (1+4)
+Q.
+Rs
+Y%
+Fig. 1(b) ‘
+i) A series-series feedback circuit representable by Fig. 1(c) and using ideal trans-
+
+(3+2)
+
+COo3
+Q2 | Attempt any 2 parts of the following : ]
+" For the amplifier shown in Fig. 2(a), is biased to operate at Ip = 1ma, gm ="1mA/V, Rp =
+10kQ, Rs = 6kQ. Neglecting ro, find the values of Cs that places fi. at 100Hz.
+
+Vap A
+Ip D
+2(a) ' ) |coz
+Rs c Attempt any 2 parts of the following i
+—4¥ T $ Draw the cigeuit of MOSFET based cascode current mirror and dzrive the expressions fof its & | cos
+output resistance. Also list ideal characteristics of a jurrent mirroe.
+Fig. 2 i) Draw the circuit of class B push-pull zinplifier and derive its relation| of
+1B, Z(a . i ;
+- n TR n - conversion (overall) efficiency. ‘ |
+For the circuit shown in Fig, 2(b) draw small signal high frequency equivalent cirouit and 4(b) ii) Class B E:ush-pu)ll ampliﬁgr with Ve = 25V drives a 8Q load. Determine the maximum @19 | cos
+find higher cut of frequency (fi1) by assuming the dominant pole approximation is valid. input power, output power, efficiency and power disjipated by each transistor.
+V_})J) i Design 2 MOSFET based current mirror to obtain anjoutput current of 50pA (Fig. 4(c)). Yop
+’ i = 1.8V, Iier = 50pA, find R, if My and M> are marghed with L = 0.5um, W = 5um, Vi, =
+: ‘ 0.5V, K =250pA/V2, ]
+Ab) v © | con ] Vao |
+F\q f)
+Ra % Rs 4(c) R ¢ | cos
+| -
+g. 2(b
+
+- ]
+For the common emitter amplifiez shown in Fig. 2(c), find lower cut of frequency (fi). i |
+
+R Ces Y
+2 ?&
+Re
+¥
+
+. | II Q5 | Attempt any 2 parts of the following
+! State the Barkhausen Criteria. Draw MOSFET ba:
+
+\d Wein-bridge oscillator and derive; its
+
+2(c) ® | coz '_5_(_33“ expressions for condition of sustained oscillation a frequency cf oscillation. €03
+5(b) Draw and explain working of first order_ low pass a " cos
+having 10 kHz cut-off frequency and gain'= 10V/V. .
+5(0) Draw the circuit of two-integrator loop topology basyd KHN filter and derive its expressipns cos
+. gh-pass, band-pass and low-
+Fig.2(c) v b e DY0Y I -~
+Q3 | Attempt any 2 parts of the following ]
+
+Draw the feedback amplifier in signal flow graph form/ block diagram and find gain with ’
+3(a) | feedback (Ay), assuming that negative feedback is applied. Draw the series-shunt topology | (5) °
+and find its Rirand Rer in terms of A and B.
+
+For the circuit shown in Fig. 3(b), with following parametexs: Rc = 4k, Rr = 40kQ, Rs =
+10kQ, rx = 1.1kQ, transistor current gain (he) = 50, find Af, Rif, and Ror,
+
+Vee f
+Re
+1%
+3(b) Re ° © | o
+Rs £
+" ,
+
+__Fig. 3(b
+3(c) | For the series-shunt amplifier shown in Fig. 3(c), find Ar, Rir, and Ror.
+
+~f
+
+&
+
+“

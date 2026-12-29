@@ -1,0 +1,57 @@
+               Total no. of Pages...1.                                 Roll no
+
+                                               BTech VT Semester- Course Work
+                                         END-SEMESTER E~AMINATION, April-May,2024
+
+   Time- 3 Hr.                                                      Max. Marks- 40
+   Subject Code: CBCPE24
+   Course Title- Artificial Neural Network                  il
+  Note Attempt all questions Missing data! informatioL if any may be suitably assumed & mentioned ir
+         -
+
+
+the answer.
+
+         No.                                   Question                                    Marks   CO
+         QI      Attempt any 2 parts of the following.
+         la      How does the concept of a bias term in an 4tifieial neuron work, and        4     I
+                 what is its purpose and explain the use of dropout.
+         lb      Differentiate McCulloch-Pitts neuron an4 ~Pprceptron?                       4     I
+         ic       Demonstrate how ANNS can be applied tó~jirovide employment in              4     I
+                 the rural sector.
+
+         Q2      Attempt_any_2_part_of the following
+         2a      Explain the impact of the different parameters such as learning rate,       4     II
+                 number of epochs, number of hidden layers and hidden units per
+                 layer in deep learning?
+         2b       A single-layer artificial neural network is to have six inputs and two     4     II
+                 outputs, which are to be continuous overjljç range 0 and 1. Then,
+                 answer the following regarding the network architecture.
+                     1. How many neurons are required? ~
+                     2. What are the dimensions of the wcight matrix?
+                     3. What kind of activation functions can be used?
+         2c      Differentiate overfitting, underfitting and fishing gradient                4     III
+                 problem?                                    1
+         Q3      Attempt any 2 part of the following.
+         3a      Explain the support vector machine and kei1nel function with                4     III
+    [-           examples.
+         3b      Explain regularisation techniques in deepJ~egrning with examples.           4     III
+         3c      Describe seif-organising maps with exampl~                                  4     III
+         Q4      Attempt any 2 part of the following.          I
+
+
+         4a      Explain any three optimisation algorithms with examples and how             4     IV
+                 they_differ_from_traditional_gradient_descent;
+         4b      Differentiate the working of CNN and RN$S with examples.                    4     IV
+         4e      Explain saddle point problem and greedy1lh~er-wise training in              4     IV
+                 deep neural networks.
+         Q5      Attempt any 2 part of the following.
+         Sa       Differentiate Keras, PyTorch and Teñ~órFlow deep learning                  4      V
+                  frameworks with examples.
+         5b       Differentiate the working of speech recognition and image                  4      V
+                  recognition using deep learning.
+          5c      How ANNs can be used to classi1~’ fruits such as apples, oranges and       4      V
+                  bananas. Draw the structure of ANN an4. explain the activation
+                  function and cost function. Different fe~flres of the fruits can be
+                  taken_as_texture, colour and_shape.
+

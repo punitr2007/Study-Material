@@ -1,0 +1,56 @@
+Total no. of Pages: .....ccevvrenennn Roll D0, vviveiivieeiiiniieineannns
+
+B. Tech: ECE (VLSI Design and technology) ' Semester: I
+MID-SEMESTER EXAMINATION, September-2025
+
+Course Title: Microelectronics
+Course Code: VTECC304
+Duration: 1:30 Hours : Max. Marks: 20
+
+Note; - Attempt alt questions in the given order only. Missing data/information (if any), maybe suitably assumed
+& mentioned in the answer,
+
+No.
+
+Tn a BIT amplifier, the DC bias collector current is ImA, the § of the transistor is 100 and the | CO1|
+Early voltage is VA=100 Volts, détermine the values of the small signal parameters ts, gm, foand | |
+
+1, where the symbols have their usual meaning.
+
+1b | For the MOSFET circuit of Fig. 1, deduce the expressions for the transconductance G.—T and |2 [cCoz|
+
+the small signal output resistance roe in terms of the parameters; g and r, of the MOSFET and
+the source degeneration Rs.
+
+2a | Forthe common Emitter amplifier of Fig.2, assume that all the three transistors are matched and -
+
+have same f =100, and Early voltage=100 Volts. Determine the DC bias collector current of Q,
+.and the small signal voltage pain of the amplifier, .
+
+2b | For the BT circuit of Fig. 3, find the value of the small signal-input resistance Rin, giventhat [ 2 | | co1 |
+Isis =1mA, $=100, V=100V and Re=5KLQ. '
+
+3a | For the MOS cascode amplifier of fig. 4, show that the output resistance rout of the amplifier is 2 [coz]
+.given by: Tou=TorH{1+gaaTo2)lo1), State the approximations/assumptions made, if any
+
+3b | By appropriate analysis, determine the value of the small signal output impedance of the cascode C0o4
+current mirror of Fig. 5, assuming that all the transistors are opetationg in saturation, have same
+K= #:Cox(W/L) =160pA/V? and carry dc drain curents of 20uA and have Early voltage’
+V=10V - .
+Determine an expression of the common-mode gain for the NMOS differential amplifier of Fig. . | CO2
+6in terms of relevant parameters. Assume that Mi-M; are matched, and Ms-Mj are matched and
+single-ended output Vo, is of interest. : -~
+4b | By appropriate analysis, explain how the circuit of Fig. 7 can function as a differential to single~ 2 Cco2
+ended converter.
+
+Fig. 5
+
+a¥e5
+
+5a | Explain Miller’s theorem and its dual co1
+
+equivalent cirouit of the CS amplifier of Fig- 8 and explain, the use of Miller’s theorem in
+determining the dominant pole and the 3-dB bandwidth of this amplifier.
+
+Sb | Explain the parameters of the high-frequency model of s MOSFET. Draw the high frequency
+

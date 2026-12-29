@@ -1,0 +1,50 @@
+Total no. of Pages: 1 Roll no.
+
+Degree: B.Tech (ECE) Semester: VI — Course work
+MID-SEMESTER EXAMINATION, February, 2024
+Course Code- ECECC19 Course Title- Computer Networks
+
+Daration: 1:30 Hours Max. Marks: 15
+
+Kote: - Attempt all questions in the given order only. Missing data/information (if any), maybe suitably
+assumed & mentioned in the answer,
+
+CoQ | Question - Mark | CO
+| No. ] s
+L L B
+I la Explain the difference between data flow using simplex, half duplex and full 1.5 1
+duplex techniques, with suitable examples.
+|- ! 5
+; ib [What do 10, BASE, and T represent in 10BASE-T Ethernet standard? 1.5 1
+| .
+I oa Selective Repeat ARQ protocol, with 3 bit sequence numbers, is adopted for flow 1.5 2
+! control between two stations. The propagation delay of the channel is 4 ms while
+i the framing delay is 2 ms. What is the link utilization if the probability of error for
+‘ each frameisP =027
+f ib "I "The fol lowing character encoding is used in a data link protocol: | 1.5 2
+: A:01000111; B: 1110001 1; FLAG: 01111110; ESC: 11100000
+Show the bit sequence transmitted (in binary) for the four-character data frame: A
+B ESC FLAG, if bit-based protocal is followed at the rransmitting station.
+33 | A pure ALOHA network with N stations transmits 200-bit frames on a shared 2 2
+channel of 200 kbps. What is the requirement to make this frame collision-free?
+| What is the throughput?
+Explain p-persistent CSMA protocol. 1 2
+
+i
+24 | Suppose customers arrive at a service point following a Poisson process with an 2 2 !
+| average arrival rate of 5 customers per hour. The service time at the service point
+l  follows an exponential distribution with an average service rate of 10 customers
+
+; per hour. What is the average number of customers in the system and the average
+time a customer spends in the system?
+!
+
+H— -
+f 4h Draw HDLC frame format for S-frames. Also show the elements of the control 1 2
+] i field.
+! .
+{32 | Discuss the various time delays associated with circuit switching. 1.5 4
+i 5b Discuss scenarios where packet switching is more suitable than circuit switching, ‘ 1.5 4
+
+| and vice versa.
+

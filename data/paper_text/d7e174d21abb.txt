@@ -1,0 +1,46 @@
+Total no. of Pages: .........,....... Rollno. v.covvveviniiinnin, FOPT .
+
+Degree: B. Tech Semester: 5
+(ELECTRONICS AND COMMUNICATION ENGINEERING)
+
+MID-SEMESTER EXAMINATION, May-June, 2026
+
+Course Title: Digital Signal Processing
+Course Code: ECECC15
+Duration: 1:30 Hours Max. Marks: 15
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe
+suitably assumed & mentioned in the answer.
+
+Q.No. | _ Question v Marks | CO
+|# 1a | Compute the DTFT of x[n] = 8[n] + 28[n—1] + 6[n—2] and obtain its | 1.5 | CO1
+) magnitude response. )
+
+: 4
+1b__| Find the 4-point DFT of x[n] = {2,1,0,1} using the DFT definition. 1.5 CO1 |
+2a Using DFT, compute the circular convolution of x[n] = {1,2,1,2} 1.5 | col
+and h[n] = {1,-1,1,~1}. _ '
+2b Determine the linear convolution of x[n] = {1,0,2} and h[n] = 1.5 col
+{2,1,1}.
+
+3a An 8-point sequence x[n] = {1,2,3,4,0,0,0,0}. Draw the'first stage of | - 1.5 T coz
+
+the DIT-FFT butterfly structure and indicate all butterfly o erations.
+3b Ve Era e
+
+Calculate the number of complex multiplications required for direct 1.5 co2
+- 16-point DFT and Radix-2 FFT. Determine the percentage
+
+__ | reduction. -
+4a A sequence has DFT X(k) = {4, 2-j, 0, 2+j}. Determine the time- 1.5 col |
+domain sequence using IDFT. |
+4b Explain the Goertzel Algorithm and determine the riumber of 1.5 cO2
+
+multiplications required to evaluate one DFT coefficient of an N-
+oint sequence.
+Sa Realize y[n] = 2x[n] + x[n—1] - x[n-2] + 3x[n—-3] using cascade 1.5 CO3_1
+| structure and determine its transfer function,
+
+5b For y[n] — 0.6y[n—1]+ 0.08y[n~2] = x[n] + 0.5x[n~1], obtain H(z) 1.5 CO3
+{-and-Biect Form realization. .-
+
+*_***************************_****************_******tv**“*#******************************

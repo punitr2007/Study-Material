@@ -1,0 +1,58 @@
+[
+-
+
+—
+Total no. of Pages: 1 Rollno. ....oovviivininniiiininnnn,
+
+Degree: B.Tech, Semester: Third-Course work
+MID-SEMESTER EXAMINATION, September 2023
+
+Course Code: ECMTC04
+Course Title: Mathematics for Signal Processing and Communication
+
+Duration: 1 hour 30 minutes Max. Marks: 25
+
+Note: Attempt all questions in the given order only. Missing data/information (if any), may be suitab}y:
+assumed & mentioned in the answer. ’
+
+Q. No. Questions m
+
+1@ LetG = {[g g] fa€eR,a# 0}, where R is the set of real numbers. Show that | 2 COt
+
+G is a group under matrix multiplication.
+1(b)
+
+2(b)
+
+Prove that in a group (G,*), there is only one identity element. 2.5
+
+For an abelian group (G,*) with identity element e, consider H=| 25 | COl
+{x € G|x? = €} (Note that, x? = x * x). Show that H is a subgroup of G. i
+
+Consider a cyclic group G = {a, a?, a% a* = e} under multiplication, where e | 2.5 | CO1
+is the identity element. What is the order of G, and how many elements can be
+used as generators of G?
+
+3(a) Define group homomorphism. If ¢ is a homomorphism from a group (G,*) to| 2.5 | COl
+
+group (G, ") and e and e’ be their respective identity elements, then prove that
+
+p(x™) = [p(x)]™* Vx €G. ,
+“Bvery integral domain is a field.” Is the statement true? Justify your answer | 2.5 | COl1
+
+with an example.
+4(a) Consider the vector space R®(R). Show that W = {(x,y,22)| x,y,z € R}isa| 2.5 |[CO2
+subspace of R3(R).
+
+Ifa,b,c are three linearly independent vectors in a vector space V(F), then| 2.5 CcOo2
+prove that @ + b, b + ¢, ¢ + a are also linearly independent.
+5(a) Determine whether or not the following vectors form a basis of the vector space | 2.5 | CO2
+R3(R):
+
+(1: 112) ’ (_1,2,5) ] (5: 3 :4)
+
+Let T: R3(R) - R2(R) is a transformation defined as 25 | co2
+T(a,b,c) = (a, b) Vv (a,b,c) € R,
+Prove that T is a linear transformation. Also, find the kernel of T.
+
+5(b)

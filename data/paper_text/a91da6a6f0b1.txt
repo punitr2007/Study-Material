@@ -1,0 +1,91 @@
+Total no. of Pages: 2 Rollno. ...covvvvviiiiiiniiiiininn
+
+Degree: B.Tech.  Semester: 3  Course work
+MID-SEMESTER EXAMINATION, SEP 2026
+
+Course Title: Microelectronics Circuits and Applications
+Course Code: ECECC304
+Duration: 1:30 Hours Max. Marks: 20
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe
+suitably assumed & mentioned in the answer.
+
+Questions Marks | CO
+
+1a Derive the expression for the overall voltage gain of an emitter 2 Cco1
+follower and state the need for using emitter follower circuits.
+1b A BT differential pair is biased with a current source Ieg = 1 mA. 2 CO1
+The collector resistors ate Rc = 10 KQ with a 1% mismatch (ARc =
+100 Q). The output resistance of the bias current source is Rss =
+200kQ. Assume Vr=25mV and ro =o0.
+Calculate:
+i. The differential voltage gain (Aa)
+ii. The common-mode voltage gain (Acn) for a single-ended output
+iii. The Common-Mode Rejection Ratio (CMRR) in decibels (dB)
+2a Draw the circuit for MOS differential amplifier and drive the 2 Co1
+expression for differential and common mode voltage gain.
+2b For the differential amplifier shown in Figure below with § = 100, 2 Cco1
+determine the input differential resistance Rig and the overall
+differential voltage gain vod/Vsig, neglecting the effect of ro.
+
++15V
+
+3a
+
+Draw the small-signal equivalent circuit of a Darlington pair and |
+derive the expressions for its total current gain (Aj) and equivalent
+input resistance. |
+
+COo2
+
+3b
+
+A common-emitter amplifier has coupling capacitors Cc; and Ccz ’
+and an emitter bypass capacitor Ce. The corresponding resistances |
+seen by these capacitors are Rci, Rg, and Rea, respectively. Using |
+the short-circuit time-constant method, derive tc1, Tcg, and Tcz, and
+hence determine the lower 3-dB frequency fi.
+
+' Co2
+
+4a
+
+For a cascode amplifier, derive the expression for the 3-dB |
+frequency fyu using the open-circuit time-constants method. Explain |
+how the choice of load resistance Ry, affects the Miller effect and the
+“high-frequency bandwidth when Rsig is large.
+
+CcO2
+
+4b
+
+A MOS cascode amplifier consists of two identical NMOS
+transistors (M1 and M2) operating in saturation. Bias parameters: Ip
+= 0.5 mA, gn =2 mA/V, ro = 50 kQ. The load is an ideal active
+current source (RL = ). Calculate the overall output resistance
+(Row) and intrinsic voltage gain (Av=Vo/Vin) of the cascode stage.
+
+| CO2
+
+Sa
+
+Explain the internal capacitances of MOSFETSs for high-frequency
+operation, and also draw the equivalent small-sighal model of |
+MOSEFET for high frequency.
+
+2
+
+CO3
+
+5b
+
+A source follower operated at gn =2 mA/V and ro=20 kQ.is fed by |
+a signal source with Rsig = 10 kQ and loaded by Ry = 20 kQ. The |
+MOSFET has Cgs = 20 {F, Cga = 5 {F, and gy = 0.2gm. The total
+capacitance at the output is Cr = 15 fF. Given Q = 0.42, determine '
+Aw, 1T, f7, fr1, fr2, and faas.
+
+2
+
+[Co3
+

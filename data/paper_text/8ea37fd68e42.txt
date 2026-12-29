@@ -1,0 +1,64 @@
+[ = T o
+
+5 ¥ L3
+
+o+ S ol [FE= QP-}*
+
+= el e ® 2R
+
+5 Hal| oo o
+e
+
+~
+
+o
+
+-
+
+&
+
+j=]
+an
+
+We are given the following five facts sbout a real signal x(t) [ 3+2 |
+with Laplace transform X(s):
+
+1. X(s) has exactly two poles.
+
+2. X(s) has no zeros in the {inite s-plane.
+
+b 3. X(s) hasapoleats=—1+]. '
+4. e%*x(t) is not absolutely integrable.
+5. X(0)=8
+| Determine X(s) and Compue x(t).
+02+
+X(s)hasSpolesats=——1,s:\/’+1\[ s=tj o3
+i Is the signal x(t) real, even, oscillatory?
+ii Find all the possible two sided functions x(t).
+jro
+¥
+E %
+Q5 Attempt any 2 out of 3 parts
+a | State and prove all the properties of ROC of Z Transform. | 05
+Find the inverse z-transform of this function in closed form |
+using partial-fraction expansion,
+. 1 X(Z)=m |z| < 0.5 05
+. 1
+1 X(Z)—m, |z| > 0.4
+
+| cos
+
+The transfer function of a system is given as
+H(z) = z+05
+DE 0z -2)
+
+Specify the ROC of H(z) and determine h(n) for the following 05
+conditions:
+
+(i) The system is causal.
+
+(i)  The system is stable
+
+(iii) Can the given system be both causal and stable? J
+
+il

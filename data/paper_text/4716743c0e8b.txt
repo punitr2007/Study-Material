@@ -1,0 +1,125 @@
+Total no. of Pages: 02 RollNo. .........
+Third Semester B.Tech. (ECE/ECE-IoT)
+End Semester Examination-2024
+
+Course Code: ECECC302/EIECC302 Course Title: Signals and Systems
+Time: 3:00 Hrs Max. Marks: 50
+Note: Attemnpt all questions. Missing data/information (if any) may be suitably assumed
+& mentioned in the answer.
+
+Q. No.
+
+Marks| CO
+
+Question
+
+Attempt any 02 parts of the following
+Let z(t) be the input and y(t) be the output of a system. | 5 CO1l
+Determine whether it is (i} linear, {ii) time-invariant, (iii)
+causal, and (iv) stable.
+
+Ql{a)
+
+0, z(t) <0
+y(t) =
+Y= a0, a2 0
+Q1l(b) Determine whether the following signal is periodic, if yes, COl1
+
+find its fundamental period. z(n) = (/7)™
+
+Q1l(c) For z(t) indicated in Fig. 1, sketch the following. CO1
+@) z(1 — t)ul@ + 1) — u(t — 2)]
+) =(1 —t)[u(t+ 1) —u(2 - 3¢)]
+
+2()
+1
+Ayt ) EY
+Attempt any 02 parts of the following
+Q2(a) Determine if the following statement is true in general. Pro- co2
+
+vide proof if you think it is true and counterexample if you
+think it is false.
+If y(t) =z(t) = h(t), then y(2¢) = 2z(2t)*h(2t).
+Q2(b) (i) Using convolution, determine and sketch the response co2
+yi(t) of a linear, time-invariant system with impulse re-
+sponse h(t) = e™*?u(t) to the step input z; (t) = u(t).
+(ii) Another input z»{t) can be expressed in terms of z;(¢)
+as
+
+zo(t) = 2{z1 (t) — 21 (t - 3)]
+
+By taking advantage of the linearity and time-invariance
+properties, determine how y»(¢) can be expressed in terms
+of 1 (t).
+
+Consider a discrete-time L1T system with impulse response | 5
+
+9209
+
+h(n)= Y b(n~kN)
+
+k=-—00
+
+This system is not invertible. Find two inputs that produce
+the same output.
+
+Question Marks| CO |
+Attempt any 02 parts of the following
+Q3{a) Let z(n) be a sequence with DTFT given by X(e¥). Using
+the property of the DTFT determine the DTFT of the follow-
+ing sequence g(n) = j” a(n).
+Q3(b) Consider the signals z(t) = 225 and y(t) = cos(2at). Find
+the Fourier transform of g(t) = z(t)y(t). Sketch and clearly
+label the G(w).
+
+Q3(c) Letz(t) be a periodic signal with fundamental period T and
+Fourier series coefficients Xj. Derive the Fourier series
+coefficients of (i) z(t) = =(T — t) and (i) Bven{z(t — T/2)} in
+terms of Xj.
+
+CO3
+
+sm4am
+
+5 | CO3 |
+
+Attempt any 02 parts of the following
+Q4(a) An absolutely integrable signal z(t) is known to have a pole
+at s = 2. Answer the following questions with justification:
+(1) Could z(t) be of finite duration?
+(ii} Could z(t) be left sided?
+(iii) Could z(t) be right sided?
+(iv) Could z(¢) be two sided?
+A system impulse response h(t) has a unilateral Laplace CO4
+transform,
+H(s) = iy
+What is the region of convergence. Find the impulse re-
+sponse h(t). Could the CTFT of A(t) be found directly from
+H(s)? If not, why not?
+Consider a signal y{t) which is related to two signals z,(t) CO4
+and za(t) by y(t) = 21t ~ 2) = za(—t + 3).
+where z1(t) = e 2?u(t) and zy(t) = e~%u(t) Use properties
+of the Laplace transform to determine the Laplace trans-
+form Y'(s) of y(¢).
+
+Attempt any 02 parts of the following
+Consider a system with transfer function H(z) (with im- COb
+pulse response h(n) real & even). It is given that H(z) has
+zero at z = 2 + 2j. What other minimum number of zeros
+must H(z) have? Sketch the zero-diagram.
+A causal signal z(n) has the z-transform CO5
+X(2) = sin(z")(1 + 3272 + 22™%). Find z(11).
+
+Q4(b)
+
+Q4(c)
+
+Q5(a)
+
+Q5(b)
+
+Q5(c) Let z(n) = (—1)™u(n) + a™u(—n — ng). Determine the con- CO5
+straints on the complex number « and the integer ng, given
+that the ROC of X(z) is the region 1 < |2] < 2.
+
+Page 2

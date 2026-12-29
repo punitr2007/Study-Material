@@ -1,0 +1,130 @@
+ax
+
+Total Pages. 03 ROI NO. vvvvviieinnennerians
+! : 4t SEMESTER B.Tech, (ECE/ ECE-IOT)
+) END-SEMESTER EXAMINATION, APRIL-MAY, 2025
+
+Course Code- ECECC10/EIECC10 Course Title-: Electromagnetics V=0
+
+iv Time: 3 Hrs Max Marks: 40 V=Y
+H . Attempt all questi.oﬁs. Missing data / information (If any) may be suitably assumed &
+
+Q2 Attempt Any TWO
+
+Discuss Maxwell’s equations in both integral and differential forms.
+
+Explain the physical significance of each equation. Additionally,
+
+show how Maxwell's equations lead to the derivation of the
+
+electromagnetic wave equation.
+
+A lossy dielectric has an intrinsic impedance of 200430°Qat a
+
+particular radian frequencyw. If, at that frequency, the plane wave
+
+propagating through the dielectric has the magnetic field component
+
+H =10e™* cos (wt - éx) ayﬁ, find Eand a.
+
+Given a uniform plane wave in air as 04
+E, = 40 cos(wt — Bz)ay + 30 sin(wt — f2)a, V/m
+
+{a) Find Hj.
+
+(b) If the wave encounters a perfectly conducting plate normal to the
+
+z-axis at z = 0, findthe reflected wave Er and Hr.
+
+Attempt Any TWO
+
+On a lossless transmission line connected to a load, the minimum 04
+
+vlotage and current are 10 volt and 2 Amp, respectively. If 84% of
+
+the incident power is transmitted to the load, find the minimum and
+
+maximum impedance seen on the line.
+
+Write Short notes on 04
+
+(i) Quarter wave line
+
+(ii)- Line as circuit elements
+
+An antenna with an impedance of 40 +/30Q is to be matched to a| 04
+
+100 N lossless line with a short circuited stub (characteristic
+
+impedance of stub line is 50 Q). Determine using Smith chart
+
+(i) The distance between the stub and the antenna
+
+(ii) The stub length i
+
+£y 4 mentioned in the answer.
+
+Nc;. Questions
+Q1 Attempt Ahy TWO
+Explain the physical meaning of the gradient, divergence, and curl
+a | operators in vector calculus. Provide examples of how these| (4
+operators are used to describe different physical phenomena in
+electromagnetism.
+Semi-infinite conducting planes atg=0 and ¢¢=30° are separated by
+an infinitesimal insulating gap as shown in Figure 1. If V($=0) =0
+and V($o=30% = Vo=100V, calculate V and E in the region between
+the planes.
+
+Q3
+
+Determine the potential function for the region inside the
+¢ | rectangular trough of infinite length whose cross section is shown in| 04
+Fig.2
+
+Attempt Any TWO i
+(i) Explain why TEM mode cannot propagate in a single-conductor
+rectangular waveguide, and also discuss the intrnsic impedance in
+TEM, TM and TE of rectangular waveguide in .
+
+(i) Neatly draw E-Field and H-Field for the dominant mode of
+
+| | rectangular waveguide.
+Determine the lowest four cutoff frequencies referred to the cutoff
+frequency of the dominant mode for two .cases of rectangular
+waveguide dimensions:(i) b/a=1, and (iijb/a=1/2, Given a=3cm, itis
+then desired to find the propagating mode(s) for each of the two
+cases for 900MHz frequency. .
+
+In a rectangular waveguide (a= 1.5emb=08cmo=0,4 =Yy, 6=
+4¢y) for which
+
+H, = 2sin —) cos (32 ) sin(m x 1011t — Bz) =. Find mode of operation,
+
+cutoff frequency, propoagation constant, phase velocity and intrinsic
+
+I i
+04
+impedance.
+Q5 Attempt Any TWO
+
+Explain the following terms with suitable neat diagram: 04
+(i)- Line matching networks
+(ii)- Quasi TEM Mode
+
+Explain the structural details of microstrip line with suitable| 04 |
+diagram how it is different from strip lines.
+
+A certain microstrip line has fused quartz with permittivity 3.8 asa| 04 |
+substrate. If the ratio of line width to substrate thickness is w/h= 4
+determine
+
+(i) The effective relative permittivity of the substrate
+
+(ii) The characteristic impedance of the line
+
+Given: | e+l '1'“ 1 . oy | 1
+
+. g%e%‘ | for WJd <3
+
+d 2 [ &—1 [ 0.61] ,
+-;2-{,3-‘-. @B — 1y {ln(-B ~1)+-0.39— -—-]] " for Wfd =2,

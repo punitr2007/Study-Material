@@ -1,0 +1,66 @@
+Date: Roll No.
+I SEMESTER B.Tech (ECE, EVDT, EIOT)
+MID-SEMESTER EXAMINATION SEPTEMBER, 2026
+
+Course Code- ECECC302 /EIECC302/ VTECC302 Course Title- Signals & Systems
+Time: 1:30 Hrs Max Marks: 20
+Aitempt all questions. Missing data ! information (If any) may be suitably assumed & mentioned in the answer.
+rin -
+No. Questions
+
+Express the following fuinctions in terms of shifted/flipped versions of the
+unit step function [i.e w(tt—1t;) OR u[n—N]},
+
+Qla - x(&) = u(2t :_ 6_) 03 [co1
+i, y(£) = u(—z + 2)
+1 iif. z[n] = u[3n - 7]
+In each case sketch the function. ) 5
+bl I [ y(x)x(t — 1) dt = £ x(t —KTy), then y(t) is 01 |coi
+T | ! J-
+0 Consider a continuous-time system with input x{t} and output y{t) related 03 |cor
+by y(t} = 3x(sin t). Is the system stable, causal & time invariant
+| .l . lﬂl jenn J2rn jarn B
+21 Compute the time period of X[n] = e 10 + e 10 +e 15 + e 30 01 [oo
+
+A continuous-time LTI system has an impulse response h(t) defined as:
+() = e®u(t — D+ebtu(—t + 1)
+where a and b are real-valued constants. [
+@i Determine the value(s) of a, b required for this system to be causal. 03 |coz
+Q i Determine the exact range of values for a and b such that the system
+is BIBO stable
+
+| 3 |iii_Compute the step response of the system for a=0.5, b=2.
+
+| A bounded periodic signal with time period T is applied as input to an LTI |
+b | system with impulse response h(t) =e7l. Is the output also periodic | 01 |co2
+and bounded?
+
+An LTI system's impulse response hfn] is unknown except for two facts: ;
+a. it is causal and has finite duration of exactly 3 samples,
+a | b. when x[n] = §[n} + 8[n-2] is applied, y[n] = {1, 0, 3, 0, 2! for n = 0 to 4. 03
+
+i Reconstruct hin].
+
+|4 ii Compute the output when the input z[n| = na™u[n|
+
+Determine whether the discrete-time LTI system defined by the input-
+
+b | output relationship y(n) = £3¥2_,x[k] is causal. Justify your answer |01 |co:
+based on the impulse response of the system.
+
+|
+
+Consider a continuous-time LTI system characterized by the impulse [
+response h(t) =e ™ u(t). An input signal x(t) = /™. 37___ 8(t—k) is L
+& | applied as input to the system 03 [co1
+i Is x{t) periodic? ..
+i If Periodic, compute FS of input and output - | |
+
+5 A continuous-time periodic signal x(t) has a Fourier -series
+
+b | representation with Fourier coefficients Xy and a time period To=2. | 01
+Determine the Fourier series representation of y(t)=x{2t-3).
+
+co
+1
+

@@ -1,0 +1,100 @@
+[ Total no. of Pages 2 RollNo....cccennnnn.
+THIRD SEMESTER- B. Tech.
+END-SEMESTER EXAMINATION, November, 2024
+
+Corse Code: CGECC302
+Corse Title: Signal and System for Geoinformatics
+
+Time: 3Hr Max. Marks: 50
+
+Note: Attempt all questions. Missing data/information (if any), may be suitable
+assumed & mentioned in the answer.
+
+. Question Marks CO
+No.
+
+Attempt any 2 parts of the following
+
+What are discrete time signals-impulse signal, unit signal 5 CO1
+and ramp signal?
+
+4 1b What are (i) Energy and Power signals (ii) Even and Odd 5 CO1
+
+signals (iii) Periodic and Non Periodic signals (iv) Analog
+and Digital signals?
+
+lc What are (i) Linear and Non Linear systems (ii) Causal and | 5 CO1
+Non Causal systems (iii) Time variant and Time Invariant
+systems (iv) Stable systems?
+
+Q2 Attempt any 2 parts of the following
+
+2a Compute the convolution of x(n) = 2™u(n) and 5 CcO2
+h (n) =8(n-1) — 78(n-2)
+
+2b Find y(n) if 5 co2
+
+3, n=41
+hinj=) 1n=0
+
+U, otherwise
+
+2c What are the properties of discrete time Fourier series? 5 COz
+
+Q3 Attempt any 2 parts of the following
+
+R BRI TS
+
+v
+
+T
+
+meter and central rise ‘h’ carries a Joad w per
+
+kth over the left half of the span.
+
+¢ the position and magnitude of
+
+In positive bending moment?
+
+3b | Derive the expression for strain energy in | 4
+axial loafling and in bending?
+
+| Explain Fastigliano Theorem?
+
+4b \D and SFD of the given figure | 4 4
+i ent Distribution Method?
+_A oy £7'is Constant
+. " 2m 2Zm
+4c | Analyse [the figure using any iterative | 4 4
+approach pr slope deflection equation.
+it
+
+Q S | Attempt any 2 parts of the following
+Sa | Draw ILD for vertical reaction at B,DandF
+
+using analytical method or Muller Breslau’s
+principle?
+
+x Moving Unir Load (1 kN)
+A B i C D E F
+l é hinge g hinge E
+RN
+
+N O
+
+Sm 8m 8m Sm Sm
+
+Sb | Derive the ILD ordinates for vertical
+reactions at both ends, shear force and
+bending moment at section ‘X’ in a
+overhanging beam carrying a unit point load?
+Also, give the values of ILD ordinates.
+
+Sc¢ | A simply supported beam AB of span 22 m
+carries a uniformly distributed load of 12
+kN/m magnitude. The uniformly distributed
+load is of 12 m in length. Determine the
+maximum bending moment at section 14 m
+from right support A?
+

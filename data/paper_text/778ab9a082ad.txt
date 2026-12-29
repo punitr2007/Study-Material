@@ -1,0 +1,64 @@
+Total no. of Pages 1 ROl RO ooeerecnrenerannes
+
+VII" Sem.-B.Tech. END-SEMESTER EXAMINATION, NOV.-DEC.,2023
+Course Code- EAEPES3 Course Title- Computer Vision
+Time- 03 Hours
+
+Max. Marks- 50
+Note: - Attempt all the five questions. Missing data/ information if any, maybe suitably assumed & mentioned in the answer.
+Attempt any 2 parts of the questions as given below
+
+image file formats.
+
+List the steps involved in digital image processing,
+
+What is image enhancement and list various grey level transformation techniques.
+
+What is Image matching? Perform the histogram matching of given image A to desired imageB. |5 co2
+2 1 2
+4 3 3 2 ’
+4 1 3 2 ]
+E IERE
+R
+A 1 3 l :
+Image A Image B .
+
+2(b) | Develop the basic to explain with example 5 coz
+i) Spatial Smoothening
+if) Spatial Sharpening
+Explain any three types of feature detectors and their roles.
+5
+
+What are the differences between Fourier and wavelet descriptors. Write their applications in
+computer vision.
+
+Define digital image and its representation. Write down various types of images and various
+
+Co3
+
+3(b) | Provide an example of an image where Mean Shift Segmentation would be particularly effective | 5 cos
+in capturing meaningful regions. Discuss the steps of applying Mean Shift Segmentation to that
+image, and discuss the resulting segmentation.
+
+3(c) | Discuss contour-based representation.
+
+4(a) | Explain the concept of object recognition in computer vision. Describe the main steps involved in
+
+an object recognition pipeline.
+
+4(b) | What is the significance of eigenvalues and eigenvectors in Principal Component Analysis? How
+
+are they used to determine the principal components?
+
+Explain the concept of a Hidden Markov Model (HMM) in the context of sequential data 5 co4
+analysis. Describe the key components of an HMM and how it models (he underlying processes.
+
+Explain the concept of biometrics and its significance in identity authentication. Provide S cos
+examples of different biometric modalities and their applications.
+
+Describe a real-world application where image stitching is of critical importance. Discuss the 5 €05
+specific challenges that might be encountered in this scenario and propose potential solutions.
+
+Discuss the key components of an augmented reality system, including hardware, software, and 5 cos
+tracking technology. Explain how these components work together to create an AR experience.
+

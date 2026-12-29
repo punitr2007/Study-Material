@@ -1,0 +1,105 @@
+ Total no. of pages: 3                                          Roll No
+                                      W SEMESTER B.Tech (BCE)
+                          END-SEMESTER EXAMINATION, April, 2024
+     Course Code- ECECC1O/EIECC1O                          Course Title- Electromagnetics
+          Time: 3Hr                                      Max Marks: 40
+Attempt all questions. Missing data / information ¶ any) may be suitably assumed &
+mentioned in the answer.
+
+Q. No.                                     Questions                             Marks    co
+Q1                                       Attempt Any TWO
+          ‘ Planes x     S and y = 7 carry charges 14 nC/rn2 and 20 nC/rn2,
+      a respectively. If the line x = 0 , z = 2 carries charge 12n nC/rn,         04     COl
+        Calculate E at (1, -1, -1) due to these three charge distributions.
+        Determine the potential function for the region inside the rectangular
+        trough of infinite length whose cross section is shown in Fig. 1
+                                  y
+
+
+
+                            Gap
+
+      b    .               V=.o                                                   04     coi~
+
+
+
+
+                                              V = V0
+
+                                          Fig. 1
+          Two homogeneous dielectric regions 1 (r < 4 cm) and 2 (r > 4 cm)
+     c have dielectric constants 2.5 and 1.5, respectively. If D2 = l2ar 6a4
+                                                                          —       04     COt
+          + 9a~ nC/rn2, Calculate Bi and Di.
+
+Q2                                       Attempt Any TWO
+        Write Short notes on                                                      04     C02
+     a (i)- Maxwell’s equations for time varying field.
+        (ii)- Importance of oblique incidence at Normal incidence.
+        A E Field given by E = lOOe_Yzax V/rn is travelling through a material   04      C02
+     b. characterized by a = 0.1 S/rn, e= 4 c0, and         luT = 1, and  the
+        frequency is 2.45GHz. Find a, f3, and the intrinsic~impedance.
+        State and Derive the relation of Poynting theorem. Explain why B         04      C02
+     c and H components of electromagnetic signal should be orthogonal.
+
+Q3                                       Attempt Any TWO
+       (i)Derive the cOndition of distortionless transmission lines.             04      C03
+       (ii)On a lossless transmission line connected to a load, the minimum
+     a viotage and current are 100 volt and 4 Amp, respectively. If 91% of
+       the incident power is transmitted to the load, find the minimum and
+     — maximum impedance seen on the line.
+         A 150 11 lossless line is found to have a VSWR of 3.5. The first
+
+
+
+
+                                                                                                   I
+                                                                                 04   1003              60 ~ (8d
+         voltage maximum of 30 volt is occuring at a distance of 40 cm form
+    lb
+         the load. Compute the value of load impedance for operating                                                                            for W/c/   1
+         frequency of 300 MHz.                                                               z0=
+        Write Short notes on                                                                                              1 20yr
+    c (i) Qiarter wave line applications.                                                                 r
+                                                                                                       %/~W/d + 1.393 + 0.6671n(W/d + 1.444)J   for W/d? 1.
+         (ii)- Transient analysis of transmission lines.
+Q4                                        Attempt Any TWO
+        Calculate all the E and H field components for TM Mode of operation      04   C04
+                                                                                                   Zo   161+1      Er—i            011
+    a
+        in rectangular waveguide.                                                                                  ~E7f (0.23 +
+        Consider a rectangular waveguide filled with teflon medium               04   C04
+        characterized by a = 0,E= 2.08 a5, ~ = 1, having dimensions a~1.07                         37Th-
+   lb cm, b=0.43 cm. find the cutoff frequencies of the first five                                 2Zo4/~
+        propagating modes. If the operating frequency is lSGHz. also show
+        the E field distribution in rectangular waveguide for dominant mode.
+        Write Short notes on                                                     04   C04
+   c (U- Evanescent modes in waveguides.
+        (ii)- Cavity resonator
+Q5                                        Attempt Any TWO
+       Explain the following terms with suitable neat diagram for microstrip     04   005
+       lines.
+   a (U- Line matching networks
+          (ii)- Quasi TEM Mode
+     -~...
+      b Explain the structural details of strip line with suitable diagram how   04   005,
+     —  it is different from Mierostrip lines.
+        A certain ruicrostrip line has fused quartz with permittivity 3.8 as a   04
+        substrate. If the ratio of line width to substrate thickness is w/b=
+     c 4.5, determine
+        (i) The effective relative pcrniitiivity of the substrate
+        (ii) The characteristic impedance of the tine
+Given                                                                                 In
+
+
+
+
+         E1+1     £,1    I
+           2     + 2 J1+12d/w
+
+
+           8w4
+W                                                                         for
+
+         ~[B_1_2B_fl+;_1                  {~(B_1)+o.39-2~i}]              forW/d>2,
+

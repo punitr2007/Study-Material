@@ -1,0 +1,48 @@
+Total No. of Pages: ......... Roll NO. ceevvveeciiiiiinns
+
+Degree: B.Tech, Semester: 5*
+(Electronics and Communication Enginecring)
+END-SEMESTER EXAMINATION, July 2026
+Course Title: Digital Signal Processing
+Course Code: ECECCIS
+Durationi 3 Hours Max. Marks: 40
+Note: Attempt any two parts [rom each question in the given order only. Missing
+data/information (if any), may be suitably assumed and mentioned in the answer.
+
+Q. Question Marks | CO
+
+No.
+
+1a. | Determine the DTFT of the sequence x[n] = a”[n|, |aj<1, and sketch its 4 COl1
+magnitude and phase spectrum.
+
+b. | Determine the 8-point DFT of the signal x(n)={1,1,1,1,1,1,0,0}. 4 CO1
+"o | Let X()= {1,0,1,0}. Compute its 4-point IDFT x(n), 0=n<3. 4 Col1 |
+2a. | Given x(n)= {0, 1,2, 3, 4, 5, 6, 7}, find 8-point DFT X(k) using the DIT- 4 cO2
+
+FFT algorithm. Show all intermediate results. _|
+b.. | Draw and explain the [IR digital filter structures: Direct Form-[ and Direct a4 | co2 |
+Form-II.
+¢. | Explain the Chirp-Z Transform (CZT) and discuss its advantages over the 4 co2
+conventional DFT. Mention its applications in spectral analysis.
+3a. | Differentiate between FIR and IR filters with suitable examples. B 4 1co3
+"b. | Explain the frequency response characteristics of Type-1, Type-II, Type-III, | 4 CcO3
+| | and TypeIVFIR filters. !
+c. | Design a 7-point linear phase low-pass FIR filter using the 4 COo3
+Rectangular Window method with cutoff frequency we=0.4x.
+4a. | Using the Bilinear Transformation Method, convert the analog filter: 4 CO4
+H(s)=1/(s+1) into its digital equivalent with T=1 sec.
+b. | Transform the analog filter transtor function H(s)= [0.5(s*+H)}[(s*+1)s72)] 4 CO4
+
+into a digital filter H(z) using the impulse-invariant method and gain- ‘
+matching at DC.
+. | Explain the characteristics and frequency responses of Butterworth and 4 CO4
+I Chebyshev filters. | i
+5a. | For the given transfer function H(3)= 1/[1-0.52(1:0.4z")] realized in direct | 4 CO5 |
+| form 11, determing the output roundoft noise power for 3 bits. ~
+b. | Explain zero-input limit cycles and dead-band effects in TIR filters. 4 CO5 |
+¢. | Explain multirate signal processing and discuss decimation, interpolation, 4 CO5 |
+
+and polyphase decomposition with suitable block diagrams.
+S e oo R o oo B R R o R R A o R o sk o kR R R SRR
+

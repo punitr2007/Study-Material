@@ -1,0 +1,49 @@
+Total no. of Pages.... Rollno. ..ce.ceenin,
+
+Fifth Semester B. Tech. )
+Mid-Semester Examination, September 2024
+Course Code- EAEPC15
+Course Title- DSP Algorithm and Architecture
+Time- 1.5 Hours Max. Marks- 15
+
+Note: - Attempt all questions. Missing data/ information if any, maybe suitably assumed &
+mentioned in the answer.
+
+Q. Questions Marks | CO
+No.
+
+la Find 4-point DFT of a sequence x[n]= {1,1,1}
+
+CO 1
+
+1b Prove time shifting property of DFT.
+
+2a Find the circular convolution of the sequences x)(n)= {1,-1,-2,3} and 1.5 COl
+xa(n)={1,2,3}.
+
+2b Show that with x[n] as an N point sequence and X[K] as it”
+DFT  SNZ3Ix[n]l? = < SN3(x[k] 12
+
+s N point 1.5
+
+3a The number of computations required to calculate N point DFT using | 1 COl
+radix-2 DIT FFT algorithm is?
+
+3b Find 8-point DFT of a sequence x[n] = {1,2,3,1,1,2} using DIT FFT 2 -1
+Algorithm
+
+4a Prove periodicity property of twiddle factor. 1 CcOo2
+
+4b Compare 1IR Filters with FIR filters. I 2
+
+Sa Write down conditions to achieve linear phase in FIR filters. r 1 COo2
+
+5b Design an FIR low pass filter approximating the ideal frequency |—2
+response '
+e for w| < E
+Hy(w) =
+
+0 forgs]wl<n
+
+using Hamming window for N=5.
+

@@ -1,0 +1,116 @@
+Total No. of Page(s): ..2..
+
+Roll No i
+B.E.(EC) !
+
+End Semester Examination: November-2019
+B.E. EC-Third Semester
+ECCO08 SIGNALS AND SYSTEMS
+
+Time duration: 3 hours Total Marks: 50
+Note: Attempt 10 questions. All questions carry equal marks. Assume suitable missing data, if any.
+
+l': For the systems y(n) = z(n?) and y(t) = ff; z(9)dd, determine whether they are (i) memoryless
+(1) causal (iii) time-invariant (iv) linear.
+
+2. Consider the signal b(n) = z(n) — azx(n — 1) where z(n) = o™u(n). Using these signals, obtain the
+sequence h(n) such that z(n) * h(n) = (3)" [u(n +2) — u(n - 2)].
+
+3. Determine the Fourier transform of the signal m(t) = te”!. Using this result, also determine
+the Fourier transform of the signal p(t) = (—pff—z)g-.
+4. For the following system functions of the LTI systems, obtain the corresponding z-transforms and
+also comment on the causality of these systems.
+
+3—4z7!
+@) = Toggmr iy <0
+_1 _ -1
+(b) Hy(z) = 1 - 04z 0.8 < |2 <2
+
+1—-282"14+16z-2’
+
+5. Consider an LTI system that is characterized by the differential equation
+
+Ey(t) | dy) d(()
+W - 4—dt— - Sy(t) = 7 + 21(t)
+Determine the response if the input is z(t) = e~*u(t). Also, obtain y(t) and comment on the causality
+and stability of this system.
+
+6. Consider a periodic signal z(n) with N =8 and X; = —X;_,. Obtain the function G(k) such that
+Yi = G(k) Xk, where the signal y(n) is given as
+
+v = |2 s,
+
+Here X and Y} denote the Fourier series coefficients of z(n) and y(n) respectively.
+
+7. Following information is provided about the signal z(t) with Laplace transform X (s).
+i) z(t) is real.
+i) x (s) has two poles and no zeros in the finite s-plane.
+lii) X(0) = g
+
+iv) X(s) has a pole at s = —1 + 5.
+
+v) 62‘1(5) is not absolutely integrable.
+
+vi) X(1) = 4.
+
+Determine X (s) and z(t). Also, specify ROC of X (s).
+
+8. Determine the
+
+. ; j ansform
+Hilbert transform of z(t) = —L,. Prove that a signal and its Hilbert tr
+wil]
+
+1=22°
+always have same energies and are orthogonal in nature.
+
+n . : 1™ u(n). If the response
+9. The response of a system to the input (n + 2) (%) u(n) is obtau?ed ai (4) u(n)
+of this system changes to §(n) — (3*)" u(n), then what will be the input?
+
+) . . : les using the
+10. Explain the phenomenon of reconstruction of an information signal from its samp
+method of interpola
+
+. 5in (60007t )+
+tion with suitable diagram, Consider the signal z(t) = (3cos(20007t)+5sin(6 )
+
+L : : 1i rate of
+10008(120007rt))u(t). Assume that the sampling of this signal is achieved at a sampling
+fs = 5000 samples per second. Dete;
+
+rmine the discrete time signal obtained after sampling. Find
+
+the 2-transform of this signal along its ROC.
+
+I1. Describe in detajl the ROC and its properties in relation to Laplace transform.
+12. Consider the signal
+o [ sin(kr/4)
+- —— | 6(t—kn/4
+=)= 3 ( Tnrs ) (= kn/4)
+
+k=-00
+
+Obtain y(t) such that z(t) = (”:‘f‘)) y(t). Also, determine X(w) and comment on its periodicity.
+13. Consider a discrete time LTI system with frequency response
+
+. 14 e~ 2w 4 ge-4jw
+H(e) = [ +e
+
+~3w=3)
+1+ 052w J ¢’
+
+for —m < w < 7. Determine the discrete time Fourier transform of the output if the input is
+z(n) = cos (2).
+
+14. For the periodic signal
+
+2(t) =2 + cos (%) + 4sin (?) :
+
+obtain the fundamental frequency w, and the Fourier serjes coefficients X
+
+n such that
+00
+z(t) = Z X, einwot
+
+n=—og

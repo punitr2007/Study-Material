@@ -1,0 +1,51 @@
+Total no. of Pages I                                                                  Roll no
+
+                    Vu Sem-B.Tech. END-SEMESTER EXAMINATION, NOV.-DEC.,2024
+
+Course Code- EAEPC1S                                            Course Title- DSP Algorithm and Architecture
+Time- 03 Hours                                                                     Max. Marks- 40
+
+Note: - Attempt all the five questions. Missing data/information if any, maybe suitably assumed & mentioned in thc answer.
+ Q.No                              Attempt any 2 parts of the questions as BELOW                                             Marks   Co
+
+ 1(a)    Compute the 4-point DFT of the sequence (-1)”                                                                       4       COl
+
+ 1(b)    Find the time reversal of a sequence x(-n) using DFT property.                                                      4       CCI
+
+ 1(c)    Draw the butterfly diagram for computing 8-point DFT using DIF FFT algorithm.                                       4       CCI
+
+ 2(a)    What are the differences between FIR and hR filters.                                                                4       C02
+
+2(b)     Why window techniques are used to design FIR filters. Give some window techniques to explain                        4       C02
+         your answer.
+
+2(c)     Explain why FIR filters can have an exact linear phase response. What conditions must their                         4       C02
+         impulse response satis~’?
+
+3(a)     What is the bilinear transfonn, and how is it used to map the s-plane to the z-plane?                               4       C03
+
+3(b)     Why Ilk tiftèrsdd ndt h~1fii~&r~phise? How can digital filters designed from ~                                      4       C03
+
+3(c)     Write down the steps in detail to design a Butterworth filter Using bilinear transformation                         4       C03
+         method.
+
+4(a)     Explain Up-sampling with example.                                                                                   4       C04
+
+4(b)     Question: Show with an example either the following two systems are identical or not.                               4       C04
+         x(n~~44v(n)
+
+
+
+          ~7yZ(I~)
+
+
+4(c)    What is the need of sub-band coding of speech and audio signals. If the sampling rate of input                       4       C04
+        signal is 10khz and is encoded with 16 bits per sample. Find the data transmission rate.
+
+5(a)    why is the Harvard architecture commonly used in DSP processors, and how does it improve                             4       C05
+        performance?
+
+5(b)    Explain the role of a MAC unit in DSP processors and why it is crucial for DSP operations.                       4           C05
+
+5(c)    Explain the Difference between fixed-point and floating-point DSP processors.                                    4           CCS
+

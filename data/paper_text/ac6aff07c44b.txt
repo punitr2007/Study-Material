@@ -1,0 +1,117 @@
+Total no. of Pages: 2 Rollno. ....ccocvnvvnnnn.
+
+Degree: B. Tech Semester: 5 (Fifth)
+END-SEMESTER EXAMINATION, Nov-Dec 2023
+Course Title: Information Theory and Secrecy Analysis with ML
+Course Code: EAEPE02
+Time: 03 Hours Max. Marks: 50
+
+Note: - Attempt all the five questions. Missing data/ information (if any), maybe suitably assumed &
+mentioned in the answer.
+
+Q. Question N . Marks | CO
+No.
+
+Q 1 | Attempt any 2 parts of the following
+
+la | State and explain the significance of the following terms with necessary 5 CO1
+
+formulae
+i) Conditional Entropy
+ii) Joint Entropy
+
+1b | Encode the following bit stream using Lempel-Ziv algorithm 5 CO1
+101011011010101011
+Assume bit ‘0’ and bit’1’ already stored in the code book, also discuss about
+decoding of Lempel-Ziv algorithm.
+lc | A Discrete Memoryless Source (DMS) emitting the five symbols with equally 5 CO1
+likely probability. Calculate the entropy of the source. Construct Huffman code,
+evaluate average codeword length and efficiency of this code. Find the variance
+of the average codeword lengthi over the ensemble of source symbols. ‘
+Note: i) At each stage, assign higher branch ‘0” lower branch ‘1’
+
+ii) If the combined probability of two branches is equal to the already existing
+value, keep it as high as possible in the next stage.
+Attempt any 2 parts of the following
+Consider a Binary Symmetric Channel (BSC) with a transition probability 0.01, 5 CcOo2
+calculate the value of the ‘channel capacity’. Discuss about the code rate that
+will guarantee the minimum probability of error.
+2b | State and explain the channel capacity of a bandlimited Gaussian Channel. 5 cOo2
+Discuss about Shannon-Hartley principle for trade-off between Bandwidth and
+Signal to Noise ratio by relating to Shannon’s limit.
+2¢ | Consider two sources X and Y emit messages (xi, Xz, x3) and (y1, Y2, ¥3) 5 CO2
+respectively with joint probability matrix p (%, y) as shown below
+
+v |y
+
+| i
+[ x 3/40 140 | 140
+[ x 1/20 3/20 1/20
+
+1/8
+
+Calculate the entropies H(X), H(Y), H(X/Y), H(Y/X)
+Attempt any 2 parts of the following
+
+How do you predict the statistical parameters based on probability distribution 5 CO3
+| using Monte Carlo method. List the advantages and disadvantages of Monte
+
+Carlo methods for statistical inference.
+3b | What is Hypothesis Testing? Explain the following terms and their significance 5 CO3
+in the context of decision theory with suitable notations
+
+i) Composite Hypothesis
+
+3c
+
+it) Level of Significance IR e .
+iii) Power of the Test
+
+Let ‘X’ is a random vector with ‘n’ number of samples of a Binomial
+distribution. Determine Maximum likelihood estimator for unknown parameter
+
+“probability” (p).
+
+Q4
+
+Attempt any 2 parts of the following
+
+4a
+
+Explain step by step the algorithm of Linear Regression. Give the significant
+
+CO3
+
+CO4
+
+applications of this algorithm
+How do you optimize support vectors in Support Vector Machine (SVM)
+algorithm? Give necessary mathematical treatment to support your answer.
+What is the role of Activation function in neural networks. Explain the
+significance of “Binary Step” as an activation function in neural networks.
+
+Attempt any 2 parts of the following
+
+Discuss about the following Cipher algorithms used.in Cryptography with one
+example for each (assume your own data as required)
+i) Vigenere cipher
+i1) Affine Cipher
+
+are the drawbacks of DES algorithm.
+
+Sc
+
+cryptography standard.
+
+Explain step by step the implementation of RSA algorithm used as a
+
+Discuss briefly about the algorithm of Data Encryption Standard (DES). What 5
+
+T coa
+
+COs5
+
+COs
+
+CO5
+

@@ -1,0 +1,78 @@
+Total no. of Pages 2 ROH N0uvercernrrriannrerearene
+
+V" Sem.-B.Tech. END-SEMESTER EXAMINATION, NOV-DEC 2024
+COURSE CODE: EAEPC14 COURSE TITLE- DIGITAL COMMUNICATION
+
+Time- 03 Hours Max. Marks- 40
+Note: - Attempt all the five questions. Missing data/ information if any, maybe suitably assumed &
+
+. mentioned in the answer.
+
+m Attempt any two part of the following
+I(a) | What is importance of Digital modulation techniques and explain why? Explain the | 4 | CO1
+: Digital Communication system with suitable diagrams
+
+1(b) | Explain Matched filter. How it differs from Optimum filter?
+
+What is Gram-Schmidt orthogonalization? Explain Gram-Schmidt orthogonalization
+
+Procedure with example
+Attempt any two part of the following
+
+Explain the generation and detection of DPSK signal,
+
+2(b) | Obtain the probability of error for coherently detected BPSK and its constellation diagram
+of BPSK
+
+Explain the Generation and detection of ASK with bandwidth and power spectral density
+of ASK.
+
+3(a) | A discrete memoryless source has the letters A,B,C,D,E,F and G with corresponding
+probabilities {0.08, 0.2, 0.12, 0.15, 0.03, 0.02, 0.04} design the Huffman code for the
+above source and determine the average length of the code word.
+
+3(b) | The generator matrix of a (6,3) linear block code is given by
+1 0 00 1 1
+
+G = [O 1 01 1 1]
+0 0 11 1 0
+
+a). Determine if the code is Hamming Code. Find the parity check Matrix H of the code in
+symmetric form.
+
+b).What is the minimum distance iy of the code? How many errors can the code detect?
+How many errors can the correct?
+
+d) Draw the Hardware encoder diagram.
+
+3(c) | A source emits symbols Xi, ] <i< 6, in the BCD format with probabilities P (X;) as given
+in Table 1, at a rate R, = 9.6 k baud (baud=symbol/second). State (i) the information rate
+and (ii) the data rate of the source
+
+Table-1
+
+D J015 100 |
+[F [003 Jro ]
+
+Q4 | Attempt any two part of the fdllowing .-
+4(a) | What is Pulse shaping? Explain the different pulse shaping filters use to avoid ISI.
+
+4(bj| Elaborate tiow Tnter symbol Interference occurs in baseband binary data transmission | 4 [ CO4
+
+systems.
+. | Describe how eye pattern illustrates the performance of a data transmission system with I
+
+| respect to inter symbol interference with a neat sketch.
+
+eremmnnsen Fema
+
+i 05 | Attempt any two part of the following
+
+5(a) | What are the different problems in radio transmission system? How these will avoid using 14| COS5 |
+: Spread Spectrum modulation. '
+
+i | List out the various salient features of CDMA and explain the CDMA systems I
+| 5(c) | List out the various multicarrier modulation schemes? Distinguish between TDMA and l
+
+FDMA,CDMA Techniques.
+

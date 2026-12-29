@@ -1,0 +1,94 @@
+"~ =
+Date : 17.09.2-24 Rell Notvernimarenseretnensanane
+11 SEMESTER-B.Tech.{ECE& EIOT) MID-SEMESTER EXAM,SEPT., 2024
+Course Code:ECECC303/EIECC303  Course Title:Prob. Th. and Random Process
+Time: 1:30 Hours Max. Marks: 20
+
+Note: -For Re-registration ic ECECC06/EIECC06, marks shall be scaled up to 25
+marks. Attempt all questions in the given order only. Missing data/information {if’
+any), maybe suitably assumed & mentioned in the answer.
+
+Marks
+
+co
+
+Questions
+
+Let A, B, and C be three events in the sample space S. If it is |2 col
+given  that AUBUCSS,P[A|=1/2,P[B]=2/3,P[AUB]=5/6, and
+P[CN(AUB}}=5/12. Find
+a} P(ANB).
+b) Do A, B, and C form a partition of S?
+c} Using P(C~{AUB)), find P{C).
+{b) | Tf we roll two dice and observe two numbers X and Y. Find
+a. P(X=2,Y=6}.
+b. PX>3|VY=2).
+c. HZ=X+Y, find the PMF of Z, Py(z}.
+d. Find P(X=4|2-8).
+The PDF of a continuous r.v., X, is given by 2 Co1
+x, 0<x<1
+i@ ={2=-x, 1<x<2
+0 otherwise
+Find the corresponding CDF and sketch fy(x)and Fy(x).
+
+2 co1
+
+Let X be a Poisson t.v. with parameter A. Derive the mean and | 2 |
+variance of this random variable,
+Let X ~ N (0,02). Determine E[X | X>0] and Var|X | X>0] ? ]2 ”
+
+What does Moment Generating Iﬁ.mctioh—(l—\'/lGF) signify? How can | 2
+we obtain moments of a random variable using its MGF?
+
+4. | Consider the binary communication channel shown below 2
+(=} PIYROIX 2 0)
+
+PY=NX =i ’
+Let (X, Y)be a bivariate r.v., where X is the input to the channel
+and Y is the output of the channel. Let P{X = 0) =
+PY = 1{X = 0}= 0.1, and P(Y = 0} X = ]}= 0.2,
+Find
+
+1. Joint PMF of (X, Y).
+2. Are X and Y independent?
+
+(b}
+
+Let X and Y be joimi} continuous random variables with jeint | 2
+PDF
+
+6 e (x+3Ny,y >0
+0 otherwise
+
+ferey =
+Find
+1. E[YIX>2].
+2. P X>Y .
+
+5.{a) | The joint PDF of random variables X and Y is given by 2
+
+{b)
+
+kK 0<y<x<l1
+otherwise
+
+fer(xy) = {
+Determine
+1. the value of k.
+2. Are X and Y independent?
+3. Are X and Y uncorrelated?
+Suppose the joint PMF of a bivariate r.v. (X, Y] is given by
+
+PepCay) = |3 QDAY
+
+ofherwise
+1. Compute E[X], EfY].
+2. Covariance of X and Y.
+
+co2
+
+—cor
+
+T jcoz
+
+"
