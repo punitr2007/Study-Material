@@ -46,6 +46,8 @@ class Head(unittest.TestCase):
     def test_the_title_decides_when_a_misread_code_fits_two_courses(self):
         head = 'Course Title: Communication Engineering Course Code: EAEPCA05 Time: 1.5 Hours'
         self.assertEqual(sync.course_of(head, COURSES), (['EAEPC405'], course('EAEPC405')))
+        head = 'Course Title: Digital Circuits and Systems Course Code: EAEPC 405 Duration: 3:00 Hours'
+        self.assertEqual(sync.course_of(head, COURSES), (['EAEPC305'], course('EAEPC305')))
         self.assertEqual(sync.course_of('Course Title: Signals and Systems Course Code: EAEPCO05', COURSES)[0], ['EAEPC05'])
 
     def test_a_bundle_is_cut_at_the_heads(self):

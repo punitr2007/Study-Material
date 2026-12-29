@@ -81,11 +81,11 @@ class Course:
         read = title_words(head)
         return max((len(title) for title in self.titles if title and all(difflib.get_close_matches(word, read, 1, 0.85) for word in title)), default=0)
 
-    def closest_code(self, head):
+    def closest_code(self, head, least=0.7):
         """For a code that was read badly, such as EAEPEST for EAEPE57."""
-        read = re.findall(r'[A-Z][A-Z0-9(]{5,8}', head.upper())
+        read = re.findall(r'[A-Z][A-Z0-9(]{5,8}', re.sub(r'([A-Z]{4,5})[ .\-]+(?=[0-9OISGB]{2,3}\b)', r'\1', head.upper()))
         likeness, code = max((difflib.SequenceMatcher(None, word, code).ratio(), code) for word in [*read, ''] for code in self.codes)
-        return [code] if likeness > 0.7 else self.codes[:1] if 'ECAM' in head else []
+        return [code] if likeness > least else self.codes[:1] if 'ECAM' in head else []
 
     def accepts(self, text):
         """Whether the paper's own head says that it belongs here: by its title, or by its code when the title says nothing else."""
@@ -100,12 +100,18 @@ def load_courses():
 
 
 def course_of(head, courses):
-    """(codes, course) that the head of a paper names, or ([], None). "EAEPC405" can be read as "EAEPCA05", which looks like
-    EAEPC05, so a course whose title is there too comes first."""
-    found = [(c.title_fit(head), bool(codes), codes or c.closest_code(head), c) for c in courses if (codes := c.codes_in(head)) or c.title_fit(head)]
-    # Code and title, then the longest title, then the code alone.
-    *_, codes, course = max((f for f in found if f[2]), key=lambda f: (f[0] > 0 and f[1], f[0]), default=(0, False, [], None))
-    return codes, course
+    """(codes, course) that the head of a paper names, or ([], None). Codes are misread more easily than titles: "EAEPC305" as
+    "EAEPC405", or "EAEPC405" as "EAEPCA05", which looks like EAEPC05. So a course whose whole title is there comes first."""
+    by_code = [(codes, c) for c in courses if (codes := c.codes_in(head))]
+    by_title = sorted((c for c in courses if c.title_fit(head)), key=lambda c: -c.title_fit(head))
+    for codes, c in by_code:
+        if c in by_title:
+            return codes, c
+    for c in by_title:
+        # Other branches have courses with the same titles. One of our codes, or something close to one, must be there as well.
+        if codes := c.closest_code(head, 0 if by_code and c.title_fit(head) > 1 else 0.7):
+            return codes, c
+    return by_code[0] if by_code else ([], None)
 
 
 def exam_from(path):
