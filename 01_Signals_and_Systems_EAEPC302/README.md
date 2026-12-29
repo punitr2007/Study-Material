@@ -208,7 +208,11 @@ Comprehensive course archive containing lecture notes, problem sets, textbooks, 
 
 | File Name | Type | Size |
 | :--- | :---: | :---: |
+| [2023_Mid_Semester_ECECC05_EIECC05.pdf](downloaded_pyqs/Mid_Semester/2023_Mid_Semester_ECECC05_EIECC05.pdf) | `PDF` | 31.4 KB |
+| [2024_Mid_Semester_CGECC302.pdf](downloaded_pyqs/Mid_Semester/2024_Mid_Semester_CGECC302.pdf) | `PDF` | 25.4 KB |
+| [2024_Mid_Semester_ECECC302_ECE_Branch.pdf](downloaded_pyqs/Mid_Semester/2024_Mid_Semester_ECECC302_ECE_Branch.pdf) | `PDF` | 35.9 KB |
 | [2025_Mid_Semester_EAEPC302_Signals_and_Systems.pdf](downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC302_Signals_and_Systems.pdf) | `PDF` | 72.3 KB |
+| [2026_Mid_Semester_EEEEC03.pdf](downloaded_pyqs/Mid_Semester/2026_Mid_Semester_EEEEC03.pdf) | `PDF` | 78.4 KB |
 | [2026_Mid_Semester_SIGNALANDSYSTEM_Pages_37_37.pdf](downloaded_pyqs/Mid_Semester/2026_Mid_Semester_SIGNALANDSYSTEM_Pages_37_37.pdf) | `PDF` | 498.2 KB |
 | [EAEPC05_2023.pdf](downloaded_pyqs/Mid_Semester/EAEPC05_2023.pdf) | `PDF` | 22.2 KB |
 | [EAEPC302_2024.pdf](downloaded_pyqs/Mid_Semester/EAEPC302_2024.pdf) | `PDF` | 25.7 KB |
@@ -234,7 +238,9 @@ Comprehensive course archive containing lecture notes, problem sets, textbooks, 
 
 | File Name | Type | Size |
 | :--- | :---: | :---: |
+| [2024_Summer_End_Semester_ECECC05_EIECC05.pdf](downloaded_pyqs/Summer_Semester/2024_Summer_End_Semester_ECECC05_EIECC05.pdf) | `PDF` | 26.4 KB |
 | [2026_End_Semester_EAEPC302_Pages_45_46.pdf](downloaded_pyqs/Summer_Semester/2026_End_Semester_EAEPC302_Pages_45_46.pdf) | `PDF` | 854.7 KB |
+| [2026_Summer_Mid_Semester_EEEEC03.pdf](downloaded_pyqs/Summer_Semester/2026_Summer_Mid_Semester_EEEEC03.pdf) | `PDF` | 63.7 KB |
 | [EEEEC03_ICICC03_ECECC05_2023.pdf](downloaded_pyqs/Summer_Semester/EEEEC03_ICICC03_ECECC05_2023.pdf) | `PDF` | 42.1 KB |
 | [EEEEC03_Signal_and_Systems.pdf](downloaded_pyqs/Summer_Semester/EEEEC03_Signal_and_Systems.pdf) | `PDF` | 99.9 KB |
 

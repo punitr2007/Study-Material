@@ -217,6 +217,7 @@ Comprehensive course archive containing lecture notes, problem sets, textbooks, 
 
 | File Name | Type | Size |
 | :--- | :---: | :---: |
+| [2024_Summer_Mid_Semester_ECECC06_EIECC06.pdf](downloaded_pyqs/Summer_Semester/2024_Summer_Mid_Semester_ECECC06_EIECC06.pdf) | `PDF` | 335.5 KB |
 | [2026_End_Semester_EAEPC303_Pages_51_52.pdf](downloaded_pyqs/Summer_Semester/2026_End_Semester_EAEPC303_Pages_51_52.pdf) | `PDF` | 956.0 KB |
 | [COMTC305-CAMTC305-CMMTC305-CDMTC305_Probability-and-Statistics_EndSem_BTech-CourseWork_June2026.pdf](downloaded_pyqs/Summer_Semester/COMTC305-CAMTC305-CMMTC305-CDMTC305_Probability-and-Statistics_EndSem_BTech-CourseWork_June2026.pdf) | `PDF` | 286.9 KB |
 | [ECECC06_EIECC06_2024.pdf](downloaded_pyqs/Summer_Semester/ECECC06_EIECC06_2024.pdf) | `PDF` | 44.4 KB |

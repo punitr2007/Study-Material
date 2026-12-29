@@ -54,7 +54,7 @@ flowchart TD
     C1 --> D1["Concurrent Downloader<br>(ThreadPoolExecutor)"]
     
     B2 --> C2["Bundle Ingestion & Local Cache"]
-    C2 --> D2["Page-by-Page OCR & Subject Parser<br>(pdftotext + Tesseract OCR)"]
+    C2 --> D2["Page-by-Page OCR & Subject Parser<br>(Tesseract OCR, course codes and titles)"]
     D2 --> E2["Automated PDF Page Slicer<br>(pypdf / qpdf)"]
     
     D1 --> F["Subject Classifier & Directory Router<br>(Mid_Semester / End_Semester / Summer)"]
@@ -71,13 +71,10 @@ flowchart TD
 # 2. Dry-run preview (see what will be downloaded without writing files)
 ./autosync.sh --dry-run
 
-# 3. Force re-sync and re-slice all resources
-./autosync.sh --force
-
-# 4. Background watch mode (polls Drive every 1 hour)
+# 3. Background watch mode (polls Drive every 1 hour)
 ./autosync.sh --watch 3600
 
-# 5. Rebuild documentation indexes only
+# 4. Rebuild documentation indexes only
 ./autosync.sh --index-only
 ```
 

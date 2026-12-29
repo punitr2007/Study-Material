@@ -1,14 +1,14 @@
 {
   "version": "2.1.0",
-  "generated_at": "2026-12-29T05:08:40.596276",
-  "total_documents": 1272,
+  "generated_at": "2026-12-29T15:16:16.455398",
+  "total_documents": 1317,
   "semesters": {
     "sem1": 0,
     "sem2": 15,
-    "sem3": 996,
-    "sem4": 101,
-    "sem5": 91,
-    "sem6": 69,
+    "sem3": 1007,
+    "sem4": 121,
+    "sem5": 95,
+    "sem6": 79,
     "sem7": 0,
     "sem8": 0,
     "general": 0
@@ -33,17 +33,17 @@
       ],
       "branch": "General Engineering",
       "semester": "sem3",
-      "document_count": 7
+      "document_count": 8
     },
     {
       "code": "COMTC13",
       "name": "COMTC13 CAMTC13 CBMTC13 CDMTC13 CMMTC13",
       "aliases": [
-        "CMMTC13",
+        "CDMTC13",
         "CAMTC13",
         "COMTC13",
-        "CDMTC13",
-        "CBMTC13"
+        "CBMTC13",
+        "CMMTC13"
       ],
       "branch": "CSE (Computer Science & Engineering)",
       "semester": "sem3",
@@ -69,7 +69,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem3",
-      "document_count": 149
+      "document_count": 155
     },
     {
       "code": "EAEPC303",
@@ -79,7 +79,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem3",
-      "document_count": 129
+      "document_count": 130
     },
     {
       "code": "EAEPC304",
@@ -99,7 +99,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem3",
-      "document_count": 106
+      "document_count": 107
     },
     {
       "code": "EAEPC401",
@@ -109,7 +109,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem4",
-      "document_count": 17
+      "document_count": 25
     },
     {
       "code": "EAEPC402",
@@ -129,7 +129,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem4",
-      "document_count": 33
+      "document_count": 36
     },
     {
       "code": "EAEPC404",
@@ -149,7 +149,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem4",
-      "document_count": 16
+      "document_count": 25
     },
     {
       "code": "EAEPC501",
@@ -159,7 +159,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem5",
-      "document_count": 26
+      "document_count": 28
     },
     {
       "code": "EAEPC502",
@@ -169,7 +169,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem5",
-      "document_count": 21
+      "document_count": 23
     },
     {
       "code": "EAEPC503",
@@ -199,7 +199,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem6",
-      "document_count": 15
+      "document_count": 17
     },
     {
       "code": "EAEPC602",
@@ -219,7 +219,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem6",
-      "document_count": 10
+      "document_count": 18
     },
     {
       "code": "EAEPE22",
@@ -269,7 +269,7 @@
       ],
       "branch": "ECAM (Electronics & Communication with AI)",
       "semester": "sem3",
-      "document_count": 9
+      "document_count": 11
     },
     {
       "code": "EAEPE57",
@@ -406,9 +406,9 @@
       "code": "ECECC08",
       "name": "ECECC08,EIECC08,ICECC08",
       "aliases": [
+        "ICECC08",
         "ECECC08",
-        "EIECC08",
-        "ICECC08"
+        "EIECC08"
       ],
       "branch": "ECE (Electronics & Communication)",
       "semester": "sem3",
@@ -430,11 +430,11 @@
       "code": "ECECC303",
       "name": "ECECC303,EIECC303,ECECC06,EIECC06,VTECC303",
       "aliases": [
-        "ECECC06",
-        "ECECC303",
         "EIECC06",
         "EIECC303",
-        "VTECC303"
+        "VTECC303",
+        "ECECC06",
+        "ECECC303"
       ],
       "branch": "ECE (Electronics & Communication)",
       "semester": "sem3",
@@ -455,10 +455,10 @@
       "code": "ECECC305",
       "name": "ECECC305,EIECC305,ICECC305,VTECC305",
       "aliases": [
+        "VTECC305",
         "ECECC305",
         "EIECC305",
-        "ICECC305",
-        "VTECC305"
+        "ICECC305"
       ],
       "branch": "ECE (Electronics & Communication)",
       "semester": "sem3",
@@ -537,8 +537,8 @@
       "code": "ITMTC301",
       "name": "ITMTC301,INMTC301,EIMTC301",
       "aliases": [
-        "ITMTC301",
         "EIMTC301",
+        "ITMTC301",
         "INMTC301"
       ],
       "branch": "Information Technology",
