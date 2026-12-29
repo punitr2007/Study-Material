@@ -77,7 +77,7 @@ export const GateEceView: React.FC<GateEceViewProps> = ({ start, onPreviewPdf })
       {tab === 'papers' && !paperYear && (
         <section className="panel">
           <h2>Official papers by year</h2>
-          <p className="panel-note">Question papers and answer keys as published by the IITs and IISc. Print is the same paper in two columns on 6 or 7 pages. Full paper opens every question with the official answers, General Aptitude included. Solve opens that year's questions with worked solutions, without General Aptitude.</p>
+          <p className="panel-note">Question papers and answer keys as published by the IITs and IISc. Print is the same paper in two columns on far fewer pages, with the official answers where a key exists. Full paper opens every question with the official answers, General Aptitude included. Solve opens that year's questions with worked solutions, without General Aptitude.</p>
           <ul className="rows">
             {GATE_PAPERS.map((p) => (
               <li key={p.year}>

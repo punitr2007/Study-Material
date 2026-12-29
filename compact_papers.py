@@ -38,6 +38,7 @@ class Question:
     number: str
     areas: list  # (document, page number, rectangle)
     numbered: bool = True  # whether the areas show the number; it is printed anew
+    uncut: bool = False  # show the areas as they are, with their own number
 
 
 @dataclass
@@ -49,6 +50,7 @@ class Row:
     words: list
     figure: bool = False
     item: bool = False  # starts with (a), 1. or the like
+    stray: bool = False  # a word stands clearly above or below the line, like the limit of a sum that lost its sum
     floating: bool = False  # the upper limit of a sum that sits between the letters of the line above
 
 
@@ -70,8 +72,40 @@ class Block:
     width: float = 0
 
 
-def without_watermark(document):
-    """Word and Acrobat mark headers, footers and watermarks as "Pagination". They are taken out of the pages."""
+def page_ink(page):
+    """The dark pixels between header and footer."""
+    height = page.rect.height
+    pixels = page.get_pixmap(dpi=100, clip=pymupdf.Rect(0, 0.1 * height, page.rect.width, 0.9 * height), colorspace=pymupdf.csGRAY)
+    return np.frombuffer(pixels.samples, np.uint8).reshape(pixels.height, pixels.stride)[:, :pixels.width] < 110
+
+
+def with_lost_letters(document, font='/usr/share/fonts/liberation/LiberationSerif-Regular.ttf'):
+    """The official paper of 2016 lacks the shapes of some letters: no viewer shows them, but the text of the file has them.
+    They are printed at their place in a font of the same widths."""
+    count = 0
+    for page in document:
+        pixels = page.get_pixmap(dpi=216, colorspace=pymupdf.csGRAY)
+        ink = np.frombuffer(pixels.samples, np.uint8).reshape(pixels.height, pixels.stride)[:, :pixels.width] < 200
+        for span in [s for b in page.get_text('rawdict')['blocks'] if b['type'] == 0 for line in b['lines'] for s in line['spans']]:
+            for letter in span['chars']:
+                x0, y0, x1, y1 = (max(0, round(v * 3)) for v in letter['bbox'])
+                third = (x1 - x0) // 4  # the neighbours may reach into the box
+                if ord(letter['c']) > 32 and x1 > x0 and not ink[y0:y1 + 1, x0 + third:x1 - third + 1].any():
+                    page.insert_text(letter['origin'], letter['c'], fontname='lost', fontfile=font, fontsize=span['size'])
+                    count += 1
+    return count
+
+
+def level_words(page):
+    """How many words stand level between header and footer; a slanted watermark does not count."""
+    height = page.rect.height
+    lines = [line for b in page.get_text('dict')['blocks'] for line in b.get('lines', []) if abs(line['dir'][1]) < 0.01]
+    return sum(len(s['text'].split()) for line in lines if 0.1 * height < line['bbox'][1] < 0.9 * height for s in line['spans'])
+
+
+def without_watermark(document, grey=False):
+    """Word and Acrobat mark headers, footers and watermarks as "Pagination". They are taken out of the pages.
+    `grey`: the watermark darkens the pictures it lies on, so less ink is no sign of lost content."""
     for page in document:
         contents = page.get_contents()
         if not contents:
@@ -82,9 +116,15 @@ def without_watermark(document):
         balance = lambda m: b' q ' * (d := len(re.findall(rb'(?<!\S)q(?!\S)', m[0])) - len(re.findall(rb'(?<!\S)Q(?!\S)', m[0]))) or b' Q ' * -d
         cleaned = re.sub(rb'/Artifact\s*<<(?:[^<>]|<[0-9A-Fa-f]*>)*?/Pagination(?:[^<>]|<[0-9A-Fa-f]*>)*?>>\s*BDC.*?EMC', balance, stream, flags=re.S)
         if cleaned != stream:
+            old, dark = [document.xref_stream(x) for x in contents], page_ink(page)
+            words = level_words(page)
             document.update_stream(contents[0], cleaned)
             for other in contents[1:]:
                 document.update_stream(other, b' ')
+            if (not grey and (dark & ~page_ink(page)).sum() > 0.02 * dark.sum()) or level_words(page) < words:
+                for x, content in zip(contents, old):  # some files mark real text that way too
+                    document.update_stream(x, content)
+                continue
             # The picture of the watermark would still be copied with every page.
             shown = {(i['width'], i['height']) for i in page.get_image_info()}
             for image in page.get_images(full=True):
@@ -250,6 +290,23 @@ def lines_of(ink, size, bars=(), plain=(), small=()):
     return [tuple(line) for line in result]
 
 
+def glued(words, line, size):
+    """The columns of a matrix, its brackets and stacked fractions next to each other stay together at the end of a line."""
+    def tall(word):
+        rows = np.flatnonzero(line[:, word[0]:word[1]].any(axis=1))
+        span = rows[-1] - rows[0] if len(rows) else 0
+        return span > 1.6 * size * ZOOM or span > size * ZOOM and np.diff(rows).max() > 0.25 * size * ZOOM  # a plus under a minus
+    result, before = [], False
+    for word in words:
+        now = tall(word)
+        if result and now and before and word[0] - result[-1][1] < 1.5 * size * ZOOM:
+            result[-1] = (result[-1][0], word[1])
+        else:
+            result.append(tuple(word))
+        before = now
+    return result
+
+
 def rows_of(area, top, bottom, left):
     """The lines between two heights, right of the label column."""
     a, b, c = (round((v) * ZOOM) for v in (top - area.y0, bottom - area.y0, left - area.x0))
@@ -295,13 +352,18 @@ def rows_of(area, top, bottom, left):
                     top = y0 + int(np.argmax(line[:, p:q].any(axis=1))) / ZOOM
                     floating.append(Row(area.key, (offset_x + p / ZOOM, offset_x + q / ZOOM, top, y1), y1, [(offset_x + p / ZOOM, offset_x + q / ZOOM)], floating=True))
                 words = [w for w in words if w not in low]
+            words = glued(words, line, size)
             words = [(offset_x + p / ZOOM, offset_x + q / ZOOM) for p, q in words]
             thin = y1 - y0 < 2 and sum(b - a for a, b in words) > 90 or all(b - a < 1.6 for a, b in words)
             if thin and not any(y0 - 1 < y <= y1 + 1 for y, *_ in area.baselines) and not any(f.y0 - 2 < y1 and f.y1 + 2 > y0 for f in area.figures):
                 continue  # a rule under the header or above the footer, or a rest of the frame
             figure = any(f.y0 < y1 - 1 and f.y1 > y0 + 1 and f.x0 < words[-1][1] and f.x1 > words[0][0] for f in area.figures)
             item = any(ITEM.match(w[4]) and abs(w[0] - words[0][0]) < 0.4 * size and y0 - 1 < (w[1] + w[3]) / 2 < y1 + 1 for w in area.words)
-            result.append(Row(area.key, (words[0][0], words[-1][1], y0, y1), standing, words, figure, item))
+            stray = False
+            for a, b in words:
+                height = np.flatnonzero(line[:, max(0, round((a - offset_x) * ZOOM)):round((b - offset_x) * ZOOM) + 1].any(axis=1))
+                stray |= len(height) > 0.2 * size * ZOOM and (y0 + height[-1] / ZOOM < standing - 0.5 * size or y0 + height[0] / ZOOM > standing + 0.08 * size)
+            result.append(Row(area.key, (words[0][0], words[-1][1], y0, y1), standing, words, figure, item, stray))
             result += floating
             floating = []
     return result
@@ -363,11 +425,11 @@ def free_segments(question, words_of=None):
         area = Area(document, number, rect, words_of and words_of(document, number))
         size = size or area.size() or text_size(area.words)
         top = min((w[1] for w in area.words), default=0)
-        name = next((w for w in sorted(area.words, key=lambda w: w[0]) if first and question.numbered and re.sub(r'\D', '', w[4]) in ('', question.number.strip('.')) and re.match(r'^(Q\.?)?\W*\d*[.)]?$', w[4]) and w[1] < top + 1.5 * size), None)
+        name = next((w for w in sorted(area.words, key=lambda w: w[0]) if first and question.numbered and re.sub(r'\D', '', w[4]) in ('', question.number.strip('.')) and re.match(r'^(Q\.?(No\.?)?)?\W*\d*[.)]?$', w[4]) and (w[1] < top + 1.5 * size or w[4].startswith('Q') and re.search(r'\d', w[4]) and w[0] < area.x0 + 0.2 * area.rect.width)), None)
         left = area.x0
         if name:
             # "Q. 12" can come as two words.
-            left = max(w[2] for w in area.words if w is name or abs((w[1] + w[3]) / 2 - (name[1] + name[3]) / 2) < 0.5 * size and w[0] < name[2] + 0.6 * size and re.match(r'^[Q\d.)]*$', w[4])) + 0.8
+            left = max(w[2] for w in area.words if w is name or abs((w[1] + w[3]) / 2 - (name[1] + name[3]) / 2) < 0.5 * size and w[0] < name[2] + 0.6 * size and re.match(r'^[QNo\d.)]*$', w[4])) + 0.8
         first = False
         for row in rows_of(area, area.rect.y0, area.rect.y1, left):
             rows.append(row)
@@ -537,7 +599,21 @@ HINDI = re.compile('[\u0900-\u097f]')
 CACHE = os.environ.get('COMPACT_CACHE')
 
 
-def clean_scan(document):
+def without_shadow(black):
+    """Clears the shadow of the book at the left side: in every row, what reaches from the border inwards up to a white gap."""
+    reach = black.shape[1] // 14
+    strip = black[:, :reach]
+    white = np.lib.stride_tricks.sliding_window_view(~strip, 7, axis=1).all(axis=2)
+    # The shadow may start a few dots inside the page.
+    touches = strip[:, :reach // 3].any(axis=1)
+    begins = np.where(strip.any(axis=1), strip.argmax(axis=1), 0)
+    for row in np.flatnonzero(touches):
+        gaps = np.flatnonzero(white[row, begins[row]:])
+        end = begins[row] + gaps[0] if len(gaps) else 0  # no gap: part of a drawing, leave it
+        black[row, :end] = False
+
+
+def clean_scan(document, darker=0.68):
     """A new document with every page straight, black on white. That also saves ink."""
     from extract_exam_questions import straight
     result = pymupdf.open()
@@ -545,7 +621,9 @@ def clean_scan(document):
         pixels = page.get_pixmap(dpi=300, colorspace=pymupdf.csGRAY)
         image = straight(Image.frombytes('L', (pixels.width, pixels.height), pixels.samples))
         paper = image.resize((image.width // 8, image.height // 8)).filter(ImageFilter.MaxFilter(7)).filter(ImageFilter.GaussianBlur(6)).resize(image.size)
-        black = np.asarray(image, np.int16) < 0.68 * np.asarray(paper, np.int16)
+        black = np.asarray(image, np.int16) < darker * np.asarray(paper, np.int16)
+        without_shadow(black)
+        without_shadow(black[:, ::-1])
         out = io.BytesIO()
         Image.fromarray(~black).save(out, 'PNG', optimize=True)
         result.new_page(width=page.rect.width, height=page.rect.height).insert_image(page.rect, stream=out.getvalue())
@@ -586,7 +664,7 @@ class Reader:
     """The words of a document, from its text or by reading the picture, and the boxes that hold Hindi."""
 
     def __init__(self, document, scanned, hindi):
-        self.document = document
+        self.document, self.scanned = document, scanned
         pages = range(len(document))
         if not scanned:
             self.words = [[w[:5] for w in page.get_text('words')] for page in document]
@@ -623,6 +701,17 @@ def text_rows(words, size=8):
     return [(min(w[1] for w in ws), max(w[3] for w in ws), ' '.join(w[4] for w in sorted(ws, key=lambda w: w[0])), sorted(ws, key=lambda w: w[0])) for _, ws in rows]
 
 
+def page_rules(page):
+    """Heights of the lines that run across the page, under the header and above the footer."""
+    pixels = page.get_pixmap(matrix=pymupdf.Matrix(ZOOM, ZOOM), colorspace=pymupdf.csGRAY)
+    ink = np.frombuffer(pixels.samples, np.uint8).reshape(pixels.height, pixels.stride)[:, :pixels.width] < DARK
+    # A rule in a scan is seldom quite level: look at four rows at a time.
+    thick = ink.copy()
+    for k in range(1, 5):
+        thick[k:] |= ink[:-k]
+    return [(a + b) / 2 / ZOOM for a, b in runs(thick.mean(axis=1) > 0.6, 4) if b - a < 6 * ZOOM]
+
+
 def margins(reader):
     """(top, bottom) of every page without the header and footer: the lines that most pages repeat at the same height."""
     pages = [text_rows(words) for words in reader.words]
@@ -631,7 +720,13 @@ def margins(reader):
     for number, rows in enumerate(pages):
         height = reader.document[number].rect.height
         top, bottom = 0, height
+        for y in page_rules(reader.document[number]):
+            top, bottom = (max(top, y + 1.5), bottom) if y < 0.13 * height else (top, min(bottom, y - 1.5)) if y > 0.86 * height else (top, bottom)
         for y0, y1, text, _ in rows:
+            if y1 < 0.12 * height and len(text) < 14 and re.search(r'EC\b|20\d\d', text):
+                top = max(top, y1 + 3)
+            if y0 > 0.85 * height and re.fullmatch(r'(EC\W*)?(EC)?\W*\d{1,2} ?/ ?\d{2}(\W*EC)?\W*', text.strip()):
+                bottom = min(bottom, y0 - 1)  # "EC 18/28"
             if 0.17 * height < y0 < 0.88 * height:
                 continue
             same = sum(any(abs(o[0] - y0) < 8 and (difflib.SequenceMatcher(None, plain(o[2]), plain(text)).ratio() > 0.6 or not plain(text) and not plain(o[2])) for o in other) for other in pages)
@@ -645,6 +740,56 @@ def margins(reader):
 
 
 HEADING = re.compile(r'END OF|carr(y|ies)|\bto\s+Q|Q\.? ?\d+\s*(–|-|to)\s*Q', re.I)
+
+
+SHARED = re.compile(r'(common|linked)\s+(data|answer|questions)|statement\s+for|carr(y|ies)\b.*\bmarks?|general aptitude.*questions', re.I)
+
+
+def items_of(reader, pages, last, label=r'Q\W{0,2}(\d{1,2})\W?', clip=None):
+    """Everything on some pages, in order: the questions 1 to last, and the texts that several questions share.
+    A question whose follower was not found holds that one too, and is therefore shown as it is.
+    Returns (items, numbers that were not found)."""
+    limits = margins(reader)
+    marks, found = [], {}
+    for page in pages:
+        for y0, y1, text, words in text_rows([w for w in reader.words[page] if w[1] >= limits[page][0] - 1 and w[3] <= limits[page][1] + 2]):
+            if SHARED.search(text):
+                marks.append((page, y0, None))
+                continue
+            if re.match(r'\W*END OF THE', text):
+                marks.append((page, y0, 0))
+                continue
+            for i, w in enumerate(words):
+                if w[0] > 0.2 * reader.document[page].rect.width:
+                    break
+                m = re.fullmatch(label, w[4]) or i + 1 < len(words) and re.fullmatch(label, f'{w[4]} {words[i + 1][4]}')
+                if m:
+                    marks.append((page, w[1], int(m[1])))
+                    break
+    # The longest chain of rising numbers; a misread number does not fit in.
+    numbers = [(i, m[2]) for i, m in enumerate(marks) if m[2] and m[2] <= last]
+    best = {}
+    for k, (i, n) in enumerate(numbers):
+        before = max((best[j] for j, _ in numbers[:k] if best[j][-1][1] < n and n - best[j][-1][1] < 6), key=len, default=[])
+        best[i] = before + [(i, n)]
+    chain = dict(max(best.values(), key=len)) if best else {}
+    marks = [(*m[:2], chain.get(i, m[2])) for i, m in enumerate(marks) if not m[2] or i in chain]
+    items = []
+    end = (pages[-1] + 1, 0, None)
+    cut = lambda page, y: quiet_row(reader.document, page, y)
+    for (page, y, number), following in zip(marks, [*marks[1:], end]):
+        areas = []
+        for p in range(page, min(following[0], pages[-1]) + 1):
+            top, bottom = limits[p]
+            start = cut(p, y) if p == page else top
+            stop = cut(p, following[1]) if p == following[0] else bottom
+            if stop - start > 4:
+                areas.append((reader.document, p, pymupdf.Rect(0, start, reader.document[p].rect.width, stop)))
+        follower = next((m[2] for m in marks[marks.index((page, y, number)) + 1:] if m[2]), last + 1)
+        if not areas or number == 0:
+            continue
+        items.append(Question(f'{number}.' if number else '', areas, uncut=number is None or follower != number + 1))
+    return items, sorted(set(range(1, last + 1)) - set(chain.values()))
 
 
 def quiet_row(document, number, y, x0=0, x1=1e9):
@@ -732,13 +877,13 @@ def stacked(blocks, x=0):
     return whole
 
 
-def set_question(question, words_of=None):
+def set_question(question, words_of=None, strict=False):
     """The blocks of a question from top to bottom, with short options side by side."""
     parts, size = (framed_segments if frame_of(*question.areas[0][:2]) else free_segments)(question, words_of)
     if words_of and any(words_of.other):
         other, words = (lambda area: words_of.other[area[1]]), (lambda area: words_of.words[area[1]])
         parts = [(letter, without_hindi(rows, other, words)) for letter, rows in parts]
-    torn = torn_lines(parts, size, words_of)
+    torn = torn_lines(parts, size, words_of, strict)
     scale = TEXT_SIZE / size
     right = max((r.box[1] for _, rows in parts for r in rows), default=0)
     stem = flow(parts[0][1], scale, WIDTH - INDENT, right) or [Block(TEXT_SIZE)]
@@ -772,16 +917,27 @@ def set_question(question, words_of=None):
     return blocks, torn
 
 
-def torn_lines(parts, size, words_of=None):
+def torn_lines(parts, size, words_of=None, strict=False):
     """Signs that a line was taken apart or two were taken for one: [(option or '', what)]. Then words can be in the wrong order."""
     result = []
     for letter, rows in parts:
         if letter and not rows:
             result.append((letter, 'empty'))
+        if strict and letter and len(rows) > 1 and not rows[0].figure and rows[0].box[1] - rows[0].box[0] < 2.5 * size:
+            result.append((letter, 'loose piece'))  # the upper limit of a sum
         for upper, lower in zip(rows, rows[1:]):
             if upper.area == lower.area and not (upper.figure or lower.figure or lower.floating or upper.floating) and lower.baseline - upper.baseline < 0.95 * size and lower.box[2] < upper.box[3] + 0.35 * size:
                 result.append((letter, 'close'))
+        left = min((row.box[0] for row in rows), default=0)
+        if strict and sum(not row.figure and any(b[0] - a[1] > 2 * size for a, b in zip(row.words, row.words[1:])) for row in rows) > 1:
+            result.append((letter, 'columns'))  # a list to match: its lines must not run into each other
         for row in rows:
+            if strict and not row.figure and row.box[3] - row.box[2] < 0.35 * size and len(row.words) > 1:
+                result.append((letter, 'bars alone'))  # bars over letters: they must not move
+            if strict and row.stray and not row.figure:
+                result.append((letter, 'stray word'))
+            if strict and not row.figure and row.box[1] - row.box[0] < 2.5 * size and row.box[0] - left > 1.2 * size:
+                result.append((letter, 'loose piece'))  # half of a fraction, a limit
             if not row.figure and row.box[3] - row.box[2] > 1.7 * size:
                 words = words_of(*row.area) if words_of else row.area[0][row.area[1]].get_text('words')
                 inside = [w for w in words if row.box[0] - 1 < w[0] < row.box[1] and row.box[2] - 2 < (w[1] + w[3]) / 2 < row.box[3] + 2 and WORD.search(w[4])]
@@ -802,6 +958,26 @@ def moved_words(question, blocks, words_of=None):
         after += [w[4] for row in text_rows(inside(pages[piece.area], piece.clip), 9) for w in row[3]]
     same = sum(m.size for m in difflib.SequenceMatcher(None, before, after, autojunk=False).get_matching_blocks())
     return max(len(before), len(after)) - same
+
+
+def cut_words(question, blocks, words_of=None):
+    """The words that the pieces show only in part, such as the label of an axis left of the option it belongs to."""
+    result = []
+    for key in question.areas:
+        words = words_of(*key[:2]) if words_of else key[0][key[1]].get_text('words')
+        clips = [p.clip for b in blocks for p in b.pieces if p.area[:2] == key[:2]]
+        for w in words:
+            box = pymupdf.Rect(w[:4])
+            if box.width < 1 or len(re.findall(r'[A-Za-z0-9]', w[4])) < 2 or OPTION.match(w[4]) or (box.tl + box.br) / 2 not in pymupdf.Rect(key[2]):
+                continue
+            middle = (box.y0 + box.y1) / 2
+            spans = sorted((max(c.x0, box.x0), min(c.x1, box.x1)) for c in clips if c.y0 <= middle <= c.y1 and c.x0 < box.x1 and c.x1 > box.x0)
+            shown, end = 0, box.x0
+            for a, b in spans:
+                shown, end = shown + max(0, b - max(a, end)), max(end, b)
+            if spans and shown < 0.75 * box.width:
+                result.append(w[4])
+    return result
 
 
 def lost_by_cleaning(original, cleaned, areas):
@@ -837,8 +1013,36 @@ def missing_ink(question, blocks, words_of=None):
     return lost / max(1, total)
 
 
-def write(path, title, subtitle, questions, words_of=None, answers=()):
+def as_it_is(question, words_of=None):
+    """The question without re-breaking its lines, only smaller and with less empty space. Nothing can get out of order."""
+    parts = [Area(*key, words_of and words_of(*key[:2])) for key in question.areas]
+    boxes = []
+    for area in parts:
+        size = area.size() or text_size(area.words) or 11
+        lines = runs(area.ink.any(axis=1), round(0.75 * size * ZOOM))
+        for a, b in lines:
+            columns = np.flatnonzero(area.ink[a:b].any(axis=0))
+            if len(columns) and not (b - a < 0.16 * size * ZOOM and len(columns) > 25 * size * ZOOM):
+                boxes.append((area, size, area.x0 + columns[0] / ZOOM, area.x0 + (columns[-1] + 1) / ZOOM, area.y0 + a / ZOOM, area.y0 + b / ZOOM))
+    if not boxes:
+        return []
+    lefts = {id(area): min(b[2] for b in boxes if b[0] is area) for area in parts if any(b[0] is area for b in boxes)}
+    widest = max(b[3] - lefts[id(b[0])] for b in boxes)
+    # Without its own number in the picture, the number is printed beside it.
+    x = 0 if question.numbered or not question.number else INDENT
+    scale = min(TEXT_SIZE / max(boxes[0][1], 10.5), (WIDTH - x) / (widest + 1))
+    blocks = []
+    for area, _, x0, x1, y0, y1 in boxes:
+        blocks.append(Block((y1 - y0) * scale + 3.2, [Piece(area.key, pymupdf.Rect(x0 - 0.5, y0 - 0.5, x1 + 0.5, y1 + 0.5), x + (x0 - lefts[id(area)] - 0.5) * scale, 1 - 0.5 * scale, scale)]))
+    if x:
+        blocks[0].labels.append((0, 0.72 * TEXT_SIZE + 1, question.number, True))
+    blocks[-1].height += 5
+    return blocks
+
+
+def write(path, title, subtitle, questions, words_of=None, answers=(), fall_back=False):
     """questions: Question objects, or strings for headings. answers: [(number, answer)], printed at the end.
+    fall_back: look twice, and show doubtful questions as they are.
     Returns the number of pages and the questions a person should look at: [(number, % of ink missing, torn lines)]."""
     output = pymupdf.open()
     state = {'page': None, 'column': COLUMNS, 'y': 0}
@@ -878,13 +1082,19 @@ def write(path, title, subtitle, questions, words_of=None, answers=()):
                 next_column()
             place(Block(15, labels=[(0, 9, q, True)]))
         else:
-            blocks, torn = set_question(q, words_of)
+            blocks, torn = (as_it_is(q, words_of), []) if q.uncut else set_question(q, words_of, fall_back)
+            if not blocks:
+                continue
             share = missing_ink(q, blocks, words_of)
             moved = moved_words(q, blocks, words_of)
-            if moved > 1:
+            if moved > (0 if fall_back else 1):
                 torn = [*torn, ('', f'{moved} words moved')]
+            if fall_back and not q.uncut and (cut := cut_words(q, blocks, words_of)):
+                torn = [*torn, ('', f'cut words {cut[:4]}')]
             if share > 0.03 or torn:
                 incomplete.append((q.number, round(100 * share), torn))
+                if fall_back:
+                    blocks = as_it_is(q, words_of)
             room = floor - state['y']
             # A question moves to the next column as a whole, unless that leaves much paper empty.
             if sum(b.height for b in blocks) > room and (room < 0.16 * PAGE.height or blocks[0].height > 0.7 * room):

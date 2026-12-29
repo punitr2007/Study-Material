@@ -65,5 +65,57 @@ class Hindi(unittest.TestCase):
         self.assertEqual([r.words for r in kept], [[(55, 120)], [(0, 40), (45, 90)]])
 
 
+class OlderPapers(unittest.TestCase):
+    """Papers before 2022: what cannot be set anew without a doubt is shown as it is."""
+
+    def paper(self, *lines):
+        document = pymupdf.open()
+        page = document.new_page()
+        for y, x, text in lines:
+            page.insert_text((x, y), text, fontsize=11)
+        return document, compact.Reader(document, scanned=False, hindi=False)
+
+    def test_a_number_that_was_not_found_stays_in_the_question_before(self):
+        document, reader = self.paper((170, 40, 'Q.1'), (170, 80, 'What is one?'), (230, 40, 'Q.2'), (230, 80, 'What is two?'),
+                                      (290, 40, 'O.3'), (290, 80, 'What is three?'), (350, 40, 'Q.4'), (350, 80, 'What is four?'))
+        items, lost = compact.items_of(reader, [0], 4)
+        self.assertEqual(lost, [3])
+        self.assertEqual([(q.number, q.uncut) for q in items], [('1.', False), ('2.', True), ('4.', False)])
+        inside = document[0].get_text(clip=items[1].areas[0][2])
+        self.assertIn('two', inside)
+        self.assertIn('three', inside)
+
+    def test_a_list_to_match_keeps_its_columns(self):
+        document, reader = self.paper((120, 40, 'Q.1'), (120, 80, 'Match the two lists.'), (140, 80, 'P: Newton'), (140, 300, 'K: Roots'), (160, 80, 'Q: Simpson'), (160, 300, 'L: Area'))
+        question = compact.Question('1.', [(document, 0, pymupdf.Rect(0, 100, 595, 170))])
+        self.assertNotIn(('', 'columns'), compact.set_question(question, reader)[1])
+        self.assertIn(('', 'columns'), compact.set_question(question, reader, strict=True)[1])
+
+    def test_a_label_cut_in_half_is_noticed(self):
+        document, _ = self.paper((120, 80, 'voltage across'))
+        x0, y0, x1, y1 = document[0].get_text('words')[0][:4]
+        question = compact.Question('1.', [(document, 0, pymupdf.Rect(0, 100, 595, 130))])
+        block = lambda left: compact.Block(10, [compact.Piece((document, 0), pymupdf.Rect(left, y0, 500, y1), 0, 0, 1)])
+        self.assertEqual(compact.cut_words(question, [block(x0)]), [])
+        self.assertEqual(compact.cut_words(question, [block((x0 + x1) / 2)]), ['voltage'])
+
+    def test_the_slanted_watermark_goes_and_the_words_stay(self):
+        path = make.gate.PAPERS / '2014/GATE_EC_2014_Question_Paper.pdf'
+        source = pymupdf.open()
+        source.insert_pdf(pymupdf.open(path), from_page=6, to_page=6)  # it lies on a coloured chart
+        words = compact.level_words(source[0])
+        self.assertIn('GA03', source[0].get_text())
+        compact.without_watermark(source, grey=True)
+        self.assertNotIn('GA03', source[0].get_text())
+        self.assertEqual(compact.level_words(source[0]), words)
+
+    def test_answers_of_the_official_keys(self):
+        answers = dict(make.older_answers(2018))
+        self.assertEqual(len(answers), 65)
+        self.assertRegex(answers['22'], r'^2(\.0)? to 2(\.0)?$')
+        self.assertEqual(len(make.older_answers(2015)), 195)
+        self.assertEqual(make.older_answers(2013), [])
+
+
 if __name__ == '__main__':
     unittest.main()
