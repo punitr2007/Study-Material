@@ -540,7 +540,7 @@ dialog.qz-sheet, dialog.menu-sheet { width: 100%; max-width: none; max-height: 8
   .subject-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
   .subject-tile { grid-template-columns: 1fr; padding: 14px; }
   .panel { padding: 16px; }
-  .row-actions { gap: 14px; }
+  .row-actions { flex-wrap: wrap; gap: 10px 14px; }
   .qz-wide { display: none; }
   .qz-narrow { display: inline; }
 

@@ -128,8 +128,8 @@ test('a long question still fits in its buttons and pages', async () => {
   assert.match((await tap(next))[0].body.text, /page 2 of/);
 });
 
-test('a GATE year sends the paper and its key', async () => {
-  assert.deepEqual((await type('/gate 2024')).map((c) => c.body.document.split('/').pop()), ['GATE_EC_2024_Question_Paper.pdf', 'GATE_EC_2024_Answer_Key.pdf']);
+test('a GATE year sends the paper, its key and the print version', async () => {
+  assert.deepEqual((await type('/gate 2024')).map((c) => c.body.document.split('/').pop()), ['GATE_EC_2024_Question_Paper.pdf', 'GATE_EC_2024_Answer_Key.pdf', 'GATE_EC_2024_Compact.pdf']);
   const [only, ...rest] = await type('gate paper 2015');
   assert.match(only.body.caption, /key inside the paper/);
   assert.equal(rest.length, 0);
@@ -202,7 +202,7 @@ test('GATE study guides and syllabus are found', async () => {
     assert.match(body.text, /GATE EC study plan/, text);
   }
   assert.equal((await type('/formulas'))[0].body.text.includes('GATE 2027 EC syllabus (official)'), true);
-  assert.deepEqual((await type('gate 2024')).map((c) => c.method).filter((m) => m === 'sendDocument').length, 2, 'papers still come by year');
+  assert.deepEqual((await type('gate 2024')).map((c) => c.method).filter((m) => m === 'sendDocument').length, 3, 'papers still come by year');
 });
 
 test('ISRO papers are found by post, branch, centre and year', async () => {

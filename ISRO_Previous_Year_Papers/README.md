@@ -4,6 +4,8 @@ Downloaded on 29 December 2026 from the websites of ISRO and its centres. The ye
 
 Exam pattern of Scientist/Engineer SC in 2026: 80 questions on the subject in 90 minutes (+1, minus 1/3 for a wrong answer), then up to 15 aptitude questions for 20 marks in 30 minutes without negative marks. Source: ICRB advertisement of 27 August 2026.
 
+Files that end with `_Compact.pdf` are print versions of the paper beside them: English only, two columns, answers at the end when ISRO published them. `make_compact_papers.py` makes them from the original pieces; nothing is retyped.
+
 | File | Answers | Source |
 |---|---|---|
 | Scientist_Engineer_SC/Computer_Science/ICRB_2023_SC_Computer_Science.pdf | None | [link](https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/August/COMPUTER_SCIENCE_2023_27082026.pdf) |

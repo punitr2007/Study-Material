@@ -77,7 +77,7 @@ export const GateEceView: React.FC<GateEceViewProps> = ({ start, onPreviewPdf })
       {tab === 'papers' && !paperYear && (
         <section className="panel">
           <h2>Official papers by year</h2>
-          <p className="panel-note">Question papers and answer keys as published by the IITs and IISc. Full paper opens every question with the official answers, General Aptitude included. Solve opens that year's questions with worked solutions, without General Aptitude.</p>
+          <p className="panel-note">Question papers and answer keys as published by the IITs and IISc. Print is the same paper in two columns on 6 or 7 pages. Full paper opens every question with the official answers, General Aptitude included. Solve opens that year's questions with worked solutions, without General Aptitude.</p>
           <ul className="rows">
             {GATE_PAPERS.map((p) => (
               <li key={p.year}>
@@ -93,6 +93,9 @@ export const GateEceView: React.FC<GateEceViewProps> = ({ start, onPreviewPdf })
                     <button type="button" className="btn-link" onClick={() => onPreviewPdf(p.keyUrl!, `GATE EC ${p.year}: answer key`)}>
                       Key<span className="qz-wide">&nbsp;PDF</span>
                     </button>
+                  )}
+                  {p.printUrl && (
+                    <button type="button" className="btn-link" aria-label={`Print version of ${p.year}`} onClick={() => onPreviewPdf(p.printUrl!, `GATE EC ${p.year}: print version`)}>Print</button>
                   )}
                   {p.solvable && (
                     <button type="button" className="btn-quiet" aria-label={`Full paper of ${p.year}, question by question`} onClick={() => { setPaperYear(p.year); window.scrollTo(0, 0); }}>Full paper</button>

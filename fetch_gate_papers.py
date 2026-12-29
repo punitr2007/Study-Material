@@ -143,10 +143,12 @@ def last_year():
     return int(re.search(r'const LAST = (\d+);', LIST.read_text())[1])
 
 
-def add_to_list(year, solvable):
+def add_to_list(year, solvable, printable):
     text = re.sub(r'const LAST = \d+;', f'const LAST = {max(year, last_year())};', LIST.read_text())
-    years = {int(y) for y in re.search(r'const SOLVABLE = \[(.*?)\];', text)[1].split(',')} | ({year} if solvable else set())
-    LIST.write_text(re.sub(r'const SOLVABLE = \[.*?\];', f"const SOLVABLE = [{', '.join(map(str, sorted(years)))}];", text))
+    for name, applies in (('SOLVABLE', solvable), ('PRINTABLE', printable)):
+        years = {int(y) for y in re.search(rf'const {name} = \[(.*?)\];', text)[1].split(',')} | ({year} if applies else set())
+        text = re.sub(rf'const {name} = \[.*?\];', f"const {name} = [{', '.join(map(str, sorted(years)))}];", text)
+    LIST.write_text(text)
 
 
 def file_of(year, kind):
@@ -160,6 +162,15 @@ def cut_questions(year):
     except AssertionError as problem:  # the layout changed: students still get the PDFs
         print(f'The paper could not be cut into questions: {problem}')
         return False
+
+
+def make_print_version(year):
+    """Two columns for printing. It is left out when a question would be damaged; the message then says which."""
+    import make_compact_papers
+    for job in make_compact_papers.papers():
+        if job[0] == file_of(year, 'paper'):
+            print(make_compact_papers.make(job))
+    return make_compact_papers.output_of(file_of(year, 'paper')).exists()
 
 
 def main():
@@ -178,7 +189,8 @@ def main():
         for kind in ('paper', 'key'):
             if not by_hand:
                 file_of(last + 1, kind).write_bytes(joined(found[kind]))
-        add_to_list(last + 1, cut_questions(last + 1))
+        solvable = cut_questions(last + 1)
+        add_to_list(last + 1, solvable, solvable and make_print_version(last + 1))
         print(f'GATE {last + 1} was added.')
         return
     print(f"GATE {last + 1}: {'the paper is there, the key is not' if found['paper'] else 'not published yet'}")
@@ -187,7 +199,8 @@ def main():
     keys = find(last)['key']
     if keys and words_of(joined(keys)) != words_of(file_of(last, 'key').read_bytes()):
         file_of(last, 'key').write_bytes(joined(keys))
-        cut_questions(last)
+        if cut_questions(last):
+            make_print_version(last)
         print(f'The answer key of GATE {last} has changed.')
 
 
