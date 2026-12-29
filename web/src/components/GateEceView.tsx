@@ -6,9 +6,10 @@ import { useJson } from '../hooks/useJson';
 import { useQuizSession } from '../hooks/useQuizSession';
 import { GatePrepare, HandbookRow, isGuide } from './GatePrepare';
 import { GateQuiz } from './GateQuiz';
+import { IsroPapers } from './IsroPapers';
 import { LoadState } from './LoadState';
 
-type GateTab = 'practice' | 'prepare' | 'papers' | 'booklets' | 'handbooks';
+type GateTab = 'practice' | 'prepare' | 'papers' | 'booklets' | 'handbooks' | 'isro';
 
 const TABS: { id: GateTab; label: string }[] = [
   { id: 'practice', label: 'Practice' },
@@ -16,6 +17,7 @@ const TABS: { id: GateTab; label: string }[] = [
   { id: 'papers', label: 'Year papers' },
   { id: 'booklets', label: 'Topic booklets' },
   { id: 'handbooks', label: 'Formula sheets' },
+  { id: 'isro', label: 'ISRO papers' },
 ];
 
 interface GateEceViewProps {
@@ -122,6 +124,8 @@ export const GateEceView: React.FC<GateEceViewProps> = ({ start, onPreviewPdf })
             </ul>
           </section>
         ))}
+
+      {tab === 'isro' && <IsroPapers onOpen={onPreviewPdf} />}
 
       {tab === 'handbooks' && (
         <section className="panel">

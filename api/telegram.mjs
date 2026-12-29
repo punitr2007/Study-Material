@@ -1,6 +1,7 @@
 import { createHash, timingSafeEqual } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { GATE_PAPERS } from '../web/src/lib/gatePapers.mjs';
+import { ISRO_PAPERS } from '../web/src/lib/isroPapers.mjs';
 
 // Telegram bot that finds the site's study material and sends the files.
 // Needs TELEGRAM_BOT_TOKEN. After setting or changing it, redeploy and open /api/telegram once: that points
@@ -29,6 +30,7 @@ const COMMANDS = [
   ['gate', 'GATE EC paper and official key, e.g. /gate 2024'],
   ['topics', 'GATE questions by topic, with solutions'],
   ['formulas', 'GATE study guides and formula sheets'],
+  ['isro', 'ISRO papers, e.g. /isro electronics 2025'],
   ['help', 'How to use this bot'],
 ];
 
@@ -54,6 +56,7 @@ const PAPERS = ['mid', 'end', 'summer'];
 /** Words that choose a kind of file instead of being searched for. The commands above use the same words. */
 const KIND_WORDS = {
   gate: /\bgate\b/g,
+  isro: /\bisro\b/g,
   mid: /\bmid ?(sem(ester)?|term)?s?\b/g,
   end: /\bend ?(sem(ester)?|term)s?\b/g,
   summer: /\bsummer\b/g,
@@ -112,9 +115,10 @@ async function loadLibrary() {
     };
   });
 
-  const gateFile = (title, from, url, year = '') => ({
-    key: keyOf(url), title, from, group: 'gate', year, type: url.split('.').pop().toUpperCase(), size: 0, url, download: url, filename: url.split('/').pop(),
+  const examFile = (group) => (title, from, url, year = '') => ({
+    key: keyOf(url), title, from, group, year, type: url.split('.').pop().toUpperCase(), size: 0, url, download: url, filename: url.split('/').pop(),
   });
+  const gateFile = examFile('gate');
   const papers = GATE_PAPERS.map((p) => ({
     year: p.year,
     files: [
@@ -129,10 +133,15 @@ async function loadLibrary() {
   })));
   const formulas = gate.handbooks.map((h) => gateFile(h.title, 'GATE guides and formula sheets', `${CDN}/web/public${h.url}`));
 
-  const files = [...subjects.flatMap((s) => s.files.map((f) => ({ ...f, subjectWords: s.words }))), ...[...papers, ...topics].flatMap((x) => x.files), ...formulas]
-    .map((f) => ({ subjectWords: [], ...f, words: words(`${f.title} ${f.filename} ${f.year} ${f.group === 'gate' ? f.from : ''}`) }));
+  const isro = ISRO_PAPERS.map((g) => g.papers.flatMap((p) => [
+    { ...examFile('isro')(`${p.title}, ${g.branch}`, `${g.title}. ${p.answers}.`, p.paperUrl, String(p.year)), aliases: g.aliases },
+    ...(p.keyUrl ? [{ ...examFile('isro')(`${p.title}, ${g.branch}: answer key`, g.title, p.keyUrl, String(p.year)), aliases: g.aliases }] : []),
+  ]));
+
+  const files = [...subjects.flatMap((s) => s.files.map((f) => ({ ...f, subjectWords: s.words }))), ...[...papers, ...topics].flatMap((x) => x.files), ...formulas, ...isro.flat()]
+    .map((f) => ({ subjectWords: [], ...f, words: words(`${f.title} ${f.filename} ${f.year} ${f.group === 'gate' || f.group === 'isro' ? f.from : ''} ${f.aliases ?? ''}`) }));
   return {
-    subjects, topics, formulas, files,
+    subjects, topics, formulas, isro, files,
     gateSubjects: gate.subjects,
     /** What a button sends, by the data it carries. */
     deliveries: new Map([
@@ -197,6 +206,7 @@ const VIEWS = {
         [button('GATE papers by year', 'y')],
         [button('GATE questions by topic', 't')],
         [button('GATE guides and formula sheets', 'f')],
+        [button('ISRO papers', 'i')],
         programme ? [button('Curriculum and rules', `u:${programme.key}`)] : [],
         [button('Open the website', SITE)],
       ]
@@ -251,6 +261,12 @@ const VIEWS = {
 
   f: (lib, page) => fileList('<b>GATE guides and formula sheets</b>', lib.formulas, page, (n) => `f:${n}`),
 
+  i(lib, group, page) {
+    if (!group) return view('<b>ISRO papers</b>\nPublished by ISRO and its centres. Choose a post.', [...rows(ISRO_PAPERS.map((g, n) => button(g.title, `i:${n}:0`))), [MENU]]);
+    const files = lib.isro[group];
+    return files ? fileList(`<b>ISRO, ${ISRO_PAPERS[group].title}</b>`, files, page, (n) => `i:${group}:${n}`, [button('All posts', 'i')]) : null;
+  },
+
   q(lib, page, text) {
     const query = parse(text ?? '');
     const { found, exact } = search(lib, query);
@@ -275,6 +291,7 @@ function parse(text) {
   // Summer papers are mid-sem or end-sem papers too, so there these words only narrow the search.
   const summer = kinds.includes('summer') ? kinds.filter((kind) => kind === 'mid' || kind === 'end') : [];
   if (kinds.includes('gate')) kinds = ['gate'];
+  else if (kinds.includes('isro')) kinds = ['isro'];
   else if (kinds.includes('summer')) kinds = ['summer'];
   else if (kinds.includes('papers')) kinds = kinds.flatMap((k) => (k !== 'papers' ? [k] : kinds.some((other) => PAPERS.includes(other)) ? [] : PAPERS));
   // "signals" should also find "signal"
@@ -311,6 +328,8 @@ function answer(lib, text) {
     const files = lib.deliveries.get(`y:${year}`);
     if (year) return files ? { files } : { next: VIEWS.y() };
     if (tokens.length === 0) return { next: query.includes('topic') ? VIEWS.t(lib) : VIEWS.y() };
+  } else if (kinds[0] === 'isro' && tokens.length === 0) {
+    return { next: VIEWS.i(lib) };
   } else if (tokens.length === 0) {
     if (kinds.length === 0) return { next: semester ? VIEWS.s(lib, semester) : VIEWS.m(lib) };
     if (!semester) return { next: view(`Which subject? Add its name or code, for example:\n<code>${query} control systems</code>\n\nOr choose a semester.`, [...semesterButtons(lib, (n) => `q:0:${query} sem ${n}`), [MENU]]) };

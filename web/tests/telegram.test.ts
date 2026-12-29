@@ -204,3 +204,20 @@ test('GATE study guides and syllabus are found', async () => {
   assert.equal((await type('/formulas'))[0].body.text.includes('GATE 2027 EC syllabus (official)'), true);
   assert.deepEqual((await type('gate 2024')).map((c) => c.method).filter((m) => m === 'sendDocument').length, 2, 'papers still come by year');
 });
+
+test('ISRO papers are found by post, branch, centre and year', async () => {
+  const [{ body }] = await type('/isro');
+  assert.match(body.text, /^<b>ISRO papers/);
+  assert.deepEqual(buttonsOf(body).slice(0, 4).map((b: any) => b.callback_data), ['i:0:0', 'i:1:0', 'i:2:0', 'i:3:0']);
+  const first = async (query: string) => (await type(query))[0].body.text as string;
+  assert.match(await first('isro electronics 2025'), /ISRO central 2025: Scientist\/Engineer SC, Electronics\n[\s\S]*Electronics: answer key/);
+  assert.doesNotMatch(await first('isro ece 2025'), /VSSC|2024|No exact match/);
+  assert.match(await first('isro cse technical assistant'), /PRL 2025: Technical Assistant/);
+  assert.match(await first('isro lpsc'), /LPSC 2026[\s\S]*LPSC 2016/);
+  assert.doesNotMatch(await first('digital communication end sem'), /ISRO/);
+  assert.equal((await tap('i:9:0'))[0]?.method === 'editMessageText' && /ISRO, /.test((await tap('i:9:0'))[0].body.text), false);
+  const paper = buttonsOf((await tap('i:0:0'))[0].body)[0].callback_data;
+  const [sent] = await tap(paper);
+  assert.equal(sent.method, 'sendDocument');
+  assert.match(sent.body.document, /ISRO_Previous_Year_Papers\/Scientist_Engineer_SC\/Electronics\/ICRB_2025_SC_Electronics\.pdf$/);
+});
