@@ -29,6 +29,7 @@ export const IsroPapers: React.FC<{ onOpen: (url: string, title: string) => void
                 <span>{p.answers}</span>
               </div>
               <div className="row-actions">
+                {p.printUrl && <button type="button" className="btn-link" aria-label={`Print version of ${p.title}`} onClick={() => onOpen(p.printUrl!, `${p.title}, print version`)}>Print</button>}
                 {p.keyUrl && <button type="button" className="btn-link" aria-label={`Key for ${p.title}`} onClick={() => onOpen(p.keyUrl!, `${p.title}, final answer key`)}>Key</button>}
                 <button type="button" className="btn-quiet" aria-label={`Open ${p.title}`} onClick={() => onOpen(p.paperUrl, p.title)}>Open</button>
                 {p.quizId && <button type="button" className="btn-quiet" aria-label={`Solve ${p.title}`} onClick={() => { setSolving(p.quizId!); window.scrollTo(0, 0); }}>Solve</button>}

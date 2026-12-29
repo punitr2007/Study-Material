@@ -6,6 +6,13 @@ const SC = 'Scientist/Engineer SC';
 const TA = 'Technical Assistant';
 const SA = 'Scientific Assistant';
 
+// Papers with a print version (two columns, English only), made by make_compact_papers.py.
+const PRINTABLE = [
+  'ICRB_2023_SC_Electronics', 'ICRB_2025_SC_Electronics', 'ICRB_2023_SC_Computer_Science', 'ICRB_2025_SC_Computer_Science',
+  'SHAR_2022_TA_ECE', 'SHAR_2022_TA_Electronics_Instrumentation', 'SHAR_2024_TA_ECE',
+  'SHAR_2022_TA_CSE', 'SHAR_2022_Scientific_Assistant_Computer_Science', 'SHAR_2024_Scientific_Assistant_Computer_Science',
+];
+
 /**
  * @param {string} folder
  * @param {[year: number, centre: string, post: string, file: string, more?: { detail?: string, key?: string, marked?: boolean, quiz?: string }][]} papers
@@ -15,6 +22,7 @@ const list = (folder, papers) => papers.map(([year, centre, post, file, { detail
   title: `${centre} ${year}: ${post}${detail ? ` (${detail})` : ''}`,
   paperUrl: `${BASE}/${folder}/${file}.pdf`,
   keyUrl: key && `${BASE}/${folder}/${key}.pdf`,
+  printUrl: PRINTABLE.includes(file) ? `${BASE}/${folder}/${file}_Compact.pdf` : undefined,
   /** Paper in isro_questions.json, when its questions can be solved one by one. */
   quizId: quiz,
   answers: key ? 'Final answer key' : marked ? 'Correct answers are marked in the paper' : 'Questions only',

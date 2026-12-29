@@ -8,3 +8,5 @@ beautifulsoup4>=4.12.0
 # Reading and cutting papers
 Pillow>=9.1.0
 pymupdf>=1.24.0
+numpy>=1.26
+fonttools>=4.40

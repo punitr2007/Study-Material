@@ -124,6 +124,7 @@ async function loadLibrary() {
     files: [
       gateFile(`GATE EC ${p.year} question paper`, p.keyUrl ? 'Official paper' : `Official paper. ${p.keyNote}.`, p.paperUrl, String(p.year)),
       ...(p.keyUrl ? [gateFile(`GATE EC ${p.year} answer key`, 'Official key', p.keyUrl, String(p.year))] : []),
+      ...(p.printUrl ? [gateFile(`GATE EC ${p.year} print version`, 'Same questions, few pages', p.printUrl, String(p.year))] : []),
     ],
   }));
   const topics = gate.subjects.flatMap((s) => s.topics.map((t) => ({
@@ -136,6 +137,7 @@ async function loadLibrary() {
   const isro = ISRO_PAPERS.map((g) => g.papers.flatMap((p) => [
     { ...examFile('isro')(`${p.title}, ${g.branch}`, `${g.title}. ${p.answers}.`, p.paperUrl, String(p.year)), aliases: g.aliases },
     ...(p.keyUrl ? [{ ...examFile('isro')(`${p.title}, ${g.branch}: answer key`, g.title, p.keyUrl, String(p.year)), aliases: g.aliases }] : []),
+    ...(p.printUrl ? [{ ...examFile('isro')(`${p.title}, ${g.branch}: print version`, `${g.title}. English only.`, p.printUrl, String(p.year)), aliases: g.aliases }] : []),
   ]));
 
   const files = [...subjects.flatMap((s) => s.files.map((f) => ({ ...f, subjectWords: s.words }))), ...[...papers, ...topics].flatMap((x) => x.files), ...formulas, ...isro.flat()]

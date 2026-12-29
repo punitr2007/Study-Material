@@ -10,6 +10,8 @@ on:
     paths:
       - fetch_gate_papers.py
       - web/scripts/extract_gate_questions.py
+      - compact_papers.py
+      - make_compact_papers.py
       - .github/workflows/gate_papers.yml
 
 concurrency:
@@ -51,7 +53,7 @@ jobs:
 
       - name: Test
         run: |
-          python -m unittest test_fetch_gate_papers
+          python -m unittest test_fetch_gate_papers test_compact_papers
           if [ "$GITHUB_EVENT_NAME" = pull_request ]; then python fetch_gate_papers.py --find 2026; fi
 
       - name: Look for a new paper or key

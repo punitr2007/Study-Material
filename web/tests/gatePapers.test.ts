@@ -13,8 +13,8 @@ test('every listed GATE paper and key is in the repository and can be solved', (
   const bank = read('gate_ece_bank.json').questions;
   assert.deepEqual(GATE_PAPERS.map((p) => p.year), Array.from({ length: GATE_PAPERS.length }, (_, i) => GATE_PAPERS[0].year - i));
   assert.equal(GATE_PAPERS.at(-1)!.year, 2007);
-  for (const { year, paperUrl, keyUrl } of GATE_PAPERS) {
-    for (const url of [paperUrl, keyUrl]) if (url) assert.ok(existsSync(inRepo(url)), url);
+  for (const { year, paperUrl, keyUrl, printUrl } of GATE_PAPERS) {
+    for (const url of [paperUrl, keyUrl, printUrl]) if (url) assert.ok(existsSync(inRepo(url)), url);
     // The bank with worked solutions ends with 2026; later years come from the nightly watcher.
     if (year <= 2026) assert.ok(bank.some((q: any) => q.tagYear.startsWith(`GATE EC ${year}`)), `${year}`);
   }
