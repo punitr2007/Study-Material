@@ -8,7 +8,7 @@ const SEPARATE_KEY_FROM = 2021;
 // Years in gate_official_questions.json. fetch_gate_papers.py adds new years here and to LAST.
 const SOLVABLE = [2022, 2023, 2024, 2025, 2026];
 // Years with a print version, made by make_compact_papers.py.
-const PRINTABLE = [2022, 2023, 2024, 2025, 2026];
+const PRINTABLE = [2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026];
 const NO_KEY = [2007, 2008, 2009, 2010, 2011, 2013];
 
 /**
@@ -28,5 +28,5 @@ export const GATE_PAPERS = Array.from({ length: LAST - FIRST + 1 }, (_, i) => {
   const solvable = SOLVABLE.includes(year);
   const printUrl = PRINTABLE.includes(year) ? file('Compact') : undefined;
   if (year >= SEPARATE_KEY_FROM) return { year, solvable, printUrl, paperUrl: file('Question_Paper'), keyUrl: file('Answer_Key'), keyNote: 'Official key' };
-  return { year, solvable, paperUrl: file('Question_Paper'), keyNote: NO_KEY.includes(year) ? 'No official key published' : 'Official key inside the paper' };
+  return { year, solvable, printUrl, paperUrl: file('Question_Paper'), keyNote: NO_KEY.includes(year) ? 'No official key published' : 'Official key inside the paper' };
 });

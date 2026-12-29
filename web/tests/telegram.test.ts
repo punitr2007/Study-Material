@@ -130,8 +130,9 @@ test('a long question still fits in its buttons and pages', async () => {
 
 test('a GATE year sends the paper, its key and the print version', async () => {
   assert.deepEqual((await type('/gate 2024')).map((c) => c.body.document.split('/').pop()), ['GATE_EC_2024_Question_Paper.pdf', 'GATE_EC_2024_Answer_Key.pdf', 'GATE_EC_2024_Compact.pdf']);
-  const [only, ...rest] = await type('gate paper 2015');
-  assert.match(only.body.caption, /key inside the paper/);
+  const [paper, print, ...rest] = await type('gate paper 2015');
+  assert.match(paper.body.caption, /key inside the paper/);
+  assert.match(print.body.document, /GATE_EC_2015_Compact\.pdf$/);
   assert.equal(rest.length, 0);
 });
 
