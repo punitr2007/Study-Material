@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import type { CatalogData, CatalogDocument } from '../types/catalog';
 import type { AnalyticsData, Exam } from '../types/analytics';
-import { ENOUGH_PAPERS, EXAMS, countTopics, countUnits, groupByShare, type TopicCount } from '../lib/analytics';
+import { ENOUGH_PAPERS, EXAMS, countTopics, countUnits, groupByShare, paperLabel, type TopicCount } from '../lib/analytics';
 import { hueStyle, subjectHue } from '../lib/hues';
 import { GateAnalysis } from './GateAnalysis';
 import { SemesterPicker } from './SemesterPicker';
@@ -14,6 +14,9 @@ interface AnalyticsViewProps {
   onSelectSubject: (id: string) => void;
   onPreview: (doc: CatalogDocument) => void;
   onSolveGate: (subject: string, topic: string) => void;
+  /** Course codes whose papers can be read question by question. */
+  questionCodes: string[];
+  onShowQuestions: (subjectId: string, topic: string) => void;
 }
 
 export const AnalyticsView: React.FC<AnalyticsViewProps> = ({ onSolveGate, ...semester }) => {
@@ -35,7 +38,7 @@ export const AnalyticsView: React.FC<AnalyticsViewProps> = ({ onSolveGate, ...se
   );
 };
 
-const SemesterAnalysis: React.FC<Omit<AnalyticsViewProps, 'onSolveGate'>> = ({ data, catalog, subjectId, onSelectSubject, onPreview }) => {
+const SemesterAnalysis: React.FC<Omit<AnalyticsViewProps, 'onSolveGate'>> = ({ data, catalog, subjectId, onSelectSubject, onPreview, questionCodes, onShowQuestions }) => {
   const [exam, setExam] = useState<Exam | 'all'>('all');
   const analysed = catalog.subjects.filter((s) => data.subjects[s.id]);
   const chosen = analysed.find((s) => s.id === subjectId) ?? analysed[0];
@@ -48,11 +51,7 @@ const SemesterAnalysis: React.FC<Omit<AnalyticsViewProps, 'onSolveGate'>> = ({ d
     const doc = catalog.documents.find((d) => d.relative_path === subject.papers[index].path);
     if (doc) onPreview(doc);
   };
-  const paperName = (index: number) => {
-    const { path, exam: kind, year } = subject.papers[index];
-    // The same exam exists for several branches, told apart by the course code in the file name.
-    return [EXAMS[kind], year, path.split('/').pop()!.match(/[A-Z]{5}\d{2,3}/)?.[0]].filter(Boolean).join(' ');
-  };
+  const paperName = (index: number) => paperLabel(subject.papers[index]);
   const groups = total >= ENOUGH_PAPERS ? groupByShare(topics) : [{ title: 'Topics asked', note: 'Too few papers to say which topics are core. Read this as a list of examples.', topics }];
 
   return (
@@ -82,7 +81,7 @@ const SemesterAnalysis: React.FC<Omit<AnalyticsViewProps, 'onSolveGate'>> = ({ d
           <h2>{g.title}</h2>
           <p className="panel-note">{g.note}</p>
           <ul className="an-topics">
-            {g.topics.map((t) => <SemesterTopic key={t.topic} topic={t} total={total} paperName={paperName} onOpen={openPaper} />)}
+            {g.topics.map((t) => <SemesterTopic key={t.topic} topic={t} total={total} paperName={paperName} onOpen={openPaper} onShowQuestions={questionCodes.includes(chosen.code) ? () => onShowQuestions(chosen.id, t.topic) : undefined} />)}
           </ul>
         </section>
       ))}
@@ -115,11 +114,12 @@ const SemesterAnalysis: React.FC<Omit<AnalyticsViewProps, 'onSolveGate'>> = ({ d
   );
 };
 
-const SemesterTopic: React.FC<{ topic: TopicCount; total: number; paperName: (i: number) => string; onOpen: (i: number) => void }> = ({ topic: t, total, paperName, onOpen }) => (
+const SemesterTopic: React.FC<{ topic: TopicCount; total: number; paperName: (i: number) => string; onOpen: (i: number) => void; onShowQuestions?: () => void }> = ({ topic: t, total, paperName, onOpen, onShowQuestions }) => (
   <TopicDetails title={t.topic} note={`Unit ${t.unit}${Object.keys(t.kinds).length > 0 ? `. ${Object.keys(t.kinds).slice(0, 2).join(', ')}` : ''}`} count={t.asked.length} total={total}>
     {Object.keys(t.kinds).length > 0 && (
       <p>How it is asked: {Object.entries(t.kinds).map(([kind, n]) => `${kind.toLowerCase()} (${n} ${n === 1 ? 'paper' : 'papers'})`).join(', ')}.</p>
     )}
+    {onShowQuestions && <button type="button" className="btn-quiet" onClick={onShowQuestions}>See the questions one by one</button>}
     <div className="an-papers">
       {t.asked.map((i) => <button key={i} type="button" className="btn-link" onClick={() => onOpen(i)}>{paperName(i)}</button>)}
     </div>

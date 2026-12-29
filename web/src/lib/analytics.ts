@@ -2,6 +2,10 @@ import type { AnalysedTopic, Exam, SubjectAnalytics } from '../types/analytics';
 
 export const EXAMS: Record<Exam, string> = { mid: 'Mid-sem', end: 'End-sem' };
 
+/** The same exam exists for several branches, told apart by the course code in the file name. */
+export const paperLabel = ({ path, exam, year }: { path: string; exam: Exam; year: string }) =>
+  [EXAMS[exam], year, path.split('/').pop()!.match(/[A-Z]{5}\d{2,3}/)?.[0]].filter(Boolean).join(' ');
+
 /** With fewer papers, how often a topic returns says nothing yet. */
 export const ENOUGH_PAPERS = 5;
 

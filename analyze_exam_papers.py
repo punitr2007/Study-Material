@@ -135,6 +135,12 @@ def kinds_around(text, match):
     return min(following)[1] if following else None
 
 
+def damaged(relative_path):
+    """A PDF that was once saved as text has these marks all over: its pages stay blank."""
+    source = BASE / relative_path
+    return source.exists() and source.read_bytes().count('\ufffd'.encode()) > 200
+
+
 def belongs(doc, text, only):
     head = ' '.join(text.split())[:600].lower()
     return only is None or bool(only.search(doc['filename'].lower()) or only.search(head))
@@ -155,7 +161,7 @@ def analyse(subject, docs, texts, topics, only):
     readable = []
     for doc in docs:
         text = texts[doc['relative_path']]
-        if len(words(text)) >= MIN_WORDS and quality(text) >= MIN_WORDS + 30 and belongs(doc, text, only):
+        if len(words(text)) >= MIN_WORDS and quality(text) >= MIN_WORDS + 30 and belongs(doc, text, only) and not damaged(doc['relative_path']):
             readable.append({'doc': doc, 'text': text})
     papers = one_copy_each(readable)
     for p in papers:

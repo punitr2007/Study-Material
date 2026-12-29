@@ -699,3 +699,13 @@ dialog.qz-sheet, dialog.menu-sheet { width: 100%; max-width: none; max-height: 8
   .an-topics summary { grid-template-columns: minmax(0, 1fr) 64px; gap: 6px 12px; }
   .an-topics .an-bar { grid-column: 1 / -1; grid-row: 2; }
 }
+
+/* ---------- Questions cut from papers ---------- */
+.question-image { width: fit-content; max-width: 100%; padding: 12px; border-radius: var(--radius-md); background: #ffffff; }
+.question-image img { display: block; max-width: 100%; height: auto; }
+@media (max-width: 767px) {
+  /* A scan of a full page width would be unreadably small: let it scroll sideways instead. */
+  .question-image { overflow-x: auto; }
+  .question-image img.is-wide { width: 640px; max-width: none; }
+}
+.question-topics { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-bottom: 16px; color: var(--text-secondary); font-size: 0.875rem; }

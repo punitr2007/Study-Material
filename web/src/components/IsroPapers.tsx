@@ -1,9 +1,13 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { ISRO_PAPERS } from '../lib/isroPapers.mjs';
+import { IsroQuiz } from './IsroQuiz';
 
 const FAQ = 'https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/ISRO_Previous_Year_Papers/ICRB_2026_FAQ_Eligibility.pdf';
 
-export const IsroPapers: React.FC<{ onOpen: (url: string, title: string) => void }> = ({ onOpen }) => (
+export const IsroPapers: React.FC<{ onOpen: (url: string, title: string) => void }> = ({ onOpen }) => {
+  const [solving, setSolving] = useState<string | null>(null);
+  if (solving) return <IsroQuiz paperId={solving} onBack={() => setSolving(null)} />;
+  return (
   <>
     <section className="panel">
       <h2>ISRO exams after ECAM</h2>
@@ -27,6 +31,7 @@ export const IsroPapers: React.FC<{ onOpen: (url: string, title: string) => void
               <div className="row-actions">
                 {p.keyUrl && <button type="button" className="btn-link" aria-label={`Key for ${p.title}`} onClick={() => onOpen(p.keyUrl!, `${p.title}, final answer key`)}>Key</button>}
                 <button type="button" className="btn-quiet" aria-label={`Open ${p.title}`} onClick={() => onOpen(p.paperUrl, p.title)}>Open</button>
+                {p.quizId && <button type="button" className="btn-quiet" aria-label={`Solve ${p.title}`} onClick={() => { setSolving(p.quizId!); window.scrollTo(0, 0); }}>Solve</button>}
               </div>
             </li>
           ))}
@@ -34,4 +39,5 @@ export const IsroPapers: React.FC<{ onOpen: (url: string, title: string) => void
       </section>
     ))}
   </>
-);
+  );
+};
