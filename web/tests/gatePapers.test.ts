@@ -32,9 +32,16 @@ test('official papers: 65 questions and 100 marks per session, a picture for eac
   for (const q of official) {
     assert.ok(statSync(inRepo(gateImage(q.year, q.name))).size > 500, q.id);
     assert.ok(!/Key\/Range/.test(q.text), `${q.id} shows the answer key`);
+    assert.match(q.text, /^(Q\.\d|.{0,120}Q\.\d)/s, `${q.id} does not start with its number`);
+    assert.ok(!/Graduate Aptitude Test/.test(q.text), `${q.id} shows the banner`);
     if (q.type === 'NAT') assert.ok(q.marksToAll || q.ansMin <= q.ansMax, q.id);
     else assert.ok(q.correctAnswers.length > 0, q.id);
   }
+});
+
+test('the text of question 8 of 2022 starts above its number and is still whole', () => {
+  assert.match(official.find((q: any) => q.id === 'gate-2022-8').text, /Four points P/);
+  assert.doesNotMatch(official.find((q: any) => q.id === 'gate-2022-7').text, /Four points/);
 });
 
 test('official answers are graded as the key says', () => {

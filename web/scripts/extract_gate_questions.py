@@ -76,7 +76,8 @@ def page_marks(page):
         lines.setdefault(round(y0 / 4), []).append((x0, y0, y1, word))
     marks, bottom = [], page.rect.height
     # The logo of the institute.
-    top = max((i['bbox'][3] for i in page.get_image_info() if i['bbox'][1] < 45 and i['bbox'][3] < 120), default=0)
+    top = max((i['bbox'][3] for i in page.get_image_info() if i['bbox'][1] < 60 and i['bbox'][3] < 120), default=0)
+    borders = [(d['rect'].y0 + d['rect'].y1) / 2 for d in page.get_drawings() if d['rect'].height < 2 and d['rect'].width > 150]
     for line in lines.values():
         line.sort()
         text, y0, y1 = ' '.join(w[3] for w in line), min(w[1] for w in line), max(w[2] for w in line)
@@ -91,44 +92,53 @@ def page_marks(page):
         if found and line[0][0] < 115:
             # Tall letters and formulas beside the number reach above it.
             y0 = min(w[1] for w in page.get_text('words') if w[1] < y1 and w[3] > y0 + 2 and w[1] > y0 - 12)
+            # The number can stand in the middle of its table row. The row starts at the line above it.
+            y0 = max([b + 5 for b in borders if y0 - 60 < b < y0 + 4], default=y0)
             marks.append((y0, None if re.search(r'Carry|Q\. ?\d+.{1,9}Q\. ?\d+', text) else int(found[1])))
         elif re.match(r'(General Aptitude|Electronics .{1,30}Engineering|Part|Section)\b', text) and y0 > 75 and len(line) < 9:
             marks.append((y0, None))
     return sorted(marks, key=lambda m: m[0]), top, bottom
 
 
+def areas(pdf):
+    """[(number, [(page, rectangle)])] in the order of the paper."""
+    questions = []
+    for page in pdf:
+        marks, top, bottom = page_marks(page)
+        new_session = next((number for _, number in marks if number), None) == 1
+        pieces = [(top, 'continued'), *((y - 4, number) for y, number in marks), (bottom, None)]
+        for (start, number), (end, _) in zip(pieces, pieces[1:]):
+            through = [w[4] for w in page.get_text('words') if w[1] + 0.3 * (w[3] - w[1]) < start < w[3] - 0.3 * (w[3] - w[1])]
+            assert number is None or number == 'continued' or not through, f'page {page.number + 1}: the cut above question {number} runs through "{" ".join(through)}"'
+            if number is None:
+                questions.append(None)  # after a heading nothing belongs to the question before
+            elif number != 'continued':
+                questions.append((number, []))
+            elif new_session or not questions or not questions[-1] or end - start < 12:
+                continue
+            if number is not None:
+                questions[-1][1].append((page.number, pymupdf.Rect(0, start, page.rect.width, end)))
+    return [q for q in questions if q]
+
+
 def cut(path):
     """[(number, picture, text)] in the order of the paper."""
-    questions = []
-    with pymupdf.open(path) as pdf:
-        for page in pdf:
-            marks, top, bottom = page_marks(page)
-            new_session = next((number for _, number in marks if number), None) == 1
-            pieces = [(top, 'continued'), *((y - 4, number) for y, number in marks), (bottom, None)]
-            for (start, number), (end, _) in zip(pieces, pieces[1:]):
-                area = pymupdf.Rect(0, start, page.rect.width, end)
-                text = ' '.join(page.get_text(clip=area).split())
-                if number is None:
-                    questions.append(None)  # after a heading nothing belongs to the question before
-                    continue
-                if number == 'continued':
-                    if new_session or not questions or not questions[-1] or end - start < 12:
-                        continue
-                else:
-                    questions.append((number, [], []))
-                pixels = page.get_pixmap(dpi=DPI, clip=area)
-                questions[-1][1].append(Image.frombytes('RGB', (pixels.width, pixels.height), pixels.samples))
-                questions[-1][2].append(text)
     result = []
-    for number, parts, texts in filter(None, questions):
-        parts = [trimmed(p) for p in map(without_empty_rows, parts) if p]
-        # Trimming cuts each part to its own ink; the left edges have to line up again.
-        picture = Image.new('RGB', (max(p.width for p in parts), sum(p.height for p in parts)), 'white')
-        y = 0
-        for part in parts:
-            picture.paste(part, (0, y))
-            y += part.height
-        result.append((number, picture, ' '.join(texts).strip()))
+    with pymupdf.open(path) as pdf:
+        for number, places in areas(pdf):
+            parts, texts = [], []
+            for page, area in places:
+                pixels = pdf[page].get_pixmap(dpi=DPI, clip=area)
+                parts.append(Image.frombytes('RGB', (pixels.width, pixels.height), pixels.samples))
+                texts.append(' '.join(pdf[page].get_text(clip=area).split()))
+            parts = [trimmed(p) for p in map(without_empty_rows, parts) if p]
+            # Trimming cuts each part to its own ink; the left edges have to line up again.
+            picture = Image.new('RGB', (max(p.width for p in parts), sum(p.height for p in parts)), 'white')
+            y = 0
+            for part in parts:
+                picture.paste(part, (0, y))
+                y += part.height
+            result.append((number, picture, ' '.join(texts).strip()))
     return result
 
 
