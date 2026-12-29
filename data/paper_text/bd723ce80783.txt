@@ -1,0 +1,52 @@
+Total no. of Page: 1 Roll no.
+
+B.Tech V Semester (ECE)
+
+MID-SEMESTER EXAMINATION, J ﬁne, 2024
+
+Course Code-ECECC14
+Course Title- Digital Communication
+
+Time-1:30 Hours Max. Marks- 15
+
+Note: - Attempt all questions in given order only. Missing data/ information (if any), maybe suitably
+
+assumed
+
+Q.No. Question Marks | CO
+
+1a D iagram of digital communication system. 1.5 CO2
+
+1b Explain the matched filter receiver. 1.5 | Co1
+Distinguish between coherent and non-coherent receivers 1.5 | Cco2
+
+2b
+
+Explain how Quadrature Amplitude Modulation (QAM) combines both amplitude 1.5 CO1
+
+and phase modulation. Sketch the constellation diagrams for 4-QAM
+3a A memory less source emits messages with probabilities 0.3, 0.2, 0.2, 0.1, 0.05, 1.5 CO4
+0.05 respectively. Find the Huffman binary code for this source. Determine the code
+
+efficiency. ) |
+3b A message source generates one of four messages randomly every microsecond. 1.5 | CO4
+The probabilities of these messages are 0.4, 0.3, 0.2, and 0.1. Each emitted message
+- | is independent of the other messages in the sequence. Find the source entropy.
+4a Consider a numerical example involving digital modulation techniques, specifically | 1.5 | CO1
+Binary Phase Shift Keying (BPSK). Suppose we have a binary input signal m(t)
+consisting of a sequence of bits :m(t)={0,1,0,1,1,0,1,0}. Represent the modulated
+~_| signal and sketch it.
+4b Consider the following set of symbols with their respective probabilities 0.3, 0.25, 1.5 CO4
+0.20, 0.15, and 0.10. Calculate the efficiency by constructing Shannon-fano code.
+Sa Explain the concept of entropy and its properties 1.5 CO4
+5b Using the Gram Schmidt procedure find a set of orthonormal basis functions for the 1.5 | Co1
+following signals:
+
+o(t) E3its
+
+1 i
+=t - ___._L—D__:, PR —— —
+] 1 2 3
+
+o 1 b4 3
+

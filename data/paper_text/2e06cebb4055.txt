@@ -1,0 +1,108 @@
+fotal no. of Pages: 02
+
+Roll no.
+
+Dogree: B.Tech Semoster: 3“Sem
+END-SEMESTER EXAMINATION (SUMMER), 2026
+
+Course Code: EAEPC302
+Course Title: Signal and Systems
+
+Juration: 03 Hours
+
+Max. Marks: 50
+Note: - Attempt all questions in the given ord
+
+maybe suit
+2Ssumed & mentioned in the answer.
+
+Q. No. | Question 1 Marks |
+A Sk I~ ——
+
+QL | Attempt any 2 parts of the following !
+
+i Classify the following signals as: ’
+
+| Continuous-time or Discrete-time, Energy or Power, Even or Odd. {
+Bk = e~ 2y(t) 5 ¢
+
+i x[n} = sin (%)
+! Explain the transformation of inde
+T | time reversal) with suitable exam
+ic | Define orthogonality of signals.
+| orthogonal over ane fundamen
+
+pendent variables (time shifting, time scaling and 5 ¢
+ples. |
+
+|
+Show that the functions sin Nwyt and cos nwyt are
+
+j 5 (
+tal period. |
+|
+Q2 Attempt any 2 parts of the following i
+! - i State and explain the properties of convolution. Discuss the significance of impulse 5 | ¢
+.~ | response and step response of an LTI system.
+: “ Explain the graphical method of convolution. Determine the output of an LT system
+n for
+
+5 (
+i x(8) = u(t) —u(t - 2),h(t) = e~tu(t)
+______| using convolution integral.
+
+2c
+
+} Compute the convolution sum of x[n] = {2,1,3},h[n] ={1,~-1,2}. 5
+|
+
+Qs | Attempt any 2 parts of the following
+N J Derive the exponential Fourier Series re
+3z
+
+presentation of a continuous-time periodic 5 | ¢
+.7 _signal. State any four properties of Fourier Series.
+- -
+
+| Define the Continuous-Time Fourier Transform (CTFT). State its important T
+3b | properties, Explain the magnitude and phase spectrum of a sighal with a suitable 5 (
+example.
+] Differentiate between Low Pass, High Pass, Band Pass and All Pass filters. Explain
+3¢ |the relationship between discrete-time signals and sampled continuous-time low- 5 C
+o pass signals.
+G4 | Attempt any 2 parts of the following
+) '“beﬂ‘r;é the Laplace Transform. Explain the concept of Region of Convergence (ROC) 5 C
+. and discuss its properties.
+4 | Determine the Laplace Transform of x(t) = te~2'y(t). State the ROC and verify the 5 C
+___1result using Laplace Transform properties.
+
+(¥ Scanned with OKEN Scanner
+Explain unilateral Laplace Transform, Using Laplace Transform, obtain the transé
+function and impulse response of an LTI system
+
+de dv(t)
+
+a‘
+
+».:;}T» F3y(t) = 2x(t )
+) _and state the stability and causality of the system,
+5 | Attempt any 2 parts of the following
+
+Define the Z-Transform. Explain the Region of Convergence (ROC) and discuss i's
+
+S5a
+L | properties with suitable examples.
+' | Explain the relationship among the Laplace Transform, Fourier Transform and 7-
+
+Sb Transform. Discuss how the ROC determines the stability and causality of a discrete- | "o
+| | time LTl system. o ‘_#,K‘.,,
+
+Sc X(z) =
+
+Find the inverse Z-transform of
+z
+z-1(-2)
+
+using partial fraction expansion.
+
+(¥ Scanned with OKEN Scanner

@@ -1,0 +1,51 @@
+’ 10T Roll No.
+ODD SEMESTER B.Tech (ECE, B¥S%)
+MID-SEMESTER EXAMINATION, SEPTEMBER 2025
+Course Code- ECECCO05/ EIECCO5 Time: 1:30 Hrs
+Course Title- Signals & Systems Max Marks: 25
+
+Date:
+
+Attempt all questions. Missing data/information (If any} may be suitably assumed & mentioned in the
+answer.
+
+= __I_
+Q.No. Questions
+
+0 Given that x(t) and y(t) are periodic with time period equal to ‘T
+Are the following signals periodic? If yes what is the time period.
+l|a| i ax(t)+by(tj, here a & b are constants.
+i, x(t).y(2t)
+fii. x{mt)+y(nt), here m & n are integers.
+
+- - 0 -
+b | Compute the integral [__{e Eye_,8(t—n)ldt
+|_Q-] Consider a discrete-time system whose input x[n] and output y[n]
+a | are related as y[n] = Y. _..25 " x[k + 1]. Is the system LTI? Is the| 3.5 | co1
+2 system causal, stable?
+b | Determine whether x[n] = cos(g nz) is an Energy or Power Signal.
+
+Compute and plo* the convolution of x[n] and h[n]. Where, the
+
+input x[n] = G)_n u[-n] and impulse response h[n] =u[2~n].
+
+co2
+Compute the system output when the input is x; [n] = (%)1 " u[l—
+nl.
+y[n] = x[n+1] — 2x[n] + x[n-1]. Compute the impulse response hinl,
+Jind hence comment on the stability of the system.
+Q Let h(t) be the impluse response of a causal and stable continous
+a |time LTI system. Comment on the stability and causality of the | 3.5 | CO2
+4 cascade of two LTI sytems with impulse responses h(t) and h(-t). “7
+The unit step response of an LTI system is s(t) = (1 - e~ 2u(t).
+What is the response to an input x(t) = 4u(t +2) —u(t +1)? ’
+( Determine the fourier series coefficients of a periodic signal x(t) _I_
+which has a time period 4.
+
+-1, -1st<0.
+x(t)={ 2, o0<t<2
+
+5|a
+-1, 2Lt<3 ’
+Determine the DTFS coefficients of x(n)= 1+ cos(n #/12 +3 n/8) c02
+

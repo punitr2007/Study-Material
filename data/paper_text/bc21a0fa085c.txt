@@ -1,0 +1,79 @@
+Total no. of Pages: 3 RoOllNo. covciiiiiiiiiiicns
+
+Degree: B.Tech Semester: VI** Course work
+END-SEMESTER EXAMINATION, APRIL-MAY, 2024
+
+Course Title: Signal And Systems
+Course Code: EEEEC03
+Duration: 03 Hours Max. Marks: 50
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe
+suitably assumed & mentioned in the answer.
+
+. [ Queston  [Marks| CO|
+
+Attempt any 2 parts of the following
+Discuss the classification of signals “-
+
+1b | Calculate the period of composite signal x[n]. |
+x[n] = sm( ) + cos (—— )
+
+Draw the even and odd component of the waveform of signal
+x[n] shown in the Figure 1.
+
+x[]
+
+Q2 | Attem
+What is the Laplace transform of x(t) = —e®*u()*t u(t)
+“Solve the inverse Laplace transform of system function
+H(s) = SZ455+
+For three cases of ROCs when
+
+i. Re{s}>-2
+
+if. Re{s}<-3
+iii.  -3<Re{s}<-2
+Evaluate the Laplace transform of the signal and corresponding | 5 |
+ROCs
+
+parts of the following
+
+2b
+
+x(t) = efu(®) + e *u(=t)
+Q3 [AttemptanyZpartsofthefollowing | | |
+Consider the circuit shown in the Figure 2. The switch is
+
+thrown from position 1 to 2 at time 1=0. Just before the switch
+
+is thrown the initial conditions are iL(0")=2A, vc (0")=2V. Find
+the current i(t) alter the switch is thrown. Assume L=1H,
+C=0.5F, Vi=5V.
+
+Figure2.
+3b Consider a parallel RL.C circuit as shown in Figure3, the switch
+is opened at t=0. Determine the terminal voltage (v).
+
+3c The circuit in Figure 4. [s initiall
+| The switch is moved from position 1 to position2 at t=0. Find
+the current after switching.
+
+20V
+
+Q4 Att
+4a Find the Z-transform of the signal
+x[n] = a™cos(wn) ufn
+. 2%
+4b Consider X[z] = e
+Evaluate x[n] if ROCsare
+i ROC[zPl »
+ROC: []<0.5
+s .__ROC: 0.5<fzi<1
+[ d¢ [ Define the Sampling Theorem and Nyquist criteria.
+| Q5 [ Attempt any 2 parts of the foliowing
+| 52 | Solve the Fourier Series of the signal (t) in Figure 5.
+
+5b
+
+| 5c¢_ | Describe thé LTI system in detail.
+

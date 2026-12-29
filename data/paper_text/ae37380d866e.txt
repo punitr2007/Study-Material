@@ -1,0 +1,109 @@
+Total no. of Pages: 02 Roll no. ..oovvvvennnnnnn
+
+UG 6" Semester — B. Tech (Electronics and Communication Engineering)
+END-SEMESTER EXAMINATION: April - 2025
+
+Course Code: ECICC18 Course Title: Control Systems
+Time: 3.00 Hours Max. Marks: 40
+
+Note: - Attempt all questions. Missing data/ information if any, maybe suitably assumed & mentioned in
+the answer.
+
+Q. No. Questions Marks
+Q1 Attempt any 2 parts of the following
+
+1a With the help of suitable example discuss the following, 4.0 Col1
+@@ Effect of Feedback on system gain
+
+(ii) Effect of Feedback on system stability
+Consider the following for 1b and 1c:
+
+1b Using block diagram reduction method, determine the transfer function of | 4.0 CO1
+the system given above. ‘
+
+1c Using signal flow graph, determine the transfer function of the system | 4.0 Co1
+given above. J
+
+Q2 | Attempt any 2 parts of the following
+
+I3
+
+Ky b
+
+b2
+
+‘_ (Fig. 22) (Fig. 2b)
+2a Obtain the transfer function X,(s)/Xi(s) of the mechanical system shown | 4.0 Cco2
+} in Figure — 2a.
+2b Obtain the transfer function E.(s)/E(s) of the electrical system shown in | 4.0
+Figure — 2b.
+
+2 Prove that armature controlled D.C. motor is a closed loop— control system, | 4.0 CO2
+while field controlled D.C. motor is a open loop control system.
+
+Page 1 0f 2
+
+co2
+
+Total no. of Pages: 02 Rollno. ..coeivvevaninin
+
+Q3 | Attempt any 2 parts of the following
+
+3a Explain the roles of the Proportional, Integral, and Derivative terms in al 4.0 Tcos
+PID controller. Why is the PID controller widely used in control syst;emsl\
+
+3b | A unity feedback system is characterised by the open loop transfer | 4.0 Co3
+function
+
+6O =5@ss T D25+ D
+Find the steady state errors for unit step, unit ramp and unit acceleration
+inputs.
+3¢ | Sketch root locus diagram of the following system with the | 4.0 CO3
+
+function G (s) = SSeun
+
+52(5+3.6)°
+Q4 | Attempt any 2 parts of the following J:
+4a | Derive the expressions for the following to show the correlation between | 4.0 CO4
+the time and frequency response.
+
+@) Resonant frequency
+(i)  Resonant peak
+
+4b | Sketch the polar plot of the function (40 | cCO4 |
+
+1
+GG = ———————
+(s) ~ S2(L+sT)( +5Ty) | |
+Construct the bode plots for unity feedback control system having 4.0 1 CO4
+
+G(s=————m—""""
+) s(s + 1)(s + 100)
+From the bode plot determines Woc, Wee, Gain margin and Phase
+margin. Comment on stability of system.
+
+Q5 | Attempt any 2 parts of the following
+S5a | A system is represented by following dynamic equations: T 4.0 COs5 |
+
+SR A
+
+p1 =10y
+
+Determine the transfer function. )
+5b | Examine the controllability and observability of given system 4.0 CO5
+H] 0 1 0ffa] [0 '
+{;&z] = [o 0 1 [xz] +|o|u
+X3 0 —2 -—-311%s 1
+
+X
+[y1=[341] l"z]
+
+X3 ¢
+
+5c | What is the need of state space representation? What are the advantages [4.0 | cos
+of state space techniques? How do we select the state variables fora given
+
+9
+system?
+
+Page 2 0f 2

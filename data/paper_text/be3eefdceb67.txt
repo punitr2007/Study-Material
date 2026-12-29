@@ -1,0 +1,80 @@
+Total no. of Pages.... Rollno. ...coceveeninnnn,
+
+SIXTH SEMESTER B. Tech
+
+END-SEMESTER EXAMINATION, April-May; 2024
+Course Code- EAEPC18
+Course Title- Control Systems
+Time- 3 Hours . Max. Marks- 40
+
+Note: - Attempt all questions. Missing data/ information if any, maybe suitably assumed & mentioned
+in the answer.
+
+1a
+
+Question (Attempt any 2 parts of the questions as below)
+‘What is a contro] system? Explain with suitable block diagram a control
+system with and without feedback. Compare their characteristics and give
+two examples of each.
+
+For the mechanical system (rotatioral system) shown in below (fig 1),
+draw an electrical network based on torque-voltage analogy.
+
+4 Co1
+
+1b
+
+Ic For the mechanical syéfem shown below, write the differential equations CO1
+
+of motion and obtain the transfer function.
+
+For the electric circuit given below, draw a suitable signal flow block 4 COt1
+diagram and then find Vo(s)/ Vi(s) using block diagram reduction
+
+technique. : :
+
+2¢ | For the electrical circuit given above find Vo(s)/Vi(s) using Mason’s gain
+formula,
+
+Find the closed loop transfer function of the block diagram given below
+using block diagram algebra?
+
+Derive and draw the time response c(t) of 2 second order control system
+subjected to unit step input u(t), assuming system to be an under-damped.
+
+3b For a servo-mechanism system with response 4 Cco2
+¢(t) = 1+ 0.2e"(-60t) ~ 1.2e(~10t) for unit step input
+i) find closed loop transfer function,
+i find response of system when subjected to unit ramp input,
+3c Using R-H criteria, investigate the stability of a negative feedback control CO3
+system. The system characteristic equation is §° + $% + 55% + 552 + 45+5=
+0
+Sketch the root locus plot for a negative feedback control system whose 4 cO3
+. _ K
+open loop transfer function G(s)H(s) = SETR eI for all values
+of K from 0 to infinity. Also find the range of values of K for which the
+system is stable.
+4b Using Nyquist stability criteria investigate the stability of a closed loop 4 CO3
+. € _ 5
+control system given that Re = 5a-5)
+4c Find the gain cross-over and phase cross-over frequency for the system
+
+given that
+
+10 e=02s . . .
+G(s)H(s) = S(ossin@es sing bode-magnitude and phase
+plot. .
+
+Explain the working of a Fuzzy control system taking a practical example. l-
+
+What are compensators? Explain different types of compensators along 4 CO4
+with their applications.
+
+5b
+5¢ What is state variable analysis? Explain state transition matrix using
+suitable example.
+
+w
+
+.
+

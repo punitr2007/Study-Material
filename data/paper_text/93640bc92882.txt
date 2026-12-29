@@ -1,0 +1,139 @@
+Total no. of Pages:2 Roll no:
+
+-V
+Degree: B. Tech, Semester: 3 — Course work CcC
+END-SEMESTER EXAMINATION, Nov-Dec 2023
+M.M: 40 Course Title: Microclectronics
+Duration: 3 Hours Course Code: ECECCO07
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any),
+maybe suitably assumed & mentioned in the answer,
+
+Question C
+o]
+Attempt any two parts of the following -.
+
+1(a) For the Widlar current source shown in Fig. 1 derive the expression for output CcO
+current L, in tenns of reference current I and other rclevant parameters. Also, 1
+determinc the values of Ry and R to give I,=5pA and [r=1mA, given that V=30V,
+
+Vo=26mV, Vpe=0.7 and 8 =100.
+2 ¥eo
+i
+1 ) é
+
+ks
+
+r IS
+i lomicz
+@
+
+Fig.1
+
+1(b) A common collector stage shown in Fig. 2 is biased at Icq={0.25|m4, § = 150 | 4 [&e]
+and is driven by 3kQ source resistance Rs. 1
+[0)] What value of R is necded to make Rou=110Q?
+(i) Using the value of R obtained in (i) determine the overall
+
+1(c) For a common-source amplifier having an active load, determine the expressions
+for its input resistance Ry, output resistance Row, and the voltage-gain A,.
+
+ﬂ Attempt any two parts of the following -.
+
+2(a) Draw the circuit of a Cascode amplifier and explain its advantages. Also, draw its | 4 CO
+small signal equivalent circuit and thererom, determine the cxpression for its 2
+
+output impedance.
+
+2(b) The Darlington pair shown in Fig.3 is used as an emitter-follower with Rg=500Q
+and is driven from a 50kC) source. The transistor used in the circuit has parameters
+as Py=150 and Vx=100. The transistor Q, is diased at ImA and Q; is biased at 15pA.
+Find Av, Ay, Roand R
+
+Voo
+
+voltage-gain Vy/ Vi, and the input resistance Ry
+
+Fig.3
+
+2(c) The differential amplifier shown in in figure below uses transistors with f=100.
+Evaluate the following:
+(i) The input differcntial resistance Ria.
+(ii) The overall differential voltage gain V./Vii, (neglecting the effect of 1o).
+
+4(a) Explain the architecture of a two-stage bipolar op-amp. Define and explain the [e(e]
+
+hAd significance of (i) Slew rate and (ii) PSRR, as applicable to op-amps.
+
+B 10KD %R‘. = 10 %6}
+
+i
+
+4(b) Determine the input common-mode range and output swing of a two-stage CMOS Co
+op-arp. Also, explain the condition to el.minate systematic DC offset voltage in a 4
+two-stage CMOS op-amp.
+
+4(c) In the circuit given below, Ipgy = 90uA, Vi = 0.7,V = ~0.8, 4 Cop = [o¢]
+222, Val(for all devices) = 10V, Vpp = Vss = 2.5V and aspect ratio of the
+MOS transistors are as given in Table 1.
+Tabde ¥
+Transis- Q. Qs Q4 Qs
+
+tor
+
+Ry 1500
+
+o
+Sk By g
+e MmO
+
+.
+e Ry = 1500
+
+R;,-ZDO“#% @I«lm:\
+
+1
+otlowil
+
+“ Attempt any two parts of the fc
+
+Draw the configurations for all the four basic feedback topologies and derive the
+
+5/ | s/08 | 40/
+0.8 0.8
+
+Find the values of (i) the open-loop DC voltage gain and (ii) the output resistance.
+
+b
+
+¥
+ng
+expressions of Rys and R for the shunt-shunt feedback topology.
+
+3(b) Draw and explain the circuit of the RC phase shift oscillator and derive the
+expression for the frequency of oscillation and condition to obtain sustained
+oscillations.
+
+fyer
+
+3(c) In the circuit shown below, determine the small-signal voltage gain ¥,/¥, the input
+resistance Ry, and the output resistance Ry, = Ry Assume that the teansistor has
+
+B=100.
+
+~H
+
+E Attempt any two parts of the following
+
+Determine the maximum conversion efficiency of a Class A power amplifier.
+
++2v
+
+5(b) For an ideal Class B push pull amplifier show that the collector dissipation P, is
+zero at no signal (¥,=0) and rises as V,, increases and passes through a maximum
+Peuax) at Vy = 2Vgc/m.
+
+5(c) A class B push-pull amplifier is supplied with Vee= 50V. The signal brings the
+collector voltage down to Vai=5V. The total dissipation from both transistors is
+40W. Find the total power and conversion efficiency.
+

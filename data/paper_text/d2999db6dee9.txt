@@ -1,0 +1,57 @@
+- Roll'no.
+
+B T otal no. ;_of' P;xges; 2
+o Degree: B.Tech. - Semester: 3- . Coursework o
+' MID-SEMESTER EXAMINATION; SEP 2026 -
+
+3b | Construct.a 4-bit BCD adder using two 4-bit parallel adders and | 2| €02 |
+
+" Course Title: Digital Cirouits a1d Systems
+- - Course Code: ECECC305 -
+
+~Duration: 1:30 Hours
+
+Note: - Attempt all questions. in the given order only. Missing data/itiformation if any), maybe ‘
+siritably assumed & mentioned in the answer.. il I 2
+
+[ S . QllEStlDl;s
+
+i 1a Consider the given circuit diagram showing the swiiching of an LED
+S using two, switches.’ Determinc -the " input combinations of the;
+
+appropriste logic gates. Show the correcticn logic and explain its
+Construct a 5-i0-32-line decoder using four 3-io-8-[iné_decoders 2 | co2
+| swith eniable inputs and ofi 2-to-4-line decoder. Use block diagrams g
+Ty : ; for the components and show all necessary connections. Clearly |
+Bt * | indicate the inputs and outputs. *‘
+- CcOo2
+.| and gofierates ‘an output bingry puriber equals to'square of input i
+| mumber. [
+" Ba. ‘A switching retwork has four inputs-A,’B, C, and D AmdB| 2 | COZ
+- | ‘represeit “the . first and second- bits . of the binary numbei Ni, .
+‘switches required to turn ON the LED.
+] | Binary number No, respectively. The output of the network is 1 only |
+. ) .| if-the product N: x Na.is less than or equal to 2. Implement the
+. | network using a 4% . multiplexer and external gates. . | 1o
+l—- 5b | | Trplément the following two Boolean functions with a PLA: - L 2 —LCOZ
+
+___peratmn
+- 4b: " Design a combiiwational circuit that accepts & 3-bit number as input | - 2
+respectively, whilé C and D represert the first and second bits of the |
+| A(AB, 0 < m(0.124) and Fy(A,B,0) =) =y'm(0,5,6,7)
+
+LEIIT 7 Low
+
+b Tn-circuit shown below,  Tof what input at the terminals A, Band C| 2 '.:
+270 | the outpitis X= 12 L Y I
+
+2a [ Staicany two advantages of the 2's complement method over the. 1's
+i | complement method.” Perform the arithmetic. operation (12-35)w |
+‘ising the 2’s comiplement methiod. ( DT
+Prave ‘the following Boolenn -algebra_identity -using Boolean | 2
+1" | 'theorems and postulates: o . AEER
+.+ ['AB+A'CHBC=AB+A'C .
+3a’ |Using the tabulation (Quine-McCluskey) method, simplify- the
+-1 | following Boolean function: E U .
+| E(W, X, y,2)-Em(0,3,5,6,7,10,12,1342d(2,9,15) ‘ L T e O o
+

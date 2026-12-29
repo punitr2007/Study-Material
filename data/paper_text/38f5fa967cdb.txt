@@ -1,0 +1,93 @@
+P e o e e e e T
+
+Total no. of Pages: ....... P JRURO ) RO D0 +eevvvneeeieeemmneeennaen
+Degree: ......... B.Tech.......... Semester: ...... beiriiiiiiians — Course work
+MID-SEMESTER EXAMINATION, February, 2024
+Course Title: ...... ML&AL...cvviennnnn,
+Course Code: ......... ECCSClli....ouoeiee
+
+Duration: 1:30 Hours Max. Marks: Jf .
+
+ONo. | Question | Marks | CO|
+
+1a Explain the roles of Training data, Validation data, and Testing data in the :
+
+nrocess of creating an ML model.
+1.5 4
+
+Given the subjects, Al, ML, Robotics, NLP, Visualization, and Data
+science, state and justify which domains will be applied for the following
+applications: : .
+
+@) Autonomous car
+
+Creating an essay on a given topic
+
+satellite images to detect road conditions
+
+A wearable device predicts Heart Attack Risk while driving a car. Many
+test trials were made to assess these devices and collect data.
+
+Label the TP, TN, FP, and FN on the confusion matrix below and Calculate
+Accuracy, Precision, Recall and F1 Score.
+
+ib
+
+2a
+
+The Confusion Predicted high | Predicted No risk of heart
+risk of heart
+
+Matrix
+attack
+took place
+take place
+
+Given the following scenarios, state with justification whether bias error or
+
+variance error would dominate, and also state whether the model would
+overfit or underfit:
+
+@) The ‘K’ factor in KNN is set to a very high value
+(ii) " The regularization factor A in linear regression model is set to
+a very high value
+iii A decision tree model has a large depth
+
+! 3a Explain the concept of adjusted R* in linear regression. '
+15 2
+
+Given the following data, show two iterations for updating the
+weights for Linear Regression (LR) using stochastic gradient descent
+Start with wo=w1=0, and use a learning rate = 0.1. Also show the
+predicted value for the new data x=7.
+Show your calculations in a tabular form:
+
+Y [Ypred [Bmor [Wo |
+I N
+
+2b 1.5 4
+
+Given the following Table, build a Decision Tree using ID3 by
+finding the root node (level 1) and then expand the left edge of the
+root node only to level 2.
+
+Pollution level
+
+Tourist Spots
+
+' Good | | Good |
+
+Explain why Post pruning is carried out for large DTs. Illustrate - with
+an example how a pruned node is assigned a class.
+Explain why NB classification is called “Naive” and how does this
+impact its complexity.
+
+A patient takes a lab test for detecting brain tumour. This lab test
+returns a correct positive result in only 98% of the case in which the
+disease is actually present, and correct negative result in only 97% of
+the cases in which the disease is not present. Furthermore, .008 of the
+entire population has brain tumour. What will the test
+
+[ [
+| Facilities | | Tourism |
+

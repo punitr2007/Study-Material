@@ -1,0 +1,115 @@
+Total no. of Pages: 2. Rollno. .2 9.2.2.WEALS 74
+
+Degree: BTech. (ECE~AIML), Semester: IIIrd
+END-SEMESTER THEORY EXAMINATION, NOV—D~EC 2024
+
+Course Code: EAEPC-07 Course Title: Microelectronics Circuits apd Applications
+
+Time: 03 Hours Mazx, Marks: 40
+Note:- Attempt all the five questions. Missing data/ information (if any), maybe suitably assumed &
+
+mentioned in the answer,
+e
+
+4
+
+Question
+
+Attempt any 2 parts of the following
+
+| With a neat circuit arrangement for output characteristics of an NPN BJT discuss the
+
+early effect and show by expression/characteristic how the same has been
+incorporated.
+
+I
+
+For the circuit shown in Fig.1b determine the voltages at all nodes and current
+through all branches. Let Vin=1V, kn (%) = 1mA/V? and neglect channel width
+modulation. - R T TR STl sthe it
+
+Draw the single stage Common-source and Common-gate amplifier circiit [ 4
+configurations and frem their respective small-signal high-frequency equivalents
+discuss the miller-effect and thus, derive the upper-cut-off frequency . @ue - T
+
+Attempt any 2 parts of the following
+
+For a MOS differential pair with matched MOS and matched Rp derive the
+differential-mode gaip. Draw the voltage transfer curve too. : :
+
+R T
+
+sezlatinnehin hetween diffarantial | 4 co2
+Chp e v T Qigy "l ity Ulhieichnian npal PWHGET (Vg SO0 wiad LIS Cuinpicid
+circuit diagram of the OTA.
+
+2¢
+
+Q3
+3a
+
+Discuss various effects, of mismatches on the performance of differential pair.
+Attempt any 2 parts of the following
+
+1 i T T v N .
+Design the inverting amplifier given in Fig.3a for input impedance 1Mohm and
+voltage gain ]0080‘ . .
+1
+
+!\:I\A -
+Rz, :
+s — Vo
+
+= kL = L S SRR PR R
+
+e s
+
+Fiyaq
+
+the transfer function and deduce | 4
+
+CO3
+
+expression for w g, Qq and Gain,
+’L_—J——~H
+
+S e BT i o dor T T mirtpd T A T oG
+&_)MZ- wﬂxmw M’WM%MOTA ®
+
+.-
+
+pevpser
+
+»rnn——— - . it o T e R B
+
+i
+
+3c From the general Circuit diagram of the Antonio’s GIC derive the case of grounded
+inductor realisation and comment how its floating version can be made? .
+
+\QA Attempt any 2 parts of the following
+
+\ 4 For the circuit gNen in Fig.4a discuss its functionalit;i and derive expression for the
+
+TR AT P ST
+
+|
+
+wave generated. "
+4b Draw an OPAMP-based monostable multivibrator and discuss its operation with 4 CO4
+ecessary derivations and waveforms.
+i de Draw a rieat internal diagram of 555 timer 1C and, additionally, with appropriate | 4 CO4
+i external circuit elements explain its astable operation. Also derive expressions for )
+l TON and Topp.
+I
+. L . \ R$(;L .
+TQ5 | Auemptany 2 pars of the following
+| 5a Draw the block diagram of a Voltage-Shunt Feedback and deduce the expressions for | 4 COs \
+Ryand Ry of the feedback amplifier in relation to R; and R, of the Amplifier without
+feedback. ) ‘
+“5h For the circuit'given in F;“ig.Sb analvsé and test for its possibility ofbei‘ng an oscillator | 4 ;i COs5 |
+
+3¢ Draw the circuit diagram of a BJT-based Class-B push-pull Egnﬁguratibn and derive
+
+expression for its efﬁéiengy, also discuss the harmonic distortion aspect of the same.
+

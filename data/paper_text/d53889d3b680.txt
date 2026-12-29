@@ -1,0 +1,79 @@
+Cods: € PMTC 301 [€PMTICOS
+
+Total no. of Pages 02 Roll nO v vt crne e ..
+34 Sem.-B.Tech. .
+
+END-SEMESTER EXAMINATION, NOV.-DEC.,2024
+
+Course Code- EPMTC04 Course Title- Mathematics for Machine Learning
+Time- 03 Hours Max. Marks-50
+
+Note: - Attempt all five questions. Missing data/ information if any, may be suitably
+assumed & mentioned in the answer.
+
+m Attempt any 2 parts of the questions below
+
+1(a) Let V be the set of all positive real no’s with addition defined as x(H)y=xy |05 CO1
+and scalar multiplication defined as (. )x = x%. Check whether V is a vector
+
+space.
+'
+
+1(b) Let V and W be two vector spaces in R3. Let T:V —» W be a linear
+transformation defined by T,y,2)=(x+2z,x+y,x+y+2). Find the
+matrix representation of T with respect to the basis X=
+
+e T e
+
+1(c) Find Kernel and Image of the linear transformation T: R* — R® such that
+
+TC,y,z,w) = (x+y+w,zy+2w). Also verify Rank- Nullity Theorem/
+Sylvester law. :
+
+2(a) | Determine whether q(x,y,2) = x2 +y?+ 2xz + 4yz +3z® is positive
+definite. Also find the Eigen Values of the associated matrix.
+
+2(b) Consider the space of polynomials over R with inner product (}‘, g)y=
+1
+
+f_1 f(t)g(t)dt. Find an orthogonal basis for the subspace W = P;(t) i.e. the
+
+space of all polynomials of degree less than or equal to 3, by applying the
+Gram- Schmidt Algorithm to {1, t, £2, ¢3}.
+
+2(c) Let T:R® —» R?® be linear transformation defined by T(x,y,2) = (x + 2y +
+32, +2y +52,2x + 4y + 62) and V = {(1,1,1),(2,1,2), (1,2,3)}. Show that
+the images of the vectors in V under T are linearly dependent.
+
+3(2)
+
+Find the singular value decompositions of the matrix 4 = [—2
+
+4 11 14
+
+Find Pseudo inverse of the matrix 4 = {8 p _2]
+
+Show that the vector field V = 3x2y%z*t 4 2x%yz%f + 4x3y223k is | 05
+irrotational. Hence find a scalar function ©(x,y,2) such that V = gradg
+
+4(b) Use Divergence theorem to evaluate the surface integral [f; V.7dS where co4
+V = 2xy21 + xZyf + x*k and D is the region bounded by z = ,/x2 + y2 and
+
+the plane z = 4.
+
+4(c) Verify Green's Theorem by evaluating both integrals §. x*dy — y3dx, Cis 05 Co4
+the curve given by x = 2cos0 ,y = 2sinf and 0 < 8 < 2w
+
+5(a) Minimize: f(x,y) = x2 + y% + 60x CO5
+
+xr—80=20
+x+y~120=20
+
+5(b) Maximize: x™y™z?P 05 CO5
+Subjectto:x+y+y—a=0
+
+5(c) | Apply the method of Steepest Decent to the function f(x,y) = x* — xy + CO5
+y2, with the initial point x, = (1, 0.5) such that |fi41 — fi! < 0.05
+
+Subject to:
+

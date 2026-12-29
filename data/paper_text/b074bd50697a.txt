@@ -1,0 +1,97 @@
+ Total No. ofPage(s): two                              Ru/I Plo.                        Q2(a) Obtain the transfer function X(s)/V(s) for the electromechanical        2       CO2
+                                                                                                                  *                             cix
+                    Sixth Semester, B.Tech. (ECE)                                             system shown in Fig. 3. Assume that e       k,,    -~   and the force
+              End Semester Examination, November 2023                              *
+                                                                                              produced on the mass F = kfi.
+ Coyrse Code: ECICC1S                   Course Tittle: Control Systems
+ Time; 3 Hrs.                                          Max. Marks: 40
+ Note: Attempt all questions. Missing data/information (if any) may
+        be suitably assumed & mentioned in the answer.
+                                                                                                                                                      X               2
+
+No.                                 Question            -
+                                                                            Marks CO
+              .           Attempt any 02 parts of the following                   —
+
+
+Q1(a) Discu~s in detail the role of the feedback control system in            2   CO1
+       tackling the disturbances in.                                                                                        Fig.3
+                   i.    Fee dforward path of the system                      2
+                                                                                        Q2(b) a. Derive the differential equations governing the behaviour of         3       C02
+                  ii.    Feedback path of the system                                              a field-controlled d.c. servo motor, derive it’s transfer
+Qi (b) Draw the signal flow graph of the block diagram shown in Fig. 1        4   CO1             function and draw the corresponding block diagram.
+       and find the overall transfer function using Mason’s gain formula.                     b; What are the advantages and disadvantages of a field-                1
+                                                 M1
+                                                                                                  controlled d.c. servo motor.
+                                                                                        Q2(c) Find the mathematical model and obtain the transfer fUnction            4       C02
+                                                                                              X1(s)/F(s). Also, obtain the force-voltage analog for the
+                                                                                              mechanical system shown in Fig. 4.
+                                                                                                                        F~—x2       8i
+
+
+
+
+                                         Fig.l                                ——
+
+
+Q1(c) Fig. 2 depicts the block diagram of a position servomechanism           4   COl                                                                     I
+
+      with a PD controller.
+                  +
+          R(s)—4~                                                      0(5)
+                                                                                                                 82
+                                                                                                                            Fig.4
+                                                                                                               Attempt any 02 parts of the following                           —
+
+
+                                                                                         Q3(a) The loop transfer function of a unity-feedback control system is               CO3
+                      .                Fig2
+                                                                                               G(s) = s(sT+1)
+          a. Compute the velocity error of the system and show how it can
+             be minimized.                                                                     a.  By which factor must the gain k be multiplied so that the              2
+                                                                                                   damping ratio is increased from 0.2 to 0.8?
+      .   b. Compute the sensitivity of the system on the variations of Ic~
+                                                                                               h. By which factor must the time constant Tbe multiplied so that           2
+             and I, and discuss the results.                                                     • the damping ratio is reduced from 0.6 to 0.3?
+                           Attempt any 02 parts of the following
+        a.   Distinguish between absolute stability and relative stability.
+                                                                                  1    C03   1Q5(c) Obtain the time response of the following system
+        b.   Consider a system with the following transfer function:
+                                  G(s) = (s+1~?~2)
+                                                                                             I                        1±11_ri     01Fx11÷ri
+                                                                                                                      ~±2j[i ii[x21 Li
+          Can a P1 controller satisfij the necessaiy conditions for the       3              [     Where u(t) is a unit step occurring at t = 0 and xT(O) = [io~
+          stability of this system?
+Q3(c) Consider the following loop T.F. of a certain closed-loop control
+                                                                              4        C03
+      system
+                              G(s) = s(s+1)(s+2)(s+3)
+      Draw the root locus for 0 ≤ K ≤        ~.
+
+
+                        Attempt any 02 parts of the following
+Q4(a) Derive the expression for the resonant peak M,., resonant
+      frequency cv,., in terms of the natural frequency of oscillation cv,,
+      and damping ratio ~ for a unity feedback second order system.
+Q4(b) (1) State and explain the Nyquist criterion for stability.              I       C04
+      (ii) The loop transfer function of a certain control system is given
+           by G(s)H(s) = —42)~ Sketch the Nyquist plot and examine
+           the stability of the system.
+Q4(c) A certain unity negative feedback system has the following open         4       C05
+      loop T.F.
+                              G(s) = s(s+2+zo)
+      Using Bode plot determine the gain margin, phase margin, phase
+      crossover frequency and gain crossover frequency.
+                        Attempt any 02 parts of the following
+QS(a) Determine the state equation of the electrical circuit shown in FigJ
+                                                                              4       C05
+      5. The state variables are as x1(t) = v1Q), x2(t) = 1(t), x3(t) =
+      v2(t) and u(t) = v~(t), where v1(t) and v2(t) are the node
+      voltages and 1(t) is the current flowing through the inductor L1.
+                       Aj      vice
+
+
+
+
+                                                                                      CO5
+

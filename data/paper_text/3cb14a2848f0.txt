@@ -1,0 +1,36 @@
+Roll No........... N
+
+T END SEMESTER EXAMINATION-November 2018
+
+y b ]-ind the N)iguizl rate of sampling for Paper Code: ECC 08 Subject: Signals and Systems
+1. x(t) = Sinc(50t) Time: 3.00 Hours Maximum Marks: 50
+1 Sinc(1008)Sin( 200t ) S
+
+Also write the expression for the signal reconstructed from the samples.
+Note: Atiempt ANY FIVE questions. All questions carry equal marks
+
+Assume suitable data if necessary.
+Q.1
+
+a. (i) Given that sinc(at) * sinc(bt) = Asinc(Bt), a>b. Find the
+constants A,B. ‘
+() If e~9u(t) x e () = f()e” “* find f(0).
+
+b. State and prove the properties of ROC of Z transform.
+
+Q.2
+a 0 R (1) = u(t + 2), hy(t) = ult = 2), h3(t) = e~ y(t). Find out if the
+following system shown in figure below are stable, causal.
+
+I I, (1)
+
+\:nfﬂ>l’ - },.{i]H<A> -\
+
+L w—
+“y - [1; s ()~ o —
+=
+b. An LTI system is described by the difference cquation y[n] = y[n — 1] +
+y[n = 2] + x[n — 1]. Find the system function and plot the poles and
+
+zeros. Also find the impulse response corresponding to a stable system
+and an unstable systems that satisfies this difference equation.

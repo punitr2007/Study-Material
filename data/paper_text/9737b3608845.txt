@@ -1,0 +1,63 @@
+Total no. of Pages--01 Roll no
+
+FIRST SEMESTER - PhD. ECE
+MID-SEMESTER EXAMINATION, Feb 2025
+
+Course Code- EPDCE3] Time 1.5Hrs.
+Course Title-  Artificial Intelligence in Robotics Max. Marks- 25
+Note: -
+
+Attempt all questions in given order only. Missing data/ information (if any), maybe suitably
+assumed & mentioned in the answer.
+
+Q. Questions Marks —’ Co
+No.
+la What is the difference between Artificial Intelligence, Machine Learning, and Deep Col
+L Learning?
+1b What are some real-world examples where fuzzy membership functions improve Al-
+based decision-making?
+2a | Differentiate between soft computing and hard computing. Col
+
+2b | Givena fuzzy set A defined on a universal set U = {1, 2, 3, 4, 5, 6} with the following
+membership values:
+A= {(1,0.2), (2,0.5), (3,0.8), (4,0), (5,0.3), (6,1)}
+Find the support and core of A.
+3a | Given following two fuzzy sets 3 Col
+AX)={(x1,0.2), (x2,0.3), (x3,0.5), (x4,0.6)}
+B(x)={(x1,0.8), (x2,0.6), (x3,0.3), (x4,0.3}
+Find the sum, bounded difference and bounded sum of the given sets.
+
+3b Two fuzzy sets A and B with membership functions 14 (x) and pp (x), respectively 2
+defined as below
+A = Hot Climate with p4 (x) as the MF.
+B = Cold Climate with ug (x) as the M.F., Extreme climate can be written as:
+What are the fuzzy sets representing the following?
+(i) Not cold climate (ii) Not hot climate (iii) Extreme climate (iv) Pleasant climate
+
+4a How does the fuzzy Cartesian product differ from the classical Cartesian product? Fird | 3 CcOo2
+fuzzy Cartesian product A X B. Given that A and B are fuzzy sets, where
+A =z£+£+£ and B:-'§+£
+XX X% N
+4b What is the definition of an a-cut of a fuzzy set?
+For a fuzzy relation R, given as
+0.8 03 02
+R=09 03 05
+03 08 09
+Give Alpha-cut relation [R]os
+
+s
+2
+
+Sa Explain the Gaussian and Sigmoidal membership function. " 2 cO2
+
+For following fuzzy sets ———
+X= {(x1, 0.4), (x2, 0.5), (x3,0.7)}
+Y={ (y1,0.3), (y2, 0.8), (v3,0.9)}
+Z= {(z1,0.3), (z3, 0.1), (z3, 0.6)}
+Where R=(XxY) and S=(YxZ)
+
+Find R o S. (R composition S)
+
+Sb.
+
+(¥ Scanned with OKEN Scanner

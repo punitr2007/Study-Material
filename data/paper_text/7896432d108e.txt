@@ -1,0 +1,107 @@
+Total No. of pages: 2 Roll No......c........
+
+Degree: B.Tech. Semester: III - Course work
+END-SEMESTER EXAMINATION, NOV.- DEC. 2024
+‘Course Title: Mathematics for Communication and Signal Processing
+Course Code: ECMTC301
+
+Time: 3 Hours Max. Marks: 50
+Note: - Attempt all questions in given order only. Missing data/information (if any), maybe
+suitably assumed & mentioned in the answer.
+
+Question
+Q1 | Attempt any two parts of the following: ‘
+la | (i) Show that G = {(a,b):a #0b€ R} is a group under the
+composition given by (a, b){c, d) = (ac, bd)
+(ii) Show that H = {(1,b) : b € R} is a subgroup of the group G
+defined above.
+16 Define homomorphism of a group. If f: G — G’ is a homomor- CO1
+phism then kernel of f is a normal subgroup of G
+Define Ring and Field . Prove that a finite Integral domain is a CO1
+field.
+Attempt any two parts of the following:
+2a Define subspace of a vector space. Is W a subspace or not? CO2
+W ={(z,y,2) e R® |z + y = z and z,y, 2R}
+2b Define linear independent and linear dependent vector. Are the CcO2
+vectors 7y = (1,2, —1), zp = (1,-2,1), z3 = (~3,2,~1), 74 =
+(—2,0,0) in R?* linear independent or not?
+2¢ Define linear transformation. Define T : R® — R? by T(x, y, 2) = 5 CO2
+(z 4,z + 2). Show that T is linear transformation.
+Attempt any two parts of the following:
+3a Evaluate f, curl F - dS, where F = yi+ zj+ zk and S is the 5 CO3
+portion of the surface x% +y? ~ 2ax + az = 0 above the zy-plane.
+Also verily the stokes’ theorem.
+3b Verify Green theorem in the zy-plane for 5 CO3
+
+/c [(myz — Zmy) dz + (xzy + 3) dy]
+
+around the boundary C of the region enclosed by y* = 82 and
+T = 2. '
+
+e
+Jorify. i dyraye¥ o.Lheorem. fop. b SRTTLY MY
+
+2 D VX5 WORTY 3. IR BRY) PRI |
+the cube bounded by the planes 7 = 0,z = 1,y = 0,y = 1,z =
+0,z=1.
+
+e T o T S BTSN mY
+
+rOATA
+
+4a,
+
+4b
+
+4c
+
+5a
+
+5¢
+
+Attempt any two parts of the following:
+
+N
+
+Solve the following equation using by Laplace Transformation | 5 | CO4
+
+Method: (i) 2" ~22'+2z = 0,z =21 =1 (ii) (D* -~ D - 2)z =
+20sin2¢, «(0) =-1, 2/(0)=2.
+
+Find Laplace Transformation of the following: (1) ¢*sinat (ii)
+coshat cos at (iii) te™* sin 3t.
+
+State Convolution theorem. Show that (i) £~1
+
+asin at— gsmbt (11) L1
+Attempt any two parts of the following:
+
+Solve 2% — 222 4 22 = () by separation of variables method.
+Solve the equation 2 "= 2% with boundary conditions u(z, 0) =
+3sin(nme), u(0,t) = 0, u(f,t) = 0 where 0 < z < /.
+
+Define the wave eqution in single dimension. Solve the equation
+= 2%, indicating the vibration of the string of length £,
+fixed at both ends, given that y(z,0) = f(z), y(0,£) = 0, y(£, 1) =
+0, and 2429 —  where 0 < & < £.
+
+2
+S o
+(s2-+a2)(s2+82) |
+
+) —. sinhat+sinat
+
+g 2a
+
+SRIIR—— T
+
+5| CO4
+5 | CO4
+5| CO5
+[5]cos
+5| CO5 |
+
+]
+
+Page 2
+

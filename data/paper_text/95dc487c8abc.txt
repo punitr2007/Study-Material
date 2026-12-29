@@ -1,0 +1,83 @@
+Total no. of Pages: 2 Rollno...................
+B.Tech, Electrical Engineering Semester: 2"
+END-SEMESTER EXAMINATION (SUMMER), July 2026
+Course Title: SIGNAL AND SYSTEMS
+Course Code: EEEEC03
+Duration: 3:00 Hours Max. Marks: 50
+
+Note: - Attempt all five questions. Missing data/information, if any, may be suitably assumed and
+mentioned in the answer.
+
+—— — S
+
+Q.No | Question | Marks coO
+}' Q.1 ' Attempt any 2 parts of the following B
+(a) Determine whether the given signal is an energy signal or a ‘ 5 CO-1
+power signal:
+
+|
+[ x(t) = e 2tu(t)
+— _ W
+’ (b) (i) Explain time-domain representation of an LTI system. 5 | Co-1
+(if) Explain signal scaling and shifting.
+
+() | Evaluate: 5 | CO-1
+- ‘ y(€) = x(t) * h(t)
+
+|
+Where, |
+x(t) = u(t), h(t) = e tu(t) |
+Q.2 Attempt any 2 parts of the following
+(a) | Find ' 5 CO-2
+s+3
+e o)
+(s+(s+2)
+|
+(b) Find the poles and zeros of 5 CO-2
+‘ Hs) s+2
+§)=———
+s+ D(s+4)
+o | . |
+(c) Find the impulse response of the system represented by 5 CcO-2
+‘ H(s) = 25+5
+‘ (s) = s2455+6
+Q.3 | Attempt any 2 parts of the following . )
+(@) | Aseries RL circuithas R = 50,L = 2H.ADC voltage of 10V | 5 Cco3
+
+‘ is applied at ¢ = 0.Determine the current i(t).
+
+(b) (i) Find the poles and zeros of 5 [ Co-3
+H( s+2 |
+D~y 1
+(ii) Determine the driving-point impedance of a network if w
+V(s) = 10(s + 2),I(s) = 2(s + 5) | | |
+‘ |
+(c) | A series RLC circuit has R =50l =1H.C=0.25F. 5 T CO03
+Determine the differential equation and solve for the current.
+|
+Q.4 Attempt ahy 2 parts of the following
+— e - s SUSEEENN—
+(a) | Define Z-Transform. State the properties of Z-Transform. 5 | CO-4
+(b) | Determine the frequency response of s T o
+. 1-z71 |
+@ =1 g i ]
+i) Find:Z{a™} 5
+(c) CO-4
+if) Find:Z{nu[n]}
+Q.5 Afttempt any 2 parts of_tl-lzfollowing' )
+(a) | Find the Fourier Series of the half-wave rectified waveform 5 Co-5 _—‘E
+shown below. }
+The waveform is defined as i
+_Vmsinwt, O0<awt<m
+x(t)—{ 0, < wt<2r
+with period
+2
+T=—
+¢ |
+(b) Find the amptitude spectrum and phase spectram of 5 CO-5
+x(t} = 4cos(50t) + 3sin(100t)
+!
+(©) i) Explain trigononnetrﬁ'ourier?icrieé, 5 CO-5 i
+
+ii) Explain exponential Fourier Series.
+

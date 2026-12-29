@@ -1,0 +1,120 @@
+& —,
+
+Total no. of Pages:"................ Roll no.
+
+Degree: B. Tech (ECAM) Semester: IV — Course work
+END-SEMESTER EXAMINATION, APRIL-MAY,2024
+
+Course Title: Microprocessor & Computer Architecture
+
+Course Code: EACPC12 . '
+Duration: 03 Hours : Max. Marks: 40
+
+Note: - Attempt all questions in the given order on)
+
+y. Missing data/information (if any),
+maybe suitably assumed & mentioned in the answer.
+
+L[]
+
+List the control signals used in minimum mode and
+
+maximum mode operation of 8086,
+
+2. _Explain the maximum mode configuration,
+
+What is ALE and explain its importance,
+
+Explain memory segmentation in 8086 and the
+
+importance of BIU unit of 8086 in fetching data
+
+from memory segment.
+
+What is the importance of status register in 8086.
+
+2. Explain the various instructions used to change the
+status of status register with example.
+
+Ie 1.
+
+L. Explain the importance of vector table in 8086.
+
+2. Explain how 16 input/output devices are connected
+
+to 8086.
+
+Discuss the role of stack memory while processor
+
+process an interrupt.
+
+2. Write the programs to transfer five data’s using
+string instructions and basic data transfer
+
+instructions
+
+Explain the various indirect addressing modes with
+
+the help of instructions and the use of those
+
+instructions.
+
+What is BSR mode and its practical use.
+
+Attemptany 2partsof the following | | ]
+- What is the 16-bit instruction format of direct and 1 2
+indirect addressing instruction. .
+2. Explain how a hardware control unit connects the
+various registers to the common bus.
+3b
+
+3
+2
+2
+
++ What is instruction cycle and draw the flowchart of 3
+instruction cycle for various instructions and
+explain in detail.
+2. How many timing signals are required to fetch and
+decode an instruction and name the micro
+instructions performed in each timing 3
+- W
+
+2c 1.
+
+Explain how the control unit controls:
+the data transfer between various
+
+general-|
+registers and ALU inside CPU
+how it controls the various logical operations
+
+using a common control instruction written in control
+memo
+
+m Attempt any 2 parts of the following
+
+I
+1. Explain how an assembler assemble the instruction 4
+using first pass and second pass.
+4b 1. What is micro programmed control micro 2
+instruction.
+Explain address sequencing in micro programmed
+control. 2
+4¢
+
+Differentiate Harvard and Von
+architecture,
+2. _Differentiate CISC and RISC architecture.
+Attempt any 2 parts of the following
+1. What is instruction pipelining and draw the space
+time diagram of pipelining for 5 segments and 6
+tasks and explain.
+
+Explain the various conflicts and their remedies in
+
+instruction pipeline.
+Explain DMA mode of data fransfer,
+
+-Neumann
+

@@ -1,0 +1,83 @@
+Total no. of Pages: ...2............. ROIIDO. cvvereiiiinieiiiiiienne
+
+Degree: ......... B.Tech.......... Semester: ...... s Ty — Course work
+END-SEMESTER EXAMINATION
+
+Course Title: Control Systems
+
+Course Code: EEEEC15/ECICC18
+
+Duration: 3 Hours Max. Marks: 40
+
+Note: - Attempt all questions in the given order only. Nlissing data/information (if any), maybe
+suitably assumed & mentioned in the answer.
+
+[ Q. Question Mark_sT CcO ]
+
+No.
+
+Attempt any two parts of the following
+
+1a | Compare and contrast the open loop and closed loop control systems. 4 1
+1b | Derive the transfer function of field-controlled DC motor. 4 1|
+le | Find the transfer function for the block diagram shown below: 4 1
+
+B
+
+| Q.2 | Attempt any two parts of the following
+2a | Obtain the closed loop transfer function for the system shown below:
+
+(_F , -
+2b | Determine the sensitivity of the overall transfer function for the system | - 4 2
+shown below with respect to change in parameter K.
+
+"
+
+R
+
+)
+2¢ ‘ Discuss the effect of parameter variation in a close loop system.
+
+Q3 l Attempt any two parts of the following
+
+[ 3a | Derive the expression for peak time, rise time for a second order system
+subjected to unit step input.
+
+3b | The open loop transfer function of a unity feedback system is given by
+
+K
+G(S) - s(14sT)
+By what factor (a) the amplifier gain be reduced from 75% to 25%. (b)
+
+the damping ratio increases from 0.1 to 0.6
+
+where T and K are constants having positive values.
+
+3¢ | Sketch the Root Locus Plot for the system having the Transfer Function 4 3
+K
+as: G(s) = s(s+2)(s+3)
+
+Q4 l Attempt any two parts of the following
+
+4a | Sketch the Bode Plots and determine the gain crossover and phase 4
+crossover frequencies. '
+10-
+
+G5 = ~——et
+: (s) s{(s+0.55)(1 + 0.1s)
+4b | For the transfer function given below, sketch the Nyquist Plot and
+
+determine the stability: G (s) ='m
+
+4¢ | Explain Nyquist stability criterion with necessary conditions. Define gain
+margin and phase margin and explain their importance in stability
+analysis.
+Q.5 | Attempt any two parts of the following R
+L
+
+block diagrams.
+Derive the transfer function of Phase Lag Network.
+
+Sc¢
+e
+

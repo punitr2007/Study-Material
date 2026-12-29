@@ -1,0 +1,69 @@
+NETAJ SUBHAS UNIVERSITY OF TECHNOLOGY, EAST CAMPUS, GEETA COLONY
+NEW DELH 1
+
+Total no. of Pages--01 Roll no. .occooeerna.
+
+THIRD SEMESTER — B TECH
+MID-SEMESTER EXAMINATION, February 2026
+Course Code- EAEPEG02
+Course Title- Deep Learning
+Time- 1:30 Hours Max. Marks- 20
+Note: - Attempt all questions. Missing data/ information if any, may be suitably assumed &
+
+mentioned in the answer.
+s
+
+Q.
+No.
+
+la’ [How does a biological neuron transmit signals?
+
+Question
+
+1b | Explain the perceptron training rule with a_suitable example.
+2a | Consider a single neuron with Inputs: x; = 1, x, = 0,
+Weights: wy = 0.4, w, = 0.6 Bias: b = 0.1, Activation function:
+Sigmoid 7 = 0.5 Target output: t =1
+
+Compute: Updated weights after one backpropagation step
+
+Why a single layer perceptron can’t solve XOR problem? How do
+you Solve XOR problem using neural networks?
+
+3a |For the function:
+
+fxy) = x?* +100y?
+'Which optimizer is more suitable: SGD or RMSProp?
+Justify numerically.
+
+Using gradient descent algorithm, minimize
+the function f{(x)= x2, with initial value of x=3, and learning rate as
+0.1, Calculate the values till 4 iterations.
+
+A hidden layer has activations h = [1, 2, 3, 4, 5]
+Dropout probability p = 0.4.
+
+Given dropout mask r=1[1,0,1,0,1]
+
+a. Compute the output using inverted dropout.
+
+b. Compute the cxpected activation of the 3rd neuron during training
+(without inverted scaling).
+
+4b Assume a 3-Layer Feed forward neural network, describe the
+computations at each layer involved in “forward pass” with
+suitable notations.
+
+5a |Given a mini-batch of pre-activation values: x = [2, 4, 6, 10]
+
+a. Compute batch mean and variance.
+b. Giveny = 2and § = 1, compute the final BatchNorm outputs.
+
+Discuss about the significance of the following
+activation functions
+
+i) Sigmoid
+
+ii) ReLU
+
+(¥ Scanned with OKEN Scanner

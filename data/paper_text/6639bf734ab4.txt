@@ -1,0 +1,46 @@
+ Total no. of Pages: 01                                                            Roll no
+
+
+
+                                Degree B-Tech, Semester 3~I (Backlog)
+                     SUMMER SEMESTER (MID-SEMESTER) EXAMINATION, June, 2024
+
+                                  Course Code- EJECCO8/ECECCO8/INECCO I
+
+                                     Course Title- Digital Circuit and System
+
+Time-I :30 Hours                                                                         Max. Marks- 15
+Note: Attempt all questions in given order only. Missing data! information (if any), maybe suitably assumed &
+      -
+
+
+mentioned in the answer.
+
+                                           Question
+          Perform the following conversion
+         1) (1010111) gray to binary
+         2) (01101011) excess 3 to decimal
+         3) (237.8) octal to decimal
+      Perform the following addition using 2’s compliment method
+
+          (+29) + (+19)
+
+     Realise a JK flip flop using SR flip flop.
+
+     Solve the following using rules of boolean algebra
+    Y= A’B + ABD+AB’CD’+BC
+
+     Implement a 16X1 multiplexer using 4X1 multiplexer.
+
+     Find the minimum SOP for the given ftrnction using K maps
+
+    YErn (0,2 3,6,7) +~d(8,1O,ll,15)
+
+    Implement a full subtractor circuit using a PROM
+
+    Write a short note on error detecting and correcting codes
+
+    Design a mod 10 counter using D flip flops.
+
+    Design and explain 4 bit Serial in Parallel Out (SIPO) synchronous counter.
+

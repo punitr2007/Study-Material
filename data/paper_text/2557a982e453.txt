@@ -1,0 +1,88 @@
+Total No. of Page(s): 02.. RollNOo e ininsss
+THIRD SEMESTER B.Tech. (ECE)
+
+END SEM. EXAMINATION, Nov.-Dec. 2025
+
+Course Code: ECECCOS\EIECC08\ICECC08 (Backlog/Old Scheme)
+Course Title: Digital Circuits and Systems
+
+Time: 03:00 Hrs. Max. Marks: 40
+
+Note: Attempt all the five questions. All questions carry equal marks. Missing data/information
+if any will be suitably assumed and mentioned in the answer.
+
+No Question Marks | CO
+
+QI | Attempt any 2 parts of the following
+(i) Obtain the minimized expression for a combinational circuit for BCD to 2421
+1(a) | code conversion. G+ | co1
+(i) Implement it using NOR gates only
+1(b) (i) Write the truth table for Gray-to-BCD code conversion :
+(ii) Design the corresponding circuit using 4x1 multiplexers and basic logic gates.
+Design a combinational logic circuit that detects the presence of any of the six
+() illegal code groups in the 84(-2)(-1) code (used for the binary representation of
+digits 0 to 9) and provides a logic *1° output when any illegal code is detected.
+Implement the circuit using a decoder.
+Q2 | Attempt any 2 parts of the following
+Solve the following expression using K-map:
+F(A.B.C.D,E)=Ym(1,3,4,7,8,9,12,15,17,19,23,24,25,28);
+2(a) | d(A.B.C.D.E)=)m(0,2.6.10,13,29.30) [ @2 | co2
+i) SOP form
+i) POS form
+2b) Design a combinational circuit to compare the magnitudes of two 2-bit numbers.
+Implement the designed magnitude comparator using a PROM of suitable size.
+20) Design a BCD Adder using 4-bit parallel adders. Explain its working with necessary
+logic diagrams.
+| Q3 | Attempt any 2 parts of the following ¥
+Using positive edge-triggered JK flip-flops, design a synchronous Mod-5 counter |
+3(a) | whose counting sequence is as follows: @) Co3
+110 = 101 = 001 > 111 > 011 > 110
+Design a 4-bit register, incorporating 4 multiplexers and 4 positive edge-triggered
+| D flip-flops. having the behavior specified by the table given below:
+
+Select Line SO | Select Line Sl_l Register Operation
+
+(3+1) CO1
+
+@ | con |
+
+4) CcO2
+
+4) C02
+
+0 0 Circular shift right
+3(b) ) €03
+0 | Hold
+1 0 Synchronous reset
+1 1 Complement content
+e e b
+Using negative edge triggered S-R flip flop, design a sequential circuit for the State
+3(c) | Diagram given below: (4) Co3
+
+Q4 | Attempt any 2 parts of the following =5
+
+Draw the gate-level implementation of 3 X 8 decoder using basic gates and write “@ o
+
+4(a)_? the VHDL code for its implementation using structural modeling.
+Write a VHDL module for a 3-bit asynchronous up-counter with asynchronous reset
+| 4(b) | using behaviaral modelling. Do mention the possible commetits explaining the ) Co4
+logic used alongside the code for better understanding of the implementation.
+Draw the state diagram and circuit of 3-bit Johnson counter. @ s
+
+4(0)7 Also write the VHDL code for the counter.
+
+Q5 | Attempt any 2 parts of the following
+
+Explain the working of a R-2R ladder DAC with circuit diagram and derive the | @ o
+
+56 output voltage expression for the circuit.
+(i) Draw the MOSFET-based circuit implementing the Boolean expression:
+5(b) ¥ = A+ B+C using the CMOS logic circuit family, and explain its functioning. @2 | cos
+
+(i1) Explain the following terms related to logic families: Propagation Delay, Noise
+Margin, Power Dissipation, and Fan-out.
+
+Implement the circuit detined by following equations: Fi = 3(0,1,3,5) and F> = |
+5(c) | 3(3,5,7) using a PLA with 3 inputs and minimum product terms. Draw the PLA 4) COs
+table and the circuit diagram.
+

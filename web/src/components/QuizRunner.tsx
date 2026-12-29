@@ -259,6 +259,7 @@ export function QuizRunner<Q extends RunnerQuestion>({
 }
 
 function CorrectAnswer({ question }: { question: RunnerQuestion }) {
+  if (question.marksToAll) return <>Every answer gets the marks.</>;
   if (question.type === 'NAT') {
     return question.ansMin === question.ansMax
       ? <>The answer is {question.ansMin}.</>

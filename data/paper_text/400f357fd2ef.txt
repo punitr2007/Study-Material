@@ -1,0 +1,106 @@
+ .Ji   no. of Pages’    q..                                                  Roll no
+                                                                                                         2a   (i) The probability mass function of a random va able Xis given by pf’() 5         C01
+        l)egree: B. Tech                                                            Semester: 3~                 c.4’.’i!, I 0, 1,2,..., where 2 is some positi4 value. Find P{X-= 0)
+                 END-SEMESTER THEOt~              EXAMINATION, NOV-DEC, 2024                                  and P{X> 2).
+                                                                                                              (ii) A school class of 120 students is driven in buses to a symphonic
+                       Course Code: ITECC3( ~
+                        Course Title: Probabi ~y Theory aad Stochastic Process                                performance. There are 36 students in one of tile sea, 40 in another, and
+                                                                                                              44 in the third bus. When the buses arrive, one f the 120 students is
+        Time: 03 Hours                                                          Max. Marks: 50                randomly chosen. Let Xdenote the number of st\ ents on the bus of that
+                                                                                                              randomly chosen student, and find .EfXJ (till 2nd d imal place).
+Not - - Attempt all the five questions. Missi g data/Information (if any), maybe suitably
+assitined & mentioned in the answer.                                                                     2b   (i) Consider an experiment that consists of cot ting the number of a 5             CO~
+                                                                                                              particles given off in a I -second interval by      gram of radioactive
+                                                                                                              material. If we know from past experience that, o’ he average. 3.2 such a
+Ewt                                      Que ion                                          Marks     Co
+                                                                                                              particles are given off, what is a good approxin tion to the probability
+                                                                                                              that no more than 2 a particles will appear?
+ Q       Attempt any 2 parts ofthe following
+               ...
+                                                                                                              (ii) Consider a function
+  it      A bin contatns   3 dtfferent types of d posable flashlights. The probability
+          that a type Iflashlight will give o~ - 00 hours of use is .7, with the                              f~x)=~,, ~                 —ro<x<
+          corresponding probabilities for type arid type) flashlights being .4 and
+          .3, respectively. Suppose that 20 pa ,r.t of the flashlights in the bin are                         Find the value of’a’ such that f(x~ isa pdf of a    ntinuous r.v. X
+          type l,3Opercentaretype2,and 50 ercentaretype3.
+          (I) What is the probability that a r .domty chosen flashlight will give                        2c   For each of the following random variables, find    e Moment Generating 5          C’
+          more than tOO hours of use?                                                                         Function.
+         (ii) Given that a flashlight lasted ov 100 hours, what is the conditional                            (i) X is a discrete random variable, with PMF
+         ~bility that it was atypej flashli )J~j,2, 3?
+ lb      (i) At a certain stage of a criminal in stigation, the inspector in charge is                                                            ~-,      k=1
+         60 percent convinced of the guilt of certain suspect. Suppose, however,                                                         P~(k)= ~
+         that a new piece of evidence which nws that the criminal has a certain
+         characteristic (such as left-handed as, baldness, or brown hair) is                                                                      j,       k=2
+         uncovered, If 20 percent of the pop .ation possesses this characteristic,                            (ii) Y is a Uniform (0,1) random variable.
+         how certain of the guilt of the soap should the inspector now be if it
+         turns out that the suspect has the cbs, teristic?                                               Q3   Attempt any 2 parts of the following                                          10   —     -
+
+
+         (ii) A system consisting of n separa components is said to be a series                          3a   Consider a circle of radius .1?, and suppose that a tint within the circle is 5    C03
+         system if it functions when all n cc ,onents function. Assume that the                               randomly chosen in such a manner that all regm ns within the circle of
+         components rail independently and hat the probability of failure of                                  equal area are equally likely to contain the pci . (In other words, the
+         component k is Pt , lel,2,..n. Fi I the probability that the system                                  point is uniformly distributed within the circlcj I we let the center of the
+         functions,                                                                                           circle denote the origin and define rand not the coordinates of the
+                                                                                                              point chosen (Figure below), then, since (K, yj ~d qually likely to be near
+ Ic      (i) An urn contains two type A coins ad one type B coin, When a type A 5                  COI        each point in the circle, it follows that the joint d nsity function ofXand
+         coin is flipped, it comes up heads v i probability 1/4, whereas when a                               Yis given by
+         type B coin is flipped, it comes up I ds with probability 3/4. A coin is
+         randomly chosen from the urn and ±1 ped. Given that the flip landed on                                        ~o,
+         heads, what is the probability that itt a type A coin?                                               f( Xj )_Ic.ifxZ+Y2SRZ
+                                                                                                                               if x2+y2>R2
+
+        (ii) It is known that screws produ 4 by a certain company will be
+        defective with probability .0, indepe lently of each other. The company
+        sells the screws in packages of 10 ant rfers a money-back guarantee that
+        at most I of the 10 screws is defectiv What proportion of packages sold
+        must the company replace?
+Q2      Attempt any 2 parts of the following                                             10                                                                2
+                                                                                                                                                                                                   5       CC
+3
+
+
+
+
+             fot’ some value of c.
+             (i) Compute the probability that 0, the distancefrom the origin of the
+             point selected, is less than or equal to a.
+             (ii) Find E [D).
+                                                                                                                     fi) Find P(Xr3 I X32)
+    3b       Let Y X’ . Find and sketch the pdf of V if X it a uniform random                    5        CC)
+                                                                                                                      (ii) Find P(X3t1 I Xa”l)
+             variable over (-I, 2).
+                                                                                                                     (iii) If we know P(Xo~I)=I/3, find P(X&1,
+    3c       Let X and Y be independent uniform random variables over (0,1). Find                S        CC)
+             the pdfufZXY.                                                                                           (iv) If we know P(Xe=1>”t/3, find P(Xo=1, Xi       )Cz=3).
+
+    Q4       Attempt any 2 parts of the following                                   .        .   to       —     Sb   (i) A drive-in banking service is modelled as e    tIM/I queneing system, S           Cd5
+                                                                                                                     with customer arrival rate of2 per minute, It is   sired to have fewer than
+    4a       (i) Write a short note on Wiener Process. State the expectation, variance,          5        C04        5 customers line up 99 % of the time. How           should the service rate
+             autocorrelation and auto-covariance function for a Wiener Process X(t).                                 be?
+             (ii) Differentiate between Strict Sense Stationary and Wide S~nse                                       (ii) A corporate computing center has 2 comç rs of the same capacity.
+             Stationary Process.                                                                                     Thejobs arriving at the center are of two types ternal jobs and external
+    4b       (i) Consider the random process                                                     5        C04        jobs. These jobs have Poisson arrival times wr ates 18 and 15 per how
+                                                                                                                     respectively. The service time for ajob is an e nential r.v. with mean)
+                                X(t)~ AcosQot+O),         —oe< t<                                                     minutes. Find the average waiting time per       when one computer is
+                                                                                                                      used exclusively for internal jobs and the othe, external jobs.
+             Where A and to are constants and O~ is a uniform random variable over
+                                                                                                                Sc    Customers arrive at a watch repair shop accor’     to a Poisson process at       5    C Is
+             (- ,r, a) .ls X(t~ a Wide Sense Stationary process or not?
+                                                                                                                      a rate of I ptr every 10 minutes, and the 5cr’     time is an exponential
+             (ii) Define Birth-Death Process with state transition diagram and                                        r.v. with mean 8 minutes.
+             equilibrium equations.
+                                                                                                                      (I) Find ihe average number of customers L, ti average time a customer
+    4c         Patients arrive at the doctor’s office according to a Poisson process with        S        C04         spends in the shop W, and the average time a• tomer spends in waiting
+               rate .2. ~‘l/lO mintite. The doctor will not see a patient until at least 3                            for service W~.
+             . patients are in the waiting room.
+                                                                                                                      (ii) Suppose that the arrival rate of the custo   rs increases tO percent.
+              (i) Find the expected waiting time until the first patient is admitted to sbe                           Find the corresponding changes in L, W, and
+              the doctor.
+
+              (ii) What is the probability that nobody is admitted to see the doctor in the
+              first how?
+
+    Q    5    Attempt any 2 parts of the following                                                   ho
+                                                                                                                                                              1-
+                                              3
+

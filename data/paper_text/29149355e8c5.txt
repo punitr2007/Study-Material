@@ -1,0 +1,81 @@
+Total no. of Pages:2 Roll, No.......... cssevinsevsaiass
+
+II"* SEMESTER, B. TECH: ECE (VLSI Design and Technology)
+END-SEMESTER THEORY EXAMINATION, NOV-DEC, 2025
+Course Code: VTECC304 Course Title: Microelectronics
+Time: 3:00 Hours - Max. Marks: 50
+Note: Missing data/information, if any, may be suitably assumed and
+mentioned in the answer.
+
+(a) Draw the high frequency model ofa MOSFET in common | 5 CO1
+source configuration and determine the expression for its
+short circuit current gain and the expression for the unity
+gain frequency therefrom, in terms of the relevant
+parameters. |
+
+(b) For the differential amplifier, shown in Fig. 1 drive an | 5 Cco1
+expression for its small signal transconductance gain and
+Tout..
+",
+
+(a) For the CS amplifier of Fig. 3 draw a high frequency
+model and by appropriate analysis show the influence of
+Miller’s effect in the expression for the 3-dB bandwidth,
+
+of the circuit.
+
+—~Vge
+
+Fig.3
+(b) Explain how in place of the resistor Rp in the circuit of | 5 CcOo2
+Fig. 3, aMOS cwrrent mitror can be used as an active load.
+(c) Draw the circuit of a cascode amplifier, biased by a | 5 co2
+constant current source and explain how cascoding results
+in an increased value of the voltage gain.
+
+(c) For the compensated common source amplifier of Fig. 2
+carry out an analysis, using square-law, to determine the
+DC and AC components appearing in the output voltage
+of the circuit.
+
+(a) For the non-inverting amplifier shown in Fig.4, the open | 5 CO3
+Joop gain ‘A’ of the op-amp is A = 2 where ay is the
+s
+gain bandwidth product equal to 2mx105, Determine the
+bandwidth of the close-loop amplifier by deriving the
+formula used.
+v,
+' Fig. 4
+
+me II
+
+Attcmpt any two parts --
+(a) Compare the simple, Widlar, Wilson and Cascode current | 5 CO4
+mirrors, in terms of the relevant features.
+(b) Distinguish between class-A, class-B and class-AB' of CO4
+operations as applicable to power amplifiers.
+
+(c) What is the cause of crossover distortion in a push-pull |5 Co4
+amplifier? Suggest and explain a method to reduce this
+distortion.
+
+(a) What are the various steps involved in the preparation of | 5 COs5
+a wafer in the IC fabrication process?
+(b) For what purpose diffusion and ion-implantation are | 5 CO5
+used?
+(c) What is the function of Photolithography in IC fabrication | 5 COs
+process?
+
+b Draw the block diagram of a series-series feedback
+amplifier and determine the expressions for its closed loop
+gain, input impedance and output impedance.
+
+(c) Analyze the RC-phase oscillator shown in Fig. 5 and
+determine the expressions for the condition of oscillation
+and frequency of oscillation, in terms of relevant
+parameters, If R= 10 KQ, C= 0.01pF, Rp=10KQ and 1, of
+the MOSFET be 100 K£2, what should be the value of g
+of the CS amplifier so that the circuit can generate
+sinusoidal oscillations and what would be the frequency
+of the generated sinewave?
+

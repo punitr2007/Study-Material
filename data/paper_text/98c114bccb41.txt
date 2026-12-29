@@ -1,0 +1,96 @@
+Total number of pages: 1 Roll no.i.oivivviiiicieeens
+Degree: B.Tech Semester: 3
+
+Mid Semester Examination, September 2025
+Course Code: ITMTC301/INMTC301 Course title: Optimization Principles and Techniques
+
+Time: 1 hour 30 minutes Maximum Marks. 20
+
+Note: Attempt all the questions in the given order only. Missing data/information(if any), may be
+suitably assumed and mentioned in the answer.
+
+Q. No. Questions Marks | CO
+
+la Solve the following LPP using graphical method: 2 CO1
+Mex Z = 2z1 + 3o
+subject to
+z1 + @y < 30,
+z1—z3 20,
+z2 23,
+0< 2y <20,
+0< 2y <12,
+1b Solve the following linear programming problem. 2 CO1
+MaxZ= z+3y+6z—w
+subject to
+
+5z 4+ y + 62 4+ Tw < 20,
+62 + 2y + 2z + 9w > 40,
+Ty, z,w > 0.
+2a Find all degenerate basic feasible solutions of the system 2 COo1
+1+ T3 + 73 =3,
+T1— T2+ x4=0,
+Z1,%2,23,24 > 0.
+2b A retired person plans to invest up to Rs. 50,000 in NSC certificates yielding 12 percent 2 CO1
+interest per year and corporate bonds yielding 15 percent interest per year. The person
+is told to invest a minimum of Rs. 25,000 in the NSC certificates and a minimum of Rs.
+10,000 in the corporate bonds, with no more than one-fourth of the total investment to be in
+corporate bonds. Formulate the given problem as an LPP to decide how the manager should
+
+invest in each type of bond to achieve the maximum annual interest.
+3a Solve the following LPP using simplex method and discuss the nature of the solution: 2 CO1
+Min Z = —4x; + xy
+subject to
+1 — 222 S 2,
+
+—2x; + 25 < 2,
+z1. 29 2 0.
+
+-
+
+3b Consider a balanced transportation problem (TP) having 2 sources and 3 destinations such 2 CO2
+that the availability at each source is 30 units and the demand at each destination is 20 units.
+Given that the dual variables in the optimal table corresponding to sources and destinations
+are -1, 2, and 1, 2, 3, respectively. Then, find the optimal objective function value of the
+I_given TP. .
+
+4a | Consider the LPP 2| CO2 l
+Max 6x1 + 1229 + 1225 — 624
+
+subject to
+1+ 22+ 23 =4,
+1 +4zo + 24 =8,
+z1,%2,%3, T4 2 0.
+The optimum table is given by:
+
+Basis Solution 7 z2 z3 x4
+
+z3 2 3/4 0 1 -1/4
+s 2 1/4 1 0 1/4
+z 43 6 0 0 6
+
+Write the dual problem and find the solution of the dual problem from the optimal solution of
+primal problem without solving the dual.
+4b | Solve the following LPP using dual simplex method: 2| CO2
+Min Z = z1 + 29
+subject to
+221 + 22 > 4,
+
+1+ 7:z2 > 7,
+Ty, 52 > 0. :
+ing i i i 21 CO2
+
+5a | Justify the following statements with proper reasoning whether these are correct or incorrect.
+
+1. If primal has no feasible solution then dual has always unbounded solution.
+
+2. A primal and dual both can have an unbounded optimal solution.
+
+S e
+5b | Consider the problem of assigning 4 operators Oy, Oz, O3, O4 to 4 machines M, Mo, M3, My. The | 2 | CO2
+assignment cost (in Rs.) is given in the following table.
+
+17
+
+O3 | 38| 19 | 18
+Oy 19 | 26 | 24
+

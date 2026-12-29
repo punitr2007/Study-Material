@@ -1,0 +1,100 @@
+p P g D
+Fotal no. of Pages: 2 Rollno. oo,
+
+Degree: Bueeh ECAM Semester: V™" — Course work
+END-SEMESTER EXAMINATION, July, 2026
+
+Course Title: Digital communication
+Course Code: EAEPCS501
+Duration: 3:00 Hours Max. Marks: 50
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any)., maybe
+suitably assumed & mentioned in the answer.
+
+| Q Question Marks
+
+CcO
+
+Q1 | Attempt any 2 parts of the following
+Ia | Explain the Digital Communication System along with its advantages
+and challenges.
+Ib | For Binary symmetric channel having crossover probability *P’. 5
+Show that I(X,Y) = H(Y) + Plog, P + (1 — P)log,(1 — p)
+Find channel capacity per symbol.
+lc | A source emits 6 symbols with probabilities of 0.3, 0.25, 0.2. 0.12, 0.08.
+0.05 respectively. Construct Shannon-Fano coding and find efficiency.
+Q2 |’Attempt any 2 parts of the following
+2a_| What is Delta Modulation? Explain all its functional blocks. 5 Cc0o2
+2b | .Draw the Unipolar RZ, Unipolar NRZ, Polar RZ, Polar NRZ, Bipolar 5 CO2
+NRZ, and Manchester line code representations for the binary sequence
+01101.
+2¢ | A message signal of 10 cos(2m10*) is given to 10 bits PCM system. Cco2
+Find minimum transmission bandwidth of required by resultant binary
+sequence when it’s represented with
+; (i) Polar NRZ rectangular pulse
+. (ii) Polar RZ rectangular pulse
+I | (iii) _ Bipolar NRZ rectangular pulse
+
+i
+
+Co1 ‘
+
+(6{0)
+
+CO1
+
+| Q3 | Attempt any 2 parts of the followin .
+3a | What is Intersymbol Interference (ISI)? State the Nyquist Criterion for CcOo3 i
+distortion less baseband binary transmission.
+
+3b | Explain how Eye Patterns are used as an experimental tool to evaluate 5 Cco3
+| ISI and timing jitter in a communication system.
+3¢ | Derive the impulse response of a Matched Filter receiver and show that S C03
+
+its peak output SNR depends only on the signal energy (E) and noise PSD
+
+G Scanned with OKEN Scanner
+obsmsns et
+
+A message signal of 10 cos(2m10* t) is given to 10 bits PCM system. | 3 Co4
+Resultant binary sequences are represented with full width rectangular
+
+pulses and transmitted through free space by using a binary signalling
+
+scheme. Find transmission bandwidth required, if modulation scheme
+
+used is
+
+()  ASK
+
+(i)  PSK
+
+(i)  FSK
+with £, = 2MHz, f, = 1MHz. | ‘\
+Explain the generation and coherent detection of a Quadrature Phase 5| Co4 1
+Shift Keying (QPSK) signal with neat block diagrams B \
+
+Derive the expression for the Bit Error Rate (BER) of a coherent BPSK 5 ! (?()-r\
+system operating over an AWGN channel. L TR iy
+QS _Attempt any 2 parts of the followin A,
+Sa | A (6,3) Linear Block Code is defined by the following generator matrix: 5 | COS|
+1 0 0 1 1 1]
+
+!
+’ |
+i
+
+01 0:0 1 1
+0 01 110
+
+(i) Find the parity check matrix H.
+(ii) Decode received code 010101. I
+5b | Explain the Hamming code and Parity Check Matrix (H) with z\nr R COs
+example. Y W
+5¢ | Explain the process of coding in Convolution Codes and decoding in the 5 CO5
+
+Viterbi Decoder with an example. N S
+
+—————— ——————————— s
+
+G Scanned with OKEN Scanner

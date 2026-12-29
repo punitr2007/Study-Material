@@ -1,0 +1,325 @@
+-
+‘ N No. of pages: 1 R |
+E MID SEMESTER EXAMINATION 20 oll No...... . ‘ B ....
+V -2020
+: pas Code: ITC10 Subject: Probability ang Stochase Proce
+Sses
+
+'K Tim 1.5 Hows
+
+Note: Attemnpt all questions. Maximum Marks: 25 5
+
+CO | Mark
+%t X be a uniform random variable over GL1). Lety = Xn ‘-\S
+J,(,gfcalculate the covariance of X and Y. .
+
+wbyrEafcrtate the correlation coefficient of X and v Col |5
+
+G~ Show that if ¥ = X7, then
+: U(y) f (\/— COo3 |5
+fOIX 2 0) = —) _[xWY)
+: 1 - Fy(0) 2y
+
+3 A noisy resistor produces a voltage v, (t). At t=ty, the noise level X 2 | CO2 [ 5
+
+v, (£;) is known to be Gaussian random variable with pdf
+
+K = e [-3(2)']
+
+Compute the probability that |X| > ko for k=0, 1,2, ....
+
+Random variables X and Y are independent with coz2 |5
+
+Scanned with Lamscanner
+
+1
+
+— f}{(x) =—eg /zazu(x) and fy(y) z;—l_; "YI =<1
+
+Jyl>1
+
+Show that Z=XY is Gaussian distributed with 0 mean and variance
+i a?,
+
+Assume that the length of a phone call in minutes is an exponential
+
+asom variable X with parameter 1 = —. L [f someone arrives ata
+i booth j Just before you arrive, find the probablhty that yo
+
+; t
+(@) less than 5 minutes and (b) between 5 and 10 minutes:
+
+u have
+
+Max. Marks- 50
+any, maybe suitably assumed
+
+Men
+
+At
+
+Ly e —
+Describe the cumulative
+
+Probability density
+the relation fun
+
+ed in g . Missing data/ information ir
+Pta
+
+distribution function (CDF) and
+
+ction (pdf) of a random variable. What is
+een the CDF and the pdf ?
+
+Describe Gaussian distribution. Derive its mean and variance.
+"V Describe uniform distribution. Derive its mean and variance.
+
+‘ m Attempt any 2 parts of the following,
+
+|
+
+Define ij-th central moment of two random varinbles, X and Y.
+Write down the expression of covariance of X and ¥ and
+explain its significance.
+
+im0 T il
+
+o8 S|
+
+/ Consider X , a random varinble with the pdf fy (x). Derive the
+| pdf of ¥ where ¥ = g s
+
+random variable X is given by fy (x) =1, for 0 <
+a ?;p:'ﬁmmmmmpdmv where ¥ =
+
+3X+2
+State and prove Chebyshev inequality.
+
+Scanned with CamScanner
+NETAj;
+SUI:HAS UNIVERSITY OF TECHNOLOGY
+
+HIRD SEMESTER.
+END-SEMES TER-B.TECIL(ITIOT)
+
+Course Code; IEPC(g RR EXAMINA'I'ION, December, 2021(West Campus)
+Course Title: Proba
+Time; 3 Hours L
+Note; Attempt all i Max: Marks:
+
+mentioned in (he &::vs:i:n" Missing data/information (if any), may be suitably assumed &
+
+S.No. Question
+1. t_”“ | Marks | CO
+
+two parts
+° ﬁ)a::;‘ﬂate mean, mean square value and variance of uniform distribution over
+
+(©)
+
+bility ang Stochastic process
+
+COl1
+
+Let Y=aX +b. Show that if X = N(u,a%), Then prove that Y= N(ap+b, a® «?).
+
+Binary data are transmitted over a noisy communication channel in block of
+16 binary digits. The probability that a received digit is in error due to
+channel noise is 0.01. Assume that the errors occurring in various digit
+positions within a block are independent.
+
+1) Find the mean errors per block.
+
+(ii) Find the variance of the number of error per block. ot
+
+(iii) Find the probability that the number of errors per block is greater than or
+equal to 4. '
+
+3, _AAttempt any two parts :
+Let X and Y be Joint continuous random variables with joint PDF is given
+below
+
+'CO2
+_f2 x,ySOandx+y$1
+
+fur(xy) = {0 otherwise
+
+Find co-variance of X and Y
+
+Find Moment generating function of a random variable X uniformly
+
+canned wi amoscanner
+CamScanner
+
+g n
+; . } .& > W
+
+Roll No.
+
+o EN‘;;S::ESTER B.Tech (IT, ITNS) \ 4’1’\ .,v"“# '
+r'se Code- ITECCog y ESTER EXAMINATION 2021 P
+Process / INECCO6 Course Title- Probability Theory and Stochastic :
+Time: 3:00 Hrs
+
+Max Marks: 50
+
+Attempt
+
+all question issi
+
+ment ! S. Missing data / information (If any) may be suitably assumead &
+oned in the answer.
+
+TQ\-T 3
+Marks m
+
+No. Questions
+
+B
+
+Attempt any 2 out of 3 parts
+
+—_—
+In a box there are 100 resistors having resistance and tolerance
+assume each resistor has the same likelihood of being chosen.
+Define three events: A as draw a 47 ohm resistor, B as draw a
+a remohm resistor.
+Tolerance 5%
+10— |
+
+A [laz
+(1100 )
+Find the conditional probabilities oi}( A|B), )
+A submarine attempts to sink an aircraft carrier. It will be
+successful only if two or more torpedoes hit the carrier. If the
+submarine fires threc torpedoes and the probability of a hit i_s 0.4
+for each torpedo. What is the probability that the carrier will be
+Z‘::n]:lementary binary communication system consists of a
+transmitter that sends one of two possit?l.e.symbols (@aloraQ)
+over a channel to a receiver. The probabmhes‘that the symbol 1
+and O are selected for transmission are assumed to be P(1) = 0.6
+and P(0) = 0.4. The channel occasionally
+ws up at the r
+
+Scanned with CamScanner
+AR g - AL MMM T L WA XN ' SELRIE GRS AR A G
+
+CFind the marginal pmf's of X and Y. ‘ e Yoot , et
+' tAJt(‘ dYb: dependent, cdf.' e i vy
+. an r.v's with joint pdifyy (v,y) And joint B
+
+Forlx, )'l.h!:t Wemin(X,¥) where X .f:dvmqponmﬁd b
+
+ns with: '
+
+2) v - parameters (4, u).
+
+. 1d the pdf of W i X and ¥ ai '
+
+Let (X.Y) b:‘a bivariafe r.v. with tie joint paf ; E
+
+for(xy) = B2 ety —w Y < YLD Tk e e
+
+Comment whether X and ¥ are uncorrelated or not. Give proper [ - £
+l -
+
+with samne veriance o2 and W, js a constant. Consider X( -
+
+canned wi amocanner
+| ' JLet Xa ba a sequence of independent Berpoulipammss= ot
+‘ X © ' Xais then an iid random process taking on values fromth‘ ::at{i'.; roh t D R etk
+{1} An UP-Down counter is dtiven by +1-or-1. Let the i o " OB g
+¢ | counter be given by D = 4 - 1. Theti - 77/ oo 0 T e <
+
+b,
+
+i - [ Find the mean -and. variance of D - " w
+
+| | process withcrate A {mean arrival rate] and the s -
+
+:
+JIAC1)
+
+Scanned with CamScanner
+."«r @ ) Mp | = o)
+
+) 4o &
+Date:
+: \
+Roll No. \‘5/ V"V
+III SEMESTER B.Tech (ECE, EIOT) . A
+
+Conirss Coa END-SEMESTER EXAMINATION 2021
+
+¢ ECECC06/ EIECC06 Course Title- Probability Theory and Random Processes
+Time: 3:00 Hrs Max Marks: 50
+
+Att . ;
+empt all questions, Missing data / information (If any) may be suitably assumed &
+mentioned in the answer.
+
+Q. S
+l__No. Qng'tlon. Marks | €O
+@ Attempt any 2 out of 3 parts
+
+The lifetime of the system expressed in weeks is Rayleigh random
+variable X for which
+
+Sx(x) ={(x/ 200)e " 0<X
+0 x<0
+Determine the expected lifetime of the system given that the system
+
+has survived 20 weeks.
+A continuous random variable X has the PDF
+
+/.
+
+123 x>0
+
+fa(x) = 0, otherwise
+
+{a) Find moment generating function of X.
+X
+
+' Let X be the random variable with the following pdf.
+
+fe (X) =§e-l=| for all x
+
+Find CDF of Y if Y=X2
+Attempt any 2 out of 3 parts
+
+canned wi amoscanner
+with CamScanner
+
+Py W0 Gy
+
+(a) Find co-variance of X and Y-
+(b) Find Co-relation coefficien
+
+Attompt any 2 out of 3 parts” i
+. - -0.8 ..
+‘A Gaussian random variable for: which Xh’“-‘ﬁ an |
+. transformed to a new random variable bY ! ’
+s Yo Y losX <@ Sty
+2 0sXx<l0
+Sl ¥ 105X <0 .
+3 : R 03 2 £ L
+
+Jf X is Uniformly distri Sistributed in [-1/2; /2)-
+Find the p.d.f of random variable Y if the
+
+) = 26 S u@) and f0) = 3emu(y).
+
+of their sum Z =X +Y. !
+Ammpt‘-nyZontofSpu-u :
+
+m process X(t) given by ACos(2nf t+6) where IR :
+] saaﬂusdnnrandommi«blewthm ' e i. O
+
+msmwwmmm' m&*mw Aj
+Wm 9 s ‘ﬁm second
+
+canned with CamsScanner
+CamScanner
+

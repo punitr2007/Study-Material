@@ -1,0 +1,81 @@
+Total no. of Pages 2 ROIL N0..erverrensnsassssensanses
+
+V' Sem.-B.Tech. END-SEMESTER EXAMINATION, NOV.-DEC, 2023
+Course Code- EAEPC14 Course Title- DIGITAL COMMUNICATION
+
+DIGITAL COMMUNICA 2N
+Time- 03 Hours
+
+Max. Marks- 40
+Note: - Attempt all the five questions. Missing data/ information if any, maybe suitably assumed & mentioned in the
+answer.
+
+Attempt any two part of the following
+
+1(a) | What is importance of Digital modulation techniques and explain why? List out the
+
+advantages and dis-advantages of Digital Communication
+
+1(b) | Explain Matched filter. How it differs from Optimum filter? 14 |cor ]
+1(c) | Derive an expression for transfer function for Optimum Filter
+
+Q2 | Attempt any two part of the following
+
+2(a) | Explain the generation and detection of DPSK signal. 4 1CO2
+
+2(b) | Derive the Power spectral density of binary PSK signal and also explain the generation | 4 CO2
+
+and detection of coherent binary PSK signal.
+Outline the generation and detection of ASK signal and derive the power spectral density. | 4 | CO2
+
+3(a) | A discrete memoryless source has the letters A,B,C,D,E,F and G with correspondinm CcO3 —|
+probabilities {0.08, 0.2, 0.12, 0.15, 0.03, 0.02, 0.04} design the Huffiman code for the
+above source and determine the average length of the code word.
+
+Q3 | Attempt any two part of the following
+
+3(b) | The generator matrix of a (6,3) linear block code is given by 1+ | CO3
+‘ 10 00 1 1 1+
+G= lO 1 01 11 .
+0 011 10
+a). Determine if the code is Hamming Code. Find the parity check Matrix H of the code
+in symmetric form. :
+b).What is the minimum distance dmin of the code? How many errors can the code detect?
+How many errors can the correct?
+¢) Find the code word for 110,111,101
+
+A digital Communication system using QPSK. Assume that 4 symbols 41,1, 4 are | 4 CO3
+
+chosen with probabilities 1/8, 1/4, 1/2, 1/8 respectively. The channel is an ideal channel
+with AWGN, the transmission rate is 2 Mega baud and the channel SNR is known to be
+15.
+i) Determine the source information rate
+1i) If you are able to employ some capacity approaching error-correction coding
+‘technique and would like to achieve error-free transmission, what is the
+minimum channel bandwidth required? o - ‘
+
+Q4 | Attempt any two part of the following
+
+4(a) | What is Pulsevshaping? Explain the different pulse shaping filters use to avoid ISL
+
+4(b) | Elaborate how Inter symbol Interference occurs in baseband binary data transmission | 4
+
+systems.
+
+3(c)
+
+4(c) | Mlustrate “Raised cosine Spectrum” and discuss how does it helps to avoid ISI
+
+Attempt any two part of the following
+
+5(b) | Write down Salient features of CDMA and explain the CDMA channels
+
+What are the different problems in radio transmission system? How these will avoid
+
+4 |cos |
+using Spread Spectrum modulation.
+
+List out the various multicarrier modulation schemes? Distinguish between TDMA and
+
+FDMA Techniques.
+

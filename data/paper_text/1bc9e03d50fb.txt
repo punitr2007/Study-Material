@@ -1,0 +1,84 @@
+Totsl mo, of Pagee: 3 ol N, ..
+
+Degree: RITON - FCAM Semester: ¥
+FNDSEMESTER THEORY FXAMINATION, NOV.DEC . 2028
+Conrse Code: EAFPC0R
+
+Couwree Title: DIGITAL CIRCUTTS AND SYSTEMS
+
+Time: A3 Honre Max. Marks: 50
+Note: - Attempt sl (he five questions. Missing data/ information (If any), mayhe suitably assumed
+
+& mentioned in the answer,
+
+o7 7 Question Marks co |
+| N
+{ Q1 | Attempt any 2 parts of the following
+i -
+{ i IMx=2¢2Sand y = 15.5, find their binary sum 3 col
+| | and difference using 2's complement method,
+{ ' i, Find BCD sum of 462 and 537 2
+: 16 | Minimize E;ing Roolean Algebra 5 co1
+[F-ABED+ABCD+ABCD+ABLD + ABTD + ABCD
+! 1¢ | Design a binary comparator circuit with inputs (A1Aq, BiBy) & outputs 5 Co1.2 |
+{ | (A>B. A=B and A<B)
+|
+!‘ Q2 1 Attempt any 2 parts of the following
+22 | Minimize the function using K-map, and implcment using NAND- 5 [¢+7)
+
+f NAND logic:
+{ F(P,Q,R.8)=Xmin (0, 2,8, 12) +d (4,9,10,11)
+
+26 | Implement a full adder using a 1:8 De-Multiplexer.
+
+[~ coz
+
+2 | Implement using 4:1 MUX
+F(A.B,C,D)=Zmin(0,2,3,6,8,12, 13, 15).
+
+|
+
+_J.coz 1
+
+| Q3 | Attempt any 2 parts of the following
+BT
+
+| 3 Design a Mod-12 asynchronous counter and draw its waveforms,
+
+"_ CO3
+
+I 3b | Draw and cxplain 3-bit bi-directional SISO shift register.
+
+Cco3
+| 3¢ | Design a synchronous 3-bit up counter, using J-K Flip-flops; and 5 co3
+f | draw its waveforms.
+j‘ Q4 y'A_ncmpl any 2 parts of the following
+‘i' 4a "Explain the importance of entity-architecture pair in VHDL, 5 | cos
+
+f
+
+["4b T"Write the VDL Program for 8 to | Multiplexer using case statement.
+P e
+
+s:lcota
+
+Fa;,c L2
+
+i’ de [ Write the VHDL medile code for J6 Nip-flap
+!
+
+’ crms
+t Qs iAu?&m( any 2 parts of the following : Z
+;’"34' Differentiate Mealy and Moore FSM with cxarmple and 17153 77
+Draw the Mealy state diagram to defect the sequence 101
+
+" 5h | Draw the CMOS circuit diagram to implement the given funetion O T rn "’
+F=(AB+(C+D) |
+
+Sc | Write notes on the following: T s U E
+1. Noise margin and Fan-out | |
+2. Programmable logic devices. L j
+
+fage:2/2
+
+(¥ Scanned with OKEN Scanner

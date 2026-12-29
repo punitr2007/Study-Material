@@ -1,0 +1,84 @@
+Total no of Page...1 ROII NO. cveiriarnn
+
+Summer Semester
+
+MID-SEMESTER THEORY EXAMINATION, June, 2023
+Course Code- EEEECO3/4eieea3d — (C1 (L 03 [ ECECCOS
+
+Course title- Signal and System
+
+Time- 1:30 hour Max. Marks- 25
+
+Note: Attempt all questions. Missing data {if any) méy be suitably assumed and mentioned in the answer sheet
+
+Marks | CO
+
+COl
+
+p |25 co1l
+
+Q.No Questions
+
+te time signals with the
+
+1a Define signals and explain continuous time and discre
+help of diagram
+
+ib Discuss different operations on continuous time signal {by using unit ste
+
+function uft);
+
+Time delay/advance,
+
+Time folding,
+
+) Time scaling
+2a What are even and odd signals, and prove that any signal can be represented as | 2.5
+
+the components of even and odd signal?
+
+co1
+
+2b Determine signal f(t) is even or odd? 2.5 cO2
+b f{t)=t3sint
+3a Define unit step function and draw the waveform for the signal 2.5 Cco1
+
+Vit)= u(t-l)+u(t-2)+u(t—3)+u(t‘4)- 4uft-5)
+
+2.5 co2
+
+2.5 Cco1
+
+3b The unit step response of a system is (1-e*).u(t),
+
+then its impulse response is?
+
+transform of the signal F{t),
+F(t)= 10t e
+
+ed by
+
+Y(t)= x{t?);
+
+Comment weather the system is linear, causal and time in
+
+Sa Define convolution for a linear time invariant (LTI system, and disc
+
+L involved In determining convolution of an LTI system?
+Sh Find the output y(t)=? for the given continuous time LTI system with unit | 2.5
+impulse response h(t).
+
+Determine the Laplace
+
+4b The continuous-time system defin
+
+-variant or not ?
+uss the steps
+
+25 Cco2
+
+co1
+
+x(t)= e?uft)
+hit)= u(t-3)
+

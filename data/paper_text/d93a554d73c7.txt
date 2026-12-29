@@ -1,0 +1,87 @@
+B
+
+2o\ LeND)
+CAUMAIALIN_
+
+Total no. of Pages: 2 ROl 110. wwoivveerrecenns
+
+Summer Semester
+END-SEMESTER EXAMINATION, July 2023
+
+Course Code- EEEECO3/ICICCO3/ECECCO5
+Course Title- Signal and System
+
+Total No. of Students in Course: 28
+
+Time- 3 Hours ) ~ Max. Marks- 50
+
+Note: - Attempt all the five. questions. Missing data/ Information if any, maybe suitably assumed &
+mentioned in the answer.
+
+T
+Question | Marks [e]
+Qi Attempt any 2 parts of the following ) ) :
+la The energy of the continuous time signal is ‘ 1
+
+x(t) = p(t-1)-r(t-2)-r(t-3)+r(t-4)
+1b Determine the rms value of the periodic waveform e(t) shown in the
+figure is
+
+ic Define steps in Cosvolution. Determine the output y(t) for a given 5 1
+continuous time LTI system with unit-impulse response hit),
+x(t) = 2. u(t)
+
+h{t) = u(t) .
+Attempt any 2 parts of the following
+1a Consider a continuous time system with input x(t) and output y(t) 5 1 1
+given by
+y(t) = x(t) cos(t)
+This system is linear or not and time-invariant or not.
+1b Find the Laplace transform of 5 2
+x{t) = €% sin5t u(t) Air
+1c Determine the partial fraction expansion and hence inverse Laplace 5 [ 2
+transform of the function,
+$2+25-2
+X({s) Rl ROC: Re(s) >3 N
+Attempt any 2 parts of the following |
+la Consider the LTI system given by the differential equation 5 2
+dy 1
+-d-t-+-6-y(t)~3x(t) .
+The response of the system to the input x(t) = 3 e_3u(t}
+1b The laplace transform of the function f{t) 5 2
+
+552+235+6
+Fs) = Sozer)
+Ast $ oo, f(t) approaches
+
+1c Solve the differential equation using Inverse Laplace, 5 2
+dy(t
+20 1530 =20
+With initial condition y{0+)= -2, and input x(t) = 3 e~ u(t).
+Q4 Attempt any 2 parts of the following ——
+la The z-transform of the signal x(n), and its ROC, 5 2
+Xx(n)=a" forn=20
+0 forn <0
+ib Obtain the z-transform of the discrete time signal, and ROC -
+X[n] = u{-n)
+1c Define sampling theorem. 5 3
+Determine the inverse z-transform of F(z) = ;—h; if u(t) is the unit
+step and 6(t) is the unit impulse function.
+Qs Attempt any 2 parts of the following ‘
+la Determine the Fourier transform of the signal x(t) 5 3
+
+x({t)=e10t  for|tf <1
+
+0 or |£] >1
+1b -_} A periodic function f{t), with a period of 2n is represented as its 5 4
+fourier series,
+Flt)= a0+ X ancosnt + Y, bnsinnt
+
+f(t)=Asint, Ost<m
+0 nst<2n
+
+The fourier coefficients a, and b, of f(t) are:
+lc Obtain the fourier transform of the single side exponential function 5 5
+
+e~ u(t). Also draw the spectrum.
+

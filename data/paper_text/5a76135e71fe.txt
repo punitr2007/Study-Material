@@ -1,0 +1,73 @@
+Total No. of pages: 2 Roll No.................
+
+Degree: B.Tech. Semester: III - Course work
+END-SEMESTER EXAMINATION, NOV .- DEC. 2024
+Course Title: Mathematics for Signal Processing and Communication
+Course Code: ECMTC04
+
+Time: 3 Hours Max. Marks: 50
+Note: - Attempt all questions in given order only. Missing data/information (if any), maybe
+suitably assumed & mentioned in the answer.
+
+Q. No. Question ' Marks
+Attempt any two parts of the following:
+
+la (i) Show that G = {(a,b):a+# 0b€ R} is a group under the 5 CO1
+composition given by (a, b)(c,d) = (ac, bd)
+(ii) Show that H = {(1,b) : b € R} is a subgroup of the group G
+defined above.
+
+1b Define homomorphism of a group. If f : G — G’ is a homomor-
+
+phism then kernel of f is a normal subgroup of G
+Define Ring and Field . Prove that a finite Integral domain isa | 5 CO1
+
+field.
+Attempt any two parts of the following:
+2a Define subspace of a vector space. Is W a subspace or not? 5 CO2
+W ={(z,y,2) eR® |z +y=zand a,y, 2R}
+2b Define linear independent and linear dependent vector. Are the 5 CO2
+
+vectors 1 = (1,2,—1), 2o = (1,-2,1), z3 = (=3,2,~1), 2, =
+(=2,0,0) in R? linear independent or not?
+2¢ Define linear transformation. Define 7 : R® — R? by T{z, v, 2 CO2
+- (z +y,x + 2). Show that 7 is linear transformation. -.
+Q3 | Attempt any two parts of the following:
+3a Evaluate [, curl F - 7dS, where ¥ = yi + zj + zk and S is the 5 ' CO3 |
+portion of the surface «? +y? — 2ait + az = 0 above the 2y-plane.
+
+Also verify the stokes’ theorem.
+3b Verify Green theorem in the zy-plane for 5 CO3
+
+/c [(:vy2 - 2:z:y) dz + (mZy + 3) dy]
+
+around the boundary C of the region enclosed by 3? = 8= and
+T =2,
+
+Verify Divergence theorem for F = 4z2i —
+
+he“cube bounded by the plancs = =lLy=0y=1z2=| )
+
+Y%7 + yzk taken over 5 CO3
+
+TR B I Y R DY e
+Attempt any two parts of the following: B
+da |Ifu—v=(z—y)(2®+4zy+y?) and f(z) = u+ v is an analytic | 5 | CO4
+function of z = x 44y , find f(2) in terms of z .
+
+4b | State and prove the Cauchy’s integral theorem. 5| CO4
+dc | Determine the poles of the function %5 and the residue at each
+pole.
+Attempt any two parts of the following:
+5a | Solve g;% - ng + g_z = 0 by separation of variables method. 51 CO5
+
+3sin(nre), u(0,t) =0, u(¢,1) = 0 where 0 < z < (.
+5¢ | Define the wave eqution in single dimension. Solve the equation | 5 | CO5
+f;%’ = c2%, indicating the vibration of the string of length ¢,
+fixed at both ends, given that y(z, 0) = f(z), y(0,t) = 0, y{£,t) =
+0, and 8z0) — ) where 0 < 7 < (.
+
+5b | Solve the equation %% = Z% with boundary conditions u(z,0) =
+
+Page 2
+

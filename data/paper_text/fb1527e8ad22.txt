@@ -1,0 +1,107 @@
+L
+
+Q2 | Attempt any 2 parts of the following.
+
+Total no. of pages: 02 ROIINO. «eevieiviniiiiiiicnees [
+V™ Sem.-B.Tech. (ECE)
+
+END-SEMESTER EXAMINATION, NOV. - DEC. 2023
+
+Course Code- ECECC15
+Course Title- Digital Signal Processing
+
+Time- 3 Hours . f Max. Marks- 40
+
+Note: - Attempt all the five questions. Missing data/ information (if any), may be suitably
+assumed & mentioned in the answer.
+
+la | Consider the system described by the difference equation 4 | CO1
+y(m) = Zy(n ~ 1) + x(n) ‘
+
+Determine its impulse response k(n), and also the response to the
+
+input x(n) = 0.5cos (gn - %). Also plot the magnitude response
+
+of above system. :
+
+1b | Two sequences are given as x[n] = {1,0,—1,2} and h[n] =| 4 | CO2
+
+{—1,0,2,1}. Compute the sequence y[n], such that Y(k) =
+
+X(k)H(k), where X(k),H(k). and Y(k) denote the DFT of
+
+x[n], h[n] and y[n], respectively. Another sequence z[n] is
+
+obtained by passing x[n] through an LTI system with impulse
+
+response h[n]. Compute y[n] and z[n].
+If the impulse response of an LTI system is h{n)= {1, 0,2}.Find| 4 | CO2
+its output for the input sequence x(n) = {3,-1,0, 1,2, 1,0, 1, 0,
+
+1}, by using overlap add method with 6-point circular
+convolution.
+
+1c
+
+2a | A sequence w[n] = 2x[n]- x[n—1] + 0.5x[n—2], and
+another sequence y[n] = w[n] + 0.5y[n—1] —y[n - 2].
+Determine the transfer function of an LTI system with x[n] as
+input and y[n] as output. Draw the direct-form I and parallel form
+structures to realize this sysiem, and also compare both the
+realizations.
+
+2b | (i)Realize H(z) = (2—0.2z7)[(1 - 0.2z7H)(1 - 03z1)Y(1—-| 4 | CO3
+
+0.4z7)] Lusing cascade form structure.
+(i) Discuss about transposed form structure, and also obtained the
+transposed form of the structure realized in (i).
+
+2¢ | Analog filter H(s) = [s + 2]72 is converted into a digital filter | 4 | CO3
+H(z) using impulse invariant method with T = 0.5 second.
+Realize H(z) using computationally efficient structure.
+
+Attempt any 2 parts of the following. 8
+Discuss the Type-3 and Type-4 linear-phase FIR filters. Which| 4 | CO3
+filters can be designed using these two types of FIR filters? )
+Justify your answer.
+3b | The first few values of the impulse response of a linear phase | 4 | CO3
+filter are h(n) ={1,-3,4,0, we..}. Determine the complete
+sequence [assuming the smallest length for h(n)], if the sequence
+is to be (i) Type-1 (ii) Type-2 (iii) Type-3 (iv) Type-4
+3¢ | Derive the expressions for impulse response of ideal high pass| 4 | CO3
+and band pass digital filters. ]
+
+Q 4 | Attempt any 2 parts of the following. 8
+4a |Design a linear-phase digital band pass filter with cutoff| 4 | CO4
+
+frequencies 0.25m and 0.75m, using frequency sampling
+technique (M = 7). B
+4b | (i)Design a linear-phase digital Hilbert transformer of length 9| 4 | CO4
+using rectangular window, and also find the magnitude response
+of designed transformer.
+(ii) Discuss the frequency transformation from low pass digital
+filter to an high pass digital filter with suitable example.
+4c | Design a digital Butterworth filter meets the following criteria: CO4
+(i) 3 dBripples in the passband 0 < |w] < 0.2%
+(if) 25 dB attenuation in the stopband 0.45% < |w| < &
+Take T=1.
+Q5 | Attempt any 2 parts of the following.
+5a | What are the advantages and disadvantages of floating point CO5
+representation over fixed point? Find out the range of errors for
+fixed point negative numbers (one’s and two’s compliment
+formats) in case of quantization by using truncation.
+5b | (i) Discuss about the different types of quantization errors in the CO5
+implementation of digital filters due to finite word length of
+registers. i
+(ii) Explain the 2-bit quantizer characteristics for Truncation and
+Rounding. Consider x = —0.5625 represented in signed
+magnitude format. Determine Q[x] by applying Truncation and
+Rounding. Assume we have (2+1)-bit register.
+5c | Explain the existence of zero-input limit cycle as observed in IR | 4 | CO5
+digital filters. Take input x(n)=-0.56(n) and the impulse :
+response/i(n) = (3/4)"u(n). Assumc {inite precision signed
+magnitude fixed-point arithmetic with 4 bits (sign bit plus three
+fractional bits) and quantization is round off. Find dead band also.
+
+3a
+

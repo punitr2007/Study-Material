@@ -1,0 +1,109 @@
+-~
+Total no.of pages : 2 Rollno:............
+
+Degree : B.Tech.Semester:III-Course Work
+END SEMESTER EXAMINATION (SUMMER),July,2026
+Course Code :ECMTC301
+Course Title:Mathematics for Communication and Signal Processing
+
+Time:03 hours
+Marks:50
+
+Note: Attempt all five questions in the given order only. Missing data/information (if any), may
+be suitably assumed & mentioned in the answer.
+
+Q.
+No.
+m Attempt any 2 parts of the following:
+
+1@) | 1 ¢ G={[‘Cl Z]a,b,c,dEZ}
+
+be a group under matrix addition. Let
+
+—{[a b  9q —3d =
+H={% JJec:2a 3d = 0}
+Prove that H is a subgroup of G. What happens if the condition
+2a —3d = Oisreplacedby2a —3d =27
+
+Let (R+) and (R*, .) denote the additive and multiplicative groups,
+respectively. Show that the map
+
+@:R - R* given by @(x) = e*
+
+is a group homomorphism. Also, determine the kernel of @.
+
+1(c) | Define the term field. Determine whether the ring Z;; is a field. Justify 5 Ccol
+your answer. Also comment on whether the ring Z;, isa field or not.
+
+Attempt any 2 parts of the following: --
+
+2(a) | Define the term subspace of a vector space. Let
+
+W={(x,y,2) € R®:x — 2y + 3z = 0}.
+Determine whether W is a subspace of R. Justify your answer.
+
+1(b)
+
+Define linearly independent and linearly dependent vectors. Determine
+whether the vectors
+1,02), (213), (315)
+
+2(b)
+
+form a basis for R® over R.
+
+T:R® > R? be defined by .
+T(x,y,2)=(x+y.y—2).
+
+2(c) |Let
+
+Show that T is a linear transformation. Détermine dim(ker T) and
+hence check the invertibility of T
+Attempt any 2 parts of the following:
+
+3(a) |If the directional derivative of @ = axy + byz +czx at (1,1,1) has
+maximum magnitude 4 in a direction parallel to x axis ,find the values of
+ab,c.
+
+3(b) | For constant vector d,show that
+(i) v@nry=d
+(i) Vx(@x7) =2a
+
+Verify Green’s theorem for the field F = x2i + xyj over the region R
+
+5 CO3
+enclosed by y = x? and the line y = x. .
+
+m Attempt any 2 parts of the following: --
+2.
+Obtain Laplace transform of % +3 j—i' +4y+2 fot y(t)dt
+
+4(b) | Use the Convolution theorem to find inverse Laplace Transform of 5 CO4
+' 1
+s2(s+1)?
+4(c) ] _(t+1 ,0<5t <2 5 CO4
+It f(t)_{S, t>2
+Find L[f()]
+
+Attempt any 2 parts of the following: --
+
+5(a) | A homogeneous rod of conducting material of length 100 cm has its
+
+ends kept at zero temperature and the temperature initially is
+
+Ux,0)=x , 0<x<50
+=100-x , 50<x < 100
+
+Find the temperature u(x,t ) at any time t.
+
+5(b) | A string is stretched and fastened to two points L apart. Motion is
+started by displacing the string in the form u = a sin"Tx from which it
+
+is released at time t = 0. Find the displacement u (x,t) from one
+end. -
+
+2 2y - . e
+3() Solve ZT: + :—y: = 0 which satisfies the conditions
+
+u(0,y) = u(l,y) = u(x,0) = 0 and u(x, a) = sin ?)
+

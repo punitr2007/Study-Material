@@ -1,0 +1,42 @@
+Potal ne.of Paces: |
+= ROIINO. v,
+
+Degree: Buiech ECAM Semester: V" Course work
+MID-SEMESTER EXAMINATION, June, 2026
+
+Course Title: Digital communication
+' _ Course Code: EAEPCS01
+Duration: 1:30 Hours Max. Marks: 20
+
+Note: - Atempt all questions in the given order only. Missing data/information (if any). maybe
+suitabiy assumed & mentioned in the answer.
+
+Q. A ~ Question " [Marks [ CO |
+
+. No. |
+
+la . What is a digital communication system? List its key functlonalT CO1 |
+. blocks.
+
+Ib  What is a discrete memoryless source (DMS)? Give an example. 2 CO1
+
+Derive the entropy formula for a discrete memoryless source and
+state Hs properties.
+
+22 Define mutual information 1 (X: Y). How is it related to cnlmp); and | 2 ‘ Col1
+conditional entropy? _ ) S F— —
+2h | State and explain the Hartley-Shannon law. Compare their 2 Col1
+contributions to understanding channel capacity. |
+30 Construct a Huffman code for symbols with probabilities {0.4, 0.2, 2
+015, 0,15, 0.1 and compute the coding efficiency. I
+3b Derive the signal-to-quantization-noise ratio (SONR) for uniform 2
+. PCM. SRR e S rorr. 1L TSP |
+4 Explain DPCM and compare it with PCM. 2
+4b | Explain Delta Modulation and its limitations. 2
+s E xplain Adaptive Delta Modulation (ADM) and compare it with DM 2
+Cin terms of bandwidth. ~ "
+s ompare Unipolar RZ, Polar R7. Bipolar NRZ (AMI), Cand |
+Wanchester codes in a table covering: DC content, self-clocking,
+bandwidth, and error detection. i
+
+(} Scanned with OKEN Scanner

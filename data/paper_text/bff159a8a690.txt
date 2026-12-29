@@ -1,0 +1,60 @@
+Y
+
+Total no. of pages 2 Roll no.
+B.Tech. V Semester (ECE)
+
+- (b) Binary FSK using non-coherent detection
+
+Draw Block diagrams for Non Coherent binary PSK
+(a) transmitter
+
+(b) receiver
+
+. 2+2 Cco2
+MID-SEMESTER EXAMINATION, SEPTEMBER 2025 i
+Course Code: ECECC502
+
+Course Title: DIGITAL COMMUNICATION
+
+Time: 1:30 Hours Max. Marks: 20
+Note: Attempt all questions. Missing deta/information (if any), may be suitably assumed and
+mentioned in the answer. “ |
+
+(a) Check whether the signals 9,(t) and @,(f) are orthogonal. Are they
+
+orthonormal also?
+242 CO1
+
+(b) Express the given signals s,(t) s,(t) and s,(t) in terms of basis
+functions corresponding to ¢,(t) and @,(t).
+
+16 ® g »
+2
+e ‘ ‘
+
+A matched filter has the frequency response
+
+1 - T
+HifY = i
+<2 j2nf
+
+(2) Determine the impulse response h(t).
+(b) Determine the signal waveform to which the filter is matched.
+
+The PSK signal is applied to a correlator supplied with a phase 242 col
+reference that lies within ¢ radians of the exact carrier phase.
+Determine the effect of the ¢ phase error on the
+
+(a) Output of correlator )
+
+(b) Average probability of error of the system,
+
+2+2 Cco2
+
+Binary data are transmitted over a microwave link at the rate of 10°
+
+‘bits/s and the power spectral density of the noise at the receiver input
+is 10™° W/Hz. Find the average carrier power required to maintain
+
+an average probability of error Pe € 10™* for the following schemes:
+(a) Binary FSK using coherent detection

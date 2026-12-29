@@ -1,0 +1,57 @@
+Total no. of Pages: 02....... ' Roll no
+
+Degree: B.Tech. Scemester: 3 — Course work
+MID-SEMESTER EXAMINATION, September, 2024
+
+Course Title: Microelectronics
+
+Course Code: ECECC07
+Duration: 1:30 Hours Max. Marks: 15
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe
+suitably assumed & mentioned in the answer.
+
+| For the multistage amplifier shown in Fig, 1, draw its small sienal | signal | 2.5 [Co1
+equivalent circuit and Find the expressions for Ay, R;, and R,.
+Consider V, = oo,
+
+Reut
+
+n Draw the circuit of BJT based Darlington pair and discuss its | 0.5 | | CO1 |
+advantages. "
+2a Draw the circuit diagram of a BJT-based differential amplifier and [ 2.5 |[CO1 |
+derive the expression for the large signal collector currents (Io; &
+Ic;) of both BJTs. Additionally, plot the graph of differential
+voltage versus collector currents for the same.
+Define CMRR and how it can be improved in case of singleended | 0.5 | | o1 |
+output?
+3a
+
+The MOS amplifier shown in Fig. 2 has gn=4mU and V, =
+Apyl = 100 and CMRR = 80dB, find Res and R,
+
+o If| 25 |
+State and prove Miller’s theorem.
+Derive the expressions for approximate high cut-off frequency for
+the CE amplifier shown in Fig. 3.
+
+. Re
+& Iouits
+
+Fig. 3
+
+Draw the 4-terminal high frequency model of MOSFET showing
+all parasitic capacitances.
+
+5a Draw the Bode plots for magnitude and phase response for the
+
+transfer function given below:
+
+H(S) — 50 (s+40)
+----------------------------------------------------- [¢1670) 13 1110} -G ————
+
+(s+20)(s+60)
+
+Draw the BIT based differential amplifier circuit of differential to
+single ended converter using active load and give the expression of
+

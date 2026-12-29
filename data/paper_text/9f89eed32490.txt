@@ -1,0 +1,51 @@
+Roll no.
+
+Degree: B.Tech. Summer Semester
+MID-SEMESTER EXAMINATION, June 2026
+
+Course Title: Analog and Digital Communication
+Course Code: EIECC405
+Duration: 1:30 Hours Max. Marks: 20
+
+Note: - Attempt all questions. Missing data/information (if any), maybe suitably assumed & mentioned
+in the answer.
+
+Question Marks
+
+In an AM system, the carrier is c(t) = A, cos(2nf:t) and the message 2+2
+signal is:
+
+m(t) = 2 cos(2000xt) + sin(4000xt)
+(a) Find the frequency domain representation (spectrum) of the
+modulated DSB-AM signal for modulation index p = 0,75,
+(b) Calculate the ratio of sideband power to total transmitted power.
+
+An angle modulated signal is given by: 2+2 Cco1
+. () =10 cos(2r x 105 + 5 sin(2xm x 10°t))
+
+(a) Identify whether this is a PM or FM signal and find the modulation
+
+index.
+
+(b) Determine the approximate transmission bandwidth using Carson's
+rule.
+
+(a)Find the Nyquist rate of a signal with a bandwidth 3 kHz. 2+2 CO02
+(b)A signal is sampled at 8 kHz. What is the Nyquist frequency? ‘J
+‘>4 “ The following binary data stream is to be transmitted: 1011001 0 2+2 Cco2
+
+Draw the resulting waveforms for:
+
+(a) NRZ-Unipolar,
+
+(b) NRZ-Bipolar (Polar),
+
+(¢) Manchester encoding.
+
+Clearly label voltage levels and bit intervals. State one advantage of
+Manchester encoding over Polar NRZ, )
+
+Write short notes on 2+2 CO03
+(2) Delta Modulation
+
+(b) Flat-top sampling

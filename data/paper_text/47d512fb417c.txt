@@ -1,0 +1,70 @@
+Total no. of Pages 02 RO N0 wiviee vociaevs i
+
+3 Sem.-B.Tech,
+
+END-SEMESTER EXAMINATION, JULY 2026 (SUMMER SEMESTER)
+Course Code- EAMTC04/ EPMTC301
+
+Course Title- Mathematies for Machine Learning
+
+Time- 03 Hours Max. Marks-50
+
+Note: - Attempt all five questions. Missing data/ information if any, may be suitably
+
+assumed & mentioned in the answer.
+
+| Q-No. | Attempt any 2 parts of the questions below Mark | CO |
+| SN S—— e - T _S,_ RN E——
+| 1(a) Find Kernel and Image of the linear transformation T: R* - R® such that 05 Ccol |
+i T(x,y,z,w)=(x—-zy+wx+ty+ z). Also, verify the Rank-Nullity |
+! | Theorem. |
+1(b) | A mapping T:R® = R® defined by T(x,y,2) = 2x—y+2z X +3y+ |05 COl
+27, 3x + 2y + z). Show that T is a linear mapping. Find KerT and the |
+\ dimension of KerT.
+‘ i
+| 1(¢) Let V and W be two vector spaces in R3. Let T:V —» W be a linear | 05 COl
+
+transformation defined by T(x,,2) =(x+¥Y +2z,x+z). Find the
+
+1\ [0\ /1
+matrix representation of T with respect to the basis X = {(1) (1) , (Oﬂ
+0/ \1/ \1
+1 0 1
+inVandY = o, 11,1 in W. _
+-1/ \=1/ \0 o I W
+
+the  basis | 05 co2 |
+
+Use the  Gram-Schmidt — process to  convert
+
+2(a)
+! {(2,1,0), (1,21), (0,1,3)} of the Euclidean space R? with standard inner
+5 product into an orthonormal basis. !
+; R B ,  a—— R
+2(b) 4 1 1 05 co2 |
+! Find the eigenvalues and eigen vectors ofA=11 4 1
+| : 1 1 4
+
+[2(c) | Reduce the quadratic form
+| the normal form and check
+
+= 3x? +4y? + 522 + 2xy + 2yz + 2zx 10| 05 co2
+whether it is positive definite or positive semi-
+
+definite. _
+R ! N F——
+
+Fry I CO3
+1 3(8) | Find the polar decomposition of A= (% i) 05 €
+
+e
+i“(,‘03 |
+
+wd
+
+3(b) | Find the pseudo-inverse of the matrix /1=B :]Z_ —31] 03
+e e
+
+-
+
+(¥ Scanned with OKEN Scanner

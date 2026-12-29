@@ -1,0 +1,77 @@
+Total no. of Pages: 1 Rollno. ..................
+B.Tech. (ECE) Semester: VI
+
+) MID-SEMESTER EXAMINATION, February-
+Course Code- ECECC19
+
+Duration: 1:30 Hours
+
+March, 2025
+Course Title- Computer Networks
+
+Max. Marks: 15
+Note: - /-\:ttempr all questions in the given order only. Missing data/information (if any),
+
+maybe suitably
+assumed & mentioned in the answer,
+
+' Q. No. ) o Question ) [7Marks lco
+la Differentiate berween “Star* and ‘Mesh” topoloéies. ) ) o 1 1‘
+I e e — _ S R
+L ib ; What are the functions of a Repeater? In which layer of OSI model is it used? P2 1
+i
+2a ‘r What i the link utilization for Stbp and Wait ARQ protocol, if the channel has a [ 2
++ | bandwidth of 1.6 Mbps and a round trip delay of 45 ms? Consider the length of the ;
+| frames as | kB. ]
+[ 2 | Compute the fraction of bandwidth wasted on overheads andrre;ransmissii;)ns for o2 2
+Selective Repeat ARQ protocol on a 50 kbps satellite channel with data frames E
+comprising 40 bits header and 3960 bits data. Assume that the error rate for data : )
+frames is 1% and the propagation time from earth to satellite is 270 ms, . |
+| :
+! I s s g . : —ie |
+I 3a | Derivg the expression for maximum throughput of a pure ALOHA channel. . | 2
+3 | A pure ALOHA system is de
+
+ployed on a shared link with a maximum transmission | 2 2
+second. What would be the throughput for this system |
+
+i | \
+d on an average in a duration of 5 seconds?
+
+capacity of 1000 frames per
+if 10000 frames are generate
+
+: \
+4a How do you calculate the effective rate of arival for M/M/1/N queue model? : 2|
+
+1 2 |
+Justify your answer, i
+A — YWY — b ~ T L . -~ o s |
+4b Consider a M/M/1 System, where packets arrive at a service point with an average 2 2
+| | arrival rate of 4 packets per minute, while the service rate is 10 packets per minute.
+| Compute the probability of the system being idle and the average amount of time
+‘ spent by each packel in the system, : ’
+Sa Differentiate between l-}nersisteﬁt and non-persistent CSMA protocol. L1 2
+5h The stations A.Band Care located left ni)’x:ight élong a horizontal line. The channel 2 2
+capacity is 100 Mbps, the distance betwe
+
+en stations A and B is 50 m. and the si
+m/s. Station A initiates a transmission to
+£Zins a transmission to station C a¢ time t
+
+’ | Find the time when station !
+
+A hears the collision, and the number of bits transmitred \
+‘ by station B before aborting the transmission as per the CSMA/CD protocol, ; |
+R — ’
+
+i
+
+propagation speed is 5 x 1(¢
+
+anal |
+time t1= 0. while station B b
+
+station Cat |
+2 =4 psec. i
+

@@ -1,0 +1,109 @@
+Total no. of Pages: 2 RollDo. cvverninerinnnens e
+Degree: B.Tech. Semester: 4 Course work
+END-SEMESTER EXAMINATION, APRIL-MAY, 2024
+Course Title: Machine Learning and Artificial Intelligence
+
+Course Code: EACPCO09
+
+Duration: 3 Hours Max. Marks: 40
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe
+
+suitably assumed & mentioned in the answer.
+
+Question
+| Q1 | Attempt any 2 parts of the following
+Compare reinforcement learning with supervised learning.
+
+IMustrate with example.
+
+|
+
+Statement: “Larger the number of folds used in K-Fold Cross-
+validation, better the error estimate of 2 machine learning
+model”.
+
+Is this statement True or False? Justify your answer in either
+case with proper reasoning. Modify the statement if you have
+any other argument.
+
+Explain the advantages of non-parametric machine learning
+algorithms. Name two machine learning algorithms which are
+
+harametric and why they called so?
+
+Attempt any 2 parts of the following
+
+The training dataset with two feature values X and Y are
+given below with outcome as binary classification either 0 or
+1. Classify the new instance (X,Y) = (3, 6) in appropriate
+
+i class using K-Nearest Neighbour algorithm.
+
+Instance class
+— 1 s 171 o |
+1
+
+1
+
+2 |3 [ 4] 1
+
+: e
+
+4 6 |0 |
+5 | 4 [ 1] 1|
+
+Tlustrate neural network with a diagram and explain its CcO2
+
+operation.
+Explain linear models of regression using suitable examp le. -
+m Attempt any 2 parts of the following
+3a ‘What is Turing test? Explain its significance. Elaborate the
+capabilities required to pass the test.
+
+‘
+
+3b How do you represent knowledge using propositional calculus?
+Using propositional calculus prove that
+
+P — Q is equivalentto ~PvQ
+Where — , ~ and v represents implies, negation and
+disjunction respectivelv.
+
+3c How do you construct complex sentences in predicate
+calculus? Explain with example using the syntactical
+elements.
+
+m Attempt any 2 parts of the following
+Explain steepest ascent hill-climbing and formulate the
+algorithm
+
+4b Explain best first search technique and formulate the CO4
+algorithm. :
+
+What are the advantages of Informed search algorithms over | 242 CO4
+Uninformed search algorithms, give examples for each case.
+Solve a suitabie example based on “Constraint Satisfaction”
+search procedure. ]
+]
+
+Design a machine learning system for image recognition.
+Kxplain its architecture with a diagram.
+
+Assume a case study of steering an autonomous vehicle COs
+(Driverless car), build an appropriate machine jlearning
+
+algorithm to provide different steering angles at the output.
+
+Hint: Take suitable input data (video) captured by the camera
+
+to build the machine learning model.
+
+5c Suggest a machine learning algorithm for the application COos
+mentioned below.
+Loan eligibility prediction by the bank for their customers
+with two classes, eligible for loan (Yes), ineligible for loan
+(Ne). Assume suitable input features of the customer like
+
+monthly income, a e bank balance etc.
+

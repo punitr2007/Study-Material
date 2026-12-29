@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Cuts the scanned semester papers into single questions.
 
-Run it after analyze_exam_papers.py, which chooses the papers:  python3 extract_exam_questions.py
+The nightly workflow runs it after analyze_exam_papers.py, which chooses the papers:  python3 extract_exam_questions.py
 Writes PYQ_Questions/<course>/<paper>/<question>.webp and web/public/pyq/<course>.json.
+Only papers it has not tried before are cut; data/papers_without_questions.json lists those that failed.
+After a change to the cutting or to data/exam_topics.txt, name the courses to cut them again:  ... EAEPC501 EAEPC502
 Needs: pip install pymupdf pillow, and tesseract. Every question stays a picture of the scan, so nothing is retyped.
 
 The papers print the question numbers in a column of their own and in a fixed order (1a, 1b, 1c, 2a ...).
@@ -16,7 +18,6 @@ import re
 import shutil
 import subprocess
 import sys
-from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -28,6 +29,7 @@ import analyze_exam_papers as papers_tool
 BASE = Path(__file__).resolve().parent
 IMAGES = BASE / 'PYQ_Questions'
 OUTPUT = BASE / 'web/public/pyq'
+FAILED = BASE / 'data/papers_without_questions.json'
 
 DPI = 200
 MIN_QUESTIONS = 5
@@ -76,10 +78,11 @@ def upright(image):
     for turn in (0, 90, 270, 180):
         turned = straight(image.rotate(turn, expand=True, fillcolor=255) if turn else image)
         words = read_words(turned)
-        score = papers_tool.quality(' '.join(w['text'] for w in words))
+        text = ' '.join(w['text'] for w in words)
+        score = papers_tool.quality(text)
         if score > best[0]:
             best = (score, turned, words)
-        if best[0] > 150:
+        if papers_tool.is_upright(text):
             break
     return best[1], best[2]
 
@@ -380,32 +383,40 @@ def extract(paper, code, topics):
     return questions
 
 
-def main(only=None, limit=None):
+def main(again=()):
     os.environ['OMP_THREAD_LIMIT'] = '1'
     analysis = json.loads((BASE / 'web/public/analytics.json').read_text())
     topics, _ = papers_tool.load_topics()
     OUTPUT.mkdir(exist_ok=True)
-    summary = Counter()
-    with ThreadPoolExecutor(6) as pool:
+    failed = set(json.loads(FAILED.read_text())) if FAILED.exists() else set()
+    with ThreadPoolExecutor(4) as pool:
         for subject in analysis['subjects'].values():
-            code = subject['code']
-            if only and code not in only:
+            code, file = subject['code'], OUTPUT / f"{subject['code']}.json"
+            if again and code not in again:
                 continue
-            shutil.rmtree(IMAGES / code, ignore_errors=True)
-            chosen = subject['papers'][:limit]
-            found = list(pool.map(lambda p: extract(p, code, topics[code]), chosen))
-            papers = [{**{k: p[k] for k in ('path', 'exam', 'year')}, 'key': paper_key(p['path']), 'questions': q} for p, q in zip(chosen, found) if q]
-            (OUTPUT / f'{code}.json').unlink(missing_ok=True)
+            chosen = subject['papers']
+            had = {p['key']: p['questions'] for p in json.loads(file.read_text())['papers']} if file.exists() and not again else {}
+            new = [p for p in chosen if paper_key(p['path']) not in had and (again or p['path'] not in failed)]
+            found = {paper_key(p['path']): q for p, q in zip(new, pool.map(lambda p: extract(p, code, topics[code]), new))}
+            failed -= {p['path'] for p in new}
+            failed |= {p['path'] for p in new if not found[paper_key(p['path'])]}
+            questions = had | found
+            papers = [{**{k: p[k] for k in ('path', 'exam', 'year')}, 'key': paper_key(p['path']), 'questions': q} for p in chosen if (q := questions.get(paper_key(p['path'])))]
+            # A better scan of a paper can replace the one that was cut before.
+            for folder in (IMAGES / code).glob('*'):
+                if folder.name not in {p['key'] for p in papers}:
+                    shutil.rmtree(folder)
             if papers:
-                (OUTPUT / f'{code}.json').write_text(json.dumps({'topics': [t[1] for t in topics[code]], 'papers': papers}, ensure_ascii=False, separators=(',', ':')) + '\n')
-            count = sum(len(p['questions']) for p in papers)
-            summary.update(papers=len(papers), questions=count, of=len(chosen))
-            print(f"{code}: {count} questions from {len(papers)} of {len(chosen)} papers", flush=True)
+                file.write_text(json.dumps({'topics': [t[1] for t in topics[code]], 'papers': papers}, ensure_ascii=False, separators=(',', ':')) + '\n')
+            else:
+                file.unlink(missing_ok=True)
+            if new:
+                print(f"{code}: {sum(len(q) for q in found.values())} questions from {sum(map(bool, found.values()))} of {len(new)} new papers", flush=True)
+    FAILED.write_text(json.dumps(sorted(failed), ensure_ascii=False, indent=0) + '\n')
     # The site asks this list which courses have questions.
     codes = sorted(p.stem for p in OUTPUT.glob('*.json') if p.stem != 'index')
     (OUTPUT / 'index.json').write_text(json.dumps(codes) + '\n')
-    print(dict(summary))
 
 
 if __name__ == '__main__':
-    main(only=sys.argv[1:] or None)
+    main(sys.argv[1:])

@@ -1,0 +1,52 @@
+Rollno. ..cooveiiiiininn
+
+B. Tech. Seventh Semester
+Mid-Semester Examination, September 2023
+Course Code- EAEPES3 Course Title- Computer Vision
+Time- 1.5 Hours Max. Marks- 25
+Note: - Attempt all questions. Missing data/ information if any, maybe suitably assumed &
+mentioned in the answer.
+
+QN. Questions Marks | CO
+Ta CoI
+
+What is computer vision and write down its primary applications.
+
+What are the fundamental steps in Digital Image Processing? Explain them.
+
+2a | What is image enhancement? If I is input intensity and O is the output intensity
+then write the equation for negative image. Let the intensity range of image is
+
+[0, L-1]
+
+2b | A 3-bit image of size 8x8 is shown below. Compute the histogram equalized | 3 | ¢
+
+image. !
+Gray level [0 |1 2 3 [5 [6 |7
+
+No. of | 190 {250 [210 | 160 |80 |60 |30 {20
+
+3b | What are the Gradient operators in Image processing? Derive atleast one 2-D | 2
+gradient operator.
+
+3b | Write short note on Image Restoration 3 |
+
+4b | The Hessian corner detector computes matrix M(x, ») =[x Ixy; by Ipyl, 3 jeery
+
+where Ixx is the image’s second derivative along the x~axis at location (x, y).
+
+3.1) Specify the criterion of selecting Hessian corners in terms on the
+eigenvalues of M(x, y).
+
+3.2) Is the pixel at location (¥, y) a corner when the largest eigenvalue of M(x, )
+is much larger than the smallest eigenvalue of M(x, 3)? Why? l
+3.3) Are all eigenvalues of M(x, y) positive? Does the criterion of selecting
+Hessian corners that you specified above work for a negative eigenvalue?
+Explain the LOG and DOG filters and its application areas. 2
+
+4b
+
+5a | What are the steps in the SURF algorithm?
+
+5b | What is the difference between FT, STFT and DWT. i3 ey
+

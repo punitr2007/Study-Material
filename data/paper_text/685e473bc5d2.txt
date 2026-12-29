@@ -1,0 +1,101 @@
+| Given a random variable X that is uniformly distributed on
+
+Date: Roll No. ] . oy
+Il SEMESTER B.Tech (IT, ITNS) p | [0,1]. A Random variable Y is defined as, ¥ = (x —;) . o5
+END-SEMESTER EXAMINATION 2025 i Compute Prob (Y > 1/8).
+Course Code- INECC305/ITECC305 /INECC06/ITECCO6 ii Determine the mean and variance of Y. y
+Course Title-Probability & Stoch. Proc. t | | The random vatriable X has PMF
+‘ o =2,48
+Time: 3:00 Hrs Max Marks: 50 Loy { oHiETWisE
+Attempt all questions. Missing data / information (If any) may be suitably c 1 What is the value of constent ¢? 05
+assumed & mentioned in the answer. | ii Whatis PLY = 4]? {
+; [— S - iii What is P[X < 4]? { i
++ | Q.Ne, a Mar i
+il  Swaions xs | ©° i iv What is P[3 < X < 9]? '
+Q Attempt any 2 out of 3 parts v Compute mean of X.
+1 ;E‘j’l'fnt's A and B are independent. Determine which of the | | ‘F Attempt any 2 out of 3 parts B
+ollowing are true and which are false. Explain the reasons. ; 3 Two random variables X and Y have the joint density function
+i. P(A|B) = P(4) .
+ii. P(AuB|C) = P(A|C) + P(B|C) - { f(xy)—{k (x+y/2)* 0<x<Zand 0<y<3
+iii. P(4) = 0, or P(B) = 0, or both. p o elsewhere 05
+P(4]B) _ P(B]4) - ‘
+P(B)  pla) i and k. ' A
+v. P(AB) = P(A)P(B) ii Find the mean, variance, covariance of X,Y.
+m ¢ following identity co1 iii Compute the probability of {X < Y}. . o
+
+Given that X, Y are Gaussian Random Variables with my=1,
+
+b|PAUBUC) = P(4) +P(B) + P(C) — P(4B) — P(AC) — P(BC) 05 ¢
++ P(ABC) : b | my=2, 0}=1, 6f=4 & E[XY]=3. Define W=X+Y and V=2X-| 05
+e H )
+—fﬁthe experiment of throwing two fair dice, let A be the event ] ‘ 7. pina s PDF,Of Yoy y.uncc?nelated'. ) o
+
+that the first die is odd, B be the event that the second die is ! X and ¥ are independent, identically distributed (ii.d.)
+
+| c | odd, and C be the event that the sum is odd. Show that the | 05 | random variables with common p.d.f.
+| events 4, B, and C are pair wise independent, but 4, B, and C| c f(x) =e7*U(x) f@) =eUG) 05
+
+|__ | larcnotindependent. v Find the p.d.f. of the following random variables
+: Q Attempt any 2 out of 3 parts DZ=X~-Y (DR=XY
+2 Consider the function given (‘)ny <o f Q Attempt any 2 out of 3 parts .
+
+p l’ 4 | Given a random process X(t) defined as
+
+| F(x) = X435 0<x<1/2 X)) =4e 8, >0
+& 1 x=1/2 05 | co2 { Where A and B are independent uniform random variables on
+4 i Skett}h F(x} and show that F(x) has the properties of a cdf. [-1,1] and [0,1] respectively,
+ii If X is the random variable whose cdf is given by F{x}, find a|i Find the first order density for the process, 05 c40
+1.P(Xs1/4),2 PO<X<1/4),8 P0sX<1/4). it
+ifi Specify the type of X. ii Compute E[X(t)] the mean of the process.
+- iti Determine Ryy(t,u), the autocorrelation function for the
+| process.
+iv Is X(t) wide sense stationary? - -
+
+TN
+Let X(t} be a continuous-time Gaussian WSS process with [
+
+mean mx=1 and
+
+| _f3-htl -2s7s2
+b Rx(@) = {1 . elsewhere
+
+1. Find the joint PDF of X(3), X(-2)
+2. Find E[((X(1) + X(2) + X(3))2].
+
+Describe Random Walk Process in detail. Derive the
+expressions of the second order joint PMF, mean and | 05
+J autocorrelation function.
+
+05
+
+Attempt any 2 out of 3 parts
+i) What is a Poisson Process?
+ii) Let {N{(t),t€[0,0)} be a Poisson process with rate A=0.5, {
+
+a. Find the probability of no arrivals in (3,5]. 05
+
+b. Find the probability that there is exactly one arrival in |
+each of the following intervals: (0,1], (1,2], (2,3],
+and (3,4]. :
+
+What do you understand by
+1 An independent increment process,
+ii Stationary increment process ) 05
+iii Ergodic random process
+Explain with the help of suitable examples. )
+" | A 2-state homogeneous DTMC X, is described by the state
+-p p ]
+9 1-qf
+i Find the PMF of the DTMC at time’3’. If the initial PMF
+vector is [po p1].
+ii Given that the DTMC is in state ‘O’ at time ‘5’, what is the
+probability that the random process shall be in state ‘1’ at
+time ‘8.
+
+Cos
+
+1
+transition matrix P = [
+
+R T
+

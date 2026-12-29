@@ -1,0 +1,64 @@
+-
+
+Total no. of Pages...01. Rollno. .cc.ooveninnin
+
+THIRD SEMESTER B. Tech.(ECAM)
+MID-SEMESTER EXAMINATION, SEPTEMBER 2024
+
+Course Code- EAEP C05
+Course Title- Signals and Systems
+
+Time- 1.5 Hours ' Max. Marks- 25
+
+Note: - Attempt all questions. Missing data/ information if any, maybe suitably assunied & mentioned
+in the answer.
+
+' o Marks | CO-
+Q. Questions
+No.
+o 2 co
+1
+
+la Define different types of signals and systems. 2 |
+1b How an analog signa]_ig_@_nxgﬂ:igd toa digital signal? n
+e Draw the function 7(3t+2) when nt)=2;fort< 12,
+0 ; otherwise
+2a Define 'following signals-(a) Memoryless
+" | (b) time invariant
+
+(c)linear
+
+d)stable _
+2b Determine whether the following discrete -time signal is periodic
+
+determine fundamental period,
+
+) X[n]=Sin (67/7 n+ 1)
+3a Determine whether each of the following statements concerning LTI is 3 CO2
+true or false justify your answers
+{a)the inverse of a causal LTI system is always a causal,
+(b)If an LTI system is causal it is stable,
+
+]
+
+" |'3b Name some properties of an LT1 systems with example. CO2
+
+Express each of the following complex numbers in polar form and plot 2 COl
+them in complex plane indicating magnitude and angle
+(D)i(1-+j) e/m/6 (iH(1 = jV/3)3 - :
+
+4b The following are the impulse responses of the continuous time LTI 3 CO2.
+
+systems. Determine whether each system is causal or stable.
+Justify your answer
+
+h(t)= e ~*ty(t — 2)
+ lmymetuc1 -
+
+-0
+5b In y[n}=x[n]x[n-2] 3 CO2
+(a)ls the system memoryless ?
+(b)determine output when input is Ad[n].
+(c)ls the system invertible?
+5a Let x(ty=u(t-3)-u(t-5) and h(t)=e ~3tu() 2 Co2
+’ compute y(t)y=x(t)*h(t) '

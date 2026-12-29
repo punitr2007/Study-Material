@@ -1,0 +1,108 @@
+Total No. of Pages: 02 Roll. No: o
+
+NETAJI SUBHAS UNIVERSITY OF TECHNOLOGY
+THIRD SEMESTER ~ B.TECH.
+END-SEMESTER THEORY EXAMINATION, JULY 2026
+
+Course Code: ECECC304/EIECC07
+Course Title: Microelectronics Circuits and Application
+Time: 3:00 Hours Max. Marks: 50
+
+Note: Attempt all quesﬁons._Missing data/information (if any), may be suitably assumed & mentioned in the
+answer.
+
+\‘go Question Marks [ co
+Q1 | Attempt any 2 parts of the following
+
+A BIT differential amplifier is biased with a tail current of 2 mA. Each transistor
+has B = 120, V.= 25 mV, and collector resistance RC = 6.8 kQ.
+
+la | (i) Calculate the differential gain. 5 CO1
+(ii) Determine the output voltage for a differential input of 8 mV.
+
+A Wilson current mirror has Igzy = 500p4, B = 150, Determine, (i) output
+1b | current, (ii) output resistance 5 CoO1
+
+ﬁ'or the MOS differential pair with a common-mode voltage Ve applied, as shown
+in Fig. 1, let Vop=Vss= 1.5 V, ko(WIL) =4mA/V2, V= 0.5V, I= 04 mA, and Rpy=
+2.5 kQ, and neglect channel-length modulation. Assume that the current source 1
+requires a minimum voltage of 0.4 V to operate properly. Find VOV and VGS for
+each transistor.
+
+v
+
+Ic 5 Cot
+E A
+Fig. 1. L
+Q2 | Attempt any 2 parts of the following _
+Derive the voltage gain of a Cascode Amplifier and compare its gain and
+2a | bandwidth with a Common Source amplifier. 5 CO2
+
+A common-emitter amplifier has voltage gain A, = —120, collector-base
+capacitance, C, = 2.5pF, base-emitter capacitance, C; = 18pF, source resistance,
+2b | Ry = 1.5kQ, input resistance of transistor, 1, = 3.5kQ. Using Miller's theorem: (i) | 5 CO2
+Calculate the effective input capacitance, (i) Determine the upper 3-dB cutoff
+frequency considering only the input pole.
+
+Using the Open Circuit Time Constant (OCTC) method, derive the expression for
+the upper cut-off frequency the common-emitter BJT amplifier shown in Fig. 2.
+
+Clearly state all assumptions made during the derivation.
+
+Yeor
+
+2c 5 co2
+
+#
+
+T -
+5 CO3
+
++ —
+
+COo3
+
+i
+
+Q3 | Attempt any 2 parts of the following
+
+-+
+Explain the working principle of a negative
+3a | feedback structure. Derive the gain equation.
+
+feedback amplifier using the general
+
+[ Derive the expressions for the input resistance and output resistance of 2 Sen'es—4
+3b | Shunt (Voltage-Series) feedback amplifier. Explain the effect of negative feedback | 5
+
+} on both resistances. . _1
+
+A voltage-series feedback amplifier has open-loop voltage gain Ay =T ‘t»
+
+250, feedback factot § = 0.04, input resistance R; = 3 k&, output resistance Ro =
+
+3¢ | 60 k€. Calculate: (i) Loop gain, (i) Closed-loop voltage gain, (iii) Input resistance | 5
+with feedback, and (iv) Output resistance with feedback.
+
+Q4 :{Attempt any 2 parts of the following
+Draw the circuit of a Class A power amplifier. Explain its operation with transfer 5
+
+L ‘Fharacteﬁstics and derive maximum efficiency.
+
+A Class B amplifier has Ve = 18V, Ri=8 Q. Determine, (i) Maximum output
+(ii) DC input power, (iii) Maximum efficiency.
+
+4b | power,
+4c Explain the working of a push-pull Class B amplifier with a neat circuit diagram.
+State its advantages over a sin le-ended Class B amplifier.
+Q5 | Attempt any 2 parts of the following J
+Draw the internal block diagram of the 555-timer IC. Explain the function of each
+S5a | : CO5
+| internal block. =
+A 555 astable multivibrator has Ra = 12kQ, Rp = 18 kQ, C=0.01 yF, Calculate
+5b | (i) Ton, (ii) Tom, (jii) Time period, (iv) Frequency, and (v) Duty cycle. CcO5
+cillator. Derive the expression for o5
+
+5¢ Draw the circuit of an Op-Amp RC phase shift os
+| the frequency of oscillation and gain condition.
+

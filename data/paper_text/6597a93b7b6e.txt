@@ -1,0 +1,63 @@
+Total no. of Pages: ................. Roll no.
+
+............................
+
+Degree: B.Tech (ECAM) Semester: 1V — Course work
+MID-SEMESTER EXAMINATION, February 2024
+
+Course Title: Microprocess
+
+or & Computer Architecture
+Course Code: EACPC12
+
+Duration: 1:30 Hours Max. Marks: 15
+Note: - Attempt all questions in the
+
+given order only. Missing data/information (if any),
+maybe suitably assumed & mentioned
+
+in the answer.
+
+Q. No. ‘ Question
+1a Explain the concept of memory ban
+
+King in microprocessor 8086
+1b Explain the need of divid
+
+ing the architecture of 8086 into two
+sections
+‘ 2a List the functions of DX and IP register in 8086,
+2b Explain the various instructions that are used to operate with
+stack memory.
+3a What is the output of the
+output stored.
+DATE SEGMENT
+A DB F3H, F4H, FFH, FDH
+SUM DB ?
+DATA ENDS
+CODE SEGMENT
+START: LEA SI, A
+MOV BL, [SI +03]
+
+given instruction and where is the
+
+MOV AL, [S]]
+ADD AL, BL
+MOV SUM, AL
+CODE ENDS
+END START
+3b List the different types of interrupts and explain in detail L5
+4a Write an assembly language program to arrange ten numbers in 1.5
+ascending order.
+4b Explain the interfacing device $255 and their modes of 1.5
+operation, i )
+S5a Explain the function of the below given instructions with 1.5 2
+examples:
+
+a. DAA
+
+b. XLAT ‘
+[ 5b Write an assembly language program to generate a delay of 0.5 15 2
+
+Sec. . I
+

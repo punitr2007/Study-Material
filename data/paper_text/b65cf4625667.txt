@@ -1,0 +1,89 @@
+Total no. of Pages...1. Roll no
+
+Degree: B.Tech. (ECE) Semester: V — Course Work -
+END-SEMESTER EXAMINATION, SUMMER SEMESTER 2026
+
+Course Code- ECECC502 Course Title- Digital Communication
+Duration: 3:00 Hours Max Marks: 50
+
+Note: Attempt all questions 1;n the given order only. Missing data/information (if any) maybe suitably
+
+assumed & mentioned in the answer."
+Q1" | Attempt any 2 parts of the following —
+
+What is meant by maximum likelihood (ML) detection. State the decision rule for ML,
+
+Describe the principle of non-coherent modulation schemes. Explain one such scheme in | 5
+detail using suitable mathematical expressions and diagrams,
+
+Q. No.
+
+Question
+
+Explain QPSK scheme using block diagrams for modulation and demodulation.
+
+Q2 | Attempt any 2 parts of the following
+
+Draw the structure of a receiver used in coherent demodulation, considering that the signal
+is expressed as  linear combination of 4 basis functions, Determine the decision rule -
+assuming there are two possible signals transmitted, one for bit ‘0°, second for bit ‘1°.
+
+| How is the probability of error related to the energy of the signal? Determine the expressions 5 2
+for probability of error for binary ASK and binary PSK schemes if the ener
+
+gy of the signal
+is (i) increased to twice the energy, (ii) reduced to half of the energy.
+
+Derive the expression for probability of error for 16-QAM modulation schemme, Show all 5 2
+steps clearly,
+
+2c
+
+Q3 | Attempt any 2 parts of the following
+3a
+
+What is meant by entropy? How is it related to information? State mathematical expressions,
+‘What is the minimum code length for any coding scheme? Justify your answer.
+
+There are 6 symbols with probabilities: 0.2, 0.17, .18, 0.1, 0.2 and 0.15, respectively.
+Determine the Shannon-Fano code and compute the average cade length.
+
+3¢ Perform Huffman coding for a source alphabet having 5 symbols with probabilities 0.4,0.17,
+0.18, 0.1 and 0.15 respectively. Determine the average code length,
+
+Q4 | Attempt any 2 parts of the following
+4a
+
+3b
+
+Define raised cosine spectrum using mathematical expressions. How does it help in
+mifigating inter-symbol interference? What is the relation between bandwidth of rectangular
+,_ﬁlters and raised cosine filters?
+
+— L
+4b Draw RZ bipolar code for the data sequence 101101, State the expression for power
+spectral density. Compare it with the NRZ variant.
+
+ S—
+4c | An audio recording system samples stereo signals with 8-bit A/D converter at 44.1 kilo 5
+
+samples/sec. The bitstream is augmented by adding clock bits, control bits and error
+correcting bits. The additional bits represent 100 percent overhead. Determine the output bit
+rate of the system. What is the total number of bits recorded in a period of 1 hour?
+
+Qs
+Sa
+
+Attempt any 2 parts of the following
+
+‘Define spread spectrum communication, What is the primary advantage of using this
+technique? How is it performed? Give one practical application of this technique.
+
+- 1
+5b | Describe the principle of operation, advantages and disadvantages of CDMA scheme, 5
+Sc 5
+
+What is meant by multi-carrier modulation? Briefly explain an example for multi-
+
+carrier
+modulation. How is it different from conventional passband modulation schemes?

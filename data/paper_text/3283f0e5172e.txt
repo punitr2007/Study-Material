@@ -1,0 +1,60 @@
+Total No. of Pages: 1 Roll No.
+Degree: B.Tech (ECE), Semester: V
+MID-SEMESTER EXAMINATION, SEPTEMBER 2025
+Course Code- ECECE501 Course Title- Optical Fiber Communication
+Time: 01:30 Hrs Max Marks: 20
+
+Note: Attempt all five questions. Missing data/information (if any) may be suitably assumed and mentioned
+in the answer. .
+
+| I\% Questions Marks | CO |
+ol |
+
+la ) Calculate the numerical aperture, acceptance angle and the critical angle of'the.step index 5 | co-
+
+| fiber having a core refractive index of 1.52 and the refractive index of cladding is 1.47. - '
+
+| 1 b | Explain MFD. How is it relating with V-Number? 2 CO:L’
+Q-2 B = -
+, The power of 80 mW from a transmitter is injected into a fiber. The injected power is
+| 2a propagated through three fibers of length 20 km, 50 km and 100 km, having attenuation of 5 CO-1
+
+0.2 dB/km, 0.15 dB/km and 0.10 dB/km, respectively. Calculate the power in dBm at the
+
+end of the 170 km from source. i —
+Two compatible multimode step index fibers are joined with a lateral offset of 3000 nm, an
+
+; angular misalignment of the core axis by 3 degree, and a small air gap (but negligible end
+2 | separation). If the core of each fiber has a refractive index of 1.48, a refractive index 2 CG-.
+! difference of 2 %, and a diameter of 100 pm, calculate the total insértion loss at the joint,
+|| which may be assumed to comprise the sum of all the misalignment losses. -
+Q-3
+{ f Calculate the total pulse broadening due to material dispersion for a graded-index fiber ofT
+total length 50 km when a LED emitting at (i) A = 850 nm and (ii) A = 1300 nm is coupled
+% 2 | to the fiber. In both the cases, assume that AA = 30nm: The material dispersion parameters 2 Co%
+| of the fiber for the two wavelengths are -105.5 ps nm™” km™ and -2.8 ps nm™ km™,
+! respectively. : ———
+' ., | Derive the expression of waveguide dispersion parameter and show the dependence of 3 COs
+| y . . ‘ ~d
+| waveguide dispersion parameter on A , core radius, NA, and V number.
+
+| Q4
+| e . . _
+| 4 a_| Explain the absorption and scattering losses occurred in the optical fiber with expressions. 2 | CO-x
+| 4b | With a neat sketch, explain the micro-bending and macro-bending effects in optical fiber. 2 | CO-
+Also give the expression for losses due to bending in optical fiber.
+
+5 a_| Describe the various methods to compensate for the induced dispersion in optical fibers. 2 | co
+5b | Consider light propagation in weakly guided step index single mode optical fiber with CC-
+
+refractive indices as shown in the following figure. If the normalized propagation constant
+of the findamental mode propagating inside the fiber is 0.72. Calculate the time taken by
+the mode to reach the other end of the fiber (in psec).
+
+2
+
+cladding 1.447
+
+——
+| e 5 kM)
+

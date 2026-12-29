@@ -1,0 +1,124 @@
+Date: Roll No.
+IV SEMESTER RB.Tech (ECE)
+
+END-SEMESTER EXAMINATION- MAY 2024
+Course Code- ECECC13
+
+Course Title- Communication Engg.
+Time: 3:00 Hrs
+
+Max Marks: 40«
+
+Attempt all questions. Missing data / information (If any) may be suitably assumed &
+
+mentioned in the answer.
+
+Q.No Marks | Ci¢
+Q1 Attempt any 2 out of 3 parts
+| Show that the complex envelope of the sum of two narrow-band signals (with
+o | S@me carrier frequency) is equal to the sum of their individual complex 04
+envelopes.
+b | Show that the Hilbert Transform of an Even function is Odd and vice-versa. 04 |co;
+A modulated signal is given by g(t) = e~ cos[(w, + Aw)t] u(t)
+¢ where a, . and Aw are positive constants, and we » Aw. 04
+! i. Determine the Hilbert transform of g(t).
+i ii. Determine the Complex Envelope of (t).
+"2 Attempt any 2 out of 3 parts :
+Consider the AM signal
+s() = A1 + uecos(2ufo t)jcos(2nft)
+; a | produced by a sinusoidal modulating signal of frequency f,. Assume that the | 04
+' modulation index is y = 1, and the carrier frequency £, is much greater than f,,.
+| The AM signal s(t) is applied to an ideal envelope detector, producing the output
+! v(t). Determine the Fourier series representation of v(t).
+{ The normalized signal my(t) has a bandwidth of 10000Hz, and its power B,
+! content is 0.5 Watts. The carrier Acos2mfyt has a power content of 200 Watts.
+‘ i If m,(t) modulates the carrier using SSB-amplitude modulation, what will )
+II b be the bandwidth and the power content of the modulated signal? )
+
+) 1. If the modulation scheme is DSBSC, what will be the bandwidth and the 04.
+| power content of the modulated signal?
+If the modulation scheme is AM with a modulation index of 0.6, what will
+
+! be the bandwidth and the power content of the modulated signal?
+
+The signal m,(¢) =£ sinc(2t) and m,(t)
+simultaneously over a channel.
+Let s5(t) = [my(t) + x(t)] cos(1000m ¢
+where x(t) = m,(t) cos(61t).
+
+i. Sketch the spectra of x(¢t) and s(t).
+
+ii. Design (only the block diagram with
+receiver to recover m,(t) from s(t).
+
+=12 sinc (2t) are to be transmitted
+k(%
+
+)} be the transmitted signal over the channel, }
+04
+
+proper labeling) a synchronous
+
+A B
+
+| Q3 Attempt any 2 out of 3 parts
+]
+
+Discuss the effect of modulation index (B) of FM bandwidth. Show the spectrum
+
+a | for small B and large f,, and large B and small f, where f, is the modulating | 04
+signal frequency.
+
+m(t) ™M | Envelope » DC o
+(a) Modulator ®) detector (dy | Blocking ()
+b : 04
+A periodic square wave m(t) frequency modulates a carrier of frequency f. =
+10KHz with Af = 1KHz. The carrier amplitude is A. The resulting FM signal is
+demodulated as shown in figure. Sketch the waveforms at points b, ¢, d, and e.
+An angle modulated signal has the form . -
+u(t) = 100cos[2nf,t + 4s5in20007t] ' .
+c | where f, = 10MHz. 04 | cos
+i. Determine the average transmitted power. o ' o
+ii. Determine the peak phase deviation. -
+| iii. Determine the peak frequency deviation. .
+iv. Is this an FM or a PM signal? Explain.
+Q4 Attempt any 2 out of 3 parts
+a Derive the SNR at the output of an Envelope Detector when an undermodulated AM
+signal is applied as input. Assume high SNR.
+A DSBSC modulated signal with given PSD is corrupted with AWGN. Determine i
+the SNR at the output of the given system.
+S5(D
+
+S(r) 5% fe}
+LPF utput
+
+N
+
+Compare the noise performance of following continuous modulation systems:
+¢ | Full AM system with mu=1, coherent DSB-SC, coherent SSB and FM system
+with modulation index beta= 2 and FM system with modulation index beta= 5.
+Q5 Attempt any 2 out of 3 parts
+
+_fc
+
+A lowpass signal x(t) with the bandwidth of 50Hz is sampled at the Nyquist rate
+and the resulting sampled values are
+
+-1 -4<n<0
+x(nTy) = { 1 O<n<4 04 | cos
+Otherwise
+i Find x(0.005).
+ii. Is this signal-power type or energy type? Find its power or energy
+contents
+
+The output SQNR of a 10-bit PCM was found to be insufficient at 30dB. To
+achieve the desired SNR of 42dB, it was decided to ‘increase the number of
+quantization levels L. Find the fractional increase in the transmission
+bandwidth required for increase in L.
+
+Find the spectrum of a flat top sampled signal in terms of the spectrum M({) of
+c | the messdge signal. How is the message recovered from its flat top samples? | 04
+
+What is the distortion in the recovered signal?
+
+EE T e e

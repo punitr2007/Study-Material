@@ -1,0 +1,52 @@
+Total no. of Pages 2 ROl BO weccecnensiersneriennes
+
+VI* Sem.-B.Tech. END-SEMESTER EXAMINATION
+Course Code- EAEPC19 Course Title- Computer Networks
+Time- 03 Hours Max. Marks- 40
+
+Note: - Attempt all the five questions. Missing data/ information if any, maybe suitably assumed & mentioned in the answer.
+
+Attempt any 2 parts of the following
+1
+
+Explain the transmission modes in computer networks. €01
+| 1(b) | Explain IEEE 802.3 in LAN topology. Co1
+
+| 1(c) | Explain the difference between Hub and Switch | (4 [cot ]
+
+Attempt any 2 parts of the following .-
+
+) .
+
+2(b) | Explain flow control mechanism using selective repeat Sliding window protocol. 14 jcoz |
+How performance is improved in slotted ALOHA compared to pure ALOHA. .
+
+Attempt any 2 parts of the following
+3
+
+3(a) | What are the basic steps involved in data communication through circuit Switching? | 4 COo3
+Explain.
+
+3(b) | What is the drawback of message Switching? How it overcomes in packet Switching?
+3(c) | Compare the performance of Space division single stage switch with multistage 4 CO3,
+switch.
+Attempt any 2 parts of the following .-
+Explain steps involved in Link State Routing. l
+
+| 4(b) | What s flooding ? Why flooding technique is not commonly used for routing? | .
+
+Distinguish between Virtual circuit and datagram type of routifg. .
+
+Attempt any 2 parts of the following l-
+5
+What are the two basic mechanisms of congestion control.
+
+i
+5(0)
+
+A bit stream 10011101 is transmitted using the standard CRC method. The generator
+polynomial is x3+1.What is the actual bit string transmitted?
+
+How Congestion control is performed by leaky bucket algorithm?
+
+Explain Congestion Control in TCP.

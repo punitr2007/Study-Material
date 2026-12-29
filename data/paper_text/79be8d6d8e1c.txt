@@ -1,0 +1,103 @@
+Total no. of Pages: ' ROML N0 evseeeerrr e
+
+Degree: B.Tech Semester: 3" - Course work
+SUMMER SEMESTER (END-SEMESTER) EXAMINATION, JULY, 2024
+Course Code: ECECCO6/EIECC06
+Course Title: Probability Theory and RandonmyProcesses
+Stocheyhie
+
+Max. Marks: 50
+
+‘Note: Attempt all questions. Missing data/information (if any), may be suitably assumed &
+mentioned in the answer.
+
+Time: 3 Hours
+
+S.No. | Question Marks | CO
+
+Attempt any two parts
+
+(a) | Suppose X has the Moment Generating Function: COl
+1 1
+my(t) = (1 —-28)72% fort< 5
+
+Find the first and second moments of X.
+
+Calculate mean and variance of binomial distribution. COl
+
+(b)
+(¢) | Two baskets, basket | and basket 2, contain, respectively, two white and
+one black ball, and one white and five black balls. One ball is transferred
+from basiet 1 to basket 2 and then one ball is drawn from the latter. Suppose
+the drawn ball happens to be while. What is the probability that the
+transferred ball was black?
+Attempt any two parts
+
+COl
+
+(a) | Let X and Y be Joint continuous random variables with joint PDF is given CO2
+below
+s 2 xy>0andx+y<1
+X, y) = .
+fer (6 y) { 0 otherwise
+
+Find co-variance of X and Y
+
+Explain the following
+(i) Correlation
+(i) Covariance
+(iii) Correlation coefficient
+
+(b) cO2
+
+co2
+
+Explain marginal probability density function, what is the condition of
+independent random variables X and Y.
+
+()
+
+Attempt any two parts
+
+'(a) State and prove the Central Limit Theorem. CcO3
+(by | IfX is Uniformly distributed in [-n/2, n/2]. Find the p.d.f of Y=tan X. COo3
+
+(¢) | State and prove Markov's inequality. CO3
+
+Attempt any two parts
+(a) | The-autocorrelation function ofarandom process is giverrbelow.
+
+mean and variance of random process.
+Rax(1) =25+
+
+Calculate | 5 | | CO4 |
+
+14672
+
+Define Gaussian Random Process and mention at least four properties oA
+
+© Define Ergodic Random Process. Given X (t) = A cos(wt + 0). Aand w coa
+are constants and 8 is a uniform random variable over (-7, 7). Is X(t)
+ergodic in both mean and autocorrelation? Justify your answer
+
+A WSS random process X(t) with autocorrelation function Ry(t) = 's  |cos
+eIt where ais a real positive constant, is applied to the input of an
+LTI system with impulse response h(t) = e btu(¢). where bis a real
+positive constant. Find Ry () for output Y ().
+
+(b) | The input X(t) to the RC filter shown below is a white noise process. CO5
+
+R
+
+I ()
+
+X) C I
+Determine the power spectrum, auto-correlation and mean-square value of
+
+Y(t)
+
+() Write down properties of the auto-correlation and cross-correlation function
+of random process in detail.
+
+CO5
+

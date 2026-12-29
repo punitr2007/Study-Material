@@ -1,0 +1,47 @@
+. Total no. of pages I Roll no.
+B.Tech. III Semester (ECE/EIoT/ICE)
+
+MID-SEMESTER EXAMINATION, SEPTEMBER 2024
+
+Course Code: ECECC305/EIECC305/ICECC305
+Course Title: DIGITAL CIRCUITS AND SYSTEMS
+
+Time: 1:30 Hours Max. Marks: 20
+Note: Attempt all questions. Missing data/information (if any), may be suitably assumed and mentioned
+in the answer.
+
+A network has four inputs ABCD and four outputs WXYZ. .ABCD
+
+represents a binary coded decimal digit. Further, WX represents the quotient
+242 co2
+
+and YZ represents the remainder whett ABCD is divided by 4 (WX and YZ
+
+represent 2 bit binary numbers). Assume that the invalid inputs do not
+OCCur.
+
+(a) Draw the truth table.
+(b) Implement by using NAND gates only
+
+The following Boolean function
+
+fnxy,z) =[(w + X))y + yz
+
+(a) Draw the truth table
+(b} Implement it by using X1 MUX.
+
+(2) Convert the number (762), to 8421 code. col
+
+(b) Perform subtraction using 2’s complement
+11011.001 - 1110.1101
+
+Simplify the following Boolean function F with the don’t-care 242 COo2
+conditions d :
+F(A,B,C,D)=X(5,6,7,12,14,15) and d(A,B,C,D)=2(3,9,11) |
+(a) Express in the SOP form )
+(b) Express in the POS form
+
+Given the function f(4, B, C. D) = Em(D, 4,9,10,11,12) and 2+2 COl
+f] =B ® D,and f = flf2 + f3, Determine the expreséions of
+@ f,
+®) £,

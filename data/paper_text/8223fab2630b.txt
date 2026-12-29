@@ -1,0 +1,45 @@
+Total no. of Pages: ......01.... ROU AOL voviiiisiorisrisincraveiim
+
+Degree: . BTECH. ECAM........... Setnester: .. V......ooooiinnn Course work
+MID-SEMESTER EXAMINATION, September, 2025
+
+Course Title: ... DIGITAL SIGNAL PROCESSING ...................
+Course Code: ... EAEPC502...
+Duration: 1:30 Hours Max. Marks: 20
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe
+suitably assumed & mentioned in the answer.
+
+Q. No. Question Marks | CO
+
+1a Give equations of DFT and DTFT. Explain difference between 2 Cco1
+
+them?
+
+1b L}’ind DTFT of a sequence x[n]=(1/2)"u[-n
+
+2a Find DIFT of a sequence x[n] = {1,1,0,0} for N=4
+(a)What is meant by radix 2 FFT? 2 | Co1
+(b) How many multiplications and additions are required to compute
+N point DFT using radix 2 DIT FFT?
+
+3a Using matrix method find circular convolution of x[n]={1,-1,-2,3,-1} 2 Co1
+
+and y[n]={1,2,3}
+
+3b Compute 4 point DFT of a sequence x[n]= {0,1,2,3} using DIT 2 COo1
+algorithm.
+4a Obtain the cascade realization of system function 2 C02
+
+H(z)=142 2714227242773
+
+“ Explain linear phase FIR Filters. | 2 [co2
+| 5a | Distinguish between FIR and IIR filters. | 2 [coz]
+
+Sb What are windowing techniques used in FIR filters. Draw the -
+
+frequency response of N point rectangular window.
+
+A
+
+(¥ Scanned with OKEN Scanner

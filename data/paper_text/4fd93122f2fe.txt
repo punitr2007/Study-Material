@@ -1,0 +1,36 @@
+Total No. of Pages: 1 ROIUNO. oo
+
+Degree: B.Tech. (ECE) Semester: V — Course Work
+MID-SEMESTER EXAMINATION, SUMMER SEMESTER 2026
+
+Course Code- ECECC502 Course Title- Digital Communication
+Duration: 1:30 Hours Max Marks: 20
+Note: Attempt all questions in the given order only. Missing data/information (if any) maybe suitably
+
+assumed & mentioned in the answer
+
+|
+1‘% Questions Marks | CO
+1a | perform Gram Schmidt orthogonalization for signals si(t) =1, 0<t <2, 2 COol
+and sp(t) =-1, 1<t <2.
+16 | Check whether the signals s1(t) =-1, 0 <t <1 and s2(t) =2, 1<t <2 are 2 Co1
+| orthogonal. Justify your answer. [
+| 22 | What is meant by coherent detection? What are the challenges in 2 COo1
+{ implementation?
+I 2t | Explain how matched filter receiver can be implemented as a 2 | cot
+| correlation receiver. Show all steps clearly. ;
+3a | Describe 16-QAM modulation technique with the help of constellation 2 | co1
+? | diagram. l
+b ; Draw the waveform for BPSK scheme considering message signal 2 | co
+LIGl 10, if the carrier frequency fc = 2 R, where Ry denotes the bitrate. | .
+; : i
+42 | What is meant by bandwidth efficiency? Compare the bandwidth 2 co2
+efficiency of BPSK and QPSK schemes.
+| 4p | Bxplain differential phase shift keying with the help of a suitable block s | coz
+l diagram. ‘
+55 | Derive the expression for probability of error for BFSK scheme 2 | coz |
+considering additive white Gaussian noise. Show all steps clearly. |
+5p | Compare probability of error for QPSK and 4-QAM using suitable 2 co2
+
+mathematical expressions.
+

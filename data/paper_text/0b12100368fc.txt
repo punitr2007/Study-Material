@@ -1,0 +1,70 @@
+\x/‘
+
+Total no. of Pages: 01 Roll00. «ovvvvivneenenviniiiiians
+Degree: B.Tech. (ECE) Semester: VI — Course work
+END-SEMESTER EXAMINATION, APRIL-MAY, 2024
+Course Title: Computer Networks
+Course Code: ECECC19
+Duration: 03 Hours % Max. Marks: 40
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe suitably
+assumed & mentioned in the answer.
+
+Attempt any 2 parts of the following _-
+| 1a_ | Discuss the role of followin 1 4 11 |
+
+1b Explain the functions of the top 4 layersofthe OSimodel. | 4 | 1 |
+Q2 Attempt any 2 parts of the following
+2a Letg,(x) =x+1and g,(x) =
+
+CRC code for g(x) = g, (x) +
+
+g>(X
+
+2b A corporate centre has two computers of the same capacity. The jobs at the centre are of two
+types, internal jobs and external jobs, having Poisson arrival with rates 18 and 15 per hour,
+respectively. The service time for a job is an exponential random variable with a mean value of
+3 minutes. Find the average waiting time per job when one computer is used exclusively for
+internal jobs and the other for external jobs.
+
+2¢ The stations A, B, C and D are located left to right along a horizontal line. The channel capacity
+is 50 Mbps, the distance between station A and C is 40 m, and the propagation speed is 4 x 106
+m/s. A initiates a transmission at time t1= 0, while C begins a transmission at time t2 = 2 psec.
+The size of the frame is long enough to guarantee the detection of collision by both the stations
+using CSMA/CD protocol. Find the time when A hears the collision, and the number of bits
+transmitied by A before aborting.
+
+Attempt any 2 paris of the following —
+
+A 64x32 time-division switch is operating in sequential write/random read mode. Determine the 4 4
+size of control memory, and the contents of the control memory if the inlets 12 and 6 are
+connected to outlets 5 and 8, respectively. L
+Explain the working of time-multiplexed space switch using suitable diagram. What is the 4 4
+shortcoming of this switch while catering to trunk lines and how can it be resolved? .
+4 5
+
+A TST switch supports 64 T1-trunk lines, having 24 channels. Each inlet channel is busy for an
+average of 48 minutes in 1 hour, It is desired to reduce this occupancy to 32 minutes in the
+second stace. How can this be achieved? Determine the blocking probability of this switch.
+
+m Attempt any 2 parts of the following .
+
+“ A service provider is required to distribute a block of addresses 40.160.0.0/18 amongst 64 4
+
+customers requiring 128 addresses each and 200 customers requiring 16 addresses each. Show
+
+the address allocation process. .
+[ ab__| State the step-by-step procedure for link status routing protocol. | 4_
+A host with IP address 192.168.100.2 within an organization connects with a remote server,
+however, the server sees the host IP address as 100.168.100.2. How is this possible? Explain
+with proper reasoning. List possible scenarios when such a situation can arise.
+
+| Q5 | Attempt any 2 parts of the following fou s
+
+Explain UDP header structure. What are the advantages and disadvantages of UDP over TCP? 4
+“ What is meant by congestion? Discuss 3 different strategies for congestion control. 4 !_
+A TCP line with 10 msec round trip time begins with slow start transmission. The receiver 4
+
+window is 24 KB, threshold is 12 KB and the maximum segment size is 2 KB. How long does
+it take before sending the first full window? Plot the size of congestion window versus time.
+

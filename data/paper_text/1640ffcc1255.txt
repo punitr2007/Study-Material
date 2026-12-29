@@ -1,0 +1,106 @@
+Roll 00t
+
+Total number of pages: 1
+Semester: 3
+
+Degree: B.Tech
+
+Mid Semester Examination, (Summer) June 2026
+Course Code: ITMTC301
+Course title: Optimization Principles and Techniques
+
+Time: 1 hour 30 minutes Maximum Marks. 20
+
+Note: Attempt all the questions in given order only. Missing data/information(if any), may be
+suitably assumed and mentioned in the answer. ’
+
+Q. No. | Questions Marks | coO
+la Solve the given LPP graphically: 2 CO1
+Max 2= —2z—4y
+subject to
+—z1+o2 <1,
+2x — a9 L 2,
+21,29 > 0.
+1b Identify all basic feasible solutions for the system. 2 CcO1
+2z +4zy + 23 =8,
+T1 + 220 + 4 = 4,
+1, X2, 23,24 > 0.
+2a | Solve the given LPP using simplex method: 2 Cco1
+Max 7 = 10z +_6:L‘2
+subject to
+51 + 32 < 30
+z1 + 222 < 18
+21, T2 >0
+
+2b ‘A manufacturing company makes two models A and B of a product. Each piece of Model A 2 CO1
+requires 9 labour hours for fabricating and 1 labour hour for finishing. Each piece of Model B
+requires 12 labour hours for fabricating and 3 labour hours for finishing. For fabricating and
+finishing, the maximum labour hours available are 180 and 30 respectively. The company
+makes 2 profit ofRs 8000 on each piece of model A and Rs 12000 on each piece of Model B.
+How many pieces of Model A and Model B should be manufactured per week to realise a
+maximum profit? Formulate this problem as LPP.
+3a The following table shows the information on the availability of supply to each warehouse, 2 cO2
+the requirement of each market and unit transportation cost (in Rs.) from each warehouse g
+
+to each market.
+
+M1 M2 M3 M4 Supply
+w1 6 3 5 4 22
+w2 5 9 2 7 15
+w3 5 7 8 6 8
+Demand 7 12 17 9
+
+Solve the given transportation problem using Vogel's Approximation Method. 1
+
+3b | Write the dual of the following LPP: 2| CO2
+Max Z = Tz1 + 8o
+subject to
+4xy + 823 — 323> 9
+5x1 4+ 209+ 83 <5
+1 + 273 + 223 = 10
+4z + 329 + a3 > 7
+1 2 0,2 unrestricted, 3 < 0 i
+4a | We have to assign five jobs, I, II, III, IV, V to five workers A, B, C, D, and E. The time taken by | 2 | CO2
+different workers (in hours) in completing different jobs is given below:
+
+I Il mw v
+A 8 75 65 125 75
+B 90 78 66 132 78
+C 75 66 57 114 69
+D 8) 72 60 120 72
+E 76 64 56 112 68
+
+Find the mimimum time (in hours) taken by the workers to complete all jobs. |
+4b | Solve the following LPP using dual simplex method: 2 Co2 |
+MinZ = 5z + 6a9
+subject to
+
+T+ > 2
+dzy +x2 >4
+| 212> 0,13 20
+5a | Find the initial basic feasible solution of the given transportation problem using Least cost method. | 2 | CO2
+
+M1 M2 M3 M4 Supply ]
+w1 11 13 17 14 250
+w2 6 18 14 10 300
+w3 21 24 13 10 400
+Demand 200 225 275 250
+
+1
+5b | Consider the LPP 2 CO2
+Max 12x1 + 1229
+
+subject to
+
+T+ w2+ 23 =4
+1 +4xg + 14 = 10
+Z1,%2, %3, 24 = 0.
+The optimum table is given by:
+Basis  Solution Ty Wy T3 X4
+
+7 4 11 1 0
+z4 6 0 3 -1 1
+z 48 0 0 12 0
+
+Write the dual problem and find the solution of the dual from the optimum primal table.
+

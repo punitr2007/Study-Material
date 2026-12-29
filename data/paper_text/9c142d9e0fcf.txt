@@ -1,0 +1,64 @@
+o,
+
+Total no. of Pages: 2 Rollno. .covvveviiiiiiiiinen,
+
+L
+B. Tech (ECE) Semester: III
+MID-SEMESTER EXAMINATION, September 2023
+Max. Marks: 15 ‘ Course Title: Microelectronics
+Duration: 1:30 Hours Course Code: ECECCO07
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe
+suitably assumed & mentioned in the answer.
+
+Q.No. Question | Marks | CO
+la | Draw the high-frequency model of a MOSFET and explain the key 2 1
+parameters of the model and their significance. What is the expression
+for the Unity-Gain Frequency (fr)?
+1b | What is meant by the compliance voltage of a current mirror? Compare 1 1
+the compliance voltages of the following BJT mirrors: the simple Current
+mirror, Wilson Current Mirror and Cascode current mirror.
+
+2a | For the circuit shown in Fig. 1, all transistors have Vm=0.6V, 2 1
+nCox=160pA/VZ, L=1pm, VA=10V, Widths W= W4 =4pm and W,= W3
+=40pm and Irer= 20pA. Determine R, and the lowest voltage at the
+output for which current source operation is possible.
+
+2]
+
+Fig. 1
+2b | Derive an expression for the small signal output resistance of the BIT 1 1|
+Wilson Current Mirror.
+3a | Perform the high-frequency analysis of a common emitter amplifier and 2 1
+
+derive the expression for its: (i) voltage gain and (ii) output resistance.
+
+Find the mid-band gain Am and the upper 3-dB frequency fu of a CS 1 1
+
+amplifier for the circuit shown in Fig. 2. The amplifier has Rsig= 100k(2,
+
+| Ro=4.7MCQ, Ro=RI=15KQ; gn=1TmA/V, To= 150K, Co=1pF, and Cod |~
+=0.4pF.
+
+Pagelof2
+‘ AN
+Vo
+R,
+Vsig { =
+~Vis
+Fig. 2
+4a | By appropriate analysis, determine the linear operational range of input 2 2
+differential signals for an NMOS differential amplifier.
+4b | Explain the concept of active load as applicable to a common source 1 2
+amplifier.
+5a | Explain the small signal operation of bipolar differential pair for 2 2
+differential input voltage and derive an expression for its trans-
+conductance Gm,
+1 2
+
+5b | Bxplain Miller’s Theorem and its importance in the analysis of
+transistor amplifiers.
+
+I S —
+
+Page20f2

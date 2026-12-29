@@ -1,0 +1,109 @@
+'
+N s
+.
+
+7
+
+“Total number of pages: 1
+
+Degree: B.Tech Semester: 3
+
+Mid Semester Examination, September 2023
+
+Roll no.:.........
+
+Course Code: EIMTC04/ITMTC04/INMTCO04 Course title: Optimization principles and techniques
+
+Time: 1 hour 30 minutes
+
+Maximum Marks. 25
+
+Note: Missing data/information(if any), may be suitably assumed and mentioned in the answer.
+
+Q. No. | Questions Marks | CO |
+la A manufacturing company makes two models A and B of a product. Each piece of Model A | 2.5 CO1
+requires 9 labour hours for fabricating and 1 labour hour for finishing. Each piece of Model B
+requires 12 labour hours for fabricating and 3 labour hours for finishing. For fabricating and
+finishing, the maximum labour hours available are 180 and 30 respectively. The company
+makes a profit of Rs 8000 on each piece of model A and Rs 12000 on each piece of Model
+B. How many pieces of Model A and Model B should be manufactured per week to realise a
+maximum profit? Formulate this problem as LPP.
+1b Solve the above formulated LPP graphically and discuss the solution. 2.5 | CO1
+2a Solve by Simplex method: 25 | CO1
+Max Z = 3z + 222 + bz3
+subject to
+z1 4+ 229 + 23 < 430 L
+3xy + 23 < 460 H
+@1 + 4o < 420 -
+z; 20
+2b Without sketching the graph, find all the vertices of the set of the feasible solutions of : 2.5 | CO1 |
+-1 +z2 <1
+201 — 22 <2
+120,220
+i 25 | CCT
+
+3a | Write the dual of the following LPP:
+
+Max Z = Bxy —4xe + 6x3
+
+subject to
+2wy + 629 +423 <7
+6x; —xo + 323 < 4
+5%1 + 2x9 + 23 > 10
+Ty — 229 + 523 > 3
+2x1 + 5xg — 223 =56
+71 unrestricted, z2 < 0,23 > 0
+
+t 3b | The following table gives the unit transporfation costs, the supply at each origin and the
+demand of each destination for a transportation problem
+
+D1 D2 D3 D4 Availability
+
+o1 3 4 8 7 60
+02 7T 3 T 6 80
+03 3 9 3 4 100
+
+Demand 40 70 50 80
+
+Let z;; denote the number of units to be transported from origin i to destination j. If the uv
+method is applied to improve the basic feasible solution given by z12 = 60,222 = 10,223 =
+| 50,204 = 20,33, = 40,234 = 60, then find the optimal cost of transportation.
+
+2.5 | COZ
+
+primal and dual LPPs. )
+
+4b | If {213 = a,z22 = b, %31 = ¢, T3z = d, L34 = €, T3 = 10}is the set of basic variables of a | 2.5 | CO2
+balanced transportation problem seeking to minimize cost of transportation from origins to
+destinations, where the cost matrix is
+
+4a l State weak and strong duality theorems. Discuss the relationship between the solutions of | 2.5 | CO2
+
+D1 D2 D3 D4 Awvailability
+
+01 6 2 -1 0 10
+02 4 2 2 3 A5
+03 3 1 2 1 3\
+
+Demand 10 u—5 u+5 15
+
+where A, 4 € R. Find the values of a,b,c, d,e.
+5a | We have to assign four jobs, I, I, III, IV to four workers A, B, C and D. The time taken by | 2.5 | CO2
+different workers (in hours) in completing different jobs is given below:
+
+I Ir Irr Iv
+A5 3 2 8
+B 79 2 6
+c 6 4 5 7
+D5 7 7 8
+
+Find the mimimum time (in hours) taken by the workers to complete all jobs.
+
+5b | Use dual simplex method to solve the following LPP: 2.5 | CO2
+Min Z = 5z1 4 629
+subject to
+z1+ 32 22
+4z + 20> 4
+
+i 1120,$220
+

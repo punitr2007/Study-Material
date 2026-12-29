@@ -1,0 +1,77 @@
+Total no. of Pages.... Roll no.
+
+Degree: B.tech .Semester; TV —Course work
+SUMMER SEMESTER (END-SEMESTER) EXAMINATION. August, 2024
+
+Course Code- ECECCI5
+Course Title- Digital signal processing
+
+Question
+
+Marks | CO
+Eay
+
+1a
+
+1
+2a
+
+2¢
+
+Establish relation between Fourier Transtorm and DFT.
+
+and prove the properties of Discrete- time Fourier Transform.
+e 4- point DFT of signal x (n) = {1.0, 1, and 0}.
+
+Compute 8 — point DFT of the sequence x (n) = {0, 1,2.3.4,5,6,7)
+using radix — 2 DIT algorithm?
+
+Write the time shifting propert of DTFT and DFT?
+Determine the response of an LTI S
+of h (n) =
+algorithm.
+
+Explain
+Comput
+
+ystem with the impulse response
+{1.-1} to the input x (m) = {1, 2, 3} using DIF —-FFT
+
+Realize the following causal linear phase FIR system function:
+H(z)=2/3 + z'+ (2/3) 2
+
+Compute N-point DFT of a Sequence,
+X(n) = 1 + 1 27‘[(
+n) = 5+ 5cos '
+
+What are the advantages of linear phase FIR filter? Also. discuss the
+significance of phase delay and sroup delay.
+
+Prove the parseval’s Relation for DFT. Let x(n)={2,5,0,4}is the
+nput to the LTI system having impulse response /() = {4.1.3}.Find
+the output y (n).
+
+Sa Suppose x1 = [I, 2. 3] and x2 = [1, 1
+convolution.
+
+5b What is an LTI system? Show
+scaling
+
+. 1]. Find out the linear
+
+that an LTI system combined with time
+roperty may result in a time variant system.
+
+5¢ Find transfer function and i mpulse response of
+phase FIR Filter of minimum lengthifith
+at z=1.
+
+a casual Type-3 linear
+as azero'at z=j and two zeros
+
+Note: - Attempt any two p
+
+arts of the following questions in given order only. Missing data/
+information (if any), maybe suitably assumed & mentioned in the
+
+answer.

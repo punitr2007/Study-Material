@@ -1,0 +1,66 @@
+Total no. of Pages: ..o ROWNO. wovverssvviorirmneasiceniae
+Degroe: B.Tech semester: ... Vlith
+END-SEMESTER EXAMINATION, APRIL-MAY 2026
+Course Code: EAEPE6O
+
+Course Title: Fuzzy Logic Design
+Max. Marks: 50
+
+Duration: 03 Hours .
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe suitably
+
+assumed & mentioned in the answer. B - B
+s; Attempt any 2 parts from each question Marks | CO |
+T*ﬁﬁ‘n‘iﬁfﬂixe' architecture of a fuzzy logic system withgpractical example. ""LS cor “,
+R I e . ,{
+Define the basic operations on fuzzy sets: union, intersection, and complement. How do these | 5 co: |
+differ from their crisp set counterparts? — —
+. What is t-norms and t-conorms in fuzzy_set theory? Explain their significance in defining 5 co1
+" fuzzy intersection and union. | | |
+, | Giventwo fuzzy sets A = {(x1, 0.5), (12, 0.1), (x5, 0.4)} and 5 coz
+B={(x1,0.2), (x2,0.3), (x3,0.5)); Find 4 ® B, AUB ANB A°
+Define open and closed fuzzy sets. A fuzzy set Dis defined as: 5 o2
+2b D ={(1,0),(2,0.2), (3,0.5), (4,0.8), (5,1),(6,0.8), (7,0.5),(8,0.2), (9,00}
+Determine whether the fuzzy set D is open or closed.
+| o What is defuzzification? Compute the de-fuzzified value using the centroid method for: 5 coz
+‘ X ={(1,0.2), (2,05), 3, 0.7), (4, 1), (5, 0.6)}.
+3a | Describe and compare different defuzzification methods. v—l 5 co3
+3p | Discuss advantages of combining fuzzy logic with neural networks. 5 co3
+hip 5 co3
+
+A fuzzy logic controller produces two output fuzzy sets with triangular members
+
+! functions as follows:
+3¢ | Rule R1: Triangular membership function defined over (10, 20, 30) with firing strength 0.5
+d over (20, 30, 40) with firing strength 0.8
+
+| Rule R2: Triangular membership function define
+Using the Centroid method, compute the defuzzified crisp output of the system.
+Discuss the different operators used to compute fuzzy disjunction (OR), namely the Max
+
+| 4a | operator, probabilistic sum, and bounded sum. Compare these operators in terms of their
+
+definitions, properties, and practical significance. L—
+Given pu(x) = 0.6 and pp(x) = 0.8, compute the fuzzy disjunction using: (a) Max operator, | 5 co4
+
+4b
+(b) Probabilistic sum and (c) Bounded sum S(x, y)-=min (1, x +)
+CO4
+
+Explain the structure of a TSK fuzzy inference system. 5
+4c | Givenwy = 03,21 = band wp = 0.7,z = 9, compute the crisp output using the weighted
+
+CO4
+
+average method.
+5a I Describe various steps in a fuzzy decision-making system with a practical example. 5 €05
+5b | Define fuzzy cquivaléncérfelatioﬁ. What are the properties of a fuzzy equivalence rolation? |5 cos
+3 €03
+
+— -
+Given data points X = {2, 4, 10, 12,20, 22} with number of clusters ¢ =2, and initial cluster
+
+5¢ | centers vi=3 and v2 = 11, perform one iteration of Hard C-Means clustering algorithm.
+Assign cach data point to the nearest cluster and compute the updated cluster centers.
+
+(¥ Scanned with OKEN Scanner

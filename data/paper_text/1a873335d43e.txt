@@ -1,0 +1,39 @@
+Total No. of Page(s).: ...2.                         Roll No....
+IIrd SEMESTER                                                      B.E. (IT)
+                                                                                       5.       Design a MOD 13 synchronous UP counter with
+ B.E. END SEM. EXAMINATION, Nov.-2019 (ITCO7)
+                                                                                                synchronous reset using D Flip-flops                        (6)
+Time: 3 Hrs.                                                Max. Marks: 40
+                   DIGIT        CIRCUIE s SisTEM
+ Note:   Attempt all questions. All question carry equal marks. Assume any             6        Design a sequence detector for the sequence 0101 and        (5)
+         missing data suitably.                                                                 implement its hardware equivalent by using T flip-flops.
+
+                                                                                       7.       Implement the following function using a 8xl multiplexer.   (5)
+   1.   Design a 1 DIGIT LCD display that displays the decimal equivalent (5)
+        of excess 3 codes.
+                                                                                                FTI(2,3,4,5,6,8,10, 1 2,15)
+
+   2. Write short notes on the following:                                       (5)        8.    Explain the functioning of dual slope ADC converter.        (5)
+              a.   SRAM and DRAM memory
+              b.   ECL and CMOS technology
+
+    3. Desieu NAND gae iinpiementaiion of ihe folowing in its                   (5)
+         reduced form.
+         F-A'B'D +C°DB+A BD+AC'D+ABCD
+         Also, represent it into the standard POS.
+
+
+    4. Design a 4 bit universal shift register with following function table.    (5)
+
+
+                                            FUNCTION
+                           Si
+
+                                             LEFT SHiFT
+
+                                            RIGHT SHIFT
+
+                                          PARALLL LOAD
+
+                                            NO CHANGE
+

@@ -1,0 +1,43 @@
+[ Total no. of Pages O1.... Roll no.
+"""""""" EIGHTH SEMESTER B. Tech,
+
+MID-SEMESTER EXAMINATION, February- 2024
+Course Code- EAEPES]
+
+Course Title- Pattern Recognition .
+Time- 1.30 Hours Max. Marks- 15
+
+Note: - Attempt all questions. Missing data/ information if any, maybe suitably
+assumed & mentioned in the answer.
+
+I.
+
+| la | Differentiate Supervised learning and Unsupervised learning. CO1
+| 1b | Compare parametric and non parametric methods for CO2
+|| probability density function estimation with example.
+
+2a | Assuming a Gaussian distribution of the features, Explain the CO1
+
+general principle of the maximum likelihood estimation for the
+following cases
+
+1. Unknown mean and known covariance matrix
+2. Unknown mean and unknown covariance matrix
+
+2b | Explain multivariate Gaussian distribution function and its 1 [ coi
+application.
+
+3a | Differentiate between clustering and classification CO1
+3b | Describe the design principles of pattern recognition system CO1
+
+with an example.
+What is the significance of Hidden Markov Models classifier. -
+2 [coz |
+
+4b | With an example explain decision tree for pattern classification.
+5a | Explain artificial neural networks and its parameter 2 CO2
+
+optimization tech niques.
+
+Explain the principal component analysis for dimensionality
+reduction.

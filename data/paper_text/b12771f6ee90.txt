@@ -1,0 +1,55 @@
+3
+
+Total no. of Pages...01. Rollno. .c.cvvvviiiinininn,
+
+VI Sem.-B.Tech. END-SEMESTER EXAMINATION, APRIL-MAY ,2024 Course
+Code- EAEPES1 Course Title- PATTERN RECOGNITION
+
+Time- 3 Hours Max. Marks- 40
+
+Note: Attempt all five questions. Missing data / information if any, may be suitably assumed & mentioned in
+the answer
+
+Attempt any two part of Questions BELOW Marks | COs
+
+With the given probability distribution of a random variable, If for any two elements A<B given
+that P(A)=1/3,P(B)=1/5 and P(AUB)=11/30,then find: P(A/B).
+
+1-(b) | Explain Covariance and correlation of dataset (x;, y;).
+CO1
+
+Explain normal distribution function and joint Gaussian distribution function for the dataset
+
+(0 ¥i)- CO1
+
+Suppose we have a two-classes problem (A, ~ A), with a single binary valued feature (x, ~ x). 4 co2
+Assume the prior probability P(A) = 0.33. Given the distribution of the samples as shown in the
+
+following table, use Bayes Rule to compute the values of posterior probabilities of classes.
+
+A [~4]
+
+What is Bayesian Probability of error?
+
+CO2
+2-(c) Briefly describe Maximum-likelihood estimation. 4 | CO2
+
+3-(a) | A 4 point neuron has weight 1,2,3 and 4.The transfer function is linear with the constant of 4 CO3
+proportionality being equal to 2.The inputs are 4,10,5 and 20 respectively. Calculate the output?
+
+What are some advantages of using locally linear embedding (LLE) over Principal component 4 CO3
+
+analysis (PCA)?
+
+‘What is the Fisher linear discriminant method?
+
+Explain linear and nonlinear classifiers with algorithms.
+What are support vector machines (SVM)? Differentiate between linear and nonlinear SVM.
+Discuss advantages of SVM.
+
+4-(¢c) Explain —(i)difference between a feedforward network and a recurrent network. CO4
+(ii)Feature Extraction and Pattern Classification
+What is the difference between supervised learning and unsupervised learning? give examples. 4 CO5
+
+5-¢b) | How does K mean perform clustering? Explain KNN and Farthest neighbourhood algorithms. CO5
+What are the main difference between sparse autoencoders and convolutional autoencoders? CO5

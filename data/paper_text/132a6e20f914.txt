@@ -1,0 +1,79 @@
+Total no. of Pages: 02 Rolino.
+
+Degree: B-Tech Semester: 3 (Backlog)
+
+SUMMER SEMESTER (END-SEMESTER) EXAMINATION, JULY 2024
+Course Code: ICECCO8/EEECC08 Course Title: Digital Circuit and System
+
+Time: 03 Hours Max. Marks: 50
+
+Note: - Attempt all the five Guestions. Missing data/
+
+information (if any), maybe suitably assumed
+& sientioned in the answer,
+") No ,’ - Question Marks COW
+
+ary to Gray code converter using the basic gates.
+
+. 1b i Minimize the following function using K maps J 5 COl1
+, i (1) F(W,X,Y,2)= %(1,3,4,5,6,7,9,12,13)
+
+} rAuempt any 2 parts of the following ’ J
+Cia | Design a four-bit bin 5 COl
+
+; | @) FWXYZ2)= n{(1,5,6,7,11,12,13,15) ’
+
+ic [ Implement the following function using 8X1 multiplexer 5 | col !
+i i
+
+| F(A.B,C.D)=x(0,1,2,5,7,8,9,15) ,'
+L e =i .
+2 | Attempt any 2 parts of the following 1—
+
+22| Realize 2 JK fiiy fiop using SR flip flop, — 5 |coz
+Coh -]—hn plement a 2 bit binary comparator comparing the bits B=B1B0 with A=A 1AQ 5 Co2 |
+R ]
+Ir [ Perform the following conversions 5 c0O2
+!
+
+! (1 (10111) Gray to binary
+| () (2376) octal 1o decimyy
+'- (3) (ABC) hexadecimal to binary
+
+_ (4) (6678) decimal to excess 3 codc
+23 i! Attempt any 2 parts of the following !
+P Analyse the gi ircuit and derive it's state diagram and state table 5 | COo3 ’
+
+wrae
+
+' 3b Convert the given Moore machine into the Mealy machine 5 CO3 |
+
+3¢ | Write the VHDL code for a full adder circuit.
+
+{4 Attempt any 2 parts of the following
+
+iz | Explain with the help of a suitable diagram the working of a CMOS 2 input
+
+; NAND and NOR gate.
+
+b | Differentiate between SRAM and DRAM. | co4 f
+rr | Write the VHDL code for a 4X1 multiplexer. C 047%
+GS | Attempt any 2 parts of the following ‘ Ni
+- 5a Subtract the following using 2's compliment method 1 5 | COs |
+
+1. (39)-(-21)
+2. (19)-(+43)
+
+Write a short note on any 2 of the following
+
+(1) VHDL coding styles
+
+(2) Properties of logic families
+t (3) SRAM and DRAM
+
+(4) CPLD and FPGA
+Explain with the help of block diagrams the working of the 4 different types of
+registers.
+
+P
+

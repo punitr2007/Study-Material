@@ -1,0 +1,111 @@
+Total no. of Pages:
+
+Rollno. .................
+Degree: B. Tech Semester: Third Sem Course work
+
+END-SEMESTER EXAMINATION, Nov-Dec 2023
+Course Title: Di gital Cj
+
+reuits and Systems
+Course Code: EAEPC08
+Time: 03 Hours
+
+Max. Marks: 40
+
+Note: - Attempt all the five
+
+questions. Missing data/ information (if any),
+& mentioned in the answer,
+
+maybe suitably assumed
+
+Q. No. Question l Marks | CO 1
+Q1 Attempt any 2 parts of the following .
+la Explain the need for and importance of error 4 01
+detecting and error correcting code. Find the position
+of error in the following received data using even
+parity error detection assuming four- bit original
+data:
+Data received = (1110101), |
+r 1b Implement the following  Boolean function F, |4 , 01
+together with the don’t-care conditions d, using no
+more than two NOR gates. Assume that both the
+normal and complement inputs are available,
+F(A,B,C, D) =2 (2,4,10,12, 14)
+D (A, B,C, D) =3.(10,1,5,8)
+Ic ’ i. Define the following parameters: 2 02
+a, Propagation Delay
+b, Fan-Out
+¢, Viy
+d, Rise time,
+ii. Draw the CMOS circuit for the given expression: | 2
+F=((A+B) C + A’ BYy
+— — ]
+t\ Q2 ﬂmpt any 2 parts of the following
+2a Design a 4-bjt incrementor circuit 4 ‘ 03
+2b ‘ Explain the need of carry-look ahead generator and | 4 03
+draw a 4-bjt carry-look ahead generator.
+2c i. Implement the given two functiong using PLA with | 2 05
+minimum number of product terms:
+F1(A,B,C)=Xm 0,1,2,4)
+F2(A,B,C)=2m (0,5,6,7)
+ii. The inputs ofa 4 to | MUX are as follows:
+=2, = L= ‘0°, I3 = “1°. The select lines are | 2 03
+connected to the in
+
+puts of the function X &Y. zjs | | |
+also ‘the input "of the function, Find the function
+which the multi
+
+‘ plexer implements ‘*
+Q3 Attempt any 2 parts of the following
+3a What is the difference between ring counter and | 4 03
+
+Johnson’s ring counter. Draw the block diagram and
+
+timing diagram of 4-bjt Johnson’s ring counter and
+explain.
+
+| sa |
+
+Sa
+5b
+
+5S¢
+
+Draw the Mod-10 ripple counter and explain its | 4
+working with the help of timing diagram.
+
+Design a MOD-3 up-down synchronous counter
+using T- Flipflop.
+
+Attempt any 2 parts of the following
+Explain the importance of digital circuit simulation
+using VHDL and explain the hardware abstraction
+using entity-architecture pair.
+
+Write the VHDL code of half adder using | 4
+behavioural and structural modelling.
+
+Write the VHDL code for 4-bit SISO shift register.
+Attempt any 2 parts of the following
+
+Design a serial adder using JK Flipflop. | 4
+
+Draw the state diagram to detect the sequence “1101” ] 4
+using mealy model and implement using D-Flipflop.
+
+04
+
+04
+
+05
+05
+
+Write notes on the following:
+i.CPLD 2
+ii.FPGA 2
+
+05
+
+]

@@ -1,0 +1,72 @@
+Total no. of Pages: .1..c...2uuvevenens : RO RO, 1eveeiviviireccrencniinn
+
+Degree: B.Tech ‘Semester: 6
+~ MID-SEMESTER EXAMINATION )
+" February, 2026 -
+. [ T =
+Course Title: Machine Learning and Artificial Intelligence Course Code: ECCOC603 X 2b | With the help of graphs showing the real binary data, predicted probability, and 3 4
+) . ! - | classification threshold in logistic regression, explain how precision and recall become |-+ 2,
+Duration: 1:30 Hours Max, Marks: 3 2.0 i conflicting goals when the threshold is varied. . . .
+' OR"
+
+(i) Define micro-averaged precision and macroaveraged precision for multiclass
+| classification. (if) If your datuset is unbalanced and the minority class is more -
+relevant; which averaging method will you use? Justify your choice."
+
+Quiestion
+
+After collecting adequate historical data, you divide it into three portions: Training
+data, Validation data and Testing date. Explain clearly, which portions will be utilized
+
+to carry out the following functions: - -3a | Explain with justification which regulariiation technique will work best in the kS |2
+following situations: . i
+
+(i} Estimating regression coefficients . 2,
+o n e . - (i) There are several correlated influencing factors or regressors.
+
+A (i) T infl factors have b ted which
+. , i) Too many influenc rs have been suggested which may cause
+
+(i) Calculating MSE ey oy g s A
+
+(iv) Calculating Adjusted Rsquare ! (iif) You want to avoid excessive training time
+
+na simple regression experiment, the initial value of the slope w, is 5 and learning A simple - E .
+
+8 7551 ple linear regression’s x-y scatter plot has 10 data points. One point is extremely | - E£% 2
+mate =1. After training, the observed ermors (Yacuwr-Yoiosicnd) far to the right and low compared to the othets. What is this point called, and how ™~ * |- - 5 * | =
+of three data points (x1=1, x2=2, x3=3) are: 0.3, -0.4, 0.1. does it affect the (i) slope b, and (ii) intercept by. B
+What is the final value wy, for (i) stochastic training, (ii) mini-batch training with 3 oR’ -
+data-points?.
+
+Given the scatter plot (imagine a data plot forming a parabola), is simple linear
+
+Define Precision and Recall. regression.an appropriate model? Why or why:not?. - -
+An employment portal uses an ML model to predict suitable candidates for vatious ; o]
+jobs. There are two : 1. Finding suitable candid for o R 4a :’Z‘v‘:vere’rixtt:: :z:llgvgtng scenarios, state with justification whether the model would B A
+genoral task roquiring basic' skills 2. Finding suitable candidates for Software . i e ’ ’
+architect - 1 specialized job requiring high level skills. - ' () The ‘K factor i KNN is set (o unity . ‘ -
+Given the confusion matrices A and B of two ML models, justify: (ii) The regularization factor A in LASSO regression is set to a very high value.
+
+- Which of the two models will be appropriate for application 17 . (iif) The model cénsiders important as well as trivial regressors (x-variablés) for
+
+- Which of the two models will be appropriate for application 27 i 9
+
+; 4b | Explain how K is adjusted in KNN. In 2D, & point has 4 neighbors. If you add 100 ] 3
+
+irrelevant features (dimensions) to this data,
+() what happens to the distancabetwgen points?-
+(ii) how does it affect the performance of KNN ?
+
+Sa | Consider the following dataset; {(1,2), (1,1), (2,1), (10,10)}: Partition these points into 3
+K=2 ¢lusiers and discuss he potential problems regarding the placemerit of the cluster
+Sb | In kmeass clusteriog, if in iteration (i+1), tho assigament of poins fo clusters is | 13 5
+
+identical to'iteration (i), what condition. does this indicate? The following points have
+5 binary feafures-and 1 real-vaiued feature. Aliocaté Cluster Pt 3 to one of the two
+‘centroids. | .
+
+Controid 1,0,1,1, 1,4
+Centroid 2)0,0,0,1,0, 10
+New Pt3)1,0,0,1,1,11
+

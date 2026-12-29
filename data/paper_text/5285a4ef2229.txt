@@ -1,0 +1,105 @@
+Total no. of Pages: 2 Roll. No: .o
+
+NETAJI SUBHAS UNIVERSITY OF TECHNOLOGY
+THIRD SEMESTER-B.TECH.(ECE & EIOT)
+END-SEMESTER THEORY EXAMINATION, NOV-DEC, 2024
+
+.
+
+Course Code: ECECC06/ EIECC06/ECECC303/EIECC303
+Course Title: Probability Theory and Random Process
+
+Time: 3:00 Hours Max. Marks: 50
+
+Note: Attempt all five questions in given order only. Missing data/information (if any), may be suitably
+assumed & mentioned in the answer.
+
+Q No. Question Marks | CO |
+Q1| Attempt any two parts of the following Lo
+1t | A lot of 100 semiconductor chips contains 20 that are defective. Two chips | 5 | COl
+
+are selected at random. without replacement, from the lot.
+I, What is the probability that the first one selected is defective?
+2. What is the probability that the second one selected is defective
+given that the first one was defective?
+
+3. What is the probability that both are defective? B
+1b LCalculate mean and variance of Gaussian distribution 5 COl
+lc | A noisy transmission channel has a per-digit etror probability *p = 0.01. 5 COl
+
+1. Calculate the probability of more than one error in 10 received digits.
+
+2. Repeat (1), using the Poisson approximation,
+
+Q2 | Attempt any two parts of the following |
+2a | Explain N-variate Normal random variable along with its distribution, mean | 5
+_| and covariance matrix.
+2b | Let X and Y be Joint continuous random variables with joint PDF is given
+below
+
+2 0fy<x<1
+otherwise’
+
+frr (e y) = {
+Their marginal density functions are given as
+fr(x)=2x 0<x<1 and
+N =2(1-y) 0<y<1l
+I Find the conditional probability density functions fyx(y[x) and
+Fa (1Y),
+2. Find their conditional means of X and Y3 E[X|Y]and E[Y|X] | |
+
+3. Find covariance and correlation coefficient of X and Y.
+
+2¢ | Let(X,Y.Z)be atrivariate random variable with joint pdf
+. k -{ax+by-+cz) x> 0, > 0. 2> 0
+,/XYZ(x'ytz):{{e o Y z P
+0 otherwise
+| where a,b,c > 0 and k are constants.
+i 1. Determine the value of k.
+2. Find the marginal joint pdfof X and Y.
+3. Find the marginal pdf of X. |
+| Are XY, and Zoindependent?. e e
+
+Q3 Attempt any two parts of the following
+
+3a Let X and Y are random variables such that ¥ = aX + b, where *a” and *b> | 5 CO3
+are constants and a # 0. Find the CDF and PDF of Y in terms of
+Fy (x)and fy(x).
+Also, if X is Gaussian distributed with zero mean and variance g2, then find
+the values of *a” and ‘b so that Y is Gaussian distributed with zero mean and
+|_ variance = |, ]
+3b State Central Limit theorem and explain its significance with an example. 5 COo3
+
+3¢ Let X and Y be two independent discrete random variables with the | 5 _1_C03
+CDFs Fy(x) and Fy(y). If Z = max(X,Y) and W = min(X,Y). Find the
+CDFs and PDFs of Z and W. |
+Q4 Attempt any two parts of the following |
+—
+
+4a Let X(t) be a continuous-time WSS process with mean /,(;Y =0 and Ry (1) =_I 5 |PCO4 ]
+l 8(7), where §(t) is the Dirac delta function. Let Y(t) be a random process
+| defined as: Y(t) = f:t-z X(u) du. Find E[Y (t)] and Ryy(t,, t,).
+
+4b Explain Stationarity property of Random process and thereby characterising | 5 | CO4
+
+|| Wide Sense Stationary (WSS) and Strict Sense Stationary (SSS) Processes. | I
+de If X(t) = acos (2nfyt + 6)). where 'a° and 'fo are constants and 6" is | 5 “Tcos
+
+uniformly distributed in the interval (—m, 7). Is X(1) a WSS process? . _J {
+Qs —1—Attem tany two parts of the following
+Sa Explain Power Spectral Density along with its properties. 5 COS5
+5b The power spectral density of a WSS white nojse process whose frequency | S COs
+components are limited to the range —W < f < W.
+[. Find the average power in this process and its auto correlation
+function.
+2. How will this results change if the above WSS process is white
+rgc A WSS random process X (t) with auto correlation Ry (1) = exp(—2alz)), | 5 COs5
+
+where ‘a’ is a real positive constant, Find its power spectral density.
+If X(t) is applied as the input to an LTI system with impulse response h(t) =
+be Pt u(t), where ‘b’ is real positive constant, then find the auto correlation
+
+H
+and the power spectral density of the output Y(t),
+il
+

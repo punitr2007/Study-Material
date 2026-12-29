@@ -1,0 +1,53 @@
+ Total no. of Pages 1                                                   Roll No.
+                            THIRD SEMESTER- B. Tech.
+                    MID-SEMESTER EXAMINATION, September, 2024
+
+ Corse Code: CGECC3O2
+ Corse Title: Signals and Systems for Geo-informatics
+
+ Time: if-fr 30M                                                                 Max. Marks: 20
+
+ Note: Attempt all questions. Missing data/information (if any), may be suitable
+ assumed & mentioned in the answer.
+
+
+ Q.      Question                                                             Marks    CO
+ No.
+
+ 1a      Write the classification of system and explain each in brief.     2           CO 1
+
+ lb      Determine whether the following signals are energy signals        2           CO 1
+         or power signals and why?
+         i) x(t) = e_4t.u[tJ        ii) x(t) = (4e_t+3e_4t)u[t]
+
+2a      Check the periodicity of the signal and find the                  2            CO1
+        fundamental period if it is periodic.
+        Cost+ 75in2wt-i-2Cos3irt
+
+2b      What are energy signals and power signals?                        2            CO1
+
+
+3a      Determine linearity and causality of the following systems.       2            CO 1
+        (i) y[nl= x[n-2]-i- n2+2n
+        (ii) y[n} x[n-7]+ 2n2+48n
+
+3b      Find equation for x(t)?                                           2            CO1
+                        2~
+
+
+
+
+         ~
+
+
+
+4a      y(t)x(t)*h(t), x(t)= u(t+a)- u(t-a), h(t) = u(t+2a)- u(t-2a),     2            C02
+        Find y(t)?
+
+4b      Find the convolution, x(t) u(t) and h(t) u(t)                     2            CO2
+
+5a      Solve y(t) = cZtu(t)* 6(5-2t) and y(t) = x(t)*[58(t+2a)+          2            C02
+        36(t-2a)]
+
+Sb      Write the properties of Discrete Timç Fourier Series.             2           C02
+

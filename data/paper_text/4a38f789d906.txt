@@ -1,0 +1,45 @@
+Total no. of Pages: 1 Roll 00, .o e
+
+Degree: B-Tech. Semester 3%
+MID-SEMESTER EXAMINATION, June, 2026
+
+Course Title: Signals and Systems
+Course Code: Sem: ECECC302/EIECC302/VTECC302
+
+Duration: 1:30 Hours Max. Marks: 20
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any), may be
+suitably assumed & mentioned in the answer.
+
+&No._l Question Marks | CO
+1
+
+a Define a continuous-time signal and a discrete-time signal with one 2 co1
+
+example each.
+1b Define the unit impulse signal and state any two properties of the 2 co1
+
+_|_ impulse function.
+[_Za Determine whether or not each of the following systems are tﬁl 2 co1
+variant with input x(t) or x[n] and output y(t) or y[n].
+() yn] = x[n] —xn—1] G)ynl=xt—1]-x(1=t)
+2b Draw the even and odd components of the waveform of a signal x(f) 2 C01-|
+shown in figure.
+
+I_ 2 _I C04_|
+
+3a Determine the output of an LTI system if x(¢) = 6(t)  and.
+
+h(E) = e""u(t)
+Define a Linear System. State the principle of superposition.
+State and prove distributive property of continuous time convolution Cco02
+The unit impulse response of a system is given as ¢(t) = —4e™* + C04
+
+6e~2t_ Find the step response of the system for t = 0.
+
+What is meant by orthogonality of signals? Give one example.
+Sh For the input x(t) = 6(t — 1) + 8(t + 1) and impulse response C02
+h(£) = u(t + 1) —u(t — 2), draw the waveform corresponding to
+
+output ¥(£).
+

@@ -1,0 +1,109 @@
+3 | Atlempt any two narts of #he following: —
+Solve the following two-person zero-sum game using the dommance property: 517C03
+3 b B
+
+By By B By
+
+Total mumber of pages: 1 Roll 001 oo
+s Semester: 3 A 6 8 3 13
+Degree: B.Tech e n s
+Ay 8 10 4 12
+End Semester Examination, Nov.-Dec. 2026 L Ay 3 6 1 12
+A 3b | Determine the optimal strategics lor b 3 nd S—
+Course Code: [TMTC30L/INMTC301/ITMTC4/ETMTC30L Course title; Optimization Principles and Techuiques given as fellows: aiegies or both the players wiid the valis of the gome whos pay-off watriz 1 | & | CO3
+Time: 3 hours Maximum Macks, 50 ; '53
+1 8
+Note: Atternpt all the questions in the given order only. Missing data/information(if eny), may be suitably 4 1
+assuned and mentioned in the answer. .
+Questions a -5 0
+Atte 3 3c | Find the range of values of A o p 2 i ¥ z
+A form is engaged in breeding pigs, 1he pigs are fed on varlous pr ducts grown on thie farm. In view of A and £ that will generate the entry (4, 2) a addle point for tiie following game: | 5 | CO3
+of the nieed to ensure certatn nutrient constituents (X, Y and Z}, it s necessary to buy two additional ) I -
+AT TR 2
+
+products say, A and B. One unit of product A contains 36 units of X, 3 units of Y and 20 units
+of Z. One unit of product B contains 6 units of X, 12 umits of Y and 10 units of Z, The minitnum
+requirement of X, Y, and Z is 108 units, 36 units, and 100 units, respectively: Praduct A cosis Rs. 20
+per unit and product B Rs. 40 per unit. Formulate the problem as LPP to minimize the total cost
+
+and solve the problem using graphical method.
+
+A |8 [s5ls
+r 9 e
+iy 7
+
+| Q 4 | Affempt any two parts of the following:
+
+Tse two-phase simplex method to solve the follwoing LPP. o1 0 P
+1 s zp= 101?+2017: ing 4a Su}l/\[r‘e ('.Ze llOWIl;g mtegjr LPP by using the suitable method: 5| COq
+
+: [ in Z = —217 — 329
+
+subject to 1T1++2:: ;é subject to  2z; +2z0 < 7
+Ty, T3 2> 0. pomsse
+2 T2 2 0<a, <2
+v S ol CO1 1, T2 arcintegers,
+maximizes Z. ;
+
+46 oive the following mixed-integer programming problem: 5 | CO4
+
+Z=  2m 3w+ dzg + Tag
+
+subject to 2y +3cp + Ty + 474 =8 MaxZ = 4@
+
+. subject to 3z + 222 <5
+
+Ty — 222 + 623 — T4 = —3
+4, ¥, T3, T4 2 0. 29 <2
+Attempt any two parts of the following: Ty Tz 2 0
+2a e following table shows the information on the availability of supply to each warchouse, the re- 2y Is integer,
+quirement of each merket and unit transportation cost (in Rs.) from each warehouse to each market. de | Use Dual Simplex Method to solve the following LPP.
+MinZ= a+m 5| CO4
+M1 M2 M3 M4 Supply subject to 22, + 10 > 2
+w1 6 3 5 4 22 ~T —2p 21
+w2 5 9 2 7 15 1, Tp > 0.
+
+w3 5 7 8 6 8
+Demand 7 12 17 9
+
+Attempt, any tworw_n the followimng:
+@ se the method of Lagrange multipliors and concept of Bord it i i
+o of [grige m ik 2o 4m§) rdel lessian Matrix to solve Lhie following NLP: [ § [ CO5
+subject to Ttz tay =T,
+i Ty X, 2y 2 0
+tain the necessary und sufficient, conditions for the opti i 3 owin| 005 |
+. AT » optimum solution of the following NLP using the | 5 095
+Optimize 2 = 4z} + 222 + a3 — dryap
+subject to Ty +To+1z3=15
+2z — T3+ 2233 =20
+Zyy T, 23 20
+
+The present transportation schedule is W) to Mz : 12 units, Wy to Mg : L unit, W1 to My : 9 units, W,
+0 My : 15 units,Wy to My : 7 units, and Ws to My : 1 unit. Find the optimum transportation cost.
+We have fo assign Ave jobs, I, 11, II[ IV, 'V to five workers A, B, C, D, and E. The time taken by
+different. workers (in hours) in completing different jobs is given below:
+
+Ir Jrr v
+A 85 75 65 125 75
+B 9 78 66 132 78
+
+i .
+! C 75 66 57 114 69 5c | Bolve the fallywhlg NLPP using KKT itions: )
+D B0 T2 60 120 72 Optimize Z — 221 + 3z _"‘(‘ﬁ +m§‘“l";é§"’“" 51 Co5
+1 E 56 112 subject tn T 4+m <1
+Fi e T . 2z, +322 <6
+nd the mimimum time (in hours) taken by the workers to complate all jobs. a2 0
+
+onsider the following Primal Programming Problem.
+
+Max 4zy + 3zo
+
+subjectto T + 32 <8
+
+. 221 + 22 <10
+| 1,722 0
+
+a Convert this primal (P) into associated dual. Then solve the dual problem using graphical
+method.
+
+b Write down solution of dual LPP from final simplex table of primal problem.

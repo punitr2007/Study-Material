@@ -1,0 +1,106 @@
+NS ool
+
+Q3 AT(Fmpl any 2 parts of the fnllrm—i;lz: i = L ll
+Roll no —)‘Q]Hd 6 >4 3a Given random variable X and Y. Find the PDF and CDF of | 3 | CO5 i
+Total no. of Pages: 2 - i ;: ;;l'r:((;z’) s .
+Degree. B.Tech. Semester: 111 Course wor ; " ! |l {
+g Ll — !
+-Dec 2025 atc Markov and Chebyshey incqualitics. P ‘id -by - J 3 CO3
+" A TION(Odd). Nov-Dec 2 3l Statc Markoy an ICOyshey incqualitics. Provide g stcp-by -sicp 5 |
+END-SEMESTER L\-_\AML\'“ 10 (d Random Process / derivation of the Chebyshey incqualify. | l
+Course Tide: Prabahilic TECC303 ECECCUSETECCDS 50
+6 2 CC303/ VTECC303/ z Max. Marks: 5(
+Course Code: ECECC3 )
+
+3¢ Define Central Limit Theorem
+3 Hou > £ any. maybe suitably assumed & , real life example,
+Time: 3 Hours < Missing data‘information. if any. ma)
+i ttompt all five questions Sing
+Note: - Attcmpt all
+
+Q4
+mentioned in the answer
+
+and cxplain ifs significance through »
+
+Attempt any 2 parts of the following:
+
+'- 42 Given
+
+a random process consisting of (wo sequences of independent
+Marks | CO random  variables  defined by  Zayr =X, and Zow =Y. |
+
+G Question where r
+| Q. No. = he following: ; _{ 1, with probability 0.5
+[ Q1 | Atiemptany 2partsof @ T T 5 | col Ko =11, weith probability 0.5
+s A signa! may be sent through two paraliel paths £y 2 o i
+| 3 P, ‘f\‘:& 70% of the time. SUCCESS ml:ig-‘i Ye=17" “"th probabl‘hty 08
+| P,: used 30%of mﬁ;ﬁ%ﬁd m‘e probability that it was sent —2, with probability 0.2
+
+v ' loe Vv IeCl -
+
+e SI£:‘MP‘ y mmp“t: the total probability of failure.
+
+through P;. Also compu g
+
+kx?, 0<x<2 mean ‘(). and F}TSCCU . Find (he mean,
+f&x)= { 0 , otherwise autocovariance o Y
+|
+
+Check whether the process {Z)} is Stationary or Wide-sense stationary
+- 3 o) [ (WSS). Show all steps clearly for proper reasoning.
+= ility density function B - .
+’—”J 4 conumous random variable X has a probability ¢ 4h X() = Acos (2at). where “A" is a Gaussian random v
+PDF) given by
+
+arnable with
+aulocorrzlation. and
+s
+
+iii) the cumulative density dc =k What do you umderstand by an iid n;m-.'in?uT)n—o—cas and sum pr})cus.\‘f [ <
+: Find (i) the value of k. (i) P(X > 1). (iii) Define the Binomial Connting Process 3, and hence find the expression
+| E = for probability (S, = Y1:50, = Y2).
+i function (CDF) of X - for counl X: 5 CO1 : p ) n, 190, = Y2
+: : odels is chosen randomly o {
+c Onc of m; (};olss;)u : chosen with a probability 0.4, and QS [ Attempt any 2 parts of the following:
+| Poisson wi cibed f ity 0.6.
+Poisson with (7 = 4) s chosen with a probability [ s The auto correlation functions of two signals arc given below:
+
+z =0
+
+i g“ndc: gm X 2 0. what is the probability that the chosen model
+
+u B %
+
+1. Rx(r)=e 4l
+i i R =2 cos
+was Poissonwith (2=1)7 \(T) 0s (7 1)
+
+For cach casc. compule the Power Spectral Densily (PSD) and
+of the following: -- comment on the total power of these signals.
+arts e 2 3
+Q2 Attempt any 2 p _ 01z ad Y €O s 3 cO2 Sh Let V() = X (&) + X(¢t - b). IfY(¢) is passed through an LTI system 3 COs
+2a | Join probability mass function (PMF) of X € {)'( B e oo with impulse response A(z) = e~"u(c). and Z(c) is the output of the
+| Pyy(x,y) = C(x+2y)for given values of X a 2 LTI system. find the PSD of Z in terims of PSD of X.
+Isewhere > 3
+e.sleu Find the consiant C. ¢ Let Y = Xy + Ni.. where X and Ny are independent random vanables. 3 COs
+| 5 Find marginal PMFs. py(x) and py (). representing (ransmitied sig:ml and noise signal. respectiy cly. where
+\ [ i Are X and ¥ independen(? 3 co2 E[XI¢]=0-E[NI(] =0rE(XA7) =°’.\€-E(N/«Z) = gj.
+2b | Lot X have PDF fy(x) = 2x,0<x < 1.
+
+Comment on the stationarity of Tie.
+| 1. Find its MGF My(t). ‘ i
+1. Using My(t). compute E[X] and Var (X). —1
+
+i If Y = 3%+ 2, find My(t).
+
+= = . o2
+» i i is binary signal S € 3
+A digital communication sysiem 1m i i
+“ {+1,—gll} which are equiprobable. Received signal R =5+ N.
+where N ~ V' (0,0%).
+1 Find fps(7r | s)and
+ii FindP(S=+1|R=T7).
+
+Also, compute the PSD of Ye.
+

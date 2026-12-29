@@ -1,0 +1,76 @@
+Total no. of Pages: ....... 2. ) RO MO. oo iieaeeeiivreeee
+
+Degree: B.Tech. Semester: 6"
+END-SEMESTER EXAMINATION, July, 2026
+Course Title:Machine Learning and Artificial Intelligence
+Course Code:ECCOC603
+Duration: 3:00 Hours Max. Marks: 50
+
+| Instroctions: Attempt any 2 questions from each section.
+
+Q. Question Marks | CO |
+| No. | - B B B ‘
+1a Write the difference between Classification and Clustering. Differentiate with | 3 2
+
+example.Compare binary classification and multiclass classification.
+|
+
+[1b What are the different types of machine learning approaches Supervise. 5 |3
+Unsupervised and Reinforcement learning with real time example.
+
+lc | Explain cross-validation and train-test split, and compare their advantages for | 5 1
+
+| model evaluation.
+
+| 2a Explain the working principle of Support Vector Machine (SVM), and describe | 5 12
+| the role of support vectors in defining the optimal decision boundary.
+
+2b Compare root node, internal node, and leaf node, in Decision tree and describe | 5 | 3
+their roles in decision tree construction.
+
+2¢ Discuss the concept of intra-cluster and inter-cluster distance, and also discuss | § 4
+
+| their importance in evaluating clustering quality.
+|
+
+3a Describe the apb[ications of Artificial Intelligence, and explain any two benefits |5 | 1
+| of using Al
+
+3b Define the Turing Test, and explain its purpose in evaluating machine | 5. ) “ 3
+| intelligence.
+
+3¢ Differentiate between a machine passing the Turing Test and human-level | 5 ‘ 2
+| intelligence, and justify your answer.
+
+4a Explain the A* Search algorithm, and describe the significance of the evaluation | 5 4
+| function f{n)=g(n)+h(n)
+
+| 4b | Compare Breadth-First Search (BF'S) and A* Search, and identify the situations | 5 |1
+in which each algorithm is more suitable.
+4c Identify the search strategy being used in given situation : '5 3
+
+[l A robot must find the shortest path to reach a charging station by always |
+[ moving to the neighbouring position with the lowest cost.
+
+da
+
+An e-commerce company wants to recommend products to customers based on | 3
+their browsing history and previous purchases.Explain how Al and Machine
+Learning can be used in this scemario, and identify the most suitable |
+recommendation approach.
+
+5b
+
+A self-driving car uses cameras, sensors, and GPS to detect traffic signs, avoid 5
+obstacles, and make driving decisions.Identify the Al techniques involved, and
+
+| explain how Machine Learning contributes to autonomous driving. ‘
+
+5S¢
+
+| Explain how Al can improve crop monitoring, and identify the type of data and | 5
+
+Machine Learning model that could be used.
+
+| 1
+

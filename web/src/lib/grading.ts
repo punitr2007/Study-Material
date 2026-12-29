@@ -8,6 +8,10 @@ export interface Gradable {
   marks?: number;
   ansMin?: number | null;
   ansMax?: number | null;
+  /** Other answers that count too: some official keys say "250 to 250 OR 500 to 500". */
+  also?: Pick<Gradable, 'correctAnswers' | 'ansMin' | 'ansMax'>[];
+  /** The question was withdrawn: every answer gets the marks. */
+  marksToAll?: boolean;
 }
 
 export const isAnswered = (answer: Answer | undefined): answer is Answer =>
@@ -15,6 +19,7 @@ export const isAnswered = (answer: Answer | undefined): answer is Answer =>
 
 export function grade(q: Gradable, answer: Answer | undefined): Verdict {
   if (!isAnswered(answer)) return 'unanswered';
+  if (q.marksToAll || q.also?.some((other) => grade({ ...q, ...other, also: undefined }, answer) === 'correct')) return 'correct';
 
   if (typeof answer === 'string') {
     // Number(), not parseFloat(): "12abc" is not 12. Phone keyboards may type U+2212 for minus.

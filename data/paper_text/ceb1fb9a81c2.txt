@@ -1,0 +1,64 @@
+port of a microcontroller such that the fallowing logic
+
+Total no. of Pages: 1. o it Roll no.civiavasviivnine
+states are generated:
+
+V SEMESTER B. Tech. .
+
+MID-SEMESTER EXAMINATION, September- 2025
+
+Course Code: ECECC504
+Course Title- Embedded System Design
+
+Time- 1 Hr 30 Mins Max. Marks- 20
+
+Draw the circuit diagram of 2 220V AC mains
+operated power supply to provide +5V and -5V DC
+regulated power supply using 3-pin linear voltage
+regulators with maximum current of 500 mA.
+
+A 32-bit number 0x12345678 is to be stored in an
+8-bit microcontrotler with big-Endian format at
+memory locations 0x4000 to 0x4003. Write down the
+contents of memory location's before and after the
+write operations.
+
+Note: - Attempt all questions. Missing data/ information if any, maybe
+suitably assumed & mentioned in the answer,
+
+R
+
+Figure [ shows the image of-‘Saregama’ offline Music
+player. Explain the operation of this embedded system
+gh the 6-box model.
+If this product was to be projected as an IoT product,
+what feature would need to be introduced and how
+would that fit in the 6-box model and how would it be
+justified? g
+2a | An 8-bit Microprocessor 8085 is to be used to design
+a microcomputer with 16KB EPROM and 8KB
+SRAM. Design the memory address decoding circuit
+for this system.
+2b | The above microcomputer needs an input and an
+output port mapped as a memory location. Which
+components would be used for the ports? Design the
+address decoding circuit for the ports.
+Interface two red LEDs D1 and D2 to two pins of an
+output port of a microcontroller (Ve is 5V) such that:
+
+What are the various sources of RESET in MSP430? 25 [24 |
+
+Explain how an H-Bridge circuit is used to control the 1,4
+speed and direction of a BLDC motor?
+
+D1 tuns on when the corresponding port pin is ‘1’
+and lurns off when pin is ‘0’ while D2 turns on when
+the corresponding port pin is ‘0" and turns off when
+pin is *I°. No additional logic gate should be used.
+Draw a suitable circuit diagram and explain the
+operation.
+
+| 3b [interface and draw clearly annotated circuit diagram
+|| for two pushbuttons S1 and S2 connected to an input
+
+P

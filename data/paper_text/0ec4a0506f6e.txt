@@ -1,0 +1,46 @@
+Total no. of pages 1 Roll no.
+B.Tech. III Semester (ICE/EE)
+
+MID-SEMESTER EXAMINATION, SEPTEMBER 2024
+
+Course Code: ICECCO8/EEECCO0S
+Course Title: DIGITAL CIRCUITS AND SYSTEMS
+
+Time: 1:30 Hours Max. Marks: 25
+Note: Attempt all questions. Missing data/information (if any), may be suitably assumed and mentioned
+in the answer.
+
+A network has four inputs ABCD and four outputs WXYZ. ABCD | 2.5+2.5 | COl
+represents a binary coded decimal digit. Further, WX represents the quotient
+and YZ represents the remainder when ABCD is divided by 4 (WX and YZ
+represent 2 bit binary numbers). Assume that the invalid inputs do not
+occur.
+
+(a) Diaw the tuth table.
+
+(b) Implement by using NAND gates only
+
+The following Boolean function 2.5+2.5 | CO2
+
+fw,xy,2) = {w + x)y + y2]
+
+(a) Draw the truth table
+(b) Implement it by using 8X1 MUX.
+
+(a) Convert the number (762), to 8421 code. 2.5+2.5 | COl
+
+(b) Perform subtraction using 2’s complement
+11011.001 - 1110.1101
+
+Simplify the following Boolean function F with the don’t-care 2.542.5 | CO2
+conditions d
+
+F(A,B,C,D)=1%(5,6,7,12,14,15) and d(A, B, C,D)=Z (3,9,11)
+(a) Express in the SOP form
+(b) Express in the POS form
+
+Given the function f(4,B,C.D) = Zm(D, 4,9,10,11,12) and 2.5+2.5 | COl
+fi=B@Dandf =ff+ [, Determine the expressions of
+(@ f,
+® f,
+

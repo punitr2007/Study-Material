@@ -1,0 +1,49 @@
+»
+
+C Total no. of pages | Roll no.
+B.Tech. III Semester (ECE/EloT) ‘
+
+MID-SEMESTER EXAMINATION, SEPTEMBER 2023
+
+Course Code: ECECCO8/EIECC08
+Course Title: DIGITAL CIRCUITS AND SYSTEMS
+
+Time: 1:30 Hours Max. Marks: 15
+Note: Attempt all questions. Missing data/information (if any), may be suitably assumed and mentioned
+in the answer.
+
+Q.No. | Question Marks
+
+A combinational circuit with three inputs, , y, and z, and three outputs, A, COt
+B, and C .When the binary input is 0, I, 2, or 3, the binary output is one |2
+greater than the input. When The binary input is 4, 5, 6, or 7, the binary
+output is two less than the input.
+
+(a) Draw the truth table.
+(b) Implement by using NAND gates only
+
+The following Boolean function 0.5+ CO3
+
+F(A,B,C,D)=2(1,2,5,7,8,10, 11, 13, 15)
+
+(a) Draw the truth table
+(b) Implement it by using 4X1 MUX and external gates.
+
+(a) Convert 110011 from gray code to binary. CO1
+(b) Perform subtraction using 2’s complement
+
+11000.001 - 110.11
+
+(a) Draw the circuit of CMOS two input NAND gate. . CO2
+
+(b) Represent the function in Canonical standard Sumof Product form.
+CO1
+
+Floworoy. 2) = {w+ o+ y) @+ 22) + 73
+
+Design a BCD to Excess 3 decimal code convertor. co3
+(a) Make a truth table
+(b) Implement it by using a decoder of suitable size and minimal
+number of inputs to gates.
+
+Q/&-nn

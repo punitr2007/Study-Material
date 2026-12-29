@@ -1,0 +1,44 @@
+Total no. of Pages: ...
+QOSI v RO NG coiiviiiniisvivivsvivriiim
+
+] ] Degree: B.'Tech  Semester: 5
+SUMMER SEMESTER (MID-SEM.) EXAMINATION, June 2026
+
+Course Title: Digital Signal Processing
+- Course Code: EAEPC502
+Duration: 1:30 Hours Max.Marks:20
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any),maybe
+
+suitablyassumed & mentioned in the answer.
+
+' Q. No. ) Question
+| 1la State the Advantages and Applications of Digital Signal Processing.
+' 1b What is Fourier Transform? Why is it used? )
+
+2a Find the Fourier Transform of the causal sequence x(n)=a" u(n),
+2b Find the 4-point DFT of the sequence X (n) = {
+
+3a Compute the linear convolution of x(n)={1,2,1
+
+“adix-2 DIT-FFT.
+
+1,6,4,3}.
+,0,3} and h(n)={2,~1,1,0}.
+
+35 | Find 4-point DFT of x(n)={1,1,1,0} usin
+4a Distinguish between FIR and IIR Filters.
+4b What is meant by linear phase response?
+digital filters?
+
+5a List the steps involve .
+cannot an ideal FIR filter be realized practically?
+
+5b What is the Gibbs phenomenon? How does a window reduce the Gibbs
+phenomenon?
+
+Why is linear phase desirable in
+
+d in FIR filter design using window techniques. Why
+
+@ Scanned with OKEN Scanner

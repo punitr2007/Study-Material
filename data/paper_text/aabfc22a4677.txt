@@ -1,0 +1,43 @@
+Total no. of Pages.... Rolino. ...
+
+Degree: B.Tech (EVDT) Semester: 3*9 — Course work
+MID-SEMESTER EXAMINATION, SEP 2026
+
+Covrse Title: Digital Circuits & Systems Duration: 1:30 Hours
+Course Code: VTECC305 Max. Marks: 20
+
+Note: Attempt all five questions. Missing data/information (if any) may be suitably assumed and mentioned in
+the answer, '
+
+() |A4x1 Multiplexer is shown in the Figure below. Determine the minimized 2Marks | CO2 |
+expression for output F. ’
+
+L@ Implement a XNOR gate using NAND gate only. 2 Marks | CO1 |
+
+2. | (@ | Implement the following function using 8:1 multiplexer 2 Marks | CO2
+| F(A,B,C,D)=Ym (1,25,6,89,13,14,15)
+| Assume B, C, and D as the selection variables. e
+(b) | Minimize the following functions using K-map. [ 2Marks | CO2
+i. W(ab,c,d)=1I(2,12,13)
+i X(ab,e,d)=2(7,8,9,10,11,12,13,14,15)
+iii. Y(a,b,c,d)=2(0,2,3,4,5,6,7.8,10,11,15)
+iv. Z(ab.c,d)=X(1,2,8,12,13) .
+
+1
+
+3@ |1 1001, 1001 and 111001 correspond to the 2’s complement representation of 2 Marks | CO1
+| which numbers?
+
+m(b) [mplement a full adder using decoder. 2 Marks | CO2
+
+4. (@ Design a combinational circuit to multiply two unsigned 2-bit binary numbers | 2 Marks | CO2 |
+- A1 Ao and B Bo. Obtain the truth table, derive the Boolean expressions, and draw i
+the logic circuit.
+
+(b) | Make a NOR gate circuit diagram using CMOS logic family. |2 Marks | co2 |
+5. | () | Realize y = AB + CD using minimum number of NAND gates only. | _2Marks | COI
+() | Perform the subtraction of the given numbers: - | 2Marks | COI
+
+i (100010.001): - (10110.1)2using 2’s complement.
+
+ii.  (1631.1899)10 — (745.17)10 using 10°s complement—swesss |

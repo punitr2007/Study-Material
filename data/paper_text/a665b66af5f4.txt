@@ -1,0 +1,85 @@
+Total no. of Pages: 2 Rollno. ..oooovoonnniiiiiii,
+
+Degree: B.Tech Semester: 1I
+'END-SEMESTER EXAMINATION, APRIL-MAY 2026
+Course Code: EEEEC03
+Course Title: Signal and Systems
+Duration: 3 Hours Max. Marks: 50
+Note: - Attempt all questions in the given order only. Missing data/information (if any),
+maybe: suitably assumed & mentioned in the answer.
+
+Q. No. Question | Marks | COs
+[ Q1 Attempt any 2 paris of the following )
+Distinguish between following giving suitable examples |
+1a i. _Periodic and Aperiodic signal 5 1
+) ii. Causal and Non-causal system
+F
+‘ jsm
+b | Ifx(t) =e= " is sampled with sampling interval T; = % Is the resulting 5 1
+.| signal periodic? If so, what is its time period? |
+x(t)z{l, _0<t<T}
+0, otherwise
+_(t, 0<t<2T
+1o ; h(t) = {O, otherwise} 5 1
+‘| Plot the signals x(t) and h(t). Also find the signal y(t) = x(t) = h(t)
+using signal operations. |
+Q2 Attempt any 2 parts of the questions below
+Find the Laplace transform and ROC of the following signal I
+2; 0<t<5
+3 xl(t)={0; 5<t<1oI > 2
+et 10<t
+2p | Using Laplace transform caleulate y(t) for the given equation 5 2
+Yy +3y +2y=ef y(0)=y'(0)=0
+‘Define transfer function. [
+Also, Using Laplace theorem calculate the transfer function and the
+2¢ | impulse response for the system which has 5 2
+Output: y(t) = 10e~*cos4t U(t)
+Input: x(t) = e~ U(t)
+Q3 Attempt any 2 parts of the questions below [
+- v
+3a | Develop the series and parallel equivalent circuit of an inductor in s- 5 3
+domain.
+3p | In the following circuit, the capacitor C is initially charged to voltage Vo. 5 3
+Determine the nature of current through the resistance R when the switch is |
+
+Page 1 of 2
+Q. No. Question Marks—l COs
+closed at t=0.
+
+:Vu /[ [ i ' Ry
+In the circuit shown below, switch K is changed from position a to b at =0,
+
+steady state condition having been reached before switching. ‘Find the
+
+values of i; — i — and ﬁ"_i atr=0+
+
+. 5 | 3
+ask 100
+20V l
+Q4 Attempt any 2 parts of the questions below
+Find the z-transform of the following:
+5 4
+
+x[n] = 7(%) u [n] - 6(%] u[n] and also determine the ROC
+
+Determine the response of the following system using z-transform:
+4b | x(n+2)-3x(n+1)+2x(n)=5(n). Assume that all the initial conditions 5 4
+
+are zero.
+
+The difference equation of a causal discrete time LTI system is expressed
+
+a as follows: y(n)+4y(n—1)=x(n). s 7
+2 i
+Determine the transfer function of the system. Also, determine the response
+of the system when subjected to an input of u(n) '
+Q5 _ Attempt any 2 parts of the questions below
+55 | Develop the relationship between trigonometric Fourier coefficients and'| = 5 5
+L exponential Fourier coefficients.
+Determine the Fourier series representation for the following signal:
+5b 5 5
+F@©) =tlm—1t), tel0,n]. Find the trigonometric Fourier ~series 5 5
+
+expansion of f(t)
+
+Page 2 of 2

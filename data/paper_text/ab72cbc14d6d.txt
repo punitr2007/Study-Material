@@ -1,0 +1,69 @@
+Date: -Roll No.
+
+IV SEMESTER B.Tech ECE
+MID-SEMESTER EXAMINATION FEBRUARY 2026
+Course Code- ECECC13 . Course:Title- Communication Engg
+Time: 1:30 Hrs Max Marks: 15
+
+Attempt all questions. Missing data / information (If any) may be suitably assumed & mentioned in
+the answer.
+
+Questions Marks | CO |
+
+Briefly describe the Electro Magnetic spectrum in the context of Electrical | 02
+(€]
+
+Q Communications in terms of band, frequency range, wavelength range and
+1 typical applications (In tabular form).
+Compute the complex envelope of an SSB modulated waveform. How is it ‘{
+|_ related to the modulating signal?
+
+A modulated signal is given by s(t) = e~ *cos[(w, + Aw)t]u(t)
+
+Where w, and Aw are positive constants, and w, >» Aw.
+
+(a) Determine the Hilbertstransform of s(t). :
+
+(b) Determine the Complex Envelope of s(t).
+
+1 If Hitbert Transform of [m(£)] = m (t) and y(t) = m(£)m (t). Ol_|
+
+Then determine whether y(t) is even, odd, or neither. .
+
+A real low-pass signal, m(t) with band width W Hz is used to modulate a | 02
+
+carrier with frequency fc. Compute the modulation index, Power Efficiency co
+
+and transmission bandwidth considering the following message signals : 2
+1. m(2t)
+
+2. 4m(3-1)
+
+Let the message signal be m(t) = cos(2000mt + @), and carrier| 01
+frequency is 100 Khz. Write the equation for USB-SSB modulated signal.
+A modulation system with non linear elements produces the signal| 02 co
+y(t) = aK2[m(t) + Acosw t]* — b[m(t) — Acosw,t}?. If the carrier has
+frequency f;, and m(t) isa message signal, show that a corréect choice of K
+
+produces a DSBSC modulated waveform, without filtering. Draw the block
+l» diagram of the resulting modulator.
+
+Consider the signal s(t) = (4 + m(t))cos2rwfct  Carrier amplitude is A
+
+Volt and peak modulating signal amplitude is 12 V. Find the minimum |
+4. | 02 1
+
+carrier amplitude for under modulation.
+FM transmitter has a carrier power 500 W, with FM modulation index = 4.
+
+Q | 2 | Message signal frequency = fm.
+5 v. Compute total transmitted power.
+
+vi. Determine occupied bandwidth.
+
+vii. Compute power-bandwidth product.
+viii. Find the bandwidth if the modulating amplitude increases by 20%.
+Can we generate a Phase modulated signal using an FM modulator? If yes,
+
+b | then how? -
+

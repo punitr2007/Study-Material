@@ -1,0 +1,66 @@
+Cotal no. of Pages: 01 ROB B0, ccocviiisinsiissisivevsvin
+Degree: WVT'ech Semester: 6
+END-SEMESTER EXAMINATION, NOV-DEC 2025
+Course Code: EARPC502
+Course Tile: DIGITAL SIGNAL PROCESSING
+Duration: 03 Hours Max, Marks:50
+
+Note: - Aitempt all questions in the given order only. Missing data/information (if any), maybe suitably ussumed & mentioned in the answer.
+
+Marks cO |
+Attempt any 2 parts of the following 7
+Find (i)z transform ‘\Fﬂ-\mﬁ_\;&ncc x[n]=u(n)-u(n-7) s <ol i
+(i) sample it at 5 points on the unit circle using z=e/*™/5 . k =0,1..4 "
+Perforn the circular convolution of the following using DFT and IDFT s col |
+
+X[n]={1,1,2,1} h[n]={1.2,3,4} i S
+I (i)Why FFT is necded? Obtain signal flow graph for computing 8 point DFT using radix -2 decimation !
+lc in frequency FFT algorithm. 5 Col \
+“ (i))Using the above signal flow graph compute DFT of xn]=cos(nn/4),0sn < 7. i
+Q2 Attempt any 2 parts of the following |
+
+] 2a Determine the frequency response of FIR Filter defined by y[n]=0.3x[n]+x[n-1]+0.3x[n-2].Calculate 5 coz
+{4 the phase delay and group delay. l
+Design a filter with ||
+Jwy=p—jtw lcw<® !
+: 2 H(e/“)=e 7;‘_au~'1 5 coz |
+) =0 F<lolsm . |
+i Using a Hamming window with N=6 - |
+2 Define different types of linear phase realization of FIR Filters. 5 co2 \
+= |
+| Q3 Attempt any 2 parts of the following {
+Deign a single pole lowpass digital filter with a 3dB bandwidth of i
+3a. 0.2m, using the bilinear transformation applied to the analog filter H( s)*sf:‘f1 where Q, is 3 dB 5 cos |
+. ¢ |
+J bandwidth of the analog filter. .
+Obtain cascade form and parallel form of the following system. y[n]=% yin— 1]-18)'[71 - o
+3 5 CO3
+
+b. 4
+| 2]+x[n]+§x[n-1]
+
+- Determine the order and poles of a low pass Butterworth filter that has a -3dB bandwidth of 5 co3
+i ¢ 600Hz and an attenuation of 40 dB at 1000 Hz. -
+
+I Q4 Attempt any 2 parts of the following -
+
+4a (i)-Find z transform of a up sampled signal given by a factor L. . 5 co4
+i ii) Find fourier transform of signal down sampled by a factor M. -
+
+A multirate system is shown in figure. Find the relation between x[n] and y[n].
+
+4 | Ap) m 5 cos
+[ro@—2g 0
+Make a diagram of functional block diagram of TMS processor. - 5 COo4
+
+4c
+Q5 Attempt any 2 parts of the following
+
+r— "
+5a Explain MAC and pipelining in a DSP processor. CO¢
+Sb Write a short note on different applications of DSP. - Co!
+(i)Define different types of Filter banks used in Analysis and Synthesis filter banks.
+5¢ (ii)Explain Quadrature mirror filter banks. 5 CO:
+(iii)Subband coding
+
+(¥ Scanned with OKEN Scanner

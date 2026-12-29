@@ -1,0 +1,107 @@
+) Figure-3 shows a microphone with a 10K Ohm bias resistor,
+The nominal output of the mic (MIC-OPY is 4V DC.
+Maximum signal on MIC-OP is 20mV AC riding on the 4V
+DC. Interface the mic circuil with suitable ‘Glue
+Electronics” so that the output can be read optimally by an
+MSP430 ADC input which has a 3V max input range and a
+10-bit resolution. Explain the circuit in detail.
+
+Design a high-side switch to control a [LED with maximum
+current 0f 200 mA, using an MSP430. Choose suitable BITs
+and other components for your design. The MSP430 runs at
+3V while the LED supply voltage is 12V.
+Attempt any two parts of the following
+Devise a scheme to toggle an LED at 50 Hz rate without
+using any delay loop. Draw the Cil'CL’liI diagram and a
+suitable pseudo code. '
+
+Devise a scheme to measure the power supply voltage
+fuctuations of an embedded application and log it in a
+remote desktop computer placed 100 meters away. The
+voltage must be sampled 1000 times a second. Draw a
+suitable circuit diagram and a scheme for remote logging,
+Explain the operation of a H-bridge driver. How can it be
+used to control the speed and direction of a DC motor?
+
+Total no. of Pages.. .. Roll no.
+
+Fifth SEMESTER B. Tech.
+END-SEMESTER EXAMINATION, November/December- 2025
+
+Course Code- ECECCS04
+Course Title- Embedded System Design
+
+Time- 3 Hours
+
+Max. Marks- 50 | Q4|
+
+Note: - Attempt all questions. Missing data/ information if any,
+assumed & should be mentioned in the answer.
+
+] Q
+
+m Attempt any two parts of the following
+Convert the Gillette Fusion Power Razor to be an loT
+product. Explain with a block diagram, What new
+functionalities would be available on this 0T enabled
+Razor?
+
+Map the design of a modem fridge to the six-box model
+representation of an embedded systen.
+Explain the operalion of the cireuit in Figure-1 as an
+example of *Giue Logic™ or *Glue Electronics” as part of the
+6-box model. Explain the need and function ot’each
+component of the circuit.
+
+m Attempt any two parts of the following
+Connect two pushbuttons SW 1 and SW2 to a single ADC
+input of MSP430 microcontroiler such that you can identify
+
+all 4 combinations of the two switches using a suitable
+pseudo code:
+
+1. SW1 and §W2, both not pressed.
+
+maybe suitably
+
+Why does a microcontroller need low power modes? Wh
+are the available fow power modes in MSP430?
+T'or u mixed signal embedded application, draw a complete
+cireuit diagram fora +3.3V DC, +5V DC and -5V DC
+output power supply using suitable regulators, when the
+input is a Lithium Battery.
+Explain the various methods of circuit prototyping
+techniques for embedded system applications.
+
+- ——
+ii. SW1 pressed. SW2 not pressed. vee
+
+ili. SWI not pressed, SW2 pressed. ’
+
+v SW| and SW2. both pressed. €1 |
+
+Using only 4 digital input/output pins of'the MSP430 f "—)l* |
+microcontroller, design a circuit to connect a 1-% digit LED Z .' HuE
+
+display using as many individual LLEDs and resistors as e l g9
+
+needed. Explain the operation of the circuit and illustrate its il | °2
+
+usage using a suitable pseudo-code. oD 7AAC1EAD one
+Figure 2 shows an 8-bit serial-in-parailel-out shift register. A | eyt y——— - I -
+
+and B are serial inputs and their values are ANDed together Figure | Figure 2 Figure 3
+
+and shifted. Use 3 digital output pins of MSP430 )
+
+microcontroller to outpul 8-bit data through the shift regisier
+whose outputs are connected to 8 [L,EDs in active high mode.
+Draw a suitable circuit diagram to show the connections and
+write a suitable pseudo-code to output an ‘unsigned char’
+variable 1o display the data on (he LEDs,
+
+plain the working of
+u;va\}r.:a_ﬁ(wm.
+
+a 16x2 LLCD in embedded
+

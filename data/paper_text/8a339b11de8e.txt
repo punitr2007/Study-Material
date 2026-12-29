@@ -1,0 +1,59 @@
+Total no. of Pages 1 Roll no ..
+V" Sem.-B.Tech. END-SEMESTER EXAMINAT!ON, NOV.-DEC.,2023 !
+
+Course Code- EAEPC16 Course Title- Soft Computing !
+Time- 03 Hours . Max. Marks- 40 l
+
+Note: - Attempt all the five questions. Missing data/ information If any, maybe suitably assumed & mentioned in the answer.
+
+Attempt any 2 parts of the questions as BELOW ‘ ~.
+1(a) | List and describe the main characteristics of Soft Computing that differentiate it from cot1 |
+traditional computing systems. .
+
+1(b) | Briefly describe the following Soft Computing techniques and their applications: CO1
+a) Fuzzy Logic
+b) Neural Networks
+1{c) | Choose any real-world problem (e.g., weather prediction, stock market analysis, medical CcO1
+diagnosis) and describe how Soft Computing techniques can be applied to solve it.
+2(a) | Describe any three operations on Fuzzy Sets (e.g., union, intersection, complement) and co2
+explain how they differ from classical set operations. -
+2(b) .| Describe the process and importance of Defuzzification. Explain any two Defuzzification 4 |cOo2
+techniques with examples.
+
+2(c) (4 |co2
+
+Compute: IfxisAandyisBorzis Cthenwis D
+Given that:
+X={a b,c d}
+Y={1,2 3 4
+Z={p,q,r,s}
+A={(a 0.0), (b, 0.8), (c, 0.6), {d, 1.0)}
+.B={(1,0.2), (2, 1.0), (3, 0.8), (4, 0.0)}
+C={lp, 0), (q, 0.4), (r, 1.0), (s, 0.8)}
+D={(1, 0.3), (2, 0.8), (3, 0.0),-(4, 0.6)}
+
+Outline the basic framework of a Genetic Algorithm. Describe the main stages involved in
+the GA process.
+
+Explain the role of Crossover in GAs. Describe two types of crossover operations and their
+effects on the GA population,
+
+Maximize the following function using GA.
+f(x)=x-sin(10-m-x)+1, for 0<x<1
+
+Explain the concept of Pareto optimality. How does it apply to solving muiti-objective
+optimization probiems?
+
+What is a Multi-Objective Evolutionary Algorithm (MOEA)? Describe the general structure and
+components of an MOEA.
+
+Explain the concept of supervised learning in the context of training ANNs. How does it
+
+4
+differ from unsupervised learning? -
+5(b) | Describe the backpropagation algorithm and its role in training ANNs. - 38
+
+What is the significance of activation functions in ANNs? Explain two common activation
+
+functions used in neural networks.
+

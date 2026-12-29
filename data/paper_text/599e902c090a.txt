@@ -1,0 +1,115 @@
+W
+
+Total No. of Pages...02...ccoueee ROl NO. c.covvcircnciinnne
+SIXTH SEMESTER (Backlog) B.Tech
+
+END SEMESTER EXAMINATION April — May; 2026
+Course Code — EAEPC18
+Course Title — Control Systems
+
+Time — 3 Hours
+Max Marks — 40
+
+Note: - Attempt any 2 parts of all the 5 Questions. Missing Data / Information if any may be
+
+suitably assumed & mentioned in the answer.
+
+Q. Question (Attempt any 2 parts of the Question below) Marks | CO
+No.
+Qla | Differentiate between open loop/closed loop, Time Invariant / Time Varying | 4 CO1
+
+systems. Give example for each.
+Qlb | For the mechanical system shown below in fig. (1b) write the differential | 4
+equations of motion and draw the Analogous electrical system using T-V
+
+analogy
+B3
+FLTE
+
+B )
+81 \ ‘G Z, j_.&i)
+
+Qlc '>Draw the Block Diagram for the circuit shown in fig. (1c). Also, find transfer
+function using Block Diagram reduction technique.
+R \ R’L
+V.- ¢ -
+Ay 109
+Q2a | For the block diaéram given below in fig 2a, find C(S)/R(S).
+~ C(S) .
+
+For the block diagram given in figure 2a, draw the signal flow graph and find
+
+transfer function using mason’s gain formula.
+Derive the expression for the unit step response of a standard second order 4 COo2
+
+CO1
+
+K1
+
+Ko |
+
+system with unity feedback.
+
+Q3a | What is a PID controller? How P, PI and PID controllers differ in control 4 co2
+action ? i
+
+Q3b | A system is having a forward path transfer function G(S)=16/s(s+1) and unity
+
+feedback. Determine the value of undamped natural frequency, damping
+
+(¥ Scanned with OKEN Scanner
+ratio. 1T tachometer feedback is introduced, the feedback path transfer
+function becomes (1+Ks). What should be the value of K, to obtain damping
+ratio of 0.6. Also calculate the pereentage cak overshoot.
+
+The characteristic equation for a certain feedback control system is given as 4
+st 4+ 2053 + 1552 + 25 + K = 0. Using Routh-Hurwitz criteria find the
+range of values of K for the system to be stable. Also calculate the value of
+K for marginal stability and frequency of sustained oscillations.
+
+Q4a | For a unity feedback system the open loop transfer function is given by
+
+K
+
+G(8)= —————7
+G)= SGTDE+5)
+Sketch the Root Locus as K varies from zero to infinity and find out the range
+
+of K for which the system will remain stable.
+Q4b | Draw Nyquist plot for the system with open loop transfer function as
+60
+
+COH(S) = 5 @+s)(5+9)
+
+Further, Using Nyquist criterion,
+
+is stable or not?
+
+Q4c | Draw the Bode Plot magnitude
+system given :
+
+Q3¢
+
+determine whether the closed loop system
+
+‘and find g?iin crossover frequency for the
+
+50
+COHES) = {70255 + 015)
+
+CO4
+
+Q5a | What is a2 Lead-Lag Compensator? How Joos it improve the system
+verformance compared to Lead and Lag compensators. )
+Q5b | A system is characterized by the transfer function CO4
+
+Yo _ 2
+
+U (s) T s3+652+115+6
+Find the state and output equation in matrix form.
+“What is a Fuzzy controller? Design a room air conditioning sy
+Then rules of fuzzy controller. ~
+
+stem using If- CO4
+
+(¥ Scanned with OKEN Scanner

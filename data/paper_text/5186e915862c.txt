@@ -1,0 +1,118 @@
+Roll no.
+
+Total no. of pages 3
+B.Tech. V Semester (ECE)
+
+(b) An ON-OFF binal:y system uses the pulse waveforms
+
+s®) =AsinZL 0 << T
+5,8 =0, 0<t<T
+
+Let A=02mVand T=2 1s. Additive noise of power spectral density of
+NJ/2 = 107
+
+0 W/Hz is added to the signal, Determine the probability of
+error when P(s D = P(sz) =0.5.
+
+coz
+END-SEMESTER EXAMINATION, NOYEMBER 2025
+
+Course Code: ECECC502
+Course Title: DIGITAL COMMUNICATION
+
+Max. Marks: 50
+
+Time: 3:00 Hours
+
+i tioned
+Note: Attempt all questions Missing data/information (if any), may be suitably assumed and ment
+
+(c) Draw and explain the transmitter and receiver Block diagrams for | 5
+Coherent binary FSK
+
+Attempt any TWQ parts
+(a) A discrete memoryless source with output nlpbabet{al}, where i=1,...7, €03
+and the corresponding prt;babilities {0.08,0.2,0.12, 0,15, 0.03, 0.02, 0.4} is
+to be transmitted with no errors to a destination.
+
+(1) What is the minimum rate required for transmission of this source?
+(ii) Design Shannon fano code for this source, What is
+
+codeword length of the code? Find cfficiency.
+
+coz
+
+the average
+
+(b) Given a (6, 3) linear block code with the following parity check matrix
+
+tarting " 5 €03
+i izati btain an
+i i ith s1(t), use Gram-Schmidt orthogonalization to o o110
+Szmsommil\;;sis‘f; the signal set {s1(t), s2(t), s3(9), s4(®)}. w. [101100
+(ii) Find the vectors 8i,i=1,2,3,4 comesponding to the orthonormal basis. bliogs
+: : i) Find G
+(b) A signal s(t) of amy]itﬁde (A)and duration ( T ) is transmitted through @
+
+(ii) Find the codeword for the data bit 011,
+an AWGN channel.
+
+(iii)) Suppose that the received code is 110110. Find the transmitted code,
+
+s =40<t<T
+
+(c) Consider a DMS X with symbols Xi, i= 1, 2, 3, 4. The table lists 4
+s(t) = 0, otherwise
+
+Dpossible binary codes $ £03
+
+i S d filter for (s(t) ).
+i ive the impulse response h(t) of the matche:
+?))[:::; ennd skngll:l the matched filter output y(t). = s(t)' * h(3).
+(;i) Determine the maximum output signal-to-noise ratio (SNR) at the
+sampling instant. ]
+(iv)%alcnlate the energy of the signal
+
+(¢) Compare Coherent and Non-coherent Binacy modulation techniques.
+
+(a) Derive the expression of the probability of error for Coherent QPSK.
+under AWGN noise.
+(i) Show that all codes except code B satisfy the Kraft’s inequality
+(ii) Show that codes A and D are uniquely decodable but codes B and C are
+not uniquely decodable.
+
+Attempt any TWO parts
+(a) Explain in detail the Nyquist criterion for the distortionless transmission.
+How it minimizes Inter Symbol Interference.
+
+(b) Consider a random binary sequence where bits are statistically
+independent and equally likely. Determine the power spectral density for
+NRZ Bipolar format used for the representation of the sequence.
+
+(c) A communication system uses a raised cosine filter with a = 0. 5. CO4
+If the symbol rate is 1/T = 1000 symbols/s,
+
+(i) What is the minimum channel bandwidth required?
+(ii) What happens to ISI if o is reduced to 07
+
+Attempt any TWO parts
+(a) Figure shows a four-stage feedback shift register. The initial state of the
+
+register is 1000. Find the output sequence of the shift register.
+
+CO5
+
+Modulo-2
+addsr
+
+Output
+sequence
+
+Clock
+
+(b) Explain the principle of spread spectrum communication. How CO5
+does spreading improve resistance to interference and jamming? A
+DSSS system uses a data rate of 10 kbps and a chip rate of 2 Mbps.
+Calculate the processing gain in dB.
+
+(¢) Explain the concept of Orthogonality among OFDM subcarriers. ’ COs

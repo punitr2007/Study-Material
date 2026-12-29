@@ -1,0 +1,74 @@
+Total number of pages: 2 Roll 0Ot vcererreerraenane
+
+Degree: B.Tech. Semester: 3rd
+Course work
+END-SEMESTER (SUMMER)EXAMINATION, 2026
+Course code: CMMTC303 Course title: Applied Lincar Algebra
+Time: 3 Hours Maximum Marks: 50
+
+Note: Attempt all questions in' the given order only. Missing data/information (if any), may be
+suitably assumed and mentioned in the answer. Here, we follow the same notations used in class.
+
+Q. No. | Question | Marks [ CO |
+
+Q.1 | Attempt any two parts of the following:
+
++
+la | Consider the vector space Py(t) of polynomials of degree < 2. Show that the set {t+ 1,5 — 5 Co1
+1,(t — 1)%} forms a basis of Py(t). Also find a,b, ¢ such that
+
+22 — 5t +9 = aft + 1)+ b(t — 1) +c(t — 1)%
+
+1b | Prove or disprove the vectors u = (1+1,2i) and w = (1,1 +4) in C? are linearly dependent | 5 Cco1
+over the complex field C but linearly independent over the real field R.
+
+1e Suppose that Ai, Ay, ... are linearly independent sets of vectors, and that 4; C A, C ... 5 co1
+Show that, the union A = 4; U A U... is also lineerly independent.
+
+Q. 2 | Attempt eny two parts of the following:
+
+2a | Let T be the linear operator on R? defined by T'(z,y) = (2% + 3, 3z + 2y). Show that T is 5 Co2
+invertible and find its inverse. | |
+
+2b Let V be & vector space of all n x n matrices over field F*, and B be a fixed n X n matrix. 5 Co2
+Define & map from V to V by T(A) = AB — BA for all A € V. Prove or disprove T is a
+linear map.
+
+2¢c | Let V be the vector space of 2 x 2 matrices. Consider the following matrix M and usual 5 co2
+
+B wele 8w s ([ DL IL L)
+
+Find the matrix ropresenting of the linear operator 7(A) = MA — AM on V relative to .
+
+Q.3 | Attempt any two parts of the following:
+
+38 | Let A be an n x n matrix. Prove that § | CO3
+dim(span({Z,, 4, 42,...})) < n.
+
+3b Let T be n.non-zero linear operaior on 2 vector space V. Then prove that a nilpotent operator 5 €03
+is never diagonalizable. )
+
+Q. No. Question Marks | CO
+3¢ |LetA= (; _31) Find an orthogonal matrix P such that D = P~1AP is diagonal. 5 | Co3
+Q.4 | Attempt any two parts of the following:
+|48 [Let Abea square matrix with the property that the sum of elements in each of its row is 1. 5 COo4
+Show that A =1 i an eigenvalue of A, and also find an eigenvector corresponding to A = 1.
+4b | Veryly the following polarisation identity in a resl inner product space V: 5 CO4
+1
+@) =3z +3l° = lle — v, va,yeV.
+4c | Consider the vector space P(t) with inner product (f, 9} = .[01 f()g(t)dt. Apply the Gram- 5 CO4
+Schmidt algorithm to the set {1,2,¢%} to obtain an orthogonal set {fo, f1, fa} with integer
+coefficients. .
+Q.5 | Attempt any two parts of the following:
+5a Define bilinear form. Let g be a bilinear form on R™. Let B be an ordered baais of R*, then 5 Cos
+show that g is given by g(a, B) = [a]A[B]s for some n X n matrix A, where [o]4 means
+transpose of [a]g.
+5b | Let Mp(C) be the space of n X n matrices over C. Define a map f : Mp(C) x M, (C) —Chy 5 COs
+F(4,B) = ntx(AB) — tr(A)tx(B),
+| where tr(A) means trace of the matrix 4. Prove or disprove f is a symmetric bilinear form.
+be Define quadratic form. Let f be a symmetric bilinear form on a finite dimensional vector ] COos
+
+space V over F' and g be the associated quadratic form. Then, show that
+
+fa,B) = Jata+8) - ala = ) wgeV.
+

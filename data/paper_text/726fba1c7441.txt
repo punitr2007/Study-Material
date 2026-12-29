@@ -1,0 +1,75 @@
+Total no. of Pages: 2 ROIINO. cvvveinienanininiinens
+Degree: ...B.TECH - ECAM... Semester: 3rd...
+END-SEMESTER THEORY EXAMINATION, NOV-DEC,2024
+Course Code: EAEPC08 Course Title: DIGITAL CIRCUITS AND SYSTEMS
+Time: 03 Hours Max. Marks: 40
+
+Note: - Attempt all the five questions. Missing data/ information (if any), maybe suitably assumed
+& mentioned in the answer.
+
+Q. Question Marks
+No.
+
+Q1 | Attempt any 2 parts of the following
+
+la 1. What is the maximum possible count with 3,4,8,16 CO1
+bit binary numbers?
+
+2. Convert the following:
+a.  (10101); to Hexadecimal
+b.  (734)s to Decimal
+
+b Explain the importance of parity bit and the significance of CO1
+hamming code. Derive the hamming code for the given 4-bit
+data using even parity: (1010),
+
+Ic | Designa CMOS circuit to implement F = (ABD + BC) C01,2
+
+Q2 | Attempt any 2 parts of the following
+
+2a | Design an Excess-3 to BCD code converter, using NAND- 4 CO2
+NAND logic. (All outputs must be high, for any invalid inputs).
+
+2b | Implement F(w, x, y,z)=2min (1,2, 5, 6,9, 12, 13, 14) using a 4 co2
+4:1 Multiplexer.
+
+2¢ | Explain the advantage of carry-look ahead generator and draw
+the logic diagram of 4-bit generator circuit.
+
+Differentiate between Latch and Flip-Flop. Draw the logic 4
+diagram of JK-Flip-Flop using NAND gates. Explain with the
+help of characteristic table and derive its characteristic equation.
+
+CO3
+
+CcO4
+
+Design a synchronous 3-bit Down counter, using D Flip-flops.
+
+4
+3¢ | Draw an asynchronous Mod-10 up counter and explain in detail 4
+with the help of timing waveforms.
+
+Q4 | Attempt any 2 parts of the following
+
+4a | Explain the importance of hardware description language and
+write notes on the data objects- signals, variables and constants
+used in VHDL.
+
+4b | Draw logic diagram and write code for VHDL module of 3 to 8 4 CO4
+decoder.
+
+4c | Draw logic diagram and write code for VHDL module of Mod- 4 CO4
+12 counter.
+
+Q5 | Attempt any 2 parts of the following
+
+- .—--5a"| Draw the Mealey model and design.FSM-to-detect-the sequence- |- - 4- - -
+(1101) in the incoming serial binary data.
+
+5b | Explain full adder implementation using PLA. COs
+
+5¢c | Write short notes on COs
+
+(i) Programmable Logic Devices and (ii) FPGA
+

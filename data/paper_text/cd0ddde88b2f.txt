@@ -1,0 +1,63 @@
+Total no. of Pages: ....coovvivvnine Boll 010, sevsssvvssiivnsonnssrinrorm
+
+Degree: B'l'ech (ECAM/CSIOT/CSDA) 7" Semester
+END-SEMESTER EXAMINATION, Nov-Dec; 2025
+
+Course Title: Biometrics
+Course Code: EAEPE66
+Duration: 3 Hours Max. Marks: 50
+
+Note: -Attempt questions in the given order only, choosing any 2 parts of each question. Missing
+data/information (if any), maybe suitably assumed & mentioned in the answer.
+Q. No. L Quesﬁon Marks CO
+
+Attempt any 2 parts of each question
+Fa What are the challenges and limitations associated with biometric 5 Col
+systems? How these can be improved using ML algorithms?
+1b How do behavioural biometrics differ from physiologicalj
+biometrics? Explain with some examples of both.
+1lc Explain the difference between identification and verification modes 5 CO1
+in biometric systems.
+2a How iris recognition is used for biometric authentication systems 5 CcO2
+aqd what are its advaqtages corppared to other modalities? : _
+2b Discuss various techniques for image enhancement and restoration. 5 cO2
+2c Explain the significance of the receiver operating characteristic 5 co2
+(ROC) curve in assessing the trade-off between FAR and FRR.
+3a What are the commonly used behavioural biometric traits? Explain 5 CO3
+how Gait recognition works. |
+What are the key features of Palm print recognition. What are its 5 CO3
+applications and the associated challenges? L
+Explain the process of identification using DNA biometrics. What 5 CO3
+are its benefits and related considerations? \
+4a What is a multibiometric system and what are the various issues in 5 CO4
+designing a multibiometric system?
+
+5 CO1
+
+3b
+
+3c
+
+4b What are the common feature normalization techniques used in 5 CO4
+feature-level fusion, and why are they important?
+4c Discuss different levels of fusion in biometrics and compare them in 5 CO4
+
+terms of computational requirements and performance.
+Biometric access control system has 1,000 registered users. If an 5 CO5
+attacker uses random fake fingerprints, and the system FAR = 0.1%,
+what is the expected number of successful attacks out of 10,000
+attempts?
+
+Why is biometric data considered more sensitive than passwords or
+PINSs in terms of privacy?
+
+Explain how spoofing attacks target biometric authentication
+systems. Describe at least three mitigation techniques.
+
+Sa
+
+5
+
+Sc
+
+(¥ Scanned with OKEN Scanner

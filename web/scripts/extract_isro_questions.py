@@ -104,13 +104,15 @@ def read_icrb(path):
             words = page.get_text('words')
             # The instructions on the cover are numbered too, but further left.
             starts = sorted((w[1], int(w[4][:-1]), w[0]) for w in words if re.fullmatch(r'\d{1,2}\.', w[4]) and 307 < w[0] < 312)
-            bottom = min([w[1] for w in words if w[1] > 700], default=720) - 4
+            bottom = min([w[1] for w in words if w[1] > 650 and 'ICRB' in w[4]], default=720) - 4
             if not starts:
                 continue
             pixels = page.get_pixmap(dpi=170, clip=pymupdf.Rect(starts[0][2] + 16, 100, page.rect.width - 40, bottom))
             column = Image.frombytes('RGB', (pixels.width, pixels.height), pixels.samples)
             cuts = [blank_row_above(column, round((top + 1 - 100) * 170 / 72)) for top, _, _ in starts] + [column.height]
             for (_, number, _), top, end in zip(starts, cuts, cuts[1:]):
+                inside = [w[4].lower() for w in words if w[0] > 307 and top - 3 <= (w[1] - 100) * 170 / 72 < end]
+                assert all(f'({o})' in inside for o in 'abcd'), f'question {number} does not have all four options: {inside[-12:]}'
                 found.append((number, column.crop((0, top, column.width, end))))
     assert [n for n, _ in found] == list(range(1, len(found) + 1)), [n for n, _ in found]
     assert set(key) <= {n for n, _ in found}, 'the key has questions the paper does not'

@@ -1,0 +1,58 @@
+M i
+
+e
+
+o
+
+Total no. of pages: 01 ROl NO. cviviriivnsnnannannsnnnees
+Vtt SEMESTER B.Tech. (ECE)
+... MID-SEMESTER EXAMINATION, SEPTEMBER 2025
+
+Course Code- ECECC15 Course Title- Digital Signal Processing
+Time- 1.5 Hours ‘ Max. Marks- 15
+Note: - Attempt all the five questions. Missing data/ information (if
+any), may be suitably assumed & mentioned in the answer.
+
+Consider the system described by the difference equation
+Y =1y = D FEEF JxG -1 o
+Determine its impulse response and frequency response
+
+H(w), and also the response to the input
+w
+
+x(n) = 0.5cos Zn-3).
+
+Find the ROC and Z-transform of following causal
+sequence.
+
+X(n) = {1, 0: N 2: 3: 5: 4}
+
+Let x(n) = {2, -1,.0, 4} is the input to an LTI system having
+impulse response h(n)= {4, 0, 3}. Find the output y(n)
+using circular convelution. .
+m Prove the Parseval’s Relation for DFT.
+Draw the butterfly diagram of an 8-point inverse DIT-FFT
+algotithm. Write all the algorithm steps to draw this
+diagram.
+Derive the relation of DFT in terms of Z-transform of a
+finite duration signal. i 7
+Calculate the DFT of x(n) = {2, -1, 0, 4} using radix-2 DIF
+algorithm. Show all steps clearly.
+
+5
+
+Implement the decimation-in-frequency FFT algorithm of
+N-point DFT where N = 8. Also explain the steps involved in
+this algorithm.
+
+T
+T
+)
+
+LiF N -
+
+aive
+
+N — s
+
+5b | Explain Goertzel Algorithm. 1 [ co2|

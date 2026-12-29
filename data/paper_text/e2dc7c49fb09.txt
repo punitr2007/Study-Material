@@ -1,0 +1,54 @@
+Total No. of Pages: 1 * Roll No.
+
+Degree: B.Tech. (ECE) Semester: VI — Course Work
+MID-SEMESTER EXAMINATION, February, 2026
+
+Course Code- ECECC602/ECECC19
+Duration: 1:30 Hours
+
+Course Title- Computer Network:
+
+Max Marks: 20
+Note: Attempt all questions in the given order only. Missing data/information (if any) maybe suitably
+assumed & mentioned in the-answer . '
+. Questions Marks | CO |
+| No : |
+- I -3 fr - {
+| ? Discuss the advantages and disadvantages of Mesh topology. 2 co1 ‘
+1b | Draw the layered structure of TCP/IP n:nodel. What is the role of the top-most 2 T Cco1 ‘
+layer in the TCP/IP model? |
+2a | Explain circuit switching technique. What are the different time delays 2 COo1 ’
+L associated with this switching? |
+2b | What is the meaning of 10Base-5 Ethernet? What is the maximum amount of P} COl
+data that can be transmitted in 5 milliseconds?
+
+Consider the character encoding, A: 11010111; B: 10101111; FLAG: ]
+3a | 01111110; ESC: 10000011, show the bit sequence transmitted (in binary) by 2 :
+
+coz
+the data link layer for the four-character data frame: ESC B A FLAG, if bit
+stuffing is followed. :
+
+Stop and wait ARQ protocol is followed between two stations. The propagation
+| 3b | delay is 20 milliseconds, and framing delay is 4 milliseconds. What is the link 2 co2
+‘ utilization if the probability of error is 0.02 ? Ts it recommended to use Window-
+l based protocol in this scenario? Justify your answer.
+
+|
+Il What is the condition for CSMA/CD protoco] to be successful? Compute the
+
+i 4g | minimum frame length, if the maximum propagation delay is 5 milliseconds for 2 co2 i
+' a 1 Mbps shared channel.
+
+‘ Twenty thousand airline reservation stations are sharing a slotted ALOHA '
+
+| 4b | chamnel, with a slot length of 125 usec. The average station makes 720 2 Cco2
+1 requests/hour. What is the throughput of this channel?
+
+| 5a | Generate the codeword using CRC technique if the data sequence is 2 Cco?2 [
+‘ 1020011010 and the generator/divisor is 10111,
+‘ Consider the generator polynomial g(x) = x3 + x2 + 1. If the data sequence |
+| sb is 10 bits long, what would be the length of (a) Codeword, (b) .Syndromc ? 2 co2
+What would be the value of syndrome if the least significant bit of the
+transmitted codeword gets flipped during the transmission.
+

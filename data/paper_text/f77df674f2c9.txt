@@ -1,0 +1,58 @@
+Total no. of Pages:02                                                                            Roll no   .
+
+
+
+                               Degree: B. Tech Semester: Ill                -   Course work
+                SUMMER SEMESTER (END-SEMESTER) EXAMINATION, JULY, 2024
+Course Code: ECECCO5/EIECCOS                               Course Title: Signals & Systems
+Time: 03 Hours                                                                                   Max. Marks: 50
+
+Note: - Attempt all the five questions. Missing data/information (if any), maybe suitably assumed & mentioned in the
+answer.
+
+Q. No.                                               Questions                                             Marks    Co
+QI        Attempt any 2 parts of the following
+
+ Ia      Draw the waveforms of the following signals:                                                               Col
+         (a) xi(fl= n (t+2)        (b) xz(t~ ~u (t—2) (c) x3(t) ~u ~ (d) x4(t) = U (—2 t+ 1),
+         where ii (0 is the unit step signal.
+         Two signals x(t~ and g(~ are shown in Figure 1. Express the signal x(t~ in terms of ~
+
+             j-’y
+
+
+
+
+     ~                                                           I                                                 COl
+
+
+                o                ‘S    At                              p
+
+                      Figure 1 (b)-1                                    Figure 1 (1,)-Z
+
+          Determine and sketch the even and odd components of the following signal.
+
+          (1)              x[n]=J—2±n2, —1≤n≤3                                                                     COl
+ic                               (~ O,otherwise
+           (ii)            x(t)=            [        O<t<1
+                                                     2t,
+                                            12(2—tX. 1 <t<2
+Q2       Attempt any 2 parts of the following
+
+         Perform the Convolution operation on the following signals:                                        5      C02
+
+2a        (i)x[nJ=ö[n+1}—5[n—1]+5{n_3j
+ ~        (ii) h[nj=6[n]—6[n—2]
+         And sketch the resulting signal.
+         Determine whether the following systems reprcsented by input-output relations arc Time-            5      C02
+zb         (i)      y[t}       (~)
+         Invariants and invertible:
+                        = x                                          (ii)
+                                                                       y(t) =             f’L~ xQr) di
+         (iii) y[nJ = x[nJ + x[n                —   1]
+2c       Following signals represent input and impulse response of a continuous-time Linear and
+         Time-Invariant (LTI):                                             -                                S      C02
+
+                               x(t) =u(t)—u(t—3)
+         Obtain_the_output_for_the_applied_input.
+

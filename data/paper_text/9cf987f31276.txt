@@ -1,0 +1,73 @@
+Total no. of Pages: 2 - Rolno. .oooveveienininnnns
+
+Degree: B. Tech Semester: 7 (Seventh)-Course Work
+END-SEMESTER THEORY EXAMINATION, NOV-DEC 2024
+Course Title: Internet of Things
+Course Code: EAEPES7
+Time: 03 Hours Max. Marks: 40
+
+Note: - Attempt all the five questions. Missing data/ information (if any), maybe suitably assumed &
+mentioned in the answer.
+
+. Question Marks | CO
+No.
+Q 1 | Attempt any 2 parts of the following
+Discuss about the technical features and characteristics of Raspberry electronic
+circuit boards, useful for developing IoT Applications.
+1b | Differentiate between the role of Sensors and Actuators in the design of IoT 4
+systems. Give two exanples each for sensors and actuators along with their
+data sensing and controlling principles.
+1c | Discuss about the layered architecture of ITU-T reference model designed for 4
+IoT environment, also discuss about the various functions associated with each
+- layer. . } I
+
+Attempt any 2 parts of the following
+2a | What are the architectural components of Machine-to-Machine (M2M)
+communication? Explain M2M communication over IP-based and Non-IP-
+based networks.
+2b | What is the IEEE 802.15.4 standard used for? Discuss about physical layer
+
+characteristics and power saving features of IEEE 802.15 .4 standard.
+2¢ | Explain the following communication protocols with network architecture
+diagrams and physical layer parameters
+i) 6LoWPAN
+i I PWAN
+
+Q 3 | Attempt any 2 parts of the following
+
+3a | What are the constraints of IoT devices and networks? Explain the operational
+principle of Constrained Application Protocol (CoAP) also explain various
+fields exists in the messaging format of CoAP.
+3b | Discuss in detail about the architecture of Message Queuing Telemetry
+Transport (MQTT) protocol. How this protocol is best suited for developing
+JoT applications? What are the Quality of Service (QoS) options available in
+MQTT protocol? .
+3c | What is WebSocket protocol? Explain the operational principle, features and
+it’s representation/position the protocol stack. Compare the features of
+WebSocket protocol with Conventional HTTP platform.
+
+Explain data encryption and decryption strategies of the following
+1) Multiplicative Cipher
+11) Affine Cipher
+
+4b | Describe the role of five functional components of security that are defined in CO4
+IoT reference architecture. Draw a use case diagram for creating authentication
+¢ode in developing loT applications. : '
+
+4¢c | Explain the requirements of Privacy and security in IoT Systems. Discuss about
+threat analysis in IoT systems due to hardware and software components at
+different interfaces.
+
+Attempt any 2 parts of wie following
+Explain in detail the role of cloud computing for developing IoT applications | 4 |
+with suitable examples.
+
+What are the advantages of using Machine Learning techniques for IoT based | 4 | | CO5 |
+applications? Explain them in detail.
+Discuss about the case study of “smart agriculture” based on technology of | 4 | | CO5 |
+Internet of Things (IoT). Incorporate the utilization of machine learning
+
+techniques are part of this case study.
+
+5¢
+

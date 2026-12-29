@@ -1,0 +1,115 @@
+Total number of pages: 2 Roll no.tecoeeriiiiiiin,
+
+IIIrd Semester-- B.Tech Course work
+END SEMESTER EXAMINATION, NOVEMBER-DECEMBER, 2023
+
+Course code: CMMTC04
+Course title: Engineering Mathematics
+
+Time: 3 hours Maximum Marks. 50
+
+Note: Missing data/information(if any), may be suitably assumed and mentioned in the answer.
+
+Marks | CO
+
+Question
+
+Attempt any 2 parts of the following
+Solve v + 3y’ + 2y = 6(t — 1),y(0) = ¢'(0) = 0.
+Find Laplace Transform of the following function :
+
+a) f(t) = [ e tsin®tdt
+
+b) £(t) = =gt
+
+S R —
+1lc Find the Laplace Transform of the Periodic function of period T CO:
+
+kt
+1) = — T
+F () T,0<t<
+
+Attempt any 2 parts of the following
+Find the sine half range expansions of the function :
+
+CO:
+2% L
+
+_ g O<z<3
+f(Z)*{ B(L-2) L<a<l
+
+2b Find a Fourier series to represent the function
+
+CO:
+
+@) = 0 —rT<z<0
+T\ imz) O<z<w
+2c A machine completes its cycle of operation every time as certain pulley completes a revolution. 5 CO:
+
+The displacement f(z) of a point on a certain portion of the machine is given in the table
+given below for twelve positions of the pulley, 2 being the angle in degree turned through by
+the pulley. Find a Fourier series to represent f (z) for all values of z.
+
+T50° | 180° | 210° | 240° | 270° | 300°
+3.674 | 1.764 | 0.552 | 0.262 | 0.004 | 2.49% | 4736
+
+pa(z —2%) = (z — qy) (2 — " — 22°).
+
+30° 60° 90° | 120°
+f(x) | 7.976 | 8.026 | 7.204 | 5.676
+
+Q3 Attempt any 2 parts of the following
+3a Solve
+
+CO:
+
+3b Let u(zz,’t)‘ be the solution of the initial boundary value problem %}‘- = o4 o0 <z <| CO.
+c0,t > 0,u(z,0) = 2%, u(z,0) = sinz. Then find the value of u(2,2).
+3c Solve the equation
+
+coO
+
+Ugz + Uyy = 0,0 < z < 1,0 <y < a,u(z,0) =sin ?,u(x,a) = 0,u(0,y) = 0,u(l,y) = 0.
+
+Yasde
+Q4 | Attempt any 2 parts of the following | |
+
+4a | Show that the function defined by f(z) = +/|zy] satisfies Cauchy-Riemann equation at the | 5 | CO4
+
+origin but is not analytic at that point.
+3 "‘,_“""—‘_2__———' - 0 r
+4h | Evaluate the line integral [, z°dz wherc C is the boundary of a triangle with vertices 0,1 + CO4
+
+i, —1 + 1 clockwise.
+4c | Evaluate
+
+CO5
+
+f{ 12z -7 dz
+o (z—1)2(22+3)
+
+where C is the circle |z + 1] = V3
+
+Q5 | Attempt any 2 parts of the following
+
+5a | Find the constant a, b, c so that v = (z + 2y + az)i + (bz — 3y — 2)] + (4z + cy + 22)k is
+
+irrotational and express the v as the gradient of the scalar function ¢.
+5b | Evaluate
+
+CO5
+
+’ CO5
+I= / €z + (eYlogz + z)dy
+Jo =
+
+where C is the positively oriented boundary of the region enclosed by y = 1+z%y =2, =__2l
+
+T T T — 7 Tonliate the sim 1
+5c | Let @ > 0 and S = {(2, 7, 2) € R° : 22 + y° + 2° = a°}. Evaluate the surface integral
+
+//(:E‘;'AL +1%7 + zaé)———(zz + ycf + 2k) ds.
+)
+
+CO5
+

@@ -1,0 +1,104 @@
+Total No. of Page(s): two RollNo...............
+- Sixth Semester, B.Tech. (ECE)
+End Semester Examination, April/May 2026
+Course Code: ECICC18 Course Title: Control Systems
+Time: 3 Hrs. Max. Marks: 40
+
+Note: Attempt all questions. Missing data/information (if any) may
+be suitably assumed & mentioned in the answer.
+
+Question Marks|CO
+No.
+
+Attempt any 02 parts of the following
+Ql1(a)|i. A human béing is said to be the best example of an automatic| 2 |COl
+control system. Explain in detail.
+i. Why is traffic at road crossings managed by a traffic policeman| 2
+. during peak hours in the moming and evening when traffic
+density is very high? Depict a closed-loop traffic flow control
+system with a block diag
+
+Q1(b)|Find the steady state error for the unit step response of first-order] 4 |CO1
+and second-order systems using the final value theorem.
+QI(c)|Derive the differential equations governing the behaviour of 3] 4 |COl
+field-controlted D.C. Servo motor, and derive its transfer function
+and draw the corresponding block diagram. Also, what are the
+advantages and disadvantages of a field-confrolled D.C. servo
+motor.
+
+a. Plot the Signal Flow graph of the system.
+b. Compute the transfer function G(s) = ;:Eg of the system
+by applying Mason’s gain formula.
+Q2(c)|A closed-loop system is used to track the sun to obtain maximum
+power from a photovoliaic array. The tracking system have
+
+H(s) = land G(s) = e 1)whe.re T = 3 seconds nominally,
+
+() Calculate the sensitivity of this system for a small change in 7.
+
+b) Calculate the time constant of the closed-loop system response.
+Attempt any 02 parts of the following
+
+Q3(a)| The open-loop transfer function of a unity feedback control system
+
+is given by G(s) = v , By what factor the amplifier gain K be
+
+multiplied to increase the damping ratio from 0.2 to 0.8? Also, by|
+what factor must the time constant = be multiplied to reduce the
+ping ratio from 0.6 t0 0.3?
+A process with an unknown transfer function is subjected to| CO3
+a unit-impulse input. The output of the process is measured
+accurately and is found to be represented by the functio
+y(t) = te~®. Determine the unit-step response of this
+process.
+
+ii. Calculate the steady-state error for a unit step input in a unity|
+feedback closed-loop control system with a proportional
+controller and the system Gy (s) =-
+Q3(c)|Draw the complete root locus for
+G(s)H(s) =
+
+From the root locus plot,
+a. Find the range of values of X for which the system will have a
+damped oscillatory response. Also, determine the oscillation
+
+Attempt any 02 parts of the following
+Q2(a)|Obtain the transfer function X(s)/F(s) of the mechanical system| 4 |CO2
+shown in Fig. 1 and draw its force-voltage analogous circuit.
+
+s(s+2)(s+4)
+
+frequency.
+b. Determine the value of K for a damping ratio of { = 0.5
+Attempt any 02 parts of the following
+Q4(a)| The open-loop transfer function of a system is given by
+80
+- COHE) = TG 20
+
+Xz = X1l1p — Xplaz — Xalsz — Xals Sketch the Bode plot and determine the following frequency| -
+X3 = Xatpg — X3lzz — Xalsz domain specifications
+X4 = Xalps + Xatzs — Xglaa (i) gain margin,
+X5 = X4lss (ii) phase margin,
+
+(iii) gain crossover frequenc:
+
+(iv) phase crossover frequency.
+Also, comment on the system's stability.
+Determine the stability of the system using the Nyquist criteria,
+whose open-loop transfer function is .
+CEHE) = s(1+5)(1+2s
+. |Q4(c)[Determine the maximum value of magnitude M, (resonant peak),
+resonant frequency (w,) and bandwidth for a second-order system
+whose transfer fimction is given by
+
+: T2 .
+Determine whether this network is a lead network or a lag network|
+depending pon the value of ¢, and 7,.
+Q5(b)| Investigate the implications of proportional, integral, and
+derivative controllers for a first-order process Gp(s) = E'fﬁ" with
+all other components, such as the measuring device and the final
+control element, having a unity transfer function.
+Q5(c)| What is the principle of compensation? What are the types o
+
+compensation? Explain with the help of an example.
+

@@ -1,0 +1,65 @@
+Total No. of Page(s): 01.. ROUNO. .ccoevvreviianannn
+3" SEMESTER B.Tech. (ECE/VLSI/ICE)
+
+MID SEM. EXAMINATION, Sep.-2025
+
+Course Code: ECECC305/EIECC305/ICECC305/VTECC305
+
+Course Title: Digital Circuits and Systems
+Time: 01:30 Hrs. Max. Marks: 20
+
+Note: Attempt all questions. All questions carry equal marks. Missing
+
+data/information if any must be suitably assumed and mentioned in the
+answer,
+
+Q. .
+No. | Question Marks | CO
+
+-
+(a) If (10W1Z)»%(15)10= (Y01011001)s then find the value of
+W, Y and Z.
+| (b) Solve the following function using K-map and provide 242 COl
+the answer in POS form.
+L 1 F=3¥m(0,1,3,4,6,8,9,10) +d (5, 7 12, 13, 14, 15).
+(a) Write the complete table to simplify the function
+F(w,x,y,z) = £ (0,1,2,8,10,11,14,15) using the tabulation
+2 method/Quine-Mc-Cluskey Method. 2+2 COl
+! (b) Draw its prime implicant chart and give the simplified
+I_ expression of F.
+
++
+(a) Write the truth table for all the outputs of a
+
+combinational circuit that generates 1's complement of
+BCD code.
+
+(b) In the circuit given below, find the expression for X
+
+2+2 Cco2
+
+{ (a) Give the simplified expressions for all the possible
+' outputs related to a circuit that performs the addition
+cum subtraction function given by the following
+expression:
+f=x+y-z
+Where x, y, and z are three single bit inputs.
+
+(b) Design the following function using a complemented
+3X8 decoder and basic gates. Realize it using minimum
+hardware.
+
+| A =5(0,1,45.6) B
+
+Convert a negative edge triggered D flip-flop into negative
+
+edge triggered JK flip-flop.
+
+5 | (a) Write the required table for the conversion. 2+2 CcO3
+
+(b)  Find the required expressions and draw the
+complete circuit.
+.................... T,
+
+2+2 CO2
+

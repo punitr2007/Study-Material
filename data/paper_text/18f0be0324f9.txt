@@ -1,0 +1,53 @@
+[ Total no. of pages: 01 Roll NO: w:cnsniinerviisiveiineisn
+V* SEMESTER B.Tech. (ECE)
+MID-SEMESTER EXAMINATION, SEPTEMBER 2025
+
+Course Code- ECECC501 Course Title- RF and Microwave Engineering
+
+Time- 1.5 Hours Max. Marks- 20
+Note: - Attempt all the five questions. Missing data/ information (if
+
+ki ‘may be suitably assumed & meéntioned in the answer.
+
+SR Q. Question Ma | CO
+No. tks
+la | To design a Klystron Amplifier, Calculate the minimum | 2 | CO1
+distance between buncher and catcher cavity at which
+initial bunching will occur. '
+1b | A reflex klystron is operating at 9GHz and beam voltage of | 2 | CO1
+
+250V, and has repeller spacing of 0.5cm for 35 mode.
+
+Calculate bandwidth when repeller voltage changes by 1V.
+2a | Explain and sketch the electronic admittance for reflex| 2 | CO1
+klystron, and also describe the necessary condition for
+oscillations. ’
+2b | Explain the working of operation of travelling wave tube| 2 | CO1
+{TWT) with neat diagram, and also differentiate with the two
+cavity klystron tube.
+_3a_| Derive _an expression for the,Hull cut-off equation for| 2 | CO1
+magnetic flux density for cylindrical cavity magnetromn. -
+3b | A cylindrical magnetron has the following operating| 2 | CO1
+parameters: Anode voltage: Vo = 25 kV, Beam current: Ip =
+25 A, Magnetic flux density: Bo = 0.336 Wb/m?2, Radius of
+cathode cylinder: a = 5 cm, Radius of vane edge to center: b
+= 10 cm. Compute the cyclotron angular frequency and the
+cutoff anode voltage for a fixed Bo.
+d4a | Explain the Properties of S-parameters with suitable Cco2
+
+4b | Prove that a three-port device cannot be reciprocal, lossless co2
+and perfectly matched simultaneously.
+Find the S matrix for lossless and reciprocal H plane Tee. Cco2
+Assume only its H-arm is perfectly matached.
+
+Sa
+
+5b | A three port network has following scattering matrix: coz
+0 02 05
+0.5 0,02
+T 05705 o
+
+Port 2 is having a mached load and port 3 is short
+circuited. What is the reflection coefficient at port 1.
+
+——— e 4tz

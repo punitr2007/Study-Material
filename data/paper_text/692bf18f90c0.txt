@@ -1,0 +1,95 @@
+& Total no. of Pages: ...ovvvinnn,s Roll no
+
+Degree: B.Tecli ECAM Semester: 3" Ser
+4 QT U " N Wity
+. lLNP-bI‘.M!’,bl EREXAMINATION, JULY 2026
+Course Title: Microelectronies Circuits and Applications
+Cotitse Code: EAEPC304
+
+Duration: 3:00 Hours Max. Marks: 50
+Note: - Attempt all questions in the
+
+given order only. Missing data/information (if an maybe suitabls
+assumed & mentioned in the answer, s ation (if any), maybe suitably
+
+;Q_Iﬁ | Attempt any two parts of the following
+
+[la Using the small-signal model of a MOSFET, derive the expressionA 5 }L(,'Ol ]
+l for the voltage gain of a Common-Source (CS) amplifier. | '
+[ 1b Explain source degeneration in a Common-Source amplifier. Derive | 5 col |
+! | the gain expression and discuss its advantages. _
+[ lc In the circuit shown below, measurement indicates Vptobe +1.0V | 5 col |
+( and Vg to be +1.7 V. What are « and B for this transistor? What
+| voltage Vc do youexpect at the collector?
+
+' v;_"‘)v b L v
+
+[ 5k '
+| g
+
+100k | ’
+5k
+
+Y
+-10V
+
+Q2 Attempt any two parts of the following
+2a Explain the DC .operation of a-MOS Differential Pair. Derive the | 5 C0O2
+& drain current expressions when both inputs are equal.
+2b Explain the effect of transistor mismatch on the performance of a | 5 CO2
+| differential amplifier. -
+2¢c A MOS differential pair is-operated at a total bias current of 0.8mA, | 5 cO2
+using transistors with W/L ratio of 100, uy Cox= 0.2 mA/V? | ¥4 =
+20V and Rp=5k Q. Find Vu, gm,roand 4a.
+Q3 Attempt any two parts of the following
+3a A square-wave signal is applied to an Op-Amp circuit and a |5 CO3
+triangular waveform is obtained at the output. Identify the circuit
+used and explain the reason for the waveform transformation.
+A signal processing system requires the output to represent the rate | 5 CO3
+of change of the input signal. Which Op-Amp circuit would you
+recommend? Explain its operation and discuss practical limitations. | |
+
+3b
+
+- P.T.0.
+
+(¥ Scanned with OKEN Scanner
+3c [ Design a noninverting amplifier with a gain of 2. At the maximum 5 co3 |
+output voltage of 10 V, the current in the voltage divider is to be 10
+4 Attempt any two parts of the following 5\
+4a Why is a 555 timer often referred to as a "universal timing 1C"? | 5
+Justify the statement by discussing at least three different
+modes/applications of operation. ]
+,’41) Explain the operation of a logarithmic amplifier and derive the | 5
+
+f‘ expression for its output voltage.
+| 4c pj 5
+l
+
+a
+1 CO4
+
+TCo4 |
+
+How can a square-wave generator be implemented using an O 1 CO4
+Amp? Explain with a circuit diagram. L |
+
+5 Attempt any two parts of the following 1
+Sa Explain the properties of negative feedback in amplifiers. How does | 5
+| negative feedback affect gain, bandwidth, noise and distortion?
+5b A designer wants to increase the bandwidth and improve the stability | 5
+
+of an amplifier without changing the active device. What technique
+
+would you recommend? Explain its advantages and limitations.
+5c }
+
+COs
+
+CO5
+
+Compare Class A, Class B, and Class AB power amplifiers in terms | 5 CO5
+
+of efficiency, conduction angle, and distortion.
+
+(¥ Scanned with OKEN Scanner

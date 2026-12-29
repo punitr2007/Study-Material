@@ -1,0 +1,82 @@
+Total no. of Pages: 2 Rollno. ..oevveivveniiiinininnnn,
+
+Degree: B.Tech.  Semester: 2 Course work
+END-SEMESTER EXAMINATION (SUMMER), July 2026
+
+Course Title: Analog and Digital Electronics
+Course Code: EEECC203
+Duration: 3:00 Hours Max. Marks: 50
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe
+suitably assumed & mentioned in the answer,
+
+| Q.No. | Question ‘ Marks | CO
+1 Attempt any 2 parts of the following:
+la Compare Zener breakdown and avalanche breakdown with respect to | 5 1
+
+the breakdown mechanism, doping concentration, depletion layer
+width, breakdown voltage, temperature coefficient, and practical
+applications.
+1b A bridge rectifier is supplied with an. input voltage of 24 V (rms). | 5 1
+Assuming ideal diodes, calculate the peak output voltage, average DC
+output voltage, rectification efficiency, and ripple factor. Compare the
+results with those of a half-wave rectifier.
+1c Compare half-wave, center-tapped full-wave, and bridge rectifiers | 5 1
+with respect to efficiency, ripple factor, PIV, transformer utilization
+factor, and applications.
+
+2 Attempt any 2 parts of the following:
+2a Compare the Common Base (CB), Common Emitter (CE), and | 5 2
+
+Common Collector (CC) transistor configurations with respect to
+input impedance, output impedance, current gain, voltage gain, power
+L gain, phase relationship, and applications.
+
+2b A silicon transistor operating in the Common Emitter (CE) |5 2
+configuration has B = 100, base current (Is) =20 pA, Vec =15V, and
+collector resistance (R¢) = 2.2 kQ. Calculate the collector current (Ic),
+emitter current (Ig), collector-emitter voltage (VcE), and determine
+whether the transistor operates in the cutoff, active, or saturation
+region.
+
+2c Explain the small-signal analysis of a Common Emitter (CE) |5 2
+amplifier. Derive the expressions for voltage gain, input impedance,
+
+and output impedance using the small-signal model.
+
+3 Attempt any 2 parts of the following:
+3a An op-amp has a slew rate of 0.8 V/us and a gain-bandwidth product | 5 3
+
+of 2 MHz. Determine whether it can amplify a 100 kHz sinusoidal
+| signal with a peak output voltage of 12 V without distortion.
+3b Explain the significance of noise margin, propagation delay, fan-in, | 5 3
+and fan-out in digital logic families. Discuss how these parameters
+influence circuit performance.
+
+3¢ Explain the transistor-level implementation of a CMOS NAND gate. | 5 3
+Discuss its operation for all possible input combinations.
+4 Attempt any 2 parts of the following:
+4a Reduce the following Boolean function to its simplest Sum-of- |5 4
+Products (SOP) form using a 5-variable Karnaugh map.
+F(A,B,C,D,E)=Zm(0, 1, 6,7, 10, 11, 12, 13, 16, 17, 21, 23, 25, 26,
+30)
+4b Design a 2-bit magnitude comparator using basic logic gates. Derive | 5 4
+the Boolean expressions for the outputs A >B, A=B, and A <B, and
+explain its operation with a suitable truth table.
+4c Implement the following Boolean function using a 4:1 multiplexer: | 5 4
+F(A,B,C)=>m(1,2,3,5,7)
+8] Using A and B as the select lines.
+(if)  Using B and C as the select lines.
+
+5 Attempt any 2 parts of the following:
+Sa Explain the working of a Ring Counter. Discuss its limitations and | 5 5
+describe how a Johnson Counter overcomes them with suitable
+| diagrams.
+5b What is the race-around condition in a JK flip-flop? Explain how a | 5 5
+
+Master-Slave JK flip-flop eliminates the race-around condition with
+the help of a neat diagram.
+5¢ Derive the excitation tables of the SR and JK flip-flops. Hence, | 5 5
+convert a JK flip-flop into an SR flip-flop using suitable logic and
+explain the design.
+

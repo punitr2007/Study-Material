@@ -1,0 +1,83 @@
+Total no. of Pages 02 Roll no
+
+3" Sem.-B. Tech,
+END-SEMESTER EXAMINATION, JULY 2026 (SUMMIER SEMESTER)
+Course Code- EAMTCO04/ EPMTC301
+Course Title- Mathematics for Machine Learning
+Time- 03 Hours Max. Marks-50
+
+Voto: T f feal g " : ‘
+Note: - Attempt all five questions. Missing data/ information if any, may be suitably
+assumed & mentioned in the answer.
+
+I e e i
+Q.No. | Attempt any 2 parts of the questions below Mark | CO
+.
+s
+
+1(a) | Find Kernel and Image of the linear transformation T:R* - R® such that 05 Ccol
+T(x,y,2w) = (x— 2,7+ w,x +y +2). Also, verify the Rank-Nullity ‘
+Theorem.
+
+" - — L
+1(b) | A mapping T:R® = R® defined by T(x,y,2) = (2x =y +2z, x +3y + | 05 [ COl
+2z, 3x + 2y + z). Show that T is a linear mapping. Find KerT and the i
+dimension of KerT.
+
+1(c) Let V and W be two vector spaces in R3. Let T:V - W be a lincar | 05 col |
+transformation defined by T(x,y,2z) = (x+y,y +z,x+2). Find the ‘
+
+1\ /0 1
+matrix representation of T with respect to the basis X = E(l) (1), (0)]
+
+0/ \1 1
+
+— . -
+
+2(a) |Use the Gram-Schmidt  process to  convert  the basis | 05 co2
+{(2,1,0), (1.2,1), (0,1,3)} of the Euclidean space R3 with standard inner
+product into an orthonormal basis. !
+
+[20b) ‘ 41 1 05 | co
+Find the eigenvalues and eigen vectors of A=|1 4 1
+2(c) | Reduce the quadratic form Q= 3x2 + 4y? + 52% + 2xy + 2yz + 2zx 10 | 05 :r co2 |
+the normal form and check whether it is positive definite or positive semi- | !
+definite. {
+3(a T (12 05 Co3 |
+(a) Find the polar decomposition of A= (2 1). ) .. {
+D 0 . _”T:l 2 -1 05 CcO3 |
+3(®) | Find the pseudo-inverse of the matrix A= [2 L 3 ] L ;
+
+.l —
+
+(¥ Scanned with OKEN Scanner
+) Find the singular value decomposition of the matrix A = (} D Z), | 03 | CO3
+20 2 i
+
+4@@) | Verify Green's Lemma in the xy plane for $(3x? — 8y”)dx + (4y ~ | 05 Leos
+6xy)dy where C is the closed curve of the region bounded by x = 0,y = |
+0O, x4+y=1. |
+
+- R e s e o ——— - o e ————— \ i
+
+40) | Show that the vector field ¥ = 3x2y2z%i + 2x3yz*) + 4x3y22%k is | 05 Ccoa
+
+irrotational. Hence find a scalar function ¢(x,y,z) such that V = gradg |
+[———————————" ——-——-——. " W e ——
+
+4O)  If F = x0+ (22 — zx)] — xyk. Bvaluate [[ . ds where S is the surface of | 03 | CO4
+the triangle with vertices (2,0,0), (0,2,0), (0,0,4).
+
+— - . N A
+5(a) | Examine if the set § = {(u,v) € R%:1u? + v% < 25} is a convex set. 05 T‘CO?
+5(b) Maximize: x™y"zP | 05 cO3
+
+Subjectto: x +y+z—a =0
+
+SN G
+
+5(c) | Solve: Min f(x)= x? +x%— 6x, —4x,+ 13 05 COs 1
+Subject to  x% +xZ < 52 i
+X,%, 20 ] ) 5
+
+(¥ Scanned with OKEN Scanner

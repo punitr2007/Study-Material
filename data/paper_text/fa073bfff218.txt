@@ -1,0 +1,73 @@
+_Total no. of Pages: .......... e . . 2301 15 s T T P
+Degree: B.Tech. (ECAM). Semester:VII® — Course work
+END-SEMESTER EXAMINATION, December, 2024
+Course Title: Computer Vision
+Course Code: EAEPES3
+Duration: 3:00 Hours Max. Marks: ...50...
+
+Note: - Aﬁempt all questions in the given order only. Missing data/information (if any), maybe
+suitably assumed & mentioned in the answer.
+
+Q. No. Question Marks | CO
+la Define Concept of Image Transforms. Describe Image Transforms CO1
+used in Image processing and Image analysis.
+
+For a given image in N X N matrix with a N2 X 1 vector, define
+| Image transforms.
+
+1b Define Image segmentation. Describe Thresholding for image | COt1
+segmentation for an input image f(x,y) with an output image
+
+0, it fle.y)<T
+
+2a Describe the methods used for Object Boundary and Shape 5 co2
+
+Or
+
+Describe Corner Point Detectors and its types. Describe the
+Histogram of oriented gradients (HOG)
+
+Describe Image filtering with its types. Define the properties of | 5 CcOo2
+median filter.
+
+for Boundary representation
+
+3 Describe Fourier and wavelet descriptors. Define B-spline curves | 5 CO3
+
+Q. No. | Question
+4a Describe Pattern Recognition and the tasks involved in pattern
+
+S CO4
+recognition. Describe types of classifiers for Pattern Recognition.
+
+Or
+
+What is Linear Regression? Define a model to describe Linear
+
+Regression.
+
+4b Write a small application to find the Canny edge detection whose "‘5 Co4
+threshold values can be varied using two track bars. Describe
+Hough transforms.
+
+Sa Explain Face and Facial Expression Recognition in Biometric COs5
+Applications. How Linear discriminant analysis (LDA) is efficient
+in dis-criminating different face patterns.
+
+Or
+
+Define Facial expression recognition (FER). Define Facial
+Expression Parameter Models
+
+Describe the basic challenges encountered while devising an CO5
+algorithm for medical image segmentation.
+
+5b
+
+In the Machine Learning Algorithms for Medical Imaging
+1. Define Clustering for image segmentation for Medical
+Imaging. Define Hierarchical agglomerative clustering
+(HAC)
+or
+2. Define Fuzzy C-means clustering.
+

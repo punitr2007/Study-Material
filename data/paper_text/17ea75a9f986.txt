@@ -1,0 +1,47 @@
+Total no. of Pages: 01 Rolino. ...,
+
+Degree B-Tech, Semester 31 (Backlog)
+SUMMER SEMESTER (MID-SEMESTER) EXAMINATION, June, 2024
+
+Course Code- ICECC08/EEECCO0S
+
+Course Title- Digital Circuit and System
+
+Time-1:30 Hours Max. Marks- 25
+
+Note: - Attempt all questions in given order only. Missing data/ infor
+mentioned in the answer.
+
+mation (if any), maybe suitably assumed &
+
+co
+
+e R
+
+la | Perform the following conversion :
+
+1) (1010111) gray to binary
+2) (01101011) excess 3 to decimal
+3) (237.8) octal to decimal
+
+Ib | Perform the following addition using 2°s compliment method
+
+(+29) + (+19)
+
+Realise a JK flip flop using SR flip flop.
+2b | Solve the following using rules of boolean algebra
+
+Y=A’B + ABD+AB’CD’+BC
+
+Implement a 16X1 multiplexer using 4X1 multiplexer.
+
+Y=2m (0,23,6,7) + £d(8,10,11,15)
+
+Implement a full subtractor circuit using a PROM
+
+Design and explain 4 bit Serial in Parallel Out (STPO) synchronous counter,
+
+Write a short note on error detecting and correcting codes
+
+Design a mod 10 counter using D flip flops. -
+

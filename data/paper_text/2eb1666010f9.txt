@@ -1,0 +1,93 @@
+Total No. of Pages: 02 Roll. NO: c.oveniniicieniiiiianinn,
+
+NETAJ SUBHAS UNIVERSITY OF TECHNOLOGY
+THIRD SEMESTER — B.TECH.
+END-SEMESTER THEORY EXAMINATION, JULY 2026
+
+Course Code: ECECC07/VTECC304
+Course Title: Microelectronics
+Time: 3:00 Hours Max. Marks: 50
+
+Note: Attempt all questions. Missing data/information (if any), may be suitably assumed & mentioned in the
+answer.
+
+No.
+Q1 | Attempt any 2 parts of the following
+A MOS differential amplifier has tail current = 800 pA, &, (W/L) = 3.5 mA/V2
+Voy = 0.25V, Rp = 12k0)
+
+Q Question Marksl [«4]
+
+12 | Detormine, (i) differential gain, (iii) output voltage when v;q = 15mV. s co1
+A Widlar current source uses identical BJTs. Given,
+i Ingr = 2mA, Ry = 4709, Vg = 26mV 5 cot
+Determine the output current. Write two advantages over a simple current mirror.
+An npn differential amplifier shown in Fig.1. with 7= 04 mA, Ve=Vee=2.5V,
+and Rc= 5 kQ utilizes BJTs with =100 and vez= 0.7 V atic= 1 mA. If vz=0, find
+Vg, Ve, and V¢ obtained with vs=+0.5 V, and with vgr=—0.5 V. Assume that the
+current source requires a minimum of 0.3V for proper operation.
+Vec
+le R L I 5 co1
+Fig. 1.
+Q2 | Attempt any 2 parts of the following
+Derive the expression for the small-signal output resistance of a Cascode MOSFET
+2a amplifier. Show that the output resistance is significantly higher than that of a 5 co2
+
+Common Source amplifier, and explain the reason for this improvement.
+
+A common-source MOSFET amplifier has transconductance, g,, = 6 mS, drain
+resistance, Rp = 4.7 k), load resistance, R, = 10k, gate-drain capacitance,
+Cga = 2.5 pF, gate-source capacitance, Cys = 12 pF, Source resistance, ‘Rg =
+2b | 2kQ, Assume the gate current is negligible and ignore all other parasitic | 5 cO2
+capacitances. Using Miller's theorem, determine: (i) The midband voltage gain
+(Ay), (i) The equivalent Miller input capacitance.
+
+Using the Open Circuit Time Constant (OCTC) method, derive the expression for
+the upper cut-off frequency the common-source MOSFET amplifier shown in Fig.2.
+Clearly state all assumptions made during the derivation.
+
+5 CcOo2
+
+2¢
+@
+Fig. 2.
+
+Q3 ] Attempt any 2 paits of the following
+
+Derive the effect of negative feedback on gain, bandwidth, input resistance, output —I
+3a | resistance, and noise. 5 C0o3
+
+Derive the expressions for the input resistance and output resistance of a Shunt—
+3b Series feedback amplifier. Explain the physical reason for the change in resistances 5 o3
+
+due to shunt mixing and series sampling.
+
+A series-series feedback amplifier has open-loop transconductance G, =
+80 mS, feedback factor # = 0.05, input resistance R; = 2 k{, output resistance
+
+3¢ | R, = 20 kQ. Determine, (i) Loop gain, (ii) Closed-loop transconductance, (iii) | 5 CO3
+Input resistance after feedback, and (iv) Output resistance after feedback.
+
+Q4 | Attempt any 2 parts of the following
+
+A Class A amplifier operates from V¢ = 20V, Icq = 0.54, load resistance R;, =
+4a | 10Q. Determine, (i) DC input power, (if) Maximum AC output power, and (ii)
+
+Maximum efficiency. 5 co4
+Explain the operation of a Class B power amplifier using transfer characteristics.
+4b | Derive the expression for maximum efficiency. 5 C0o4
+
+4c | Explain crossover distortion in a push-pull amplifier. How can it be minimized? I 5 Co4
+
+Q5 | Attempt any 2 parts of the following
+
+5a Explain the operation of the 555 timers in a stable mode with a neat circuit diagram. 5
+
+CO5
+Design a 555 astable multivibrator to generate a frequency of 2 kHz with a duty
+b cycle of approximately 60%. Assume a capacitor value of 0.01 pF. Determine 5 oS
+suitable values of Ra and Ra.
+5c Draw the circuit of 2 Wien bridge oscillator. Derive the expression for frequency of 5 ‘ Cos
+. i
+
+scillation and amplifier gain.

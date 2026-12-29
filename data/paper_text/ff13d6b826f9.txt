@@ -1,0 +1,72 @@
+Total no, of Pages: 01 Rollno, .....
+
+. Depreet Wleeh Semestert 6
+END-SEMESTER EXAMINATION, NOV-DEC 2025
+Course Code: EAEPCIS (reappeat/ hacklog)
+Conrse Title: DSP Algotithms and Architecture
+Duration: 03 Hours Max. Marks:50
+
+Note: - drempt all guestions in the given order only. Missing date/Information (If any), maybe sultably assumed & mentioned in th
+answer,
+
+Q. No. Question Marks |1 Co
+
+Q1 Attempt any 2 parts of the following
+
+“Find (i)2 transform of the sequence x[n]=u(n)-u(n-7) 5 co1
+
+(if) sample it at 5 points on the unit circle using z=e/2™/% , k=0,1...4
+
+Perform the circular convolution of the following using DFT and IDFT 5 col
+x[n]={1,1,2,1} h[n]=(1,2,3,4}
+
+())Why FFT is nceded? Obtain signal flow graph for computing 8 point DFT using radix -2
+
+decimation in frequency FFT algorithm. 5 co1
+(ii)Using the above signal flow graph compute DFT of x[n]=cos(nn/4),0sn<7.
+
+Attempt any 2 parts of the following
+n Determine the frequency response of FIR Filter defined by y[n]=0.3x[n]+x[n-1]+0.3x[n- 5 coz
+2].Calculate the phase delay and group delay.
+
+Design a filter with
+
+HE")=e* —Z<ws<?
+
+=0 '4—' <lw|<m
+
+Using a Hamming window with N=6
+
+Co2
+
+2c Define different types of linear phase realization of FIR Filters. co2
+
+Q3 Attempt any 2 parts of the following
+
+Deign a single pole lowpass digital filter with a 3dB bandwidth of
+3a. | 02m co3
+
+3 dB bandwidth of the analog filter.
+
+Obtain cascade form and parallel form of the following system. y]n]——:y[n - 1]-%y[n -
+
+1 Cco3
+2]+x|nl+;x|n-l |
+Determine the order and poles of a low pass Butterworth filter that has a -3dB bandwidth
+of 600Hz and an attenuation of 40 dB at 1000 Hz.
+
+m Attempt any 2 parts of the; following
+
+n (i)-Find z transform of a up sampled signal given by a factor L. GO
+
+COo3
+
+ii) Find fourier transform of signal down sampled by a factor M.
+
+CO4
+CO4
+Write a short note on different applications of DSP. COs
+(i)Define different types of Filter banks used in Analysis and Synthesis filter banks.
+(iDExplain Quadrature mirror filter banks. Cos
+
+(¥ Scanned with OKEN Scanner

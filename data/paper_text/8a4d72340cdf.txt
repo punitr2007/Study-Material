@@ -1,0 +1,53 @@
+B A—
+
+Total no. of Pages:2 B ROIL N0z coiiecraiisvcrensasinnen
+
+NETAJI SUBHAS UNIVERSITY OF TECHNOLOGY
+THIRDSEMESTER-B.TECH.(ECE/EIOT)
+MID-SEMESTER EXAMINATION, September, 2023
+Course Code: ECECCO6/EIECCO06 Course Title: Probability Theory and Random Processes
+'I"ime: 1.5 Hours Max. Marks: 25
+
+Note: Attempt all questions. Missing data/information(if any), may be suitably assumed &
+mentioned in the answer.
+
+S.No. | Question Marks | CO
+1. Attempt all parts ]
+
+(a) | Calculate mean, mean square value and variance of uniform distribution 2 CO1
+over((,m),
+(b) | Binary data are transmitted over a noisy communication channel in block of | 3 CO1
+16 binary digits: The probability that a received digit is in error due to
+channel noise is 0.01. assume that the errors occurring in various digit
+positions within a block are independent.
+(i) Find the mean errors per block.
+(ii) Find the variance of the number of errors per block.
+(iii) Find the probability that the number of errors per block is greater than or
+
+equal to 4.
+
+2. Attempt all parts
+
+@) Let X and Y. be Joint continuous random variables with joint PDF is given | 3 CO2
+below
+
+_ xy>0andx+y<1
+FarCey) = {0 otherwise
+Find marginal PDF and co-variance of X and Y.
+
+®) Discuss the joint-probability distribution function (PDF) and joint- | 5 co2
+commutative distribution function (CDF), Also discuss the properties of CDF
+and PDF.
+
+3 Attempt all parts
+
+(@) | Suppose that earthquakes occur with 2 =2 and with 1 week as the unit of | 2 CoO1
+
+time.
+(i) Find the probability that at least 3 earthquakes occur during the next 2
+weeks.
+(ii) Find the probability distribution of the time, starting from now, until the
+next earthquake.
+
+(b) Let X have distribution 3 CO1
+

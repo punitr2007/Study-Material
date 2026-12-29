@@ -1,0 +1,82 @@
+Gprecd A
+
+Total no. of Pages: ....... . ROIINO. vviiiinenininnns
+Degree: B.Tech Semester: Fifth Sem - Course work
+END-SEMESTER THEORY EXAMINATION, NOV-DEC,2024
+
+Course Code: EAEPC17 Course Title: Embedded system design
+
+Time: 03 Hours Max. Marks: 40
+Note: - Attempt all the five questions. Missing data/ information (if any), maybe suitably assumed
+& mentioned in the answer.
+
+Q. No. Question Marks CO
+
+b | Explain the important design metrics on the basics of |
+which the efficiency of an embedded system is
+measured.
+
+Q1 Attempt any 2 parts of the following
+
+la Explain how embedded system is different from generic
+computer system.
+
+Explain the design of array summer using application
+specific instruction set processor.
+
+Q2 Attempt any 2 parts of the following
+
+2a Discuss about the classification of microcontroller
+based or@SP.) Isbuckine Seb frocopmr.
+0 Explain Lrﬂé‘x’n'emog" 75_)751311{61— aoasic microconuoller (4 2
+and the function of each memory in the system.
+[2¢ Describe the echo system element clock of 4 1
+microcontroller in detail.
+
+Q3 Attempt any 2 parts of the following
+
+2
+
+3a Discuss about the various ports in AVR and its use and, |
++also discuss on the multi functions of the port pins.
+
+3b Explain the use of EEPROM in AVR and the list the 4
+
+registers required in programming the EEPROM and
+
+3c Write notes on the following: 3
+1. X, Y and Z registers in AVR. 4
+2. TWL
+! 3. DDRB
+
+4. TCNTO
+
+Q4 Attempt any 2 parts of the following - 1
+
+4a 1. Differentiate hard and soft RTOS. 4 4
+2. Explain the various temporal parameters of
+RTOS.
+4b Explain rate monotonic algorithm and draw the Gantt 4 4
+chart for the given tasks:
+
+T1(4, 1), T2 (5,2) and T3 (20,5).
+
+4c Differentiate Off-line and On-line scheduling of 4
+
+resources in RTOS.
+
+Qs Attempt any 2 parts of the following
+5a Explain the operation of Timer0 of AVR in detail.
+5b
+
+Explain the importance of security in embedded system. | 4
+
+Writ pro% Ctoto etwo times-at 4
+PORTA in AX'R microgefitroller. _ /
+
+5c
+
+E/QW/JE«WW’?TMZML-
+
+p-30% ™
+B/ ('{D-Il‘/ K’ZD?:

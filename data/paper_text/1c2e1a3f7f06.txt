@@ -1,0 +1,54 @@
+Jauuedss NIMO0 YHm pauueds @
+
+i .
+: : ’ 3(b) Write a program to add the contents of memory location 0x220 |5 3
+{ | . to the conterits of 0x221, and store the result back in 0x221.
+;' Total no. of Pages: Ro!l B viaies ekt e T ‘ | 1 g
+[ e £ : i 3() | Explain the working principles of different types of sensors 5 |3
+: ; rk !
+’ Degrecs. e Semetert Vi iy . i | commionly used in embedded systems, and mention one
+| END-SEMESTER EXAMINATION (Odd), Nov-Dec 2025 ' J practical application for each. - - £l ( J
+* Course Title: Embedded $ysiem Design AT | Q4 [ Attempts any 2 parts of the following 7
+Course Code: EAEPC504 LI R [ :
+
+Duration: 3 Hours
+
+Max. ‘M.ar A S l ] F 4(a) Explain how processes differ from threads in'the context of a 5 [4 4
+
+e ia i real-time operating system.
+Note: - Attempt all questions in the given order only. Missing data/infotmation A(if any), itix'iy'be . i
+
+; et | |’ . 4(b) [ What are the main scheduling techniques uséd in real-time |5 4
+suitably assumed & mentioned in the answer. 1 i VR s ! i operating systems?
+Question o | 4(c) Discuss a complete cinbedded system design'exanple. 5 4
+Attempts any 2 parts of the following ; ) QS5 Attempts any 2 parts of the following 43 )
+D , Lo
+Explain how the design objectives of ah cmbedded syster ! 5(a) | IMustrate why machine learning is integratéd intd embedded 5 5
+differ from a general-purpoise computer, with reférence to, systems and discuss its major advantages. « |
+parameters suchas perforfnance, power, cost, and reliability. N
+
+PRY: ]
+- i 5(b) Discuss how Embedded Machine Leaming dilffefs from I's 5
+1(b) | Discuss various application. areas of embedded systems in'real traditonal cloud-based machine P
+life (at least four examples). 7 ! )
+. . 5(c) Explain the systematic stages involved in 5 5
+1(c) Discuss the design trade-offs involved when choosing between
+a generic processor, developing a full-custom’ ASIP, or
+
+specialized TinyML project.
+implementing a sofi-core processor on an FPGA, with
+
+.| emphasis on power efficiency, scalability, ard desigh
+complexity.
+
+N
+
+A ST2K metiory chip has 8 pins for tata, Fif : f s ;
+(@) the organization, and (b) the nuiber of s ¥ i
+Discuss the role of reset citcuitry in mici and 1 :
+
+describe the commonly used
+
+E:;plam the key architectural and functional foay s }
+AVR mictoconiellessiable forcmbeddS Milcations. NaRE L ]
+

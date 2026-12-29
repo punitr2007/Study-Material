@@ -1,0 +1,73 @@
+. Total no. of Pages: 2 ROMNO. i
+
+Degree: B, Tech, Semester: 7
+END-SEMESTER EXAMINATION (Odd), Nov-Dec 2025
+Coutse Title: Internet of Things
+Course Code: EAEPES?
+Time: 03 Hours Max. Marks: 40
+
+Note: ~ Attempt all the five questions. Missing data/ information (if any), maybe suitably assumed
+& mentioned in the answer,
+
+Q. Question
+No.
+Q—Ll_:\tlémpi any 2 parts of the following
+la | Explain the role of Microcontrollers and Microprocessors in the development
+of loT systems and where do you employ them. Discuss about interfacing
+issues.
+1b | List the significant features and limitations of Arduino electronic circuit COl1
+boards in the context of different IoT applications.
+Ic | What are the various types of sensors wused in IoT CO1
+environment.Explainoperation principle of such sensors. Correlate the
+functionality of different sensors with respect to various applications of ToT. L
+Q2 | Attempt any 2 parts of the following
+2a | Elaborate about conventional OSI Protocol modifications for implementation | 4 CO2
+of JoT systems as suggested by International organisations.
+2b | How does Machine to Machine architecture relate to IoT? What are the key | 4 Co2
+differences between these two entities.
+2¢ | Describe the following two categories of networks deployed in IoT with their
+architecture models
+i) 6LoWPAN
+if) LoRaWAN
+
+[Marks [ CO |
+
+4 CO2
+
+Q 3 | Attempt any 2 parts of the following
+3a | Suggest and discuss the application layer protocols to meet the challenges of
+network constraints in the development of JoT systems.
+
+4 CO3
+
+3b | Discuss about publish/subscribe model used in Message Queuing Telemetry COo3
+Transport (MQTT) protocol. What are the QoS features associated with
+MQTT?
+3¢ | What is WebSocket protocol and how it is different from HTTP? Explain the CO3
+frame format of WebSocket.
+Q4 | Attempt any 2 parts of the following
+4a | How do you address privacy of data at various layers in IoT Networks, CO4
+
+discuss about two such protocols.
+
+4b | Describe IoT security tomography and layered attacker model with possible | 4 CO4
+attacks in different scenarios. |
+4c | Discuss about the following security ensuring protocols 4 CO4
+
+i) Authentication
+ii) Key Exchange and Management
+
+Attempt any 2 parts of the following
+Appreciate the role of Machine Learning for IoT applications with suitable
+examples
+Sb | Explain the case study of Machine learning based IoT application on Smart CO5
+street light management.
+
+Sc stcu'ss about the future challenges of adapting machine learning
+techniquesin developing IoT applications.
+
+4 COs5
+
+4 COs
+
+(¥ Scanned with OKEN Scanner

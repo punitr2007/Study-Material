@@ -1,0 +1,128 @@
+Total no. of Pages 02 Roll No.
+' SUMMER SEMESTER -(ECE)
+END-SEMESTER EXAMINATION, JULY 2026
+Course Code- ECECCS01 Course Title- RF and Microwave Engineering
+
+Time: 3Hours Max Marks: 40
+Attempt all five questions. Missing data / information, If any, may be suitably assumed &
+
+mentioned in the answer.
+
+No. |
+Q1 | Attempt any two parts
+
+Q. i Questions Marks CO_’
+
+| Explain the principle of operation of a Gunn diode based on the [
+transferred electron effect. Explain how Two-Valley Model of the | 4, | qo;
+| | Gunn diode gives rise to negative differential resistance with neat
+| | diagrams.
+| b | Explain amplification process of Klystron amplifier with schematic | 04 | 499
+diagram. What is the need of modulating signal in.it.
+| Describe the construction and working principle of a cylindrical| 04
+
+! ¢ | magnetron. Derive the Hull cut-off condition showing the co1
+! | relationship between the magnetic field strength, anode voltage, and
+i ; radius of electron orbit for the onset of oscillations |
+
+Q2 | Attempt any two parts
+What is magic tee, using Scattering matrix of magic tee outline its | 04 co2
+basic properties and explain how it can be used as a power adder.
+
+’ Explain the concept and significance of Scattering Parameters in| 04 | CO2
+microwave network analysis. Derive the reflection and transmission
+
+b ! coefficients in terms of S-parameters of two-port network and
+| discuss their important properties for reciprocal and lossless
+networks.
+“Write Short notes on
+| €| {i)- Directional Coupler,
+(ii)- Isolator
+
+Q3 | Attempt any two parts
+
+| Explain the principle, operation, and design of a Binomial| 04 co3
+Transformer used for impedance matching at microwave
+frequencies. Derive the condition for perfect matching and discuss
+its bandwidth limitation.
+
+| Explain the need for multi-section impedance transformers and [ 04 [cos
+
+i' b | describe how they improve bandwidth compared to a single-section
+
+| transformer. Derive the empirical design equations for the
+:characteristic impedances (Z,, Z;, ... Z,) of an n-section binomial
+
+a
+
+04 |[coz
+
+———
+
+a
+
+| transformer using the inomial “expansion of the reflection
+coefficient.
+Design a three-section Che
+¢ | load to a 50ohm line with T'm
+
+bandwidth. |
+
+byshev transformer to match a 200ohm 04 co3
+
+= 0.01, also calculate its fractional
+
+Q4 [ Attempt any two parts
+| Define a periodié structure and expl_ainiwhy such structures exhibit "~ 04 |coa
+a filter-like behavior in microwave circuits.Using the equivalent
+transmission line model of a periodic structure,explain the
+conditions for passbands and stopbands.
+Write Short notes on 04 | co4
+b | (i)- Richard’s transformation,
+(ii)- kuroda’s identities |
+LPF with following| 04 | CO4|
+
+| Using Insertion Loss method design a
+specifications mentioned in Fig.1.
+
+L. =0.1dB
+Sp(dB A
+-3dB
+
+f.(3dB) = 15GHz
+L, =0.1dB
+Ly, =30dB@20GHz
+
+¢ -30dB
+Freq (GHz)
+I5GHz 20GHz
+
+Fig.1
+For passband ripple L, = 0.1 dB
+<d E4t 82 K S Hs Se £
+1 0.3052 1.0
+2 0.8431 0.6220 1.3554
+3 1.0316 1.1474 1.0316 1.0
+4 1.1088 1.3062 1.7704 08181 1.3554
+
+5 1.1468 1.3712 1.9750 1.3712 1.1468 1.0
+6 1.1681 1.4040 2.0562 1.5171 1.9020  0.8618 1.3554
+
+[ Q5 | Attempt any two parts |
+How is frequency meter used in a microwave workbench system. | 04 cos
+
+Explain the frequency measurement method with suitable diagram.
+b Explain the method of measuring power of the microwave signal
+using microwave workbench setup.
+Explain the method of measurement of unknown impedance using | 04
+
+neat diagrams.
+
+04 | cO5
+
+- n |
+co5
+
+-
+C
+

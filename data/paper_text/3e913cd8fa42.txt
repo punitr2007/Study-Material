@@ -1,0 +1,135 @@
+Py i
+
+j Total No. of Page(s): 03.. Roll No..........
+
+THIRD SEMESTER B.Tech. (ECE)
+
+END SEM. EXAMINATION, Nov.-Dec. 2024
+
+Course Code: ECECC07
+Course Title: Microelectronics
+
+Time: 03:00 Hrs. Max. Marks: 40
+
+Note: Attempt all the five questions. All questions carry equal marks.
+
+Q.
+
+No Question
+
+data/information if any will be suitably assumed and mentioned in the answer.
+
+Missing
+
+| Q1 [ Attempt any 2 parts of the following
+
+i) For the Differential Amplifier shown in F bg 1(a), find Ap and Acwm.
+DD
+
+1(2)
+
+Fig. 1(a)
+i) Define CMRR for differential amplifier and calculate the same for the circuit shown in
+Fig. 1(a).
+For the circuit shown in Fig. 1(b): i) Draw small signal equivalent circuit. ii) Find overall
+gain.
+
+Vee
+
+Re e A
+1(b) Q,
+Qs
+Rs
+Vs
+
+Fig. 1(b)
+
+i) A series-series feedback circuit representdble by Fig. 1(c) and using ideal trans-
+
+POHAME-varies orAanap Tt Then I CACH ATISWE
+
+©)
+
+Marks
+
+(3+1) | CO1
+
+(1+3) | CO1
+
+conductance amplifier operates with Vs = 100mV, V¢ = 95mV and Ip = 10mA. What are the B
+
+(3+1) | CO3
+
+Fig. 1(c)
+11) Find Rir in terms of Ri, A and [ for series-series topology.
+
+[
+
+.02 | Atternpt any D parts of the following |
+| For the amp!ifier shown in Fig. 2(a, is biased tiy operate at Ip = ImA, gm = ImA/V, Rp =
+
+10kC, Bs = d}(Q Neglecting rg, find the values of Zs that places fi. at 100Hz.
+
+For the series-shunt amplifier shown in Fig. 3(c), find As, Rir, and Ror.
+
+. QDA
+Ray Vo
+g 3(c) @ |cos
+
+2a) @ |coz Rs R;
+Fig. 3(c)
+
+2 parts of the followin,
+
+Draw the citcuit of MOSFET based cascode current mirror and derive the expressions for its
+output resistance. Also list ideal characteristics of a current mirror.
+
+i) Draw the circuit of class B push-pull amplifier and derive its relation of
+conversion (overall) efficiency.
+
+i} Class B push-pull amplifier with Vcc = 25V drives a 8 load. Determine the maximum
+input power, output power, efficiency and power dissipated by each transistor,
+
+Design a MOSFET based current mirror to obtain an output current of 50pA (Fig. 4(c)). Voo
+= 1.8V, Irr = 50pA, find R, if My and M, are matched with L = 0.5um, W = 5pm, Vy, =
+0.5V, Ky = 250uA/V2,
+
+{4y CO4
+
+(2+42) | cod
+
+Vip
+2(b) | v @ | co Vs
+i [
+
+R @ | cod
+
+}f [ )
+
+ig. £(c), find lower cut of frequency (fi).
+
+. Ces
+
+; Yo Attempt any 2 parts of the following
+State the Barkhausen Criteria. Draw MOSFET based Wein-bridge oscillator and derive its
+expressions for condition of sustained oscillation and frequency of oscillation.
+
+Draw transistor level circuit of a iwo stage CMOS Op-amp and explain Miller
+
+20) Re @ |coz &) |cos
+
+compensation. ) | cos
+(5) |cos
+; b Koo
+Q3 | Attempt any: 2 parts of the following | A
+Draw the feedback amplifier in signal flow graph form/ block diagram and find gain with |
+3(a) | feedpack (Aj), assuming that negative feedbacki’s applied. Draw the series-shunt topology | ) | €03}
+and find its Rirand Ror in terms of A and 8. |
+For the circhit shown in Fig. 3(b), with followiyig parameters: Rc = 4kQ, Rr = 40kQ, Rs =
+10k, = = J.1k€Y, transistor current gain (hs) = 30, find A, Ris, and Rer.
+Re — Yo A .
+3(b) d : ® | coy . .
+@ |
+Fig. 3() , ]
+
+.

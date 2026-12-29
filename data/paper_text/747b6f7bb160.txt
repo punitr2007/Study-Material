@@ -1,0 +1,132 @@
+~
+
+For the circuit shown in Fig. 3(c), with following parameters: Rc = 4kQ, Ry = 40kQ, Rs
+= 10kQ, 1y = 1.1kQ, B = 50, find: (i) B (ii) A (iii) Ar (iv) Rir, and (v) Ror.
+
+Vee
+&
+4 Yo (1+140.5
+3 t 1.5y | CO3
+Rs
+G
+Fig. 3(c
+
+| 04 | Attempt any 2 parts of the following | .
+
+(i) Draw the circuit of MOSFET based Wilson current mirror. (i) Derive the expression
+for its output resistance. (jii) List ideal characteristics of a current mirror, A
+i) Draw the circuit of class B push-pull amplifier and derive its relation of
+conversion (overall) efficiency.
+4(b) ii) A class A, common emitter amplifier operates from Vee = 20V, draws a no signal @2+2) Co4
+
+current of SA and feeds a load of 40Q through a step-up transformer of na/n; = 3.16.
+Find: (a) Maximum ac signal power output. (b) maximum dc power input (c)
+conversion efficiency at maximum signal input.
+
+i) The feedback circuit representable by Fig. 4(c) uses ideal trans-conductance amplifier
+and operates with Vs = 100mV, Vr = 95mV and To = 10mA. Derive the expression for
+Arand determine the corresponding values of A and B. Include the unit in each answer.
+
+4(c) Ch (2+2) |co3
+
+| 05 [ Attempt any 2 parts of the following e ot o]
+(i) State the Barkhausen Criteria. (ii) Draw Opamp based RC phase shift oscillator (jii)
+(t+2+1) | COS5
+
+5(a) | Derive its  expressions for condition of sustained oscillation and
+@2+2) |[COs
+(3+1) |[COs
+
+frequency of oscillation.
+.. — eu
+
+(i) Draw the circuit diagram of an op-amp based triangular waveform generator.
+5(b) | (ii) Explain the principle of operation and derive the expression for frequency of the
+enerated waveform in terms of circuit parameters.
+
+(i) With the help of a neat diagram, explain the internal structure of the 555 Timer IC
+5(c) | and describe its working in astable multivibrator mode.
+
+ii) Derive the expressions for frequency and duty cycle of the output wavetorm.
+
+. . i amplifier without current mirior load.
+
+Q2 | Attempt any 2 parts of the following
+
+Total No. of Page(s): 03.. Roll No......c.cn.... { i For the common emitter amplifier shown in Fig. 2(a), find the value of Cc/, Ce2 and Cr {
+THIRD SEMESTER B.Tech. (ECE): for fi. = 100 Hz, considering Rs1 = Raz2 = 200k, Rc = 8k, Ri = 5kQ, Ry = Sk, Rr:
+PV \I)) : 7 = 5kQ, B = 100, gn = 40mA/V, and r; = 2.5kQ. For the calculations, assume that 80% g
+E SEM. EXAMINATION, Nov.-Dec. 2025 / of the contribution to fi, is due to the C capacitor. ; l
+
+Course Code: ECECCO7/EIECC07 (Backlog/Old Scheme)
+Course Title: Microelectronics Circuits and Applications
+
+Time: 08:00 Hrs. Max. Marks: 40 2(a) = ) Cco2
+Note: Attempt all the five questions. All questions carry equal marks. Missing| Yy V
+data/information if any will be suitably assumed and mentioned in the answer, ©
+
+Ve
+
+Questions
+
+1
+
+I_?ig. 2(a)_
+
+Attempt any 2 parts of the following
+
+i) What is the Q-point for the transistors in the amplifier (Ic and Vo) in Fig. 1(a), if
+Vee= 12V, Vee =12V, Ige = 400pA, B = 100, Ree = 270 kQ, Rc =47 kQ, and Va=co.
+ii) Caleculate for circuit in Fig. l(a): differential-mode gain, common-mode gain,
+CMRR, and differential-mode input resistance?
+
++e¢
+
+For the circuit shown in Fig. 2(b) draw small signal high frequency equivalent circuit
+and find higher cut off frequency (fi) by assuming the dominant pole
+approximation is valid.
+
+oo
+20) @ o
+Re \
+R
+a+3y | cot ¥ ¢ §Rs
+
+Fig, 2(b)
+For the common emitter amplifier whose high-frequency equivalent circuit is shown in
+Uy Fig. 2(c), determine coefficients (i) a| and (ii) a2.
+
+Ree 05 bF
+
+1(a)
+
+Ve
+Fig. 1(a) _I 2(c)
+For the amplifier circuit shown in Fig. 1(b): i) Draw small signal equivalent circuit. ii)
+
+Find overall gain (Av) iif) Input resistance (Rin) and iv) Output resistance (Rou).
+
+Vee
+Re
+1(b) Yo (1+1+1+1) | cot
+' RS <M
+W R[:. RE' ‘ gﬂl"_
+
+@) |coz
+
+Fig. 2(c)
+Q3 | Attempt any 2 parts of the following
+(i) Draw the shunt-series feedback amplitier topology in signal flow graph form/block
+3(a) | diagram and find gain with feedback (A), assuming that negative feedback is applied. (2+2) CO3
+(ii) Find its Rirand Rogin terms of A and . !
+For the circuit shown in Fig, 3(b) determine the topology of feedback and find: (i) p
+
+3(b) | circuit (ii) Draw modified-A circuit, and obtain (iii) input resistance Ri, (iv) output (_:_;-_EOS;I co3
+resistance Ror, and (v) closed-loop voltage gain Ar. 2
+Fig. 1(b)
+! i) Draw the circuit of MOSFET based differential amplifier with current mirror active -
+© load with single ended output. ii) Derive its output resistance and iii) Differential Gain, | (1+1+1+1) | CO1 3
+
+iv) Determine the advantage of this differential amplifier over single ended differential
+
+o o &

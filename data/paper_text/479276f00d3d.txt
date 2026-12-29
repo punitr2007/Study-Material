@@ -1,0 +1,47 @@
+Total no. of pages: 1 Roll Nouccisivererenncrenenes
+
+Degree: B.Tech., Semester: III-Course work
+MID-SEMESTER EXAMINATION (ODD), September 2026
+Course Title: Applied Linear Algebra.
+
+Course Code: CMMTC303
+
+Duration: 1:30 Hours Max. Marks: 20
+Note: Attempt all questions in given order only. Missing data/information (if any), maybe suitably
+assumed and mentioned in the answer.
+
+Q. No. | Questions Marks | CO
+
+1la Check whether the set G = { (é ’1\
+a group or not.
+
+) : A € R} under usual multiplication of matrices forms Cco1
+
+1b Cousider the ring Zsg. 2 CO1
+(#) Check whether Zg has zero divisors.
+(i1) Is Zg a field? Justify.
+2a | Show that the set V = {A € M(R) : trace(A) = 0} forms a subspace of vector space Ma(R). 2 COo1
+2b Suppose U and W are subspaces of a vector space V over the field F' such that dim U = 4, 2 CO1
+
+dim W = 5, and dim V = 7. Find the possible dimensions of U N W.
+
+L— 3a | For what real value(s) of k, the set of vectors {(k,1,1), (0,1,1,), (%,1,k)} form a basis of CO1
+R3?
+3b | Find the range and kernel of the linear transformation T, where T : Po(R) — P3(R) is given 2 co2
+by T'(p(x)) = zp(z) for all p(z) € P2(R).
+| ST [
+4a | Verify rank-nullity theorem for the linear transformation 7' : R? — R* defined by T(z,y) = 2 CO2
+(IL’ +y, -y, 2z, 2z — By)
+4b | Let T': Ma(R) — M>(R) be the linear transformation defined by 2 | Co2
+a b a—b [
+T(c d) _( c 2c—d)'
+Find a basis for the Range(T).
+—
+
+5a | Consider a linear transformation T : P;(R) — P3(R) defined by T(p(x)) = p/() + [; p(t)dt. 2 co2
+Determine whether 7 is invertible or not with proper justification.
+
+5b | Find the matrix representation of a linear transformation T : R° — Pa(R) defined by CO2
+T(a,b,¢) = (a +2b) + bz + (c + a)z® + (a — b)z® with respect to the standard bases of
+R3 and P3(R).
+

@@ -1,0 +1,68 @@
+ISASIVEN
+
+Total No. of pages:  © 4 Roll no. ........ SRR . -
+B.TECH --SIXTH SEMESTER -
+
+END-SEMESTER EXAMINATION, JULY-2023
+
+COURSE CODE: ECICC18
+COURSE TITLE: Control System
+
+Time: 3 Hours Max. Marks: 40
+
+, maybe suitably assumed.
+
+Marks | CO |
+
+Explain open loop and closed loop control system with suitable example. Give
+their advantage and disadvantage
+
+Write short notes on (i) signal flow graph (ii) Mason’s gain formula.
+Define transfer function. What is poles and zeros in transfer function?
+m Attempt any two parts of the following:
+
+The forward path transfer function of a unity feedback control system is given by
+5(5%+25+100)
+G(s)= Fs+5)EAI5e10) - Determine the step, ramp and parabolic error coefficients.
+
+Also determine the type of the system.
+A unity feedback control system has an open loop transfer function
+G(S)= 10/3(S+2).Find the rise time, percentage over shoot, peak time and settling
+time.
+
+Using Routh criterion determine the stability of the system whose characteristics
+equation is S*+8S3+188%+16$+5 =0.
+
+Sketch the Bode plot and hence find Gain cross over frequency, Phase cross over
+frequency, Gain margin and Phase margin & stability of the system.
+G(S) = 50/8(1+0.258)(1+0.1S).
+Sketch the polar plot for the following transfer function.
+G(S) =208/(S+1) (S+10).
+
+Draw the Nyquist plot for the system whose open loop transfer fanction is
+G(S) =K/S (S+2) (S+10).
+
+Determine the range of K. for which closed loop system is stable with
+
+a) gain margin equal to 6 db
+b} Phase margin equal to 45°%
+[M Alttempt any two parts of the following:
+
+A systen chututierised by (he tansfor functlon et 2/(8% + 687 + [ 1S +6).
+
+Find the state and output equation in matrix form and also test the controllability
+and observability of the system.
+
+5b. . | Consider the following matrix
+
+X = [—06 _5} x(0) =[(1)} - Find the state transition matrix, also detérmine x(t).
+
+0
+
+Compute 4t when A= [
+
+—4
+
+***************************************************************************************
+
+.

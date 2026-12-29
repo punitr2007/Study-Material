@@ -1,0 +1,46 @@
+-
+Total no. of Pages: ................. 1200) | T T
+
+Degree: B.Tech.(ECE-AIML), Semester: I1Ird
+MID-SEMESTER EXAMINATION, September, 2024
+
+Course Title: Microelectronics Circuits and Applications
+Course Code: EAEPC-07
+Duration: 1:30 Hours Max. Marks: 15
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe suitably
+assumed & mentioned in the answer.
+
+Q. No. Question
+
+la Draw the neat output characteristic of an npn BJT, explain and exhibit the effect
+of base-width modulation thereon.
+ib An npn transistor’s Jeg is reverse biased and emitter is left open circuited.
+
+Utilising Ebbers-Moll model description of the BJT determine the mode of its
+operation and the values of I¢, 7 and Vig.
+
+2a Derive the expression for the transconductance of the MOSFET in saturation
+region and draw the low-frequency small-signal model.
+
+2b Derive the 4, 4;, R, R, of the CE and CB configurations and compare their
+typical magnitudes.
+
+3a With neat circuit diagrams and hecessaty derivations, discuss BJ1 and
+MOSFET based simple current mirrors. Compare their features too.
+
+3b Discuss the miller effect and derive the fy of the common-emitter BJT
+configuration. (Use the hybrid-Pi model for high frequency)
+
+4a Design the circuit given in Fig.4a to establish the Jcg =0.2mA and V¢=0.5V.
+
+The transistor exhibits vezof 0.8V at ic=1mA and 8 =100.
+4b For the circuit given in Fig.4b calculate the DC node voltages ¥;and V> for
+V=1V and k(W/L)=4mA/V? and 4 =0.
+
+Sa Calculate Av, Ri and Ro for the circuit given in Fig.5a
+Sb Derive the transconductance (gw) of the BIT differential pair and plot the vai
+versus Jumw characteristic of the same.
+
+15V 5V
+

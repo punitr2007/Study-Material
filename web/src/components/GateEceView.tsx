@@ -5,11 +5,15 @@ import { GATE_PAPERS } from '../lib/gatePapers.mjs';
 import { useJson } from '../hooks/useJson';
 import { useQuizSession } from '../hooks/useQuizSession';
 import { GatePrepare, HandbookRow, isGuide } from './GatePrepare';
+import { GateOfficialQuiz } from './GateOfficialQuiz';
 import { GateQuiz } from './GateQuiz';
 import { IsroPapers } from './IsroPapers';
 import { LoadState } from './LoadState';
 
 type GateTab = 'practice' | 'prepare' | 'papers' | 'booklets' | 'handbooks' | 'isro';
+
+/** The question bank with worked solutions is made by hand. Newer papers have only their official answers. */
+const LAST_IN_BANK = 2026;
 
 const TABS: { id: GateTab; label: string }[] = [
   { id: 'practice', label: 'Practice' },
@@ -33,6 +37,7 @@ export const GateEceView: React.FC<GateEceViewProps> = ({ start, onPreviewPdf })
   const [subject, setSubject] = useState(start?.subject ?? 'ALL');
   const [topic, setTopic] = useState(start?.topic ?? 'ALL');
   const [search, setSearch] = useState('');
+  const [paperYear, setPaperYear] = useState<number | null>(null);
 
   if (!catalog) return <LoadState what="the GATE catalog" error={error} onRetry={retry} />;
 
@@ -67,10 +72,12 @@ export const GateEceView: React.FC<GateEceViewProps> = ({ start, onPreviewPdf })
 
       {tab === 'prepare' && <GatePrepare catalog={catalog} onOpen={onPreviewPdf} onSolve={solve} />}
 
-      {tab === 'papers' && (
+      {tab === 'papers' && paperYear && <GateOfficialQuiz year={paperYear} onBack={() => setPaperYear(null)} />}
+
+      {tab === 'papers' && !paperYear && (
         <section className="panel">
           <h2>Official papers by year</h2>
-          <p className="panel-note">Question papers and answer keys as published by the IITs and IISc. Solve opens that year's questions with worked solutions, without General Aptitude.</p>
+          <p className="panel-note">Question papers and answer keys as published by the IITs and IISc. Full paper opens every question with the official answers, General Aptitude included. Solve opens that year's questions with worked solutions, without General Aptitude.</p>
           <ul className="rows">
             {GATE_PAPERS.map((p) => (
               <li key={p.year}>
@@ -87,7 +94,10 @@ export const GateEceView: React.FC<GateEceViewProps> = ({ start, onPreviewPdf })
                       Key<span className="qz-wide">&nbsp;PDF</span>
                     </button>
                   )}
-                  <button type="button" className="btn-quiet" onClick={() => solve('ALL', 'ALL', `EC ${p.year}`)}>Solve</button>
+                  {p.solvable && (
+                    <button type="button" className="btn-quiet" aria-label={`Full paper of ${p.year}, question by question`} onClick={() => { setPaperYear(p.year); window.scrollTo(0, 0); }}>Full paper</button>
+                  )}
+                  {p.year <= LAST_IN_BANK && <button type="button" className="btn-quiet" onClick={() => solve('ALL', 'ALL', `EC ${p.year}`)}>Solve</button>}
                 </div>
               </li>
             ))}

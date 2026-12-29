@@ -1,0 +1,87 @@
+Total no. of Pages 2
+
+Course Code- EAEPC16
+
+Time- 03 Hours—- -
+
+ROl NO wevves v e e
+V%" Sem.-B.Tech. END-SEMESTER EXAMINATION, NOV.-DEC.,2023
+Course Title- Soft Computing
+
+-om=- --  Max. Marks- 40 -
+
+Note: - Attempt all the five questions. Missing data/ information if any, maybe suitably assumed & mentioned In the answer.
+
+' 3(b)
+
+3(c)
+
+4(a)
+
+Attempt any 2 parts of the questions as BELOW Marks [ CO
+
+What is soft computing and its feature? How do you select a suitable CO1
+scheme of computing (either hard or soft computing) to solve a
+particular problem?
+
+Write at least four industrial applications of soft computing. Why soft Cot
+
+computing is preferred over hard computing for travelling salesman
+problem.
+
+How soft computing works. Explain with suitable example. CO1
+
+Explain with example First of Maxima Method (FOM), Last of co2
+Maxima Method (LOM), Mean of Maxima Method (MOM) methods
+for defuzzification.
+
+For the given fuzzy set p(A) = {1+0.65+0.4+0.35+0}, u(B)= 4 co2
+{0+0.25+0.6+0.25+1}, p(C) = {0.5+0.25+0+0.25+0.5}. Prove the
+associativity and the distributivity property of the above given sets.
+
+GiventhatP ={a, b,c,d} 4 Co2
+Q={1,2, 3,4}
+
+A={(a, 0.1), (b, 0.6), (c, 0.5), (d, 0.9)}
+B={(1,03), (2,1.0), (3,0.7), (4, 0.2)}
+C={(1,0), (2, 0.5), (3, 1.0), (4, 0.7)}
+Determine the implication relation :
+IfpisAthengisBelseyisC
+
+Explain the key steps involved in a typical Genetic Algorithm, 4 Co3
+including initialization, selection, crossover, mutation.
+
+Describe the concept of different fitness proportionate selection 4 cos3
+schemes in Genetic Algorithms.
+
+Define and explain the purpose of the crossover (recombination) 4 Cos
+operator in GAs. Explain any three crossover techniques in GA.
+
+Why solving a MOOP is an issue. What is decision space and Co4
+objective space in MOOP.
+
+What are two board approaches to solve MOOPs using MOEA. |4 Cco4
+Define Ideal objective vector.
+
+4(c)
+
+Explain in detail Lexicographic ordering approach for solving Cco4
+MOOPs.
+
+Describe Artificial Neural Networks and Explain the prdcess of back Cos
+propagation with the help of relevant equations
+
+Design McCulloch Pit Neural Nets for ANDNOT, AND and XOR cos5
+logical functions. Also explain why OR function cannot be expressed
+using McCulloch Pit Neural Nets.
+
+|
+
+—
+Obtain the weights and biases using Hebbs Net for the following CO5
+chart . )
+
+Target: 1 Target: -1
+
+i O B
+

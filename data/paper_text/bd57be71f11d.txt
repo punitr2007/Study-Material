@@ -1,0 +1,57 @@
+G
+
+Total no. of Pages.... Rollno. ...covvvuunnn.
+
+SIXTH SEMESTER B. TECH (ECAM)
+MID-SEMESTER EXAMINATION, Feb-March, 2026
+
+Course Code- EAEPC18 Course Title- Control System
+Time- 1 Hour 30 Min Max. Marks- 15
+
+Note: - Attempt all questions. Missing data/ information if any, maybe suitably
+assumed & mentioned in the answer.
+
+No.
+
+Derive the Transfer function of a closed loop control system with Forward
+path gain as G(S) and negative feedback path gain as H(S). Also show that
+gain is reduced for closed loop system with respect to the open loop system.
+
+1b | Differentiate between open-loop and closed-loop control systems,
+highlighting their key characteristics with suitable examples.
+2a | Find the transfer function Vo(S)/Vi(S) for the electrical system shown below
+in fig (i) using mathematical modeling
+2b | Write the differential equations describing the dynamics of the system shown
+below in fig (ii) and find the ratio of final output to initial input in S-domain.
+3a | For the mechanical system shown in fig (ii), draw an electrical analogous
+
+system using force-voltage analogy
+
+For the mechanical system shown in fig (ii), draw an electrical analogous
+system using force-current analogy ,
+
+/
+
+(¥ Scanned with OKEN Scanner
+For the electrical circuit given in fig (iii) draw an appropriate block diagram 1.5 | CC ")
+co2
+
+R, R
+
+4b | Find the Transfer function of the electrical circuit given in fig (iii) using Block | 1.5 [ COI,
+diagram reduction techniques. COo2
+
+Sa | For the system represented by the following set of equations draw the signal | 1.5 | COl,
+flow graph, where U(S) is the initial input and X(S) is the final output. Cco2
+
+?( = % +b'\& Wheye o, = cl‘JL;
+K= oKt agn, +b,w ar
+
+. = *, = d%y
+Ky -‘l'a\"i' + batk 2 =t
+
+formula -
+
+Find the T.F. X(S)/ U(S) for the system represented in 5(a) using mason’s gain %(())12,
+
+(¥ Scanned with OKEN Scanner

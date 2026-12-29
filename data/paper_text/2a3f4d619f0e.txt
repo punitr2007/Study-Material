@@ -1,0 +1,406 @@
+Total no. of Pages: 2 Rollno... .-t 0,
+
+Degree: B.Tech (ECAM) Semester: III rd. - Course work
+END-SEMESTER EXAMINATION, Nov-Dec 2023
+Course Title: EAEPC06
+Course Code: Probability theory and random process
+Time: 03 Hours Max. Marks: 50
+
+Note: - Attempt all the five questions. Missing data/ information (if any), maybe suitably assumed &
+mentioned in the answer.
+
+| Q-No. | Question Marks | CO |
+
+Q1  Attempt any 2 parts of the following 1 L 1
+! la . Describe uniform distribution. Draw the PDF and CDF of a 5 COl
+ uniformly distributed random variable. Find its mean and variance.
+
+1b Let X be a random variable with distribution 5 CO1
+: | x
+! = if0o<x<3
+] e = { -t 3 i x
+: | 0 elsewhere
+i
+i Find the value of C.
+
+1
+! 3 ii. Find the probability P (1< X < 2).
+
+Ic | A fair coin is tossed 2000 times. Find the probability that head will Col1
+{ show 500 times.
+{ 2 | Atempt any 2 parts of the following
+2a | Explain joint distribution and joint density function with example. cOo2
+| _
+2b Define ij-th central moment of two random variables, X and Y. CcO2
+] Explain the covariance of X and Y along with its significance.
+i What is correlation coefficient?
+
+| 2c |Explain marginal distribution, conditional distribution, and cOo2
+| | conditional expectation.
+| |
+
+|
+
+é 03 ! Attempt any 2 parts of the following
+
+4 i
+
+1 3a | Xisarandom varable with the PDF fy (x), and Y = g (X). Derive CO3
+
+H the PDF of Y.
+3b i The PDF of a random variable X is given by fy (x) = 0.5, for 0 < 5 CO3
+x < 2, and zero elsewhere. Determine the PDF of Y where Y =
+2X+3.
+
+3c Prove Chebyshev inequality. ] CO3
+
+04 Attempt any 2 parts of the following -
+4 Explain Wide Sense Stationary (WSS) process and its properties. S CO4
+
+i o— e e e e s e}
+4b What is autocorrelation function of random process? Explain the 5 CO4
+properties of autocorrelation function. . S
+
+Sa
+i
+| s
+}
+|
+
+‘ The antocorrelation (unction of a tandom process s given hy, |
+
+NZyy (7Y~ 0+ 55 _Find mean value and vanance of the process
+
+~ Aucmpt any 2 parts of the following
+
+| autocorrelation function of a signal.
+
+that the output will be a WSS random process.
+
+! SO— e
+
+Explain “white noise” along with its power density spectrum and
+autocorrelation function. Why is “white noise™ unrealizable?
+
+“A WSS random pmccs.% is appiicd as inpu( to an L.TT system. Prove |
+
+Derive the relationship between the power density spectrum and the r
+
+Bl
+
+[ o
+
+0
+10013
+
+L COs
+, otal no. of Pages 02 Roll ol
+
+3 Sem.-B.Tech.
+END-SEMESTER EXAMINATION, NOV.-DEC.,2023
+Course Code- EAMTCO04 Course Title- Mathematics for Machine Learning
+Time- 03 Hours Max. Marks-5G
+
+Note: - Attempt all five questions. Missing data/ information if any, may be suitabiy
+assumed & mentioned in the answer.
+
+m Attempt any 2 parts of the questions below | Marks CO
+
+1(a) Find KerT & ImT for the linear mapping T:R? - R> defined by |05 1 01
+T(xy) =&x+y.x-y). |
+
+1(b) Show that T: R* - R* T(x,y,z,t) = (2x,3y,0,0) is a linear transformation. | 05 orotll
+Find its rank and nullity. ; !
+
+1(c) Find a basis and its dimension for the subspace of R? spanned by the set | G5 : CCi
+S = {(3,21),(1,2,0),(-12,-1)}
+
+2(a) Use the Gram-Schmidt process to convert the basis 05 | CCz ;
+{(1,0,1),(1,0,— 1),(0,3,4)} of the Euclidean space R? with standard inner | {
+product into an orthonormal basis.
+
+2(b} Find the eigen values, eigen vectors and eigen spaces of 4 = [g é] 65 1oz ’
+
+2(c) Reduce the quadratic form 5x? + y? 4+ 1022 — 4yz — 10zx to the nommazl ! 05 lcoz
+form and show that it is positive definite.
+
+Find the polar decomposition of A = (Eé ;g) 05 CCs
+
+3(b) Find the singular value decomposition of the matrix 05 CQa3
+-1 3
+L
+3(c) Find Pseudo inverse of the matrix 4 = (1 1 _1) 05 cos
+11 -1
+4(a) Verify Green's Lemma in the xy plane for $(3x? — 8y2)dx + (4y — 6xy)dy | 05 co4
+
+where C is the closed curve of the region bounded by y = vx,y = x2 .
+
+Find divF and curlF where F = grad (x3 + y* + z3 — 3xyz)
+
+05
+
+Examine if the set S = {(x,y) € R* x? + y? < 4} is a convex set, 05 CO5
+
+5(b) Minimize x CO5
+Subjectto x? +y* =1
+
+5(c) Solve: Min f(x) = —2x; — x, CcO5
+subjectto x; —x, €0
+x{4xf <4
+
+X1,X, >0
+
+If F = x1 + (2% — zx)] — xyk. Evaluate [[ F.ds where S is the surface of the
+triangle with vertices (2,0,0), (0,2,0), (0,0,4)
+
+~
+
+Total no. of Pages: ....... Rollno. ...
+
+Degree: B. Tech Semester: Third Sem Course work
+END-SEMESTER EXAMINATION, Nov-Dec 2023
+Course Title: Digital Circuits and Systems
+Course Code: EAEPC08
+Time: 03 Hours Max. Marks: 40
+
+Note: - Attempt all the five questions. Missing data/ information (if any), mayhe suitahly assumed
+& mentioned in the answer.
+
+R OIS
+
+Q. No. Question Marks | CO |
+Attempt any 2 parts of the following |
+
+1
+! la Explain the need for and importance of error !-4 01
+! detecting and error correcting code. Find the position |
+| of error in the following received data using even i
+| parity error detection assuming four- bit original
+! data: !
+Data received = (1110101),
+1b Implement the following Boolean function F, |4 i 01
+together with the don’t-care conditions d, using no
+more than two NOR gates. Assume that both the
+normal and complement inputs are available.
+F(A,B,C,D)=7 (2,4, 10, 12, 14)
+D(A,B,C, D)=} (10, 1,5, 8)
+le i. Define the following parameters: 2 02
+a, Propagation Delay
+b, Fan-Out
+C, Vin
+d, Rise time.
+
+ii. Draw the CMOS circuit for the given expression: | 2
+
+F=((A+B) C + A BlY
+
+Attempt any 2 parts of the following A I
+
+2a Design a 4-bit incrementor circuit 4 03 |
+;’mﬂ 2b Explain the need of carry-look ahead generator and h_ 03 ?
+i draw a 4-bit carry-look ahead generator, Jf
+; 2 i, Implement the given two functions using PLA with | 2 05
+
+minimum number of product terms:
+F1(A, B, C)=X m (0,1,2,4)
+F2(A, B, C) = £ m (0,5,6,7)
+
+ii. The inputs of a 4 to 1 MUX are as follows: !
+ly=27,0 =7/, 12="0, I3= ‘1", The select lines are | 2 03 {
+
+i connected to the inputs of the function X &Y. Z is
+- aiso the input of the function, Find the function
+boeeneen ] Yhich the multiplexcr implements .
+
+g 4 What is the difference between ring counter and | 4 03
+i Johnson’s ring counter. Draw the block diagram and
+
+% timing disgram of 4-bit Johnson's ring counter and
+
+explain, ;
+3b Draw the Mod-10 ripple counter and explain its | 4 03
+working with the help of timing diagram. —i
+
+3c Design a MOD-3 up-down synchronous counter ]\»4 05
+using T- Flipflop. |
+Attempt any 2 parts of the following
+Explain the importance of digital circuit simulation | 4 04
+using VHDL and explain the hardware abstraction
+using entity-architecture pair.
+4b Write the VHDL code of half adder using |4 04
+behavioural and structural modelling.
+Write the VHDL code for 4-bit SISO shift register.
+
+Attempt any 2 parts of the following _
+
+Design a serial adder using JK Flipflop.
+
+5b Draw the state diagram to detect the sequence “I1101” |
+using mealy model and implement using D-Flipflop. |
+Sc Write notes on the following: ' 05
+i.CPLD
+ii.FPGA
+
+04
+
+Total no. of Pages: .02. T o oo et o s
+
+Degree: BTech (RCAM) Semester: Ilrd
+END-SEMESTER EXAMINATION, Nov-Dec 2023
+Course Title: Microelectronic Circuits and Applications
+Course Code: EAEPC-07
+Time: 03 Hours Max. Marks: 40
+
+Note: - Attempt all the five questions. Missing data/ information (if any), maybe suitably assumed &
+mentioned in the answer. Make your explanations bulleted as far as possible.
+
+! Q. No. Questions Marks | CO |
+L QL Attempt any 2 parts of the following -
+
+Ul What are different modes of BJT's operation. Discuss those operation regions r
+
+with a neat o/p chartacteristic of an npn transistor. Why Vcisar is about 0.2V in | 4 CO1
+
+‘L a silicon npn BJT? )
+
+[ 1b Discuss with necessary equation the Triode and saturation regions of the
+
+‘ MOSFET and also elaborate with necessary equation and neat diagram | 4 COo1
+
+| (including o/p characteristic) the channel length modulation.
+
+;e From the circuit diagram of Fig.1c calculate the Q-point values (Ico, Vce, Ing) _]_
+
+i and input impedance and voltage gain. (Assume Vpge=0.7V and Beta=175, 4 coi1
+‘ Rc=5000hm, Rg=4950hm, Rgs=21Kohm, R,=8.5Kohm, Rgi=22.20hm,
+
+Rez=472.80hm, all Cs are 100uF). |
+Attempt any 2 parts of the following
+
+For the differential pair shown in Fig2a draw its small signal equivalent and
+
+compute the input impedance.
++Vec
+
+4 CO2
+
+beta(npn)=200
+beta(pnp)=200
+
+Y - +Vin/2 Vin/2 |
+i = O i
+! - 0.095ulg>
+| Fig 2a
+o For a BJT differential pair derive the hyperbolic relationship between the output ——1
+‘ differential current and input differential voltage. Also, derive compute its input | 4 CO2
+impedance.
+2¢ | Draw a neat circuit schematic of the KHN biquad and derive various second- 4 co2
+e order (low-pass, high-pass and band-pass) transfer functions. -
+I Q3. Attempt any 2 parts of the following
+
+Show that the circuit shown in Fig.3a is a non-inverting differentiator. Derive
+the expression for Vo/Vi.
+
+Derive an expression for Zin=(Vin/Iin) for the circuit given in Fig.3b and draw
+| the equivalent circuit of Zin.
+
+Derive an expression for the circuit shown in Fig.3¢. What approumnﬁ&ﬁq
+needed to realize first-order all pass filter?
+
+}_;
+4 COo3
+
+I . Afttempt any 2 parts of the following o N ;
+. 4a Draw the (wo types opamp-based Schmitt trigger circuits and discuss analytically
+/i 4 CO4
+| these two in detail with necessary Vo versus Vi diagrams. I i o
+
+Ay ] Draw lIiCbiuunb bused rricogular-cum-square wave g;um-rziltz)rri and derive the | , TCO-‘
+expression for the [requency of the wave form being generated. A §
+Y4 | Discuss the limitations of linear applications of the bipolar OTA. Derive the ! !
+expression for lo from the circuit of Fig.4¢ and comment on this result. (2-quad | 4 COo4 |
+| mulllpﬁb() - b B |
+L Q5. | Attemp( any 2 parts of the following . [ i _J
+;r 50 Discuss the types of feedback for voltage, current, transconductance and | I |
+‘ transimpedance amplifiers. Also enumerate with justification the merits of | 4 Ccos |
+L negative feedback. . |
+|_M§I)_» From the loll()vv—x'm7 block diagrams (Fig.5b1, Fig.5b2) check if they are ~ —
+| oscillators, if yes, find oul condition of oscillation and then frequency of | 4 ’ CO5
+oscillation. |
+5¢ | Withan w(,mplu‘:;/wulcml diagram of Class-A amplifier discuss its working and ) :
+
+| the two important figure of merits (i) efficiency, (i) Harmonic distortion in | 4 i CO5 !
+i comparison to Class-B amplifier. | !
+
+SR U el = ]
+
+f
+
+i
+
+Fig.3a Fig.3b ~ Fig3c ,
+P(assume ideal opamps) |
+
++
+
+Fg-4e
+T(:l;l no. of Pages...01. RO MO. weveeeeiiieeeiiiaeenennn
+
+111 rd Sem.-B.Tech. END-SEMESTER EXAMINATION, NOV.-DEC.,2023 Course
+Code- EAEPC 05 Course Title- Signals and Systems
+
+Time- 3 Hours Max. Marks- 50
+
+Note: Attempt all five questions. Missing data / information if any, may be suitably assumed & mentioned in
+
+the answer
+| Que 1 Attempt any two part of Questions BELOW Marks | COs |
+1-a Determine the power and Energy of the following signals: 5 (COl !
+; i) x(t)= e~* u(t) ’
+ii) y(n)= ()" u(n) g
+iii) z(t)=cos(t) e
+1-b Determine if each of the following systems is invertible. If it is, construct the inverse system. If it 5
+is not, find two input signals to the system that have the same output. Ccol1
+
+y(O)=x(t-5) i) y[n]=cos[x[n]]
+1-c Explain advantages and disadvantages of discrete time systems over continuous time systems. 5 2 ’
+
+2-a Input-output relationship for a system is given by y[n]J=x[n-2]x[n-4], determine whether the 5 coz |
+system is memoryless, invertible and linear.
+2-b A causal LTI system is characterized by the following difference Equation: 5 co2
+
+y[n]-(3/4) y[n-1] + (1/8) y[n-2] = 2x[n]
+Find out the impulse response.
+
+2-c E?(Iain th.e Prgp_erﬁes of LTI gxs.tem. 3 - ) CO% |
+3-a Find Fourier series of the following sequence- 5 CO3 |
+f(t)=A sm(“’?t) =
+
+?}QC‘_\C t !
+T 2n 3m 4m 5Sm
+
+—
+3-b Consider the rectangular pulse signal . 5 CO3 |
+' (1 Jtl<T1 :
+X0 1> Tll
+Find out its Fourier transform
+I 3-c Explain initial and final value theorem. 5 CO3
+4-a Consider a stable LTI system characterized by the differential equation- d:;gt) +ay() =) , 3 Co4
+where 2>0 ; find out impulse response of the filter h(t | B
+4-b Solve the differential equation given below using Laplace transform 5 CO-
+2
++4%45i=5u() if given initial conditions are i(0)=1and = = 2
+4-c Determine x(t) for the following conditions: 5 1CGe
+‘a)x(t) is right-sided b) x(t) is left-sided
+X = el f
+(s+1Xs +2)
+5-a Find the inverse Z transform of the following signal 5 COs
+
+X(Z)y=log(1+2/a)
+
+L———-—-—.——-— a0 -~ ——[——‘
+| 5-b Find the z transform as well as ROC for the following sequence 5 1CO3
+
+(i) (1/3)"u(-n) and (ii) (1/3)"[u(-n)-u(n-8)] .
+5-¢ Explain Parseval’s relation for discrete time periodic signals. 5 Ccos
+

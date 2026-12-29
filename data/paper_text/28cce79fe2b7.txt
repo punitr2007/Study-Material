@@ -1,0 +1,78 @@
+Total no. of Pages: ................. Roll 0. wvvvviviiieiieicin
+
+Degree: B. Tech Semester: 5™ Course work
+(ELECTRONICS AND COMMUNICATION ENGINEERING)
+
+MID-SEMESTER EXAMINATION, September, 2025
+
+Course Title: Digital Image Processing
+Course Code: ECECES522
+Duration: 1:30 Hours Max. Marks: 15
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe
+suitably assumed & mentioned in the answer.
+Q. No. | Question R [ Marks [ CO |
+1a A 1D signal is sampled at points [10,20,30,40]. We want to insert 1.5 | CO1
+one interpolated point between each pair using:
+1. Nearest neighbour interpolation
+2. Linear interpolation
+Compute the interpolated sequence for both cases and discuss the
+difference in smoothness.
+
+1b What is Mask in 2D linear operations. Solve for convolution 1.5 | CO1
+2 1 4 1 2 3
+' 7 5 3 4 5 1 |
+2 4 8 6 3 8
+2a Differentiate between 4-connectivity, 8-connectivity, and m- 1.5 | CO1
+connectivity. Give an example where 8-connectivity may lead to
+ambiguity.
+el Teo1
+2b Explain the concept of distance measures between pixels: 1.5 | CO1
+= Euclidean distance
+= City-block distance
+For two pixels p(2,3) and q(5,7) calculate each distance.
+L
+3a Consider a 3-bit image (gray levels 0—7) with the following 1.5 | CO3
+
+histogram: B {
+(Gray Level (1) [0[12 [3 J4 |5 [6 |[7]
+INo. of Pixels (n)_M[FﬂIIOHI_Z-“l_SIE_Ol@LQI
+
+Total pixels N=100.
+Perform histogram equalization and compute the new gray levels.
+
+|
+
+Q. No. | Question Marks | CO
+
+3b Several noise models are encountered in image processing: 1.5 | CO3
+Gaussian, Rayleigh, Uniform, Exponential, and Salt & Pepper.
+(a) Describe the PDF characteristics of Gaussian and Rayleigh
+noise.
+(b) Which type of noise is best reduced by a median filter and
+why? S
+4a In homomorphic filtering, an image f(x,y) is expressed as a product 15 [Co2
+of illumination i(x,y) and reflectance r(x,y).
+¢ Explain why log transformation is applied before Fourier
+Transform.
++ How does applying a high-pass filter on the log-
+transformed image help correct non-uniform illumination?
+
+4b rFrequency domain filters such as Ideal Low-Pass Filtér (ILPF), and 1.5 | CO2
+Gaussian Low-Pass Filter (GLPF) are used fo smoothing.
+Given the covariance matrix of an image block: |
+21
+| 1 ol
+Find the eigenvalues and eigenvectors used in KL Transform. |
+Sa What is the Walsh transform and how does it differ from the DFT 1.5 | CO3
+in terms of basis functions? Find the Walsh transform of the 2-
+point sequence [1,-1].
+
+5b Consider two types of smoothing filters: Mean filter and Gaussian 1 1.5 | CO3
+filter. Describe their mathematical properties.
+Using the Prewitt vertical mask, compute the vertical edge
+response of the center pixel for the given image region.
+
+10 30 40
+Image: (20 40 50]
+30 60 70
+

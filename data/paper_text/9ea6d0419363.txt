@@ -1,0 +1,99 @@
+Total no. of Pages: .02. RO NO. coviviiii i
+
+Degree: BTech (ECAM) Semester: Ird
+END-SEMESTER EXAMINATION, Nov-Dec 2023
+Course Title: Microelectronic Circuits and Applications
+Course Code: EAEPC-07
+Time: 03 Hours Max. Marks: 40
+
+Note: - Attempt all the five questions. Missing data/ information (if any), maybe suitably assumed &
+mentioned in the answer. Make your explanations bulleted as far as possible.
+
+Q. No. Questions | Marks | CO
+Q1 Attempt any 2 parts of the following
+1a What are different modes of BIT’s operation. Discuss those operation regions
+with a neat o/p chartacteristic of an npn transistor. Why Vs is about 0.2V in co1
+a silicon npn BJT?
+1b Discuss with necessary equation the Triode and saturation regions of the
+MOSFET and also elaborate with necessary equation and neat diagram | 4 Co1
+(including o/p characteristic) the channel length modulation.
+1c From the circuit diagram of Fig.1c calculate the Q-point values (Icq, Ve, Isg)
+and input impedance and voltage gain. (Assume Vpew=0.7V and Beta=175, 4 cor
+Rc=5000hm, Rgz=4950hm, Rg=21Kohm, R,=8.5Kohm, Rgi=22.20hm,
+L Re=472.80hm, all Cs are 100uF).
+Q2. Attempt any 2 parts of the following
+
+2a For the differential pair shown in Fig2a draw its small signal equivalent and
+
+compute the input impedance.
+
+2]
+
+beta({npn}=200
+beta(pnp)=200
++Vin/2 -Vin/2
+= 0 -t
+
+0.095uA
+
+Figle Fig 2a
+2b For a BJT differential pair derive the hyperbolic relationship between the output
+differential current and input differential voltage. Also, derive compute its input CO2
+impedance.
+
+P Draw a neat circuit schematic of the KHN biquad and derive various second- co2"
+
+order (low-pass, high-pass and band-pass) transfer functions.
+| Q3. Attempt any 2 parts of the folloWing
+
+3a Show that the circuit shown in Fig.3a is a non-inverting differentiator. Derive
+the expression for Vo/Vi. €03
+
+3b Derive an expression for Zin=(Vin/Iin) for the circuit given in Fig.3b and draw Co3
+the equivalent circuit of Zin.
+
+3¢ Derive an expression for the circuit shown in Fig.3¢. What approximation is
+
+needed to realize first-order all pass filter? co3
+
+Q4. Attempt any 2 parts of the following
+4a Draw the two types opamp-based Schmitt trigger circuits and discuss analytically
+these two in detail with necessary Vo versus Vi diagrams.
+
+4 CO4
+
+4b Draw the opamp-based triangular-cum-square wave generator and derive the
+expression for the frequency of the wave form being generated.
+
+4e Discuss the limitations of linear applications of the bipolar OTA. Derive the
+expression for Io from the circuit of Fig.dc and comment on this result. (2-quad
+
+multi).
+
+Q5. Attempt any 2 parts of the following
+
+5a Discuss the types of feedback for voltage, current, transconductance and
+transimpedance amplifiers. Also enumerate with justification the merits of CO5
+negative feedback.
+
+5b From the following block diagrams (Fig.S5bh1, Fig.5b2) check if they are
+oscillators, if yes, find out condition of oscillation and then frequency of
+oscillation.
+
+5¢ With an exemplary circuit diagram of Class-A amplifier discuss its working and
+the two important figure of merits (i) efficiency, (i) Harmonic distortion in
+comparison to Class-B amplifier.
+
+Vo . R Vi
+Tin Co
+Vi
+RS |
+Fig.3a Fig.3b
+
+(assume ideal opamps)
+
+(s-b)
+(s+b) 7 k l (s7+§2+c)
+
+Fig.5b2
+

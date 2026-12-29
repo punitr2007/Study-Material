@@ -1,0 +1,53 @@
+Total no. of Pages: 1 Roll 0. veuevvniaiarannnnn.
+
+Degree: B, Tech (ECAM) Semester: VII th - Course work
+END-SEMESTER EXAMINATION, Nov-Dec 2023
+Course Title: Advanced AT and ML
+Course Code: EAEPE61.
+Time: 03 Hours Max. Marks: 40
+
+Note: - Attempt all the five questions. Missing data/ information (if any), maybe suitably assumed &
+mentioned in the answer.
+
+Q. No. Question Marks | CO
+Q1 | Attempt any 2 parts of the following
+la Develop a suitable ML technique for image recognition for 5 types 4 CO4
+of objects.
+
+1b Design a suitable clustering algorithm for grouping two- 4 CO4
+dimensional data points ( X;, ¥; ).
+
+1c Develop a regression model to estimate the price of used car. 4 CO4
+Assume suitable features of the data.
+
+Q2 | Attempt any 2 parts of the following
+
+2a Analyse first order Markov process with an example. 4 CO3
+
+2b Compare filtering and prediction in Bayesian network. 4 CO3
+
+2c Distinguish between supervised .learning and semi-supervised 4 CO3
+learning.
+
+Q3 | Attempt any 2 parts of the following
+3a Explain naive Bayes learning with an example. 4 CO1
+
+3b Explain the learning with hidden variables. 4 CO1
+
+3c Discuss rejection sampling. 4 CO1
+
+Q4 | Attempt any 2 parts of the following
+4a Analyse a mixture of three Gaussians using EM algorithm. 4 Cco2
+
+4b Analyse a noiseless model for independent component analysis 4 CO2
+(CA).
+
+4c Analyse time series forecasting using structural time series models. 4 CO2
+
+Q5. | Attempt.-any 2 parts of.the following. S SO N B
+Sa Develop machine learning system for customer segmentation. 4 CO4
+
+5b Design machine learning system for sentiment analysis. 4 CO4
+
+5c Develop machine learning technique for recommendation system. 4 COo4
+

@@ -1,0 +1,150 @@
+Total No. of pages:4 ROl Nowarrarveoen..
+
+Summer Semester, B.Tech. Course work
+End-Semester Examination, June 2026
+Course Title: Probability and Statistics
+
+Course Code: COMTC305/CAMTC305/CMMTC305/CDMTC305
+
+. ofpa&tstransmittedmxooessfullyinacommunic&-
+tim.xnetworkduxing:sﬁxedintervalismpreséntedhyamndom
+‘vunableX. Theﬁmtfourmomentsabouttheoﬁginnre’givenas
+Bi=4 =20, p=113, u=6r6."
+Determinethavarinneeqfx,thethirdandfourthmnenbnhout
+
+Time: 3 Hours Max. Marks: 50 the mean, snd the coeffcient of kurtosis. Comment o
+Note: - Missing data/ information (if any), maybe suitably assumed & mentioned in the of the distribution.. ' Sidienatuse
+answer. .
+
+val ¢ ( 8 maintenance engineer at o
+communication hub is assumed to be uniformly distributed over
+the interval {10, 30]. Determine:
+
+(1) The probability density function of X. .
+(i) The probability that the engineer arrives between 15 and 25
+
+- (i) The iean arrival time.
+
+[ Q. No. [ Attempt any two parts from each question
+
+A smart grid controller records the number of power fluctuations
+occurring in s transmission line during a one-hour interval. The
+‘rendom variable X denoting the number of fluctustions has the
+
+X [0[1T2[3[4T5]
+P(X=2)] 010|015 0.20] 025020010 .
+
+The cost incurred (in dollars) due to = fluctuations is given by
+C(X) = X2+ 2X +5. Ce ,
+Determine the expected number of fluctuations, the variance of
+the number of fluctuations, and the expected cost incurred during
+a one-hour interval. - :
+
+A network administraor recorded the number of packet losses
+occurting ‘per minute in a communication channel during 200
+observation periods. The data-obtained are-as follows: )
+
+| Number of packet losses (z) [ 0 [ 1] 2 [.3] 4 [5]
+| TFrequency (f)  [30[52[60[34|18]6]
+Fit a Poisson’ distribution to the above dsta and.obtain the ex-
+pected frequéncies, .
+
+lc | A cybersecurity firm employs three intrusion detection systems
+S1, S, and S3 to monitor network traffic. System Sy analyzes
+30% of the incoming packets, S; analyzes 45%, and Sy analyzes
+the remaining packets. The probabilities that these systems in-
+correctly flag a legitimate packet as malicious are 0.02, 0.03, and -
+0.05, respectively. A packet selected at random is found to have
+
+(i) The probability that the packet was analyzed by system Ss.
+(i) The probability that the packet was analyzed either by sys-
+tem Sy or Sp.
+
+.{, Ascloud. computing service provider observes That the onse
+| time X (in milliseconds) of a server is a non-negntivem:;dom
+- variable with mean responge time equal to 120 ms.
+
+Using Markov's inequality, obtain an upper bound for the proba-
+bility that the response time exceads 300 ms, Further, determine
+an upper bound:for the-probability that the response time ex.
+
+G -e~0gr
+:'f(z)={_zl_’ =013,
+0, .elsewhere,
+
+: g;{“;d its m.g£, (ii) Using part (i), find the mgf of ¥ =
+
+(i) Aﬁzlde;;:hwwnﬁﬂ()tm Usinng the Central. Limit Theo-
+rem, f approximate probability that the ber, of gix
+obieined lie betwoen 80 and 120, . oo e
+Given P(0 < Z < 2.19) = 0.4857.
+
+Q2
+
+Page 2
+58 | Two brands-of LED bulbs, Brand A and Brand B, were tested CO5
+
+3c | Fit the regression line of Y on X for the following data using the 5 CO3 L for their gervice life. "
+method of least squares and estimate the blood pressure when i following i:ﬁ:hfe Ietepetdees sntopisswpiniysited tis
+the age is 45 years: :
+K Particulars
+Age (X ; 56 | 42 | 72 | 36 | 63 | 47 | Sample Size
+Blood Pressure (Y) [ 147 [ 125 | 160 | 118 | 149 | 128 Sample Mean Life | Z; =
+) Sample Veriance
+i ] Assining that the lifetimes are normally distributed:
+— . ar
+45 | A bank manager claims that the average age of customers who 5 [CO4 (i) Testngt the 5% level of m;):ili(::ance {whet:eruthe population
+open savings accounts through his braxich is less than the average . variances of the two brands are equal.
+age of customers of all branches, which is known to be 35 years. . (i) If the variances may be regarded as equal,. test whether
+To verify this claim, a rendom sample of 100 customers who . Brand A has a significantly. greater mesn lifetime than Brand
+opened accounts through his branch was selected. Their age dis- | . " |'B. (Fi1(0.05)= 3.10 and ty05 = 1.725).
+tribution is given below:- . I 5b | A manufacturer claims that its new brand of lghtbulbs has an | 5 CO5
+
+average lifespan of over 1,200 hours. A consumer advocacy group
+is skeptical and tests s small sample. A random sample of 9.
+lightbulbs is tested, yielding the following lifespans (in hours):
+
+Number of Customers
+
+20-24
+
+25-29 .
+g; . - - 1180, 1210, 1190, 1170, 1230, 1200, 1150, 1220, 1160
+‘ {a) Calculate the sample mean (2) and sample standard devi-
+‘ation (a):
+' 64 : b) ‘At & 5% level of signif
+5 | The average lifotime of a certain type of battery is claimed to | 5 | CO4 )  support the o p mﬁ?&ﬁmﬁ“‘? e:rdml:
+'be 1200 hours. The population standard devietion is known to_ : "~ gion? - Yo
+be 120 hours. A semple of 144 batteries has an average lifetime ) ) G :
+of & = 1170 hours. The null hypothesis is rejected if the sample . - (Given: toges = 1.86) - ]
+mean is less-than 1183.55 hours. Assume Hy ' p = 1200 and. 8¢ [ Derive the relationship between ¢ and F* distribution. 5 | CO5
+
+Hy : u <1200, Find the 95% confidence limits for the true mean
+
+battery life, Type I Error, and Type II Error when the true mean’
+
+lifetime i s = 1160 howrs. Given P(Z < 1.645) = 0.95 and
+
+P(Z < 2.355) = 0.9907. .
+dc A call center receives customer complaints throughout the week. .| 5 CO4
+
+During a particular week a call center recorded a total of 134 cus- .
+
+tomer complaints. The number of complaints received on Sunday,
+
+Monday, Tuesday, Wednesdsy, Thursday, Friday, and Saturday
+
+were 18, 24, 15, 21, 17, 20, and 19, respectively.
+
+Examine whether the complaints are uniformly disttibuted across-
+
+the days of the week using the Chi-square goodness-of-fit test at
+
+the 5% level of significance. Given:xgoos = 1259 and 705 =
+
+14.067.
+
+a5
+
+) Page 4
+Page 3

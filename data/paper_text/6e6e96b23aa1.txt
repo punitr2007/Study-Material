@@ -1,0 +1,76 @@
+Total no. of Pages: 2 ROl NO. vovveieiciiiiiiiiieie
+
+Degree: B.Tech.  Semester: 3 Course work
+MID-SEMESTER EXAMINATION, June 2026
+Course Title: Microelectronics Circuits and Application
+
+Course Code: ECECC304/EIECC07
+Duration: 1:30 Hours . Max. Marks: 20/15
+
+Note: - Attempt all questions in the given order only. Missing data/information (if any), maybe
+suitably assumed & mentioned in the answer.
+
+[_ Q. No. Questions Marks | CO
+la For the differential amplifier circuit shown in Fig. 1(a), given that [32 [cot
+Vee = 12V, Vg = =12V, I, = 400 pA, B = 100, Rgp =
+| 270 kQ, R, = 47 kQ, and V, = oo
+(i) Determine the differential-mode voltage gain (44).
+(i) Determine the common-mode voltage gain (Aem)-
+
+I ——— '
+)
+3R
+-t ““'\5
++ * m} 5,4“”
+7
+|
+w-—-._umr....m—w! )
+e AN | |RRPE .
+-
+i
+eV
+Fig. 1
+
+1b Draw the small circuit equivalent circuit of the differential amplifier 1 CO1
+| shown in Fig.1
+
+2a Draw the circuit of a MOSFET cascode amplifier and explain why | 3/2 | CO1
+it exhibits higher output resistance than a common-source amplifier.
+
+2b | A differential amplifier has differential gain A; = 250and common- 1 COl
+mode gain A = 0.5. Determine the CMRR in dB.
+
+3a In a simple MOS current mirror, transistor M has (W /L), = 10 and | 3/2
+| carries & reference current of 100 pA. If (W /L), = 30, determine | | l
+| the output current. State one limitation of a simple cutrent mirtor. i
+
+[ co2
+i
+
+3b State Miller’s Theorem and provide a detailed proof. Derive the l 1 [ co2
+expressions for the Miller equivalent impedances at the input and
+output terminals.
+
+4a | A cascode amplifier has gy, = 5mSand load resistance Rp =| 3/2 ;| COZ
+20 k0. Determine the approximate voltage gain. State one
+| advantage of a cascode configuration.
+
+i S -
+4b Draw the high-frequency hybrid- model of a BJT. Briefly explain 1 {
+the significance of Crand C,,. '
+
+- W e
+Sa For the common-source MOSFET amplifier shown in Fig. 2, derive |  3/2 iP_CO3 |
+an expression for the overall lower 3-dB cut-off frequency (f;)using | !
+the Short-Circuit Time Constant (SCTC) method. Clearly state all l
+assumptions made during the derivation. i
+
+Vi
+
+Vg
+
+Fig. 2
+
+5b Draw the small circuit equivalent circuit of the differential amplifier 1 CO3
+shown in Fig. 2. i !
+
