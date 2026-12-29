@@ -25,7 +25,7 @@ export interface Destination {
 
 export const DESTINATIONS: Destination[] = [
   { view: 'materials', label: 'Materials', note: 'Past papers, notes, books and lab manuals by subject', group: 'study', hue: 38, Icon: FolderOpen },
-  { view: 'gate-ece', label: 'GATE', note: '2,028 past questions with solutions, booklets and formula sheets', group: 'study', hue: 212, Icon: Zap },
+  { view: 'gate-ece', label: 'GATE', note: '2,028 past questions with solutions, booklets, and ISRO papers', group: 'study', hue: 212, Icon: Zap },
   { view: 'quizzes', label: 'NPTEL', note: '500 soft-skills questions and notes for 48 lectures', group: 'study', hue: 188, Icon: GraduationCap },
   { view: 'practice', label: 'Problem sets', note: 'Sedra and Smith, Axler, Stanford, MIT and Texas A&M', group: 'study', hue: 20, Icon: BookMarked },
   { view: 'solutions', label: 'Solutions', note: 'AI-written worked solutions to past exam questions', group: 'study', hue: 328, Icon: Lightbulb },
