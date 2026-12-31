@@ -1,7 +1,7 @@
 {
   "semester": "sem3",
   "total_documents": 1007,
-  "generated_at": "2026-12-30T03:51:31.137940",
+  "generated_at": "2026-12-31T03:58:09.498214",
   "documents": [
     {
       "id": "1EAfeFyb0ypi15Y-RHCrSa5Gxwz74R5b2",
@@ -116,8 +116,8 @@
       "filename": "ECECC302,VTECC302,EIECE302.pdf",
       "subject_code": "ECECC302",
       "code_aliases": [
-        "EIECE302",
         "ECECC302",
+        "EIECE302",
         "VTECC302"
       ],
       "semester": "sem3",
@@ -260,11 +260,11 @@
       "filename": "ECECC302-VTECC302-EIECC302-ECECC05-EIECC05.pdf",
       "subject_code": "ECECC302",
       "code_aliases": [
-        "ECECC05",
         "EIECC05",
-        "VTECC302",
         "EIECC302",
-        "ECECC302"
+        "VTECC302",
+        "ECECC302",
+        "ECECC05"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -338,8 +338,8 @@
       "filename": "ECECC302-EIECC302-VTECC302.pdf",
       "subject_code": "ECECC302",
       "code_aliases": [
-        "EIECC302",
         "ECECC302",
+        "EIECC302",
         "VTECC302"
       ],
       "semester": "sem3",
@@ -459,11 +459,11 @@
       "filename": "COMTC13-CAMTC13-CBMTC13-CDMTC13-CMMTC13.pdf",
       "subject_code": "COMTC13",
       "code_aliases": [
+        "CMMTC13",
         "CDMTC13",
-        "COMTC13",
-        "CAMTC13",
         "CBMTC13",
-        "CMMTC13"
+        "CAMTC13",
+        "COMTC13"
       ],
       "semester": "sem3",
       "branch": "CSE (Computer Science & Engineering)",
@@ -497,9 +497,9 @@
       "subject_code": "COMTC13",
       "code_aliases": [
         "CAMTC13",
-        "COMTC13",
+        "CDMTC13",
         "CMMTC13",
-        "CDMTC13"
+        "COMTC13"
       ],
       "semester": "sem3",
       "branch": "CSE (Computer Science & Engineering)",
@@ -515,11 +515,11 @@
       "filename": "ECECC303,EIECC303,ECECC06,EIECC06,VTECC303.pdf",
       "subject_code": "ECECC303",
       "code_aliases": [
+        "ECECC06",
         "EIECC06",
         "ECECC303",
-        "ECECC06",
-        "EIECC303",
-        "VTECC303"
+        "VTECC303",
+        "EIECC303"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -535,10 +535,10 @@
       "filename": "ECECC303,EIECC303,ECECC06,EIECC06.pdf",
       "subject_code": "ECECC303",
       "code_aliases": [
-        "ECECC303",
-        "EIECC06",
         "ECECC06",
-        "EIECC303"
+        "ECECC303",
+        "EIECC303",
+        "EIECC06"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -757,11 +757,11 @@
       "filename": "ECECC303-VTECC303-ECECC06-EIECC06-EIECC303.pdf",
       "subject_code": "ECECC303",
       "code_aliases": [
-        "EIECC06",
-        "EIECC303",
-        "ECECC303",
         "ECECC06",
-        "VTECC303"
+        "EIECC06",
+        "ECECC303",
+        "VTECC303",
+        "EIECC303"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -779,8 +779,8 @@
       "code_aliases": [
         "ITECC305",
         "INECC06",
-        "ITECC06",
-        "INECC305"
+        "INECC305",
+        "ITECC06"
       ],
       "semester": "sem3",
       "branch": "Instrumentation & Control",
@@ -813,8 +813,8 @@
       "subject_code": "COMTC305",
       "code_aliases": [
         "CAMTC305",
-        "CMMTC305",
-        "COMTC305"
+        "COMTC305",
+        "CMMTC305"
       ],
       "semester": "sem3",
       "branch": "CSE (Computer Science & Engineering)",
@@ -924,8 +924,8 @@
       "subject_code": "ECECC303",
       "code_aliases": [
         "ECECC303",
-        "VTEC303",
-        "EIECC303"
+        "EIECC303",
+        "VTEC303"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -941,8 +941,8 @@
       "filename": "ECECC303-EIECC303-VTECC303.pdf",
       "subject_code": "ECECC303",
       "code_aliases": [
-        "ECECC303",
         "VTECC303",
+        "ECECC303",
         "EIECC303"
       ],
       "semester": "sem3",
@@ -1020,8 +1020,8 @@
       "filename": "ECECC304,EIECC304.pdf",
       "subject_code": "ECECC304",
       "code_aliases": [
-        "ECECC304",
-        "EIECC304"
+        "EIECC304",
+        "ECECC304"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -1179,8 +1179,8 @@
       "filename": "ECECC07-EIECC07-.pdf",
       "subject_code": "ECECC07",
       "code_aliases": [
-        "EIECC07",
-        "ECECC07"
+        "ECECC07",
+        "EIECC07"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -1196,8 +1196,8 @@
       "filename": "ECECC304-EIECC304.pdf",
       "subject_code": "ECECC304",
       "code_aliases": [
-        "ECECC304",
-        "EIECC304"
+        "EIECC304",
+        "ECECC304"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -1276,8 +1276,8 @@
       "filename": "ECECC304-EIECC07.pdf",
       "subject_code": "ECECC304",
       "code_aliases": [
-        "ECECC304",
-        "EIECC07"
+        "EIECC07",
+        "ECECC304"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -1311,10 +1311,10 @@
       "filename": "ECECC305,EIECC305,ICECC305,VTECC305.pdf",
       "subject_code": "ECECC305",
       "code_aliases": [
-        "ECECC305",
-        "VTECC305",
+        "ICECC305",
         "EIECC305",
-        "ICECC305"
+        "VTECC305",
+        "ECECC305"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -1502,10 +1502,10 @@
       "filename": "ECECC305-EIECC305-ICECC305-VTECC305.pdf",
       "subject_code": "ECECC305",
       "code_aliases": [
-        "ECECC305",
-        "VTECC305",
+        "ICECC305",
         "EIECC305",
-        "ICECC305"
+        "VTECC305",
+        "ECECC305"
       ],
       "semester": "sem3",
       "branch": "ECE (Electronics & Communication)",
@@ -1761,9 +1761,9 @@
       "filename": "ITMTC301,INMTC301,EIMTC301.pdf",
       "subject_code": "ITMTC301",
       "code_aliases": [
-        "EIMTC301",
         "INMTC301",
-        "ITMTC301"
+        "ITMTC301",
+        "EIMTC301"
       ],
       "semester": "sem3",
       "branch": "Information Technology",
@@ -1907,9 +1907,9 @@
       "filename": "ITMTC301-INMTC301-ITMTC301-EIMTC301.pdf",
       "subject_code": "ITMTC301",
       "code_aliases": [
-        "EIMTC301",
         "INMTC301",
-        "ITMTC301"
+        "ITMTC301",
+        "EIMTC301"
       ],
       "semester": "sem3",
       "branch": "Information Technology",

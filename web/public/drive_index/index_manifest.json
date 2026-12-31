@@ -1,6 +1,6 @@
 {
   "version": "2.1.0",
-  "generated_at": "2026-12-30T03:51:31.155728",
+  "generated_at": "2026-12-31T03:58:09.512338",
   "total_documents": 1317,
   "semesters": {
     "sem1": 0,
@@ -39,11 +39,11 @@
       "code": "COMTC13",
       "name": "COMTC13 CAMTC13 CBMTC13 CDMTC13 CMMTC13",
       "aliases": [
+        "CMMTC13",
         "CDMTC13",
-        "COMTC13",
-        "CAMTC13",
         "CBMTC13",
-        "CMMTC13"
+        "CAMTC13",
+        "COMTC13"
       ],
       "branch": "CSE (Computer Science & Engineering)",
       "semester": "sem3",
@@ -54,8 +54,8 @@
       "name": "COMTC305 CAMTC305 CMMTC305 CDMTC305 Probability and Statistics EndSem BTech CourseWork June2026",
       "aliases": [
         "CAMTC305",
-        "CMMTC305",
-        "COMTC305"
+        "COMTC305",
+        "CMMTC305"
       ],
       "branch": "CSE (Computer Science & Engineering)",
       "semester": "sem3",
@@ -418,8 +418,8 @@
       "code": "ECECC302",
       "name": "ECECC302,VTECC302,EIECE302",
       "aliases": [
-        "EIECE302",
         "ECECC302",
+        "EIECE302",
         "VTECC302"
       ],
       "branch": "ECE (Electronics & Communication)",
@@ -430,11 +430,11 @@
       "code": "ECECC303",
       "name": "ECECC303,EIECC303,ECECC06,EIECC06,VTECC303",
       "aliases": [
+        "ECECC06",
         "EIECC06",
         "ECECC303",
-        "ECECC06",
-        "EIECC303",
-        "VTECC303"
+        "VTECC303",
+        "EIECC303"
       ],
       "branch": "ECE (Electronics & Communication)",
       "semester": "sem3",
@@ -444,8 +444,8 @@
       "code": "ECECC304",
       "name": "ECECC304,EIECC304",
       "aliases": [
-        "ECECC304",
-        "EIECC304"
+        "EIECC304",
+        "ECECC304"
       ],
       "branch": "ECE (Electronics & Communication)",
       "semester": "sem3",
@@ -455,10 +455,10 @@
       "code": "ECECC305",
       "name": "ECECC305,EIECC305,ICECC305,VTECC305",
       "aliases": [
-        "ECECC305",
-        "VTECC305",
+        "ICECC305",
         "EIECC305",
-        "ICECC305"
+        "VTECC305",
+        "ECECC305"
       ],
       "branch": "ECE (Electronics & Communication)",
       "semester": "sem3",
@@ -537,9 +537,9 @@
       "code": "ITMTC301",
       "name": "ITMTC301,INMTC301,EIMTC301",
       "aliases": [
-        "EIMTC301",
         "INMTC301",
-        "ITMTC301"
+        "ITMTC301",
+        "EIMTC301"
       ],
       "branch": "Information Technology",
       "semester": "sem3",
