@@ -1,7 +1,7 @@
 {
   "semester": "sem5",
   "total_documents": 95,
-  "generated_at": "2026-12-31T03:58:09.509499",
+  "generated_at": "2027-01-01T04:12:14.717597",
   "documents": [
     {
       "id": "1Ib9achQJj-mbvj_iwIqW4whpE2PT4EuD",
@@ -145,246 +145,6 @@
     },
     {
       "id": "EAEPC501_915",
-      "title": "2023 End Semester EAEPC14",
-      "filename": "2023_End_Semester_EAEPC14.pdf",
-      "subject_code": "EAEPC501",
-      "code_aliases": [
-        "EAEPC501"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "End_Semester",
-      "year": "2023",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2023_End_Semester_EAEPC14.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2023_End_Semester_EAEPC14.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2023_End_Semester_EAEPC14.pdf"
-    },
-    {
-      "id": "EAEPC501_916",
-      "title": "2023 End Semester ECECC14 ECE Branch",
-      "filename": "2023_End_Semester_ECECC14_ECE_Branch.pdf",
-      "subject_code": "EAEPC501",
-      "code_aliases": [
-        "EAEPC501"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "End_Semester",
-      "year": "2023",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2023_End_Semester_ECECC14_ECE_Branch.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2023_End_Semester_ECECC14_ECE_Branch.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2023_End_Semester_ECECC14_ECE_Branch.pdf"
-    },
-    {
-      "id": "EAEPC501_917",
-      "title": "2024 End Semester EAEPC14",
-      "filename": "2024_End_Semester_EAEPC14.pdf",
-      "subject_code": "EAEPC501",
-      "code_aliases": [
-        "EAEPC501"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "End_Semester",
-      "year": "2024",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC14.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC14.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC14.pdf"
-    },
-    {
-      "id": "EAEPC501_918",
-      "title": "2024 End Semester ECECC14 ECE Branch",
-      "filename": "2024_End_Semester_ECECC14_ECE_Branch.pdf",
-      "subject_code": "EAEPC501",
-      "code_aliases": [
-        "EAEPC501"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "End_Semester",
-      "year": "2024",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2024_End_Semester_ECECC14_ECE_Branch.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2024_End_Semester_ECECC14_ECE_Branch.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2024_End_Semester_ECECC14_ECE_Branch.pdf"
-    },
-    {
-      "id": "EAEPC501_919",
-      "title": "2025 End Semester EAEPC14",
-      "filename": "2025_End_Semester_EAEPC14.pdf",
-      "subject_code": "EAEPC501",
-      "code_aliases": [
-        "EAEPC501"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "End_Semester",
-      "year": "2025",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC14.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC14.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC14.pdf"
-    },
-    {
-      "id": "EAEPC501_920",
-      "title": "2025 End Semester EAEPC501",
-      "filename": "2025_End_Semester_EAEPC501.pdf",
-      "subject_code": "EAEPC501",
-      "code_aliases": [
-        "EAEPC501"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "End_Semester",
-      "year": "2025",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC501.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC501.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC501.pdf"
-    },
-    {
-      "id": "EAEPC501_921",
-      "title": "2025 End Semester ECECC502 ECE Branch",
-      "filename": "2025_End_Semester_ECECC502_ECE_Branch.pdf",
-      "subject_code": "EAEPC501",
-      "code_aliases": [
-        "EAEPC501"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "End_Semester",
-      "year": "2025",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2025_End_Semester_ECECC502_ECE_Branch.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2025_End_Semester_ECECC502_ECE_Branch.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2025_End_Semester_ECECC502_ECE_Branch.pdf"
-    },
-    {
-      "id": "EAEPC501_922",
-      "title": "2023 Mid Semester EAEPC14",
-      "filename": "2023_Mid_Semester_EAEPC14.pdf",
-      "subject_code": "EAEPC501",
-      "code_aliases": [
-        "EAEPC501"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "Mid_Semester",
-      "year": "2023",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_EAEPC14.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_EAEPC14.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_EAEPC14.pdf"
-    },
-    {
-      "id": "EAEPC501_923",
-      "title": "2023 Mid Semester ECECC14 ECE Branch",
-      "filename": "2023_Mid_Semester_ECECC14_ECE_Branch.pdf",
-      "subject_code": "EAEPC501",
-      "code_aliases": [
-        "EAEPC501"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "Mid_Semester",
-      "year": "2023",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_ECECC14_ECE_Branch.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_ECECC14_ECE_Branch.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_ECECC14_ECE_Branch.pdf"
-    },
-    {
-      "id": "EAEPC501_924",
-      "title": "2024 Mid Semester EAEPC14",
-      "filename": "2024_Mid_Semester_EAEPC14.pdf",
-      "subject_code": "EAEPC501",
-      "code_aliases": [
-        "EAEPC501"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "Mid_Semester",
-      "year": "2024",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPC14.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPC14.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPC14.pdf"
-    },
-    {
-      "id": "EAEPC501_925",
-      "title": "2024 Mid Semester ECECC14 ECE Branch",
-      "filename": "2024_Mid_Semester_ECECC14_ECE_Branch.pdf",
-      "subject_code": "EAEPC501",
-      "code_aliases": [
-        "EAEPC501"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "Mid_Semester",
-      "year": "2024",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_ECECC14_ECE_Branch.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_ECECC14_ECE_Branch.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_ECECC14_ECE_Branch.pdf"
-    },
-    {
-      "id": "EAEPC501_926",
-      "title": "2025 Mid Semester EAEPC14",
-      "filename": "2025_Mid_Semester_EAEPC14.pdf",
-      "subject_code": "EAEPC501",
-      "code_aliases": [
-        "EAEPC501"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "Mid_Semester",
-      "year": "2025",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC14.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC14.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC14.pdf"
-    },
-    {
-      "id": "EAEPC501_927",
-      "title": "2025 Mid Semester EAEPC501",
-      "filename": "2025_Mid_Semester_EAEPC501.pdf",
-      "subject_code": "EAEPC501",
-      "code_aliases": [
-        "EAEPC501"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "Mid_Semester",
-      "year": "2025",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC501.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC501.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC501.pdf"
-    },
-    {
-      "id": "EAEPC501_928",
-      "title": "2025 Mid Semester ECECC502 ECE Branch",
-      "filename": "2025_Mid_Semester_ECECC502_ECE_Branch.pdf",
-      "subject_code": "EAEPC501",
-      "code_aliases": [
-        "EAEPC501"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "Mid_Semester",
-      "year": "2025",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECC502_ECE_Branch.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECC502_ECE_Branch.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECC502_ECE_Branch.pdf"
-    },
-    {
-      "id": "EAEPC501_929",
-      "title": "2026 Mid Semester ECECC502 ECE Branch",
-      "filename": "2026_Mid_Semester_ECECC502_ECE_Branch.pdf",
-      "subject_code": "EAEPC501",
-      "code_aliases": [
-        "EAEPC501"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "Mid_Semester",
-      "year": "2026",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_ECECC502_ECE_Branch.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_ECECC502_ECE_Branch.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_ECECC502_ECE_Branch.pdf"
-    },
-    {
-      "id": "EAEPC501_930",
       "title": "2024 Summer Mid Semester ECECC14 ECE Branch",
       "filename": "2024_Summer_Mid_Semester_ECECC14_ECE_Branch.pdf",
       "subject_code": "EAEPC501",
@@ -400,7 +160,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Summer_Semester/2024_Summer_Mid_Semester_ECECC14_ECE_Branch.pdf"
     },
     {
-      "id": "EAEPC501_931",
+      "id": "EAEPC501_916",
       "title": "2026 Summer End Semester EAEPC501",
       "filename": "2026_Summer_End_Semester_EAEPC501.pdf",
       "subject_code": "EAEPC501",
@@ -416,7 +176,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Summer_Semester/2026_Summer_End_Semester_EAEPC501.pdf"
     },
     {
-      "id": "EAEPC501_932",
+      "id": "EAEPC501_917",
       "title": "2026 Summer End Semester ECECC14 ECE Branch",
       "filename": "2026_Summer_End_Semester_ECECC14_ECE_Branch.pdf",
       "subject_code": "EAEPC501",
@@ -432,7 +192,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Summer_Semester/2026_Summer_End_Semester_ECECC14_ECE_Branch.pdf"
     },
     {
-      "id": "EAEPC501_933",
+      "id": "EAEPC501_918",
       "title": "2026 Summer End Semester ECECC502 ECE Branch",
       "filename": "2026_Summer_End_Semester_ECECC502_ECE_Branch.pdf",
       "subject_code": "EAEPC501",
@@ -448,7 +208,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Summer_Semester/2026_Summer_End_Semester_ECECC502_ECE_Branch.pdf"
     },
     {
-      "id": "EAEPC501_934",
+      "id": "EAEPC501_919",
       "title": "2026 Summer Mid Semester EAEPC501",
       "filename": "2026_Summer_Mid_Semester_EAEPC501.pdf",
       "subject_code": "EAEPC501",
@@ -464,7 +224,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Summer_Semester/2026_Summer_Mid_Semester_EAEPC501.pdf"
     },
     {
-      "id": "EAEPC501_935",
+      "id": "EAEPC501_920",
       "title": "2026 Summer Mid Semester ECECC502 ECE Branch",
       "filename": "2026_Summer_Mid_Semester_ECECC502_ECE_Branch.pdf",
       "subject_code": "EAEPC501",
@@ -478,6 +238,246 @@
       "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Summer_Semester/2026_Summer_Mid_Semester_ECECC502_ECE_Branch.pdf",
       "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Summer_Semester/2026_Summer_Mid_Semester_ECECC502_ECE_Branch.pdf",
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Summer_Semester/2026_Summer_Mid_Semester_ECECC502_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC501_921",
+      "title": "2023 End Semester EAEPC14",
+      "filename": "2023_End_Semester_EAEPC14.pdf",
+      "subject_code": "EAEPC501",
+      "code_aliases": [
+        "EAEPC501"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2023",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2023_End_Semester_EAEPC14.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2023_End_Semester_EAEPC14.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2023_End_Semester_EAEPC14.pdf"
+    },
+    {
+      "id": "EAEPC501_922",
+      "title": "2023 End Semester ECECC14 ECE Branch",
+      "filename": "2023_End_Semester_ECECC14_ECE_Branch.pdf",
+      "subject_code": "EAEPC501",
+      "code_aliases": [
+        "EAEPC501"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2023",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2023_End_Semester_ECECC14_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2023_End_Semester_ECECC14_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2023_End_Semester_ECECC14_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC501_923",
+      "title": "2024 End Semester EAEPC14",
+      "filename": "2024_End_Semester_EAEPC14.pdf",
+      "subject_code": "EAEPC501",
+      "code_aliases": [
+        "EAEPC501"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC14.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC14.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC14.pdf"
+    },
+    {
+      "id": "EAEPC501_924",
+      "title": "2024 End Semester ECECC14 ECE Branch",
+      "filename": "2024_End_Semester_ECECC14_ECE_Branch.pdf",
+      "subject_code": "EAEPC501",
+      "code_aliases": [
+        "EAEPC501"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2024_End_Semester_ECECC14_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2024_End_Semester_ECECC14_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2024_End_Semester_ECECC14_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC501_925",
+      "title": "2025 End Semester EAEPC14",
+      "filename": "2025_End_Semester_EAEPC14.pdf",
+      "subject_code": "EAEPC501",
+      "code_aliases": [
+        "EAEPC501"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC14.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC14.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC14.pdf"
+    },
+    {
+      "id": "EAEPC501_926",
+      "title": "2025 End Semester EAEPC501",
+      "filename": "2025_End_Semester_EAEPC501.pdf",
+      "subject_code": "EAEPC501",
+      "code_aliases": [
+        "EAEPC501"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC501.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC501.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC501.pdf"
+    },
+    {
+      "id": "EAEPC501_927",
+      "title": "2025 End Semester ECECC502 ECE Branch",
+      "filename": "2025_End_Semester_ECECC502_ECE_Branch.pdf",
+      "subject_code": "EAEPC501",
+      "code_aliases": [
+        "EAEPC501"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2025_End_Semester_ECECC502_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2025_End_Semester_ECECC502_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/End_Semester/2025_End_Semester_ECECC502_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC501_928",
+      "title": "2023 Mid Semester EAEPC14",
+      "filename": "2023_Mid_Semester_EAEPC14.pdf",
+      "subject_code": "EAEPC501",
+      "code_aliases": [
+        "EAEPC501"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2023",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_EAEPC14.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_EAEPC14.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_EAEPC14.pdf"
+    },
+    {
+      "id": "EAEPC501_929",
+      "title": "2023 Mid Semester ECECC14 ECE Branch",
+      "filename": "2023_Mid_Semester_ECECC14_ECE_Branch.pdf",
+      "subject_code": "EAEPC501",
+      "code_aliases": [
+        "EAEPC501"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2023",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_ECECC14_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_ECECC14_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_ECECC14_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC501_930",
+      "title": "2024 Mid Semester EAEPC14",
+      "filename": "2024_Mid_Semester_EAEPC14.pdf",
+      "subject_code": "EAEPC501",
+      "code_aliases": [
+        "EAEPC501"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPC14.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPC14.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPC14.pdf"
+    },
+    {
+      "id": "EAEPC501_931",
+      "title": "2024 Mid Semester ECECC14 ECE Branch",
+      "filename": "2024_Mid_Semester_ECECC14_ECE_Branch.pdf",
+      "subject_code": "EAEPC501",
+      "code_aliases": [
+        "EAEPC501"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_ECECC14_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_ECECC14_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_ECECC14_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC501_932",
+      "title": "2025 Mid Semester EAEPC14",
+      "filename": "2025_Mid_Semester_EAEPC14.pdf",
+      "subject_code": "EAEPC501",
+      "code_aliases": [
+        "EAEPC501"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC14.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC14.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC14.pdf"
+    },
+    {
+      "id": "EAEPC501_933",
+      "title": "2025 Mid Semester EAEPC501",
+      "filename": "2025_Mid_Semester_EAEPC501.pdf",
+      "subject_code": "EAEPC501",
+      "code_aliases": [
+        "EAEPC501"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC501.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC501.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC501.pdf"
+    },
+    {
+      "id": "EAEPC501_934",
+      "title": "2025 Mid Semester ECECC502 ECE Branch",
+      "filename": "2025_Mid_Semester_ECECC502_ECE_Branch.pdf",
+      "subject_code": "EAEPC501",
+      "code_aliases": [
+        "EAEPC501"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECC502_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECC502_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECC502_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC501_935",
+      "title": "2026 Mid Semester ECECC502 ECE Branch",
+      "filename": "2026_Mid_Semester_ECECC502_ECE_Branch.pdf",
+      "subject_code": "EAEPC501",
+      "code_aliases": [
+        "EAEPC501"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2026",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_ECECC502_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_ECECC502_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC501_Digital_Communication/downloaded_pyqs/Mid_Semester/2026_Mid_Semester_ECECC502_ECE_Branch.pdf"
     },
     {
       "id": "EAEPC502_936",
@@ -529,230 +529,6 @@
     },
     {
       "id": "EAEPC502_939",
-      "title": "2023 End Semester EAEPC15",
-      "filename": "2023_End_Semester_EAEPC15.pdf",
-      "subject_code": "EAEPC502",
-      "code_aliases": [
-        "EAEPC502"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "End_Semester",
-      "year": "2023",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2023_End_Semester_EAEPC15.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2023_End_Semester_EAEPC15.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2023_End_Semester_EAEPC15.pdf"
-    },
-    {
-      "id": "EAEPC502_940",
-      "title": "2023 End Semester ECECC15 ECE Branch",
-      "filename": "2023_End_Semester_ECECC15_ECE_Branch.pdf",
-      "subject_code": "EAEPC502",
-      "code_aliases": [
-        "EAEPC502"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "End_Semester",
-      "year": "2023",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2023_End_Semester_ECECC15_ECE_Branch.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2023_End_Semester_ECECC15_ECE_Branch.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2023_End_Semester_ECECC15_ECE_Branch.pdf"
-    },
-    {
-      "id": "EAEPC502_941",
-      "title": "2024 End Semester EAEPC15",
-      "filename": "2024_End_Semester_EAEPC15.pdf",
-      "subject_code": "EAEPC502",
-      "code_aliases": [
-        "EAEPC502"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "End_Semester",
-      "year": "2024",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC15.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC15.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC15.pdf"
-    },
-    {
-      "id": "EAEPC502_942",
-      "title": "2024 End Semester ECECC15 ECE Branch",
-      "filename": "2024_End_Semester_ECECC15_ECE_Branch.pdf",
-      "subject_code": "EAEPC502",
-      "code_aliases": [
-        "EAEPC502"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "End_Semester",
-      "year": "2024",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2024_End_Semester_ECECC15_ECE_Branch.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2024_End_Semester_ECECC15_ECE_Branch.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2024_End_Semester_ECECC15_ECE_Branch.pdf"
-    },
-    {
-      "id": "EAEPC502_943",
-      "title": "2025 End Semester EAEPC15",
-      "filename": "2025_End_Semester_EAEPC15.pdf",
-      "subject_code": "EAEPC502",
-      "code_aliases": [
-        "EAEPC502"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "End_Semester",
-      "year": "2025",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC15.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC15.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC15.pdf"
-    },
-    {
-      "id": "EAEPC502_944",
-      "title": "2025 End Semester EAEPC502",
-      "filename": "2025_End_Semester_EAEPC502.pdf",
-      "subject_code": "EAEPC502",
-      "code_aliases": [
-        "EAEPC502"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "End_Semester",
-      "year": "2025",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC502.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC502.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC502.pdf"
-    },
-    {
-      "id": "EAEPC502_945",
-      "title": "2025 End Semester ECECC15 ECE Branch",
-      "filename": "2025_End_Semester_ECECC15_ECE_Branch.pdf",
-      "subject_code": "EAEPC502",
-      "code_aliases": [
-        "EAEPC502"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "End_Semester",
-      "year": "2025",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2025_End_Semester_ECECC15_ECE_Branch.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2025_End_Semester_ECECC15_ECE_Branch.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2025_End_Semester_ECECC15_ECE_Branch.pdf"
-    },
-    {
-      "id": "EAEPC502_946",
-      "title": "2023 Mid Semester EAEPC15",
-      "filename": "2023_Mid_Semester_EAEPC15.pdf",
-      "subject_code": "EAEPC502",
-      "code_aliases": [
-        "EAEPC502"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "Mid_Semester",
-      "year": "2023",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_EAEPC15.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_EAEPC15.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_EAEPC15.pdf"
-    },
-    {
-      "id": "EAEPC502_947",
-      "title": "2023 Mid Semester ECECC15 ECE Branch",
-      "filename": "2023_Mid_Semester_ECECC15_ECE_Branch.pdf",
-      "subject_code": "EAEPC502",
-      "code_aliases": [
-        "EAEPC502"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "Mid_Semester",
-      "year": "2023",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_ECECC15_ECE_Branch.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_ECECC15_ECE_Branch.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_ECECC15_ECE_Branch.pdf"
-    },
-    {
-      "id": "EAEPC502_948",
-      "title": "2024 Mid Semester EAEPC15",
-      "filename": "2024_Mid_Semester_EAEPC15.pdf",
-      "subject_code": "EAEPC502",
-      "code_aliases": [
-        "EAEPC502"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "Mid_Semester",
-      "year": "2024",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPC15.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPC15.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPC15.pdf"
-    },
-    {
-      "id": "EAEPC502_949",
-      "title": "2024 Mid Semester ECECC15 ECE Branch",
-      "filename": "2024_Mid_Semester_ECECC15_ECE_Branch.pdf",
-      "subject_code": "EAEPC502",
-      "code_aliases": [
-        "EAEPC502"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "Mid_Semester",
-      "year": "2024",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_ECECC15_ECE_Branch.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_ECECC15_ECE_Branch.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_ECECC15_ECE_Branch.pdf"
-    },
-    {
-      "id": "EAEPC502_950",
-      "title": "2025 Mid Semester EAEPC15",
-      "filename": "2025_Mid_Semester_EAEPC15.pdf",
-      "subject_code": "EAEPC502",
-      "code_aliases": [
-        "EAEPC502"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "Mid_Semester",
-      "year": "2025",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC15.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC15.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC15.pdf"
-    },
-    {
-      "id": "EAEPC502_951",
-      "title": "2025 Mid Semester EAEPC502",
-      "filename": "2025_Mid_Semester_EAEPC502.pdf",
-      "subject_code": "EAEPC502",
-      "code_aliases": [
-        "EAEPC502"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "Mid_Semester",
-      "year": "2025",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC502.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC502.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC502.pdf"
-    },
-    {
-      "id": "EAEPC502_952",
-      "title": "2025 Mid Semester ECECC15 ECE Branch",
-      "filename": "2025_Mid_Semester_ECECC15_ECE_Branch.pdf",
-      "subject_code": "EAEPC502",
-      "code_aliases": [
-        "EAEPC502"
-      ],
-      "semester": "sem5",
-      "branch": "ECAM (Electronics & Communication with AI)",
-      "category": "Mid_Semester",
-      "year": "2025",
-      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECC15_ECE_Branch.pdf",
-      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECC15_ECE_Branch.pdf",
-      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECC15_ECE_Branch.pdf"
-    },
-    {
-      "id": "EAEPC502_953",
       "title": "2024 Summer End Semester ECECC15 ECE Branch",
       "filename": "2024_Summer_End_Semester_ECECC15_ECE_Branch.pdf",
       "subject_code": "EAEPC502",
@@ -768,7 +544,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Summer_Semester/2024_Summer_End_Semester_ECECC15_ECE_Branch.pdf"
     },
     {
-      "id": "EAEPC502_954",
+      "id": "EAEPC502_940",
       "title": "2024 Summer Mid Semester ECECC15 ECE Branch",
       "filename": "2024_Summer_Mid_Semester_ECECC15_ECE_Branch.pdf",
       "subject_code": "EAEPC502",
@@ -784,7 +560,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Summer_Semester/2024_Summer_Mid_Semester_ECECC15_ECE_Branch.pdf"
     },
     {
-      "id": "EAEPC502_955",
+      "id": "EAEPC502_941",
       "title": "2026 Summer End Semester EAEPC502",
       "filename": "2026_Summer_End_Semester_EAEPC502.pdf",
       "subject_code": "EAEPC502",
@@ -800,7 +576,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Summer_Semester/2026_Summer_End_Semester_EAEPC502.pdf"
     },
     {
-      "id": "EAEPC502_956",
+      "id": "EAEPC502_942",
       "title": "2026 Summer End Semester ECECC15 ECE Branch",
       "filename": "2026_Summer_End_Semester_ECECC15_ECE_Branch.pdf",
       "subject_code": "EAEPC502",
@@ -816,7 +592,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Summer_Semester/2026_Summer_End_Semester_ECECC15_ECE_Branch.pdf"
     },
     {
-      "id": "EAEPC502_957",
+      "id": "EAEPC502_943",
       "title": "2026 Summer Mid Semester EAEPC502",
       "filename": "2026_Summer_Mid_Semester_EAEPC502.pdf",
       "subject_code": "EAEPC502",
@@ -832,7 +608,7 @@
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Summer_Semester/2026_Summer_Mid_Semester_EAEPC502.pdf"
     },
     {
-      "id": "EAEPC502_958",
+      "id": "EAEPC502_944",
       "title": "2026 Summer Mid Semester ECECC15 ECE Branch",
       "filename": "2026_Summer_Mid_Semester_ECECC15_ECE_Branch.pdf",
       "subject_code": "EAEPC502",
@@ -846,6 +622,230 @@
       "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Summer_Semester/2026_Summer_Mid_Semester_ECECC15_ECE_Branch.pdf",
       "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Summer_Semester/2026_Summer_Mid_Semester_ECECC15_ECE_Branch.pdf",
       "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Summer_Semester/2026_Summer_Mid_Semester_ECECC15_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC502_945",
+      "title": "2023 End Semester EAEPC15",
+      "filename": "2023_End_Semester_EAEPC15.pdf",
+      "subject_code": "EAEPC502",
+      "code_aliases": [
+        "EAEPC502"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2023",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2023_End_Semester_EAEPC15.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2023_End_Semester_EAEPC15.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2023_End_Semester_EAEPC15.pdf"
+    },
+    {
+      "id": "EAEPC502_946",
+      "title": "2023 End Semester ECECC15 ECE Branch",
+      "filename": "2023_End_Semester_ECECC15_ECE_Branch.pdf",
+      "subject_code": "EAEPC502",
+      "code_aliases": [
+        "EAEPC502"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2023",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2023_End_Semester_ECECC15_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2023_End_Semester_ECECC15_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2023_End_Semester_ECECC15_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC502_947",
+      "title": "2024 End Semester EAEPC15",
+      "filename": "2024_End_Semester_EAEPC15.pdf",
+      "subject_code": "EAEPC502",
+      "code_aliases": [
+        "EAEPC502"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC15.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC15.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2024_End_Semester_EAEPC15.pdf"
+    },
+    {
+      "id": "EAEPC502_948",
+      "title": "2024 End Semester ECECC15 ECE Branch",
+      "filename": "2024_End_Semester_ECECC15_ECE_Branch.pdf",
+      "subject_code": "EAEPC502",
+      "code_aliases": [
+        "EAEPC502"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2024_End_Semester_ECECC15_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2024_End_Semester_ECECC15_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2024_End_Semester_ECECC15_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC502_949",
+      "title": "2025 End Semester EAEPC15",
+      "filename": "2025_End_Semester_EAEPC15.pdf",
+      "subject_code": "EAEPC502",
+      "code_aliases": [
+        "EAEPC502"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC15.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC15.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC15.pdf"
+    },
+    {
+      "id": "EAEPC502_950",
+      "title": "2025 End Semester EAEPC502",
+      "filename": "2025_End_Semester_EAEPC502.pdf",
+      "subject_code": "EAEPC502",
+      "code_aliases": [
+        "EAEPC502"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC502.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC502.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2025_End_Semester_EAEPC502.pdf"
+    },
+    {
+      "id": "EAEPC502_951",
+      "title": "2025 End Semester ECECC15 ECE Branch",
+      "filename": "2025_End_Semester_ECECC15_ECE_Branch.pdf",
+      "subject_code": "EAEPC502",
+      "code_aliases": [
+        "EAEPC502"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "End_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2025_End_Semester_ECECC15_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2025_End_Semester_ECECC15_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/End_Semester/2025_End_Semester_ECECC15_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC502_952",
+      "title": "2023 Mid Semester EAEPC15",
+      "filename": "2023_Mid_Semester_EAEPC15.pdf",
+      "subject_code": "EAEPC502",
+      "code_aliases": [
+        "EAEPC502"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2023",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_EAEPC15.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_EAEPC15.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_EAEPC15.pdf"
+    },
+    {
+      "id": "EAEPC502_953",
+      "title": "2023 Mid Semester ECECC15 ECE Branch",
+      "filename": "2023_Mid_Semester_ECECC15_ECE_Branch.pdf",
+      "subject_code": "EAEPC502",
+      "code_aliases": [
+        "EAEPC502"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2023",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_ECECC15_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_ECECC15_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2023_Mid_Semester_ECECC15_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC502_954",
+      "title": "2024 Mid Semester EAEPC15",
+      "filename": "2024_Mid_Semester_EAEPC15.pdf",
+      "subject_code": "EAEPC502",
+      "code_aliases": [
+        "EAEPC502"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPC15.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPC15.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_EAEPC15.pdf"
+    },
+    {
+      "id": "EAEPC502_955",
+      "title": "2024 Mid Semester ECECC15 ECE Branch",
+      "filename": "2024_Mid_Semester_ECECC15_ECE_Branch.pdf",
+      "subject_code": "EAEPC502",
+      "code_aliases": [
+        "EAEPC502"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2024",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_ECECC15_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_ECECC15_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2024_Mid_Semester_ECECC15_ECE_Branch.pdf"
+    },
+    {
+      "id": "EAEPC502_956",
+      "title": "2025 Mid Semester EAEPC15",
+      "filename": "2025_Mid_Semester_EAEPC15.pdf",
+      "subject_code": "EAEPC502",
+      "code_aliases": [
+        "EAEPC502"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC15.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC15.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC15.pdf"
+    },
+    {
+      "id": "EAEPC502_957",
+      "title": "2025 Mid Semester EAEPC502",
+      "filename": "2025_Mid_Semester_EAEPC502.pdf",
+      "subject_code": "EAEPC502",
+      "code_aliases": [
+        "EAEPC502"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC502.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC502.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_EAEPC502.pdf"
+    },
+    {
+      "id": "EAEPC502_958",
+      "title": "2025 Mid Semester ECECC15 ECE Branch",
+      "filename": "2025_Mid_Semester_ECECC15_ECE_Branch.pdf",
+      "subject_code": "EAEPC502",
+      "code_aliases": [
+        "EAEPC502"
+      ],
+      "semester": "sem5",
+      "branch": "ECAM (Electronics & Communication with AI)",
+      "category": "Mid_Semester",
+      "year": "2025",
+      "preview_url": "https://cdn.jsdelivr.net/gh/punitr2007/Study-Material@main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECC15_ECE_Branch.pdf",
+      "download_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECC15_ECE_Branch.pdf",
+      "direct_url": "https://raw.githubusercontent.com/punitr2007/Study-Material/main/Semester_05_ECAM/EAEPC502_Digital_Signal_Processing/downloaded_pyqs/Mid_Semester/2025_Mid_Semester_ECECC15_ECE_Branch.pdf"
     },
     {
       "id": "EAEPC503_959",
